@@ -47,3 +47,18 @@ No live guidance queued — nothing to acknowledge this turn.
 - **Standing finding (unapplied):** Minor gap — no explicit binding NFR for test-coverage thresholds (only implicit via KPI measurement notes). Iterate-feedback text is drafted and ready if you want it applied.
 - No deliverables generated yet in my outputs folder this session.
 [result] Turn completed (0 input, 1126 output)
+
+[human]
+[situation]
+no changes since previous snapshot
+---
+Compact requested by the operator. This session will be restarted and re-oriented from your memory directory. Before that: update MEMORY.md and your memory files with every durable fact worth carrying over — current project state, open threads, in-flight diagnoses, decisions and rulings, and anything you would otherwise have to re-derive. Reply with a one-line summary of what you persisted.
+[tool] bash: GF="/Users/sergio.ortega/udemy-proy/sw-proj/proj01-blog/workflow/producer/sessions/producer-1796135049361-802k5ysc/human-guidance.jsonl"
+test -f "$GF" && tail -n 100 "$GF" || echo "NO_GUIDANCE_FILE"
+[tool] read: workflow/producer/memory/project-state.md
+[tool] edit: workflow/producer/memory/project-state.md
+[assistant]
+Memory updated — appended session progress (epics-verification/epic-validation completed+approved, epic-export completed, now at `platform-export-validation` in_progress) to [project-state.md](workflow/producer/memory/project-state.md); standing Minor finding and open-questions ledger were already current and unchanged.
+[result] Turn completed (0 input, 2196 output)
+
+[system] Refinement stop requested.

@@ -8,3 +8,6 @@
 [2026-11-30T15:45:58.976Z] PRODUCER: briefing recorded (1 event(s): loop_lap)
 [2026-12-01T14:23:06.900Z] PRODUCER: auto-compact: idle 40m with ~334k context tokens — flushing to memory and restarting while the cache is warm
 [2026-12-01T14:24:24.399Z] PRODUCER: briefing recorded (1 event(s): auto_compact)
+[2026-12-01T15:04:37.072Z] PRODUCER: auto-compact: idle 40m with ~121k context tokens — flushing to memory and restarting while the cache is warm
+[2026-12-01T15:05:12.734Z] PRODUCER: briefing recorded (1 event(s): auto_compact)
+[2026-12-01T15:45:37.294Z] PRODUCER: auto-compact: idle 40m with ~78k context tokens — flushing to memory and restarting while the cache is warm

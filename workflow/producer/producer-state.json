@@ -1,34 +1,18 @@
 {
-  "active_session_id": "producer-1796135049361-802k5ysc",
+  "active_session_id": "producer-1796139945669-csjc9wau",
   "executor": "coda",
   "model": "anthropic/claude-sonnet-5",
-  "updated_at": "2026-12-01T14:24:24.397Z",
+  "updated_at": "2026-12-01T15:45:49.103Z",
   "totals": {
     "input": 123334,
-    "output": 47776,
-    "cacheRead": 1418497,
-    "cacheCreation": 203575,
-    "turns": 374,
-    "costUsd": 1.5170648999999998
+    "output": 49639,
+    "cacheRead": 1595193,
+    "cacheCreation": 284695,
+    "turns": 378,
+    "costUsd": 1.7738341
   },
-  "turn_count": 374,
+  "turn_count": 378,
   "turn_log": [
-    {
-      "turn": 175,
-      "at": "2026-11-30T18:13:16.656Z"
-    },
-    {
-      "turn": 176,
-      "at": "2026-11-30T18:13:44.446Z"
-    },
-    {
-      "turn": 177,
-      "at": "2026-11-30T18:14:18.985Z"
-    },
-    {
-      "turn": 178,
-      "at": "2026-11-30T18:14:48.613Z"
-    },
     {
       "turn": 179,
       "at": "2026-11-30T18:15:22.224Z"
@@ -815,6 +799,24 @@
       "turn": 374,
       "at": "2026-12-01T14:24:24.396Z",
       "cost_usd": 0.12
+    },
+    {
+      "turn": 375,
+      "at": "2026-12-01T15:04:55.891Z",
+      "cost_usd": 0.155
+    },
+    {
+      "turn": 376,
+      "at": "2026-12-01T15:05:12.721Z",
+      "cost_usd": 0.1018
+    },
+    {
+      "turn": 377,
+      "at": "2026-12-01T15:45:45.609Z"
+    },
+    {
+      "turn": 378,
+      "at": "2026-12-01T15:45:49.103Z"
     }
   ],
   "briefings": [
@@ -871,7 +873,17 @@
         }
       ],
       "text": "Compacted while idle — the conversation had grown to ~334k context tokens, which makes every turn pay to re-cache it. Continuity was flushed to memory; ask anything and I'll re-orient from there."
+    },
+    {
+      "at": "2026-12-01T15:05:12.726Z",
+      "events": [
+        {
+          "kind": "auto_compact",
+          "description": "idle 40m, ~121k context tokens"
+        }
+      ],
+      "text": "Compacted while idle — the conversation had grown to ~121k context tokens, which makes every turn pay to re-cache it. Continuity was flushed to memory; ask anything and I'll re-orient from there."
     }
   ],
-  "last_session_id": "producer-1796132532208-bgg2n362"
+  "last_session_id": "producer-1796137496000-d67ln184"
 }

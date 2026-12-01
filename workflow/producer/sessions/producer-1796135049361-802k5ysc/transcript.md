@@ -114,3 +114,10 @@ recent events product-definition/proj-01:
   [2026-12-01 10:57:25] STATUS_CHANGE: step="platform-export-validation" old="pending" new="in_progress"
 ---
 Orient yourself and give me the project brief. Keep this CHEAP: your memory files and the [situation] snapshot above are the sources — do NOT re-verify session states, artifacts, or open threads on disk now (verify lazily when a real question needs it). ≤10 lines.
+
+## User
+
+[situation]
+no changes since previous snapshot
+---
+Compact requested by the operator. This session will be restarted and re-oriented from your memory directory. Before that: update MEMORY.md and your memory files with every durable fact worth carrying over — current project state, open threads, in-flight diagnoses, decisions and rulings, and anything you would otherwise have to re-derive. Reply with a one-line summary of what you persisted.

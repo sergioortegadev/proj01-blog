@@ -8,6 +8,7 @@
   - 9 epics, all trace to ≥1 PRD FR/NFR and a brief section; FR coverage 26/26 (100%); NFR embedding 6/6 as DoD constraints (no standalone NFR epic — by design, per KFM-003 sweep).
   - persona_coverage and goal_coverage both complete (4/4 personas, 6/6 JTBDs).
 - Epics import CSV also produced: `artifacts/outputs/product-definition/epics-import-proj-01-20261201.csv` (platform export done).
+- Session progress since: `epics-verification` completed (2026-12-01 10:48), `epic-validation` completed + approved by operator (2026-12-01 10:52), `epic-export` ran (skipped→in_progress→completed, 2026-12-01 10:57, model GLM-5.3-Flash, success), now at `platform-export-validation` (in_progress as of 2026-12-01 10:57). No findings reviewed yet at this step — next turn should check its quality-gate output when it completes.
 - Session had provider hiccups earlier (deprecated `gpt-5.0` model failure, then a transient quota-exceeded on `claude-sonnet-5`) during `prd-creation` retries — both were retry-counter noise, not real quality-gate laps; resolved by continuing on `claude-sonnet-5`.
 
 ## Open questions ledger (6 non-blocking NFR targets, all deferred to Discovery with interim baselines)
