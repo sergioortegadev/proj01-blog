@@ -1,0 +1,27 @@
+{
+  "skill": "researching-prd",
+  "session_id": "proj-01-20261130",
+  "status": "COMPLETED",
+  "started_at": "2026-11-30T16:30:00Z",
+  "completed_at": "2026-11-30T18:32:00Z",
+  "resume_note": "REPAIR lap: fixed verification blocker RV2 (client_name placeholder) per reviewer feedback; spec bumped to 1.0.1, audit set to mode REPAIR with Repair History entry. No other sections touched.",
+  "skeleton_written": true,
+  "sections": {
+    "project_info": "complete",
+    "scope": "complete",
+    "personas": "complete",
+    "functional_requirements": "complete",
+    "non_functional_requirements": "complete",
+    "kpis": "complete",
+    "jtbd": "complete",
+    "traceability": "complete",
+    "dependencies": "complete",
+    "risks": "complete",
+    "assumptions": "complete",
+    "constraints": "complete",
+    "mvp_phasing": "complete",
+    "literal_registry": "complete",
+    "glossary": "complete",
+    "open_questions": "complete"
+  }
+}

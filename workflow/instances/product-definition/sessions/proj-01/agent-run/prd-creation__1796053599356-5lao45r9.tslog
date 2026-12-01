@@ -1,0 +1,15 @@
+[12:46:40] Warning: Model GLM-5.3-Flash does not support selectable thinking effort. Reasoning effort not applied for this run.
+[12:46:42] {"type":"agent_start","payload":{"turnId":"7e543a72-8b90-4e83-9920-3e87a24ea1a0"}}
+[12:46:42] {"type":"turn_start","payload":{"turnId":"7e543a72-8b90-4e83-9920-3e87a24ea1a0"}}
+[12:46:43] {"type":"error","payload":{"error":"Model 'openai/GLM-5.3-Flash' is no longer available on this provider (it may have been deprecated or renamed).","recoverable":false,"category":"model_unavailable","severity":"fatal"}}
+[12:46:43] {"type":"turn_end","payload":{"turnId":"7e543a72-8b90-4e83-9920-3e87a24ea1a0","outcome":"discarded"}}
+[12:46:43] {"type":"agent_end","payload":{"turnId":"7e543a72-8b90-4e83-9920-3e87a24ea1a0","breakReason":"no_tool_calls"}}
+[12:46:43] {"type":"session_end","payload":{"sessionId":"89dc035c-5f57-4ae1-adc1-8f55e7a83ee8"}}
+[12:46:43] {"type":"headless_error","payload":{"status":"error","sessionId":"89dc035c-5f57-4ae1-adc1-8f55e7a83ee8","model":"GLM-5.3-Flash","provider":"stepwise-model-glm-5-3-flash-e19a829d","error":"Model 'openai/GLM-5.3-Flash' is no longer available on this provider (it may have been deprecated or renamed).","durationMs":1046,"timedOut":false}}
+[12:46:45] {"type":"agent_start","payload":{"turnId":"d57f9aef-59e7-4059-9e80-ed7660baad18"}}
+[12:46:45] {"type":"turn_start","payload":{"turnId":"d57f9aef-59e7-4059-9e80-ed7660baad18"}}
+[12:46:46] {"type":"error","payload":{"error":"Model 'openai/GLM-5.3-Flash' is no longer available on this provider (it may have been deprecated or renamed).","recoverable":false,"category":"model_unavailable","severity":"fatal"}}
+[12:46:46] {"type":"turn_end","payload":{"turnId":"d57f9aef-59e7-4059-9e80-ed7660baad18","outcome":"discarded"}}
+[12:46:46] {"type":"agent_end","payload":{"turnId":"d57f9aef-59e7-4059-9e80-ed7660baad18","breakReason":"no_tool_calls"}}
+[12:46:46] {"type":"session_end","payload":{"sessionId":"89dc035c-5f57-4ae1-adc1-8f55e7a83ee8"}}
+[12:46:46] {"type":"headless_error","payload":{"status":"error","sessionId":"89dc035c-5f57-4ae1-adc1-8f55e7a83ee8","model":"GLM-5.3-Flash","provider":"stepwise-model-glm-5-3-flash-e19a829d","error":"Model 'openai/GLM-5.3-Flash' is no longer available on this provider (it may have been deprecated or renamed).","durationMs":635,"timedOut":false}}

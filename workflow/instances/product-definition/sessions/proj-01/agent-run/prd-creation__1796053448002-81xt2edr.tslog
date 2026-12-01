@@ -1,0 +1,15 @@
+[12:44:08] Warning: Model gpt-5.0 does not support selectable thinking effort. Reasoning effort not applied for this run.
+[12:44:13] {"type":"agent_start","payload":{"turnId":"62216d8d-fb9c-460e-b8d8-6d2ebc363627"}}
+[12:44:13] {"type":"turn_start","payload":{"turnId":"62216d8d-fb9c-460e-b8d8-6d2ebc363627"}}
+[12:44:15] {"type":"error","payload":{"error":"Model 'openai/gpt-5.0' is no longer available on this provider (it may have been deprecated or renamed).","recoverable":false,"category":"model_unavailable","severity":"fatal"}}
+[12:44:15] {"type":"turn_end","payload":{"turnId":"62216d8d-fb9c-460e-b8d8-6d2ebc363627","outcome":"discarded"}}
+[12:44:15] {"type":"agent_end","payload":{"turnId":"62216d8d-fb9c-460e-b8d8-6d2ebc363627","breakReason":"no_tool_calls"}}
+[12:44:15] {"type":"session_end","payload":{"sessionId":"ad6667b0-cf1f-4465-be31-aace61cf8154"}}
+[12:44:15] {"type":"headless_error","payload":{"status":"error","sessionId":"ad6667b0-cf1f-4465-be31-aace61cf8154","model":"gpt-5.0","provider":"stepwise-model-gpt-5-0-57bebc97","error":"Model 'openai/gpt-5.0' is no longer available on this provider (it may have been deprecated or renamed).","durationMs":2758,"timedOut":false}}
+[12:44:18] {"type":"agent_start","payload":{"turnId":"ee17eb33-005d-4c44-a67a-858a79b2ff1b"}}
+[12:44:18] {"type":"turn_start","payload":{"turnId":"ee17eb33-005d-4c44-a67a-858a79b2ff1b"}}
+[12:44:19] {"type":"error","payload":{"error":"Model 'openai/gpt-5.0' is no longer available on this provider (it may have been deprecated or renamed).","recoverable":false,"category":"model_unavailable","severity":"fatal"}}
+[12:44:19] {"type":"turn_end","payload":{"turnId":"ee17eb33-005d-4c44-a67a-858a79b2ff1b","outcome":"discarded"}}
+[12:44:19] {"type":"agent_end","payload":{"turnId":"ee17eb33-005d-4c44-a67a-858a79b2ff1b","breakReason":"no_tool_calls"}}
+[12:44:19] {"type":"session_end","payload":{"sessionId":"ad6667b0-cf1f-4465-be31-aace61cf8154"}}
+[12:44:19] {"type":"headless_error","payload":{"status":"error","sessionId":"ad6667b0-cf1f-4465-be31-aace61cf8154","model":"gpt-5.0","provider":"stepwise-model-gpt-5-0-57bebc97","error":"Model 'openai/gpt-5.0' is no longer available on this provider (it may have been deprecated or renamed).","durationMs":633,"timedOut":false}}

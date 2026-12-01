@@ -1,0 +1,167 @@
+﻿"Issue Type","Summary","Epic Name","Description","Priority"
+"Epic","Autenticación y cuentas","Autenticación y cuentas","Autenticación y cuentas
+
+Entrega el acceso completo a la plataforma: inicio de sesión con JWT en cookies HTTP-only compatibles con SSR, registro público con rol Reader por defecto, usuario administrador semilla idempotente, política de contraseñas validada en Frontend y Backend, y gestión del perfil propio (datos, avatar y cambio de contraseña). Es la puerta de entrada de los 4 roles jerárquicos y el prerrequisito directo de todos los demás epics funcionales; sin ella ninguna vista privada ni interacción puede operar.
+
+Goals: Permitir que cualquier visitante se registre y acceda con sesión segura (JTBD-01, JTBD-02); Garantizar hashing robusto de contraseñas y política de contraseñas en doble capa (KPI-01 adjacente, brief §4.1); Proveer el usuario administrador semilla reproducible para arrancar la plataforma (JTBD-06)
+
+Scope (in): login/logout con JWT en cookies HTTP-only, registro público con rol Reader, seed idempotente del admin, política de contraseñas (8+ caracteres, mayúscula, minúscula, número, símbolo), edición de perfil propio con foto (2 MB) y cambio de contraseña
+
+Scope (out): recuperación de contraseña (fuera de alcance, brief §4.1), administración de otros usuarios (EPIC-02)
+
+Functional Requirements: FR-01 (Autenticación por email y contraseña con sesión JWT en cookies HTTP-only), FR-02 (Validación de política de contraseñas en Frontend y Backend), FR-03 (Registro público de usuarios con rol Reader por defecto), FR-04 (Usuario administrador inicial por seed idempotente), FR-16 (Gestión de perfil propio)
+
+Acceptance Criteria:
+- un usuario Active con credenciales válidas inicia sesión y recibe sesión JWT en cookies HTTP-only; un usuario Inactive recibe denegación con mensaje claro; credenciales inválidas son denegadas (FR-01-AC-01/02/03)
+- una contraseña con menos de 8 caracteres, sin mayúscula, minúscula, número o símbolo permitido es rechazada en Frontend y Backend, y los requisitos se muestran en la interfaz (FR-02-AC-01/02)
+- el registro público crea ","Highest"
+"Epic","Administración de usuarios","Administración de usuarios","Administración de usuarios
+
+Entrega al Admin el gobierno de cuentas de la plataforma: listado con buscador y filtros por rol/estado, cambio de rol entre los 4 niveles jerárquicos y activación/desactivación de cuentas. Una cuenta desactivada no puede iniciar sesión y puede ser reactivada, cerrando el ciclo de gobernanza que el seed y el registro público abren.
+
+Goals: Permitir al Admin gobernar quién accede y con qué rol (JTBD-05); Garantizar que cuentas Inactive no puedan iniciar sesión (LIT-02)
+
+Scope (in): listado de usuarios con búsqueda y filtro, cambio de rol, desactivación/reactivación de cuentas
+
+Scope (out): creación manual de usuarios por el Admin, recuperación de contraseña
+
+Functional Requirements: FR-05 (Gestión de usuarios por Admin (listar, cambiar rol, desactivar/reactivar))
+
+Acceptance Criteria:
+- el Admin visualiza el listado de usuarios con buscador y filtro por rol/estado (FR-05-AC-01)
+- el cambio de rol entre Reader, Author, Editor y Admin se aplica y persiste (FR-05-AC-02)
+- una cuenta desactivada no puede iniciar sesión y puede ser reactivada por el Admin (FR-05-AC-03)","Highest"
+"Epic","Ciclo de vida y redacción de artículos","Ciclo de vida y redacción de artículos","Ciclo de vida y redacción de artículos
+
+Entrega el núcleo de creación de contenido: ciclo de vida Draft/Published/Archived con transiciones libres según permisos, redacción con editor WYSIWYG (título, bajada, contenido enriquecido, portada, categoría, tags, slug y estado), y consola de gestión con alcance por rol (Author ve solo lo propio; Editor/Admin ven todo) con acciones rápidas de estado, edición y soft delete. Es el prerrequisito de todas las vistas públicas y de las interacciones.
+
+Goals: Permitir al Author publicar contenido con control de ciclo de vida (JTBD-03); Garantizar contenido sanitizado contra XSS en el pipeline de guardado (KPI-01)
+
+Scope (in): CRUD de artículos con estados, editor enriquecido con sanitización, slug autogenerado/editable, gestión por rol con soft delete
+
+Scope (out): selección de destacados (EPIC-04), subida de imágenes (EPIC-07), moderación de comentarios (EPIC-04)
+
+Functional Requirements: FR-06 (Ciclo de vida de artículos con estados Draft, Published y Archived), FR-07 (Creación y edición de artículos con editor enriquecido), FR-08 (Gestión de artículos propios (Author) y totales (Editor/Admin))
+
+Acceptance Criteria:
+- un Author/Editor/Admin crea y cambia el estado de un artículo entre Draft, Published y Archived en cualquier dirección según permisos (FR-06-AC-01)
+- un artículo Draft, Archived o eliminado devuelve 404 por URL directa (FR-06-AC-02)
+- el formulario con editor WYSIWYG permite definir título, bajada, contenido, portada, categoría, tags, slug y estado (FR-07-AC-01)
+- el HTML/JSON del editor se sanitiza contra XSS antes de persistir (FR-07-AC-02, KPI-01)
+- un Author gestiona solo sus artículos; Editor/Admin gestionan la totalidad, con acciones rápidas de estado, edición y soft delete (FR-08-AC-01/02/03)
+
+KPIs: KPI-01
+
+Risks: RSK-02","Highest"
+"Epic","Curación editorial y taxonomías","Curación editorial y taxonomías","Curación editorial y taxonomías
+
+Entrega las capacidades editoriales de supervisión: gestión CRUD de Categorías y Tags con soft delete, moderación de comentarios en cualquier artículo (responder o eliminar), y selección de los 3 artículos destacados de portada en posiciones 1, 2 y 3 (featuredPosition) sobre artículos publicados. Es el epic que materializa el control editorial del sitio (JTBD-04) y alimenta la portada pública.
+
+Goals: Mantener calidad y coherencia editorial mediante moderación y taxonomías (JTBD-04); Curar los 3 destacados de portada que consume el sitio público (JTBD-04, FR-18)
+
+Scope (in): CRUD de Categorías y Tags con soft delete, moderación de comentarios en cualquier artículo, selector de destacados con featuredPosition
+
+Scope (out): creación de artículos propios (EPIC-03), render de la portada (EPIC-06)
+
+Functional Requirements: FR-09 (Selección de los 3 artículos destacados de portada), FR-10 (Gestión de taxonomías (Categorías y Tags)), FR-14 (Moderación de comentarios)
+
+Acceptance Criteria:
+- un Editor/Admin crea, lee, actualiza y elimina (soft delete) Categorías y Tags con name, slug único y description (FR-10-AC-01)
+- un Editor/Admin asigna exactamente 3 artículos publicados a las posiciones destacadas 1, 2 y 3 (featuredPosition) (FR-09-AC-01)
+- un Author/Editor/Admin responde o elimina (soft delete) comentarios en cualquier artículo (FR-14-AC-01)
+
+Risks: RSK-01","Highest"
+"Epic","Interacciones de usuario","Interacciones de usuario","Interacciones de usuario
+
+Entrega las interacciones del usuario autenticado sobre artículos publicados: likes con garantía de 1 por usuario, lista de favoritos con filtrado automático por estado, comentarios inmediatos con hilos de respuestas, y notificaciones internas (campanita) con contador de no leídas. Cierra el JTBD-02 de interacción y activa la mitigación de RSK-01 mediante notificación inmediata a autores y editores.
+
+Goals: Permitir expresar preferencia y guardar contenido para volver a él (JTBD-02); Reaccionar rápido ante comentarios inapropiados mediante notificaciones inmediatas (RSK-01)
+
+Scope (in): likes (1 por usuario), favoritos con filtrado por estado, comentarios con parentComment, notificaciones con isRead
+
+Scope (out): aprobación previa de comentarios (fuera de alcance, brief §5.2)
+
+Functional Requirements: FR-11 (Likes en artículos publicados (1 por usuario)), FR-12 (Lista de Favoritos con filtrado automático por estado), FR-13 (Comentarios inmediatos con respuestas (hilos)), FR-15 (Notificaciones internas (campanita))
+
+Acceptance Criteria:
+- un usuario autenticado da 1 like por artículo Published y puede quitarlo; el contador se incrementa y decrementa (FR-11-AC-01/02)
+- un artículo guardado como favorito desaparece de la lista cuando pasa a Archived o es eliminado (FR-12-AC-01/02)
+- los comentarios se publican de forma inmediata sin aprobación previa y admiten respuestas vía parentComment (FR-13-AC-01/02)
+- al crearse un comentario se notifica al autor del artículo y a editores/admins; la campanita muestra el contador de no leídas y permite marcarlas como leídas (FR-15-AC-01/02)
+
+Risks: RSK-01","Highest"
+"Epic","Sitio público SSR","Sitio público SSR","Sitio público SSR
+
+Entrega las vistas públicas SSR de Next.js: portada con los 3 destacados (70%/15%/15% en desktop, columna apilada en móvil) y feed de los últimos 5 artículos, listado paginado con filtros por Categoría y Tags, buscador dinámico en la barra de navegación activado a partir de 3 caracteres, y perfil público de creador con sus artículos publicados. Solo artículos Published con isActive: true son visibles; el acceso directo a no publicados devuelve 404.
+
+Goals: Permitir descubrir y leer artículos publicados con buena experiencia SSR y SEO (JTBD-01); Renderizar la curación editorial (destacados) y el contenido publicado con buena experiencia Mobile-First
+
+Scope (in): portada, listado paginado con filtros, buscador dinámico, perfil público de creador, 404 para contenido no público
+
+Scope (out): vistas privadas del Backoffice (EPIC-01/02/03/04/05), pie de página legal (EPIC-09)
+
+Functional Requirements: FR-17 (Perfil público de creador), FR-18 (Portada con destacados y feed reciente), FR-19 (Listado de todos los artículos con paginación y filtros), FR-20 (Buscador dinámico en la barra de navegación)
+
+Acceptance Criteria:
+- la portada muestra los 3 destacados (70/15/15 desktop, columna en móvil) y el feed de los últimos 5 artículos publicados (FR-18-AC-01/02)
+- el listado ""Todos los artículos"" es paginado, ordenado del más reciente al más antiguo y filtrable por Categoría y Tags (FR-19-AC-01/02)
+- el buscador se activa con 3 caracteres y muestra resultados en tiempo real; con menos de 3 no se activa (FR-20-AC-01/02)
+- el perfil público muestra foto, nombre, biografía y los artículos Published del creador (FR-17-AC-01)
+- el acceso directo a un artículo Draft/Archived/eliminado devuelve 404 (FR-06-AC-02, LIT-17)","Highest"
+"Epic","Almacenamiento de imágenes","Almacenamiento de imágenes","Almacenamiento de imágenes
+
+Enabler que entrega la infraestructura de subida y almacenamiento de imágenes (portada, contenido enriquecido y avatares) con límite de 2 MB validado en Frontend y Backend, almacenamiento en /images/YYYY/MM/DD/<uuid>.<ext> y la interfaz StorageService (patrón Adapter/Strategy) que deja preparada la migración futura a AWS S3 sin tocar la lógica de negocio. Es prerrequisito directo de la redacción de artículos (EPIC-03) y del perfil (EPIC-01).
+
+Goals: Proveer almacenamiento de imágenes abstraído y validado para el editor y los perfiles (JTBD-03); Alcanzar 100% de cobertura de validación de subidas (KPI-02)
+
+Scope (in): subida de imágenes con validación de tamaño (2 MB) y MIME en Frontend y Backend, ruta física /images/YYYY/MM/DD, interfaz StorageService Adapter/Strategy
+
+Scope (out): migración efectiva a AWS S3 (fuera de alcance, brief §5.2)
+
+Functional Requirements: FR-21 (Gestión de imágenes con límite de 2 MB y almacenamiento abstraído)
+
+Acceptance Criteria:
+- una imagen de más de 2 MB es rechazada con error en Frontend y 400/413 en Backend (FR-21-AC-01, LIT-09)
+- una imagen de hasta 2 MB se almacena en /images/YYYY/MM/DD/<uuid>.<ext> vía StorageService (FR-21-AC-02)
+- un archivo con MIME no permitido es rechazado por validación MIME/tamaño (FR-23-AC-03)
+
+KPIs: KPI-02
+
+Risks: RSK-04","Highest"
+"Epic","Infraestructura y seguridad transversal","Infraestructura y seguridad transversal","Infraestructura y seguridad transversal
+
+Enabler que entrega la base técnica del proyecto: dockerización completa del stack (MongoDB, seed idempotente, API NestJS, Next.js) con arranque en un solo comando, estructura modular desacoplada del backend (Auth, Users, Articles, Taxonomies, Comments, Notifications, Storage), y la capa transversal de seguridad (sanitización XSS, Guards de roles, validación estricta de DTOs, validación MIME/tamaño). Es el prerrequisito de todos los epics funcionales y materializa el objetivo de construcción incremental y validable del caso de estudio Stepwise.
+
+Goals: Lograr arranque reproducible del stack en un solo comando (KPI-03, JTBD-06); Establecer la estructura modular desacoplada que permite generación incremental y validación paso a paso (JTBD-06); Cubrir 100% de contenido sanitizado y rutas protegidas (KPI-01, NFR-05)
+
+Scope (in): docker-compose con MongoDB/seed/backend/frontend y volúmenes, seed idempotente, Guards de roles, validación DTO, sanitización XSS transversal, estructura de módulos NestJS
+
+Scope (out): migración efectiva a AWS S3, CI/CD externo (no declarado en el brief)
+
+Functional Requirements: FR-22 (Dockerización completa con arranque en un solo comando), FR-23 (Seguridad de contenido y rutas), FR-24 (Estructura modular desacoplada para Stepwise)
+
+Acceptance Criteria:
+- docker-compose up --build levanta MongoDB, seed idempotente, API NestJS y Next.js en entorno limpio (FR-22-AC-01, KPI-03)
+- el HTML malicioso del editor se sanitiza contra XSS antes de persistir (FR-23-AC-01, KPI-01)
+- un Guard de roles deniega el acceso a rutas protegidas sin el rol requerido (FR-23-AC-02)
+- el backend se estructura en los módulos desacoplados Auth, Users, Articles, Taxonomies, Comments, Notifications, Storage (FR-24-AC-01)
+
+KPIs: KPI-01, KPI-03
+
+Risks: RSK-02","Highest"
+"Epic","Pie de página legal","Pie de página legal","Pie de página legal
+
+Entrega el pie de página global del sitio con información de copyright, enlaces legales (Términos y condiciones y Política de privacidad) y mapa/estructura básica del sitio, cumpliendo el requisito regulatorio del brief (§6.1) en todas las páginas.
+
+Goals: Cumplir el requisito regulatorio de enlaces legales en el pie de página (constraint regulatory del PRD)
+
+Scope (in): pie de página con copyright, enlaces legales y mapa del sitio en todas las páginas
+
+Scope (out): contenido legal completo de los documentos enlazados (no definido en el brief)
+
+Functional Requirements: FR-26 (Pie de página con información legal y mapa del sitio)
+
+Acceptance Criteria:
+- cualquier página muestra pie de página con copyright, enlaces a Términos y condiciones y Política de privacidad, y mapa básico del sitio (FR-26-AC-01)
+
+KPIs: KPI-01, KPI-02, KPI-03","High"

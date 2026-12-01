@@ -1,0 +1,3198 @@
+[
+  {
+    "execution_id": "86365920-c629-4ba5-bdac-a807615ddaa8",
+    "step_id": "prd-creation",
+    "version_sequence": 1,
+    "user_id": "sergioortegadev@gmail.com",
+    "state": "rejected",
+    "decided_at": "2026-11-30T17:56:14.780Z",
+    "kept_state": "infra_failure",
+    "iteration_index": 0,
+    "failure_mode": "infrastructure",
+    "is_billable": false,
+    "supervised_tokens": 0,
+    "billable_tokens": 0,
+    "applied_factors": {
+      "iteration_billable_factor": 0
+    }
+  },
+  {
+    "execution_id": "51e88a54-d76f-4d25-ace7-9cb7fa11adeb",
+    "step_id": "prd-creation",
+    "version_sequence": 2,
+    "user_id": "sergioortegadev@gmail.com",
+    "state": "rejected",
+    "decided_at": "2026-11-30T17:56:14.780Z",
+    "kept_state": "infra_failure",
+    "iteration_index": 1,
+    "failure_mode": "infrastructure",
+    "is_billable": false,
+    "supervised_tokens": 0,
+    "billable_tokens": 0,
+    "applied_factors": {
+      "iteration_billable_factor": 0
+    }
+  },
+  {
+    "execution_id": "d3f2804d-ca15-43b9-9920-6492cd9292a0",
+    "step_id": "prd-creation",
+    "version_sequence": 3,
+    "user_id": "sergioortegadev@gmail.com",
+    "state": "rejected",
+    "decided_at": "2026-11-30T17:56:14.780Z",
+    "kept_state": "infra_failure",
+    "iteration_index": 2,
+    "failure_mode": "infrastructure",
+    "is_billable": false,
+    "supervised_tokens": 0,
+    "billable_tokens": 0,
+    "applied_factors": {
+      "iteration_billable_factor": 0
+    }
+  },
+  {
+    "execution_id": "73aac73d-646f-49a4-808a-c8f69d822638",
+    "step_id": "prd-creation",
+    "version_sequence": 4,
+    "user_id": "sergioortegadev@gmail.com",
+    "state": "rejected",
+    "decided_at": "2026-11-30T17:56:14.780Z",
+    "kept_state": "infra_failure",
+    "iteration_index": 3,
+    "failure_mode": "infrastructure",
+    "is_billable": false,
+    "supervised_tokens": 0,
+    "billable_tokens": 0,
+    "applied_factors": {
+      "iteration_billable_factor": 0
+    }
+  },
+  {
+    "execution_id": "c5f620aa-e0ea-4557-9209-c5de552b6856",
+    "step_id": "prd-creation",
+    "version_sequence": 5,
+    "user_id": "sergioortegadev@gmail.com",
+    "state": "rejected",
+    "decided_at": "2026-11-30T17:56:14.780Z",
+    "kept_state": "infra_failure",
+    "iteration_index": 4,
+    "failure_mode": "infrastructure",
+    "is_billable": false,
+    "supervised_tokens": 0,
+    "billable_tokens": 0,
+    "applied_factors": {
+      "iteration_billable_factor": 0
+    }
+  },
+  {
+    "execution_id": "93f347b2-de5a-42f3-8e97-b95daa6ab701",
+    "step_id": "prd-creation",
+    "version_sequence": 6,
+    "user_id": "sergioortegadev@gmail.com",
+    "state": "rejected",
+    "decided_at": "2026-11-30T17:56:14.780Z",
+    "kept_state": "infra_failure",
+    "iteration_index": 5,
+    "failure_mode": "infrastructure",
+    "is_billable": false,
+    "supervised_tokens": 0,
+    "billable_tokens": 0,
+    "applied_factors": {
+      "iteration_billable_factor": 0
+    }
+  },
+  {
+    "execution_id": "9463a927-2b38-4c0d-b8e7-d59acce411b2",
+    "step_id": "prd-creation",
+    "version_sequence": 7,
+    "user_id": "sergioortegadev@gmail.com",
+    "state": "rejected",
+    "decided_at": "2026-11-30T17:56:14.780Z",
+    "kept_state": "infra_failure",
+    "iteration_index": 6,
+    "failure_mode": "infrastructure",
+    "is_billable": false,
+    "supervised_tokens": 0,
+    "billable_tokens": 0,
+    "applied_factors": {
+      "iteration_billable_factor": 0
+    }
+  },
+  {
+    "execution_id": "a2503359-ba5d-42aa-a6a4-a1f8eaade346",
+    "step_id": "prd-creation",
+    "version_sequence": 8,
+    "user_id": "sergioortegadev@gmail.com",
+    "state": "rejected",
+    "decided_at": "2026-11-30T17:56:14.780Z",
+    "kept_state": "infra_failure",
+    "iteration_index": 7,
+    "failure_mode": "infrastructure",
+    "is_billable": false,
+    "supervised_tokens": 0,
+    "billable_tokens": 0,
+    "applied_factors": {
+      "iteration_billable_factor": 0
+    }
+  },
+  {
+    "execution_id": "1263adef-4bdb-47e9-83e6-15bd65c8c3e4",
+    "step_id": "prd-creation",
+    "version_sequence": 9,
+    "user_id": "sergioortegadev@gmail.com",
+    "state": "rejected",
+    "decided_at": "2026-11-30T17:56:14.780Z",
+    "kept_state": "infra_failure",
+    "iteration_index": 8,
+    "failure_mode": "infrastructure",
+    "is_billable": false,
+    "supervised_tokens": 0,
+    "billable_tokens": 0,
+    "applied_factors": {
+      "iteration_billable_factor": 0
+    }
+  },
+  {
+    "execution_id": "aabe13ce-4090-4ba9-bb81-a34a52f8b685",
+    "step_id": "prd-creation",
+    "version_sequence": 10,
+    "user_id": "sergioortegadev@gmail.com",
+    "state": "rejected",
+    "decided_at": "2026-11-30T17:56:14.780Z",
+    "kept_state": "infra_failure",
+    "iteration_index": 9,
+    "failure_mode": "infrastructure",
+    "is_billable": false,
+    "supervised_tokens": 0,
+    "billable_tokens": 0,
+    "applied_factors": {
+      "iteration_billable_factor": 0
+    }
+  },
+  {
+    "execution_id": "91c87b15-162b-4210-aaef-d2b4488c38e8",
+    "step_id": "prd-creation",
+    "version_sequence": 11,
+    "user_id": "sergioortegadev@gmail.com",
+    "state": "rejected",
+    "decided_at": "2026-11-30T17:56:14.780Z",
+    "kept_state": "infra_failure",
+    "iteration_index": 10,
+    "failure_mode": "infrastructure",
+    "is_billable": false,
+    "supervised_tokens": 0,
+    "billable_tokens": 0,
+    "applied_factors": {
+      "iteration_billable_factor": 0
+    }
+  },
+  {
+    "execution_id": "5eb381a2-38a7-4a78-928b-f029bd77c647",
+    "step_id": "prd-creation",
+    "version_sequence": 12,
+    "user_id": "sergioortegadev@gmail.com",
+    "state": "rejected",
+    "decided_at": "2026-11-30T17:56:14.780Z",
+    "kept_state": "infra_failure",
+    "iteration_index": 11,
+    "failure_mode": "infrastructure",
+    "is_billable": false,
+    "supervised_tokens": 0,
+    "billable_tokens": 0,
+    "applied_factors": {
+      "iteration_billable_factor": 0
+    }
+  },
+  {
+    "execution_id": "d63aee9d-fad9-43f7-93cc-2e409189600c",
+    "step_id": "prd-creation",
+    "version_sequence": 13,
+    "user_id": "sergioortegadev@gmail.com",
+    "state": "rejected",
+    "decided_at": "2026-11-30T17:56:14.780Z",
+    "kept_state": "infra_failure",
+    "iteration_index": 12,
+    "failure_mode": "infrastructure",
+    "is_billable": false,
+    "supervised_tokens": 0,
+    "billable_tokens": 0,
+    "applied_factors": {
+      "iteration_billable_factor": 0
+    }
+  },
+  {
+    "execution_id": "7d14e673-a7b2-40d6-8d6d-d30352089d49",
+    "step_id": "prd-creation",
+    "version_sequence": 14,
+    "user_id": "sergioortegadev@gmail.com",
+    "state": "rejected",
+    "decided_at": "2026-11-30T17:56:14.780Z",
+    "kept_state": "infra_failure",
+    "iteration_index": 13,
+    "failure_mode": "infrastructure",
+    "is_billable": false,
+    "supervised_tokens": 0,
+    "billable_tokens": 0,
+    "applied_factors": {
+      "iteration_billable_factor": 0
+    }
+  },
+  {
+    "execution_id": "cf2dff65-5924-42c1-b6fb-ea62c26224b4",
+    "step_id": "prd-creation",
+    "version_sequence": 15,
+    "user_id": "sergioortegadev@gmail.com",
+    "state": "rejected",
+    "decided_at": "2026-11-30T17:56:14.780Z",
+    "kept_state": "infra_failure",
+    "iteration_index": 14,
+    "failure_mode": "infrastructure",
+    "is_billable": false,
+    "supervised_tokens": 0,
+    "billable_tokens": 0,
+    "applied_factors": {
+      "iteration_billable_factor": 0
+    }
+  },
+  {
+    "execution_id": "86365920-c629-4ba5-bdac-a807615ddaa8",
+    "step_id": "prd-creation",
+    "version_sequence": 1,
+    "user_id": "sergioortegadev@gmail.com",
+    "state": "rejected",
+    "decided_at": "2026-11-30T18:26:14.333Z",
+    "kept_state": "infra_failure",
+    "iteration_index": 0,
+    "failure_mode": "infrastructure",
+    "is_billable": false,
+    "supervised_tokens": 0,
+    "billable_tokens": 0,
+    "applied_factors": {
+      "iteration_billable_factor": 0
+    }
+  },
+  {
+    "execution_id": "51e88a54-d76f-4d25-ace7-9cb7fa11adeb",
+    "step_id": "prd-creation",
+    "version_sequence": 2,
+    "user_id": "sergioortegadev@gmail.com",
+    "state": "rejected",
+    "decided_at": "2026-11-30T18:26:14.333Z",
+    "kept_state": "infra_failure",
+    "iteration_index": 1,
+    "failure_mode": "infrastructure",
+    "is_billable": false,
+    "supervised_tokens": 0,
+    "billable_tokens": 0,
+    "applied_factors": {
+      "iteration_billable_factor": 0
+    }
+  },
+  {
+    "execution_id": "d3f2804d-ca15-43b9-9920-6492cd9292a0",
+    "step_id": "prd-creation",
+    "version_sequence": 3,
+    "user_id": "sergioortegadev@gmail.com",
+    "state": "rejected",
+    "decided_at": "2026-11-30T18:26:14.333Z",
+    "kept_state": "infra_failure",
+    "iteration_index": 2,
+    "failure_mode": "infrastructure",
+    "is_billable": false,
+    "supervised_tokens": 0,
+    "billable_tokens": 0,
+    "applied_factors": {
+      "iteration_billable_factor": 0
+    }
+  },
+  {
+    "execution_id": "73aac73d-646f-49a4-808a-c8f69d822638",
+    "step_id": "prd-creation",
+    "version_sequence": 4,
+    "user_id": "sergioortegadev@gmail.com",
+    "state": "rejected",
+    "decided_at": "2026-11-30T18:26:14.333Z",
+    "kept_state": "infra_failure",
+    "iteration_index": 3,
+    "failure_mode": "infrastructure",
+    "is_billable": false,
+    "supervised_tokens": 0,
+    "billable_tokens": 0,
+    "applied_factors": {
+      "iteration_billable_factor": 0
+    }
+  },
+  {
+    "execution_id": "c5f620aa-e0ea-4557-9209-c5de552b6856",
+    "step_id": "prd-creation",
+    "version_sequence": 5,
+    "user_id": "sergioortegadev@gmail.com",
+    "state": "rejected",
+    "decided_at": "2026-11-30T18:26:14.333Z",
+    "kept_state": "infra_failure",
+    "iteration_index": 4,
+    "failure_mode": "infrastructure",
+    "is_billable": false,
+    "supervised_tokens": 0,
+    "billable_tokens": 0,
+    "applied_factors": {
+      "iteration_billable_factor": 0
+    }
+  },
+  {
+    "execution_id": "93f347b2-de5a-42f3-8e97-b95daa6ab701",
+    "step_id": "prd-creation",
+    "version_sequence": 6,
+    "user_id": "sergioortegadev@gmail.com",
+    "state": "rejected",
+    "decided_at": "2026-11-30T18:26:14.333Z",
+    "kept_state": "infra_failure",
+    "iteration_index": 5,
+    "failure_mode": "infrastructure",
+    "is_billable": false,
+    "supervised_tokens": 0,
+    "billable_tokens": 0,
+    "applied_factors": {
+      "iteration_billable_factor": 0
+    }
+  },
+  {
+    "execution_id": "9463a927-2b38-4c0d-b8e7-d59acce411b2",
+    "step_id": "prd-creation",
+    "version_sequence": 7,
+    "user_id": "sergioortegadev@gmail.com",
+    "state": "rejected",
+    "decided_at": "2026-11-30T18:26:14.333Z",
+    "kept_state": "infra_failure",
+    "iteration_index": 6,
+    "failure_mode": "infrastructure",
+    "is_billable": false,
+    "supervised_tokens": 0,
+    "billable_tokens": 0,
+    "applied_factors": {
+      "iteration_billable_factor": 0
+    }
+  },
+  {
+    "execution_id": "a2503359-ba5d-42aa-a6a4-a1f8eaade346",
+    "step_id": "prd-creation",
+    "version_sequence": 8,
+    "user_id": "sergioortegadev@gmail.com",
+    "state": "rejected",
+    "decided_at": "2026-11-30T18:26:14.333Z",
+    "kept_state": "infra_failure",
+    "iteration_index": 7,
+    "failure_mode": "infrastructure",
+    "is_billable": false,
+    "supervised_tokens": 0,
+    "billable_tokens": 0,
+    "applied_factors": {
+      "iteration_billable_factor": 0
+    }
+  },
+  {
+    "execution_id": "1263adef-4bdb-47e9-83e6-15bd65c8c3e4",
+    "step_id": "prd-creation",
+    "version_sequence": 9,
+    "user_id": "sergioortegadev@gmail.com",
+    "state": "rejected",
+    "decided_at": "2026-11-30T18:26:14.333Z",
+    "kept_state": "infra_failure",
+    "iteration_index": 8,
+    "failure_mode": "infrastructure",
+    "is_billable": false,
+    "supervised_tokens": 0,
+    "billable_tokens": 0,
+    "applied_factors": {
+      "iteration_billable_factor": 0
+    }
+  },
+  {
+    "execution_id": "aabe13ce-4090-4ba9-bb81-a34a52f8b685",
+    "step_id": "prd-creation",
+    "version_sequence": 10,
+    "user_id": "sergioortegadev@gmail.com",
+    "state": "rejected",
+    "decided_at": "2026-11-30T18:26:14.333Z",
+    "kept_state": "infra_failure",
+    "iteration_index": 9,
+    "failure_mode": "infrastructure",
+    "is_billable": false,
+    "supervised_tokens": 0,
+    "billable_tokens": 0,
+    "applied_factors": {
+      "iteration_billable_factor": 0
+    }
+  },
+  {
+    "execution_id": "91c87b15-162b-4210-aaef-d2b4488c38e8",
+    "step_id": "prd-creation",
+    "version_sequence": 11,
+    "user_id": "sergioortegadev@gmail.com",
+    "state": "rejected",
+    "decided_at": "2026-11-30T18:26:14.333Z",
+    "kept_state": "infra_failure",
+    "iteration_index": 10,
+    "failure_mode": "infrastructure",
+    "is_billable": false,
+    "supervised_tokens": 0,
+    "billable_tokens": 0,
+    "applied_factors": {
+      "iteration_billable_factor": 0
+    }
+  },
+  {
+    "execution_id": "5eb381a2-38a7-4a78-928b-f029bd77c647",
+    "step_id": "prd-creation",
+    "version_sequence": 12,
+    "user_id": "sergioortegadev@gmail.com",
+    "state": "rejected",
+    "decided_at": "2026-11-30T18:26:14.333Z",
+    "kept_state": "infra_failure",
+    "iteration_index": 11,
+    "failure_mode": "infrastructure",
+    "is_billable": false,
+    "supervised_tokens": 0,
+    "billable_tokens": 0,
+    "applied_factors": {
+      "iteration_billable_factor": 0
+    }
+  },
+  {
+    "execution_id": "d63aee9d-fad9-43f7-93cc-2e409189600c",
+    "step_id": "prd-creation",
+    "version_sequence": 13,
+    "user_id": "sergioortegadev@gmail.com",
+    "state": "rejected",
+    "decided_at": "2026-11-30T18:26:14.333Z",
+    "kept_state": "infra_failure",
+    "iteration_index": 12,
+    "failure_mode": "infrastructure",
+    "is_billable": false,
+    "supervised_tokens": 0,
+    "billable_tokens": 0,
+    "applied_factors": {
+      "iteration_billable_factor": 0
+    }
+  },
+  {
+    "execution_id": "7d14e673-a7b2-40d6-8d6d-d30352089d49",
+    "step_id": "prd-creation",
+    "version_sequence": 14,
+    "user_id": "sergioortegadev@gmail.com",
+    "state": "rejected",
+    "decided_at": "2026-11-30T18:26:14.333Z",
+    "kept_state": "infra_failure",
+    "iteration_index": 13,
+    "failure_mode": "infrastructure",
+    "is_billable": false,
+    "supervised_tokens": 0,
+    "billable_tokens": 0,
+    "applied_factors": {
+      "iteration_billable_factor": 0
+    }
+  },
+  {
+    "execution_id": "cf2dff65-5924-42c1-b6fb-ea62c26224b4",
+    "step_id": "prd-creation",
+    "version_sequence": 15,
+    "user_id": "sergioortegadev@gmail.com",
+    "state": "rejected",
+    "decided_at": "2026-11-30T18:26:14.333Z",
+    "kept_state": "infra_failure",
+    "iteration_index": 14,
+    "failure_mode": "infrastructure",
+    "is_billable": false,
+    "supervised_tokens": 0,
+    "billable_tokens": 0,
+    "applied_factors": {
+      "iteration_billable_factor": 0
+    }
+  },
+  {
+    "execution_id": "7ba8032c-16ec-4e55-82a9-457b46efa3a3",
+    "step_id": "prd-creation",
+    "version_sequence": 16,
+    "user_id": "sergioortegadev@gmail.com",
+    "state": "pending",
+    "decided_at": "2026-11-30T18:26:14.333Z",
+    "kept_state": "primary",
+    "iteration_index": 15,
+    "failure_mode": "none",
+    "is_billable": false,
+    "supervised_tokens": 5205634,
+    "billable_tokens": 0,
+    "applied_factors": {
+      "iteration_billable_factor": 1
+    }
+  },
+  {
+    "execution_id": "86365920-c629-4ba5-bdac-a807615ddaa8",
+    "step_id": "prd-creation",
+    "version_sequence": 1,
+    "user_id": "sergioortegadev@gmail.com",
+    "state": "rejected",
+    "decided_at": "2026-11-30T18:30:16.401Z",
+    "kept_state": "infra_failure",
+    "iteration_index": 0,
+    "failure_mode": "infrastructure",
+    "is_billable": false,
+    "supervised_tokens": 0,
+    "billable_tokens": 0,
+    "applied_factors": {
+      "iteration_billable_factor": 0
+    }
+  },
+  {
+    "execution_id": "51e88a54-d76f-4d25-ace7-9cb7fa11adeb",
+    "step_id": "prd-creation",
+    "version_sequence": 2,
+    "user_id": "sergioortegadev@gmail.com",
+    "state": "rejected",
+    "decided_at": "2026-11-30T18:30:16.401Z",
+    "kept_state": "infra_failure",
+    "iteration_index": 1,
+    "failure_mode": "infrastructure",
+    "is_billable": false,
+    "supervised_tokens": 0,
+    "billable_tokens": 0,
+    "applied_factors": {
+      "iteration_billable_factor": 0
+    }
+  },
+  {
+    "execution_id": "d3f2804d-ca15-43b9-9920-6492cd9292a0",
+    "step_id": "prd-creation",
+    "version_sequence": 3,
+    "user_id": "sergioortegadev@gmail.com",
+    "state": "rejected",
+    "decided_at": "2026-11-30T18:30:16.401Z",
+    "kept_state": "infra_failure",
+    "iteration_index": 2,
+    "failure_mode": "infrastructure",
+    "is_billable": false,
+    "supervised_tokens": 0,
+    "billable_tokens": 0,
+    "applied_factors": {
+      "iteration_billable_factor": 0
+    }
+  },
+  {
+    "execution_id": "73aac73d-646f-49a4-808a-c8f69d822638",
+    "step_id": "prd-creation",
+    "version_sequence": 4,
+    "user_id": "sergioortegadev@gmail.com",
+    "state": "rejected",
+    "decided_at": "2026-11-30T18:30:16.401Z",
+    "kept_state": "infra_failure",
+    "iteration_index": 3,
+    "failure_mode": "infrastructure",
+    "is_billable": false,
+    "supervised_tokens": 0,
+    "billable_tokens": 0,
+    "applied_factors": {
+      "iteration_billable_factor": 0
+    }
+  },
+  {
+    "execution_id": "c5f620aa-e0ea-4557-9209-c5de552b6856",
+    "step_id": "prd-creation",
+    "version_sequence": 5,
+    "user_id": "sergioortegadev@gmail.com",
+    "state": "rejected",
+    "decided_at": "2026-11-30T18:30:16.401Z",
+    "kept_state": "infra_failure",
+    "iteration_index": 4,
+    "failure_mode": "infrastructure",
+    "is_billable": false,
+    "supervised_tokens": 0,
+    "billable_tokens": 0,
+    "applied_factors": {
+      "iteration_billable_factor": 0
+    }
+  },
+  {
+    "execution_id": "93f347b2-de5a-42f3-8e97-b95daa6ab701",
+    "step_id": "prd-creation",
+    "version_sequence": 6,
+    "user_id": "sergioortegadev@gmail.com",
+    "state": "rejected",
+    "decided_at": "2026-11-30T18:30:16.401Z",
+    "kept_state": "infra_failure",
+    "iteration_index": 5,
+    "failure_mode": "infrastructure",
+    "is_billable": false,
+    "supervised_tokens": 0,
+    "billable_tokens": 0,
+    "applied_factors": {
+      "iteration_billable_factor": 0
+    }
+  },
+  {
+    "execution_id": "9463a927-2b38-4c0d-b8e7-d59acce411b2",
+    "step_id": "prd-creation",
+    "version_sequence": 7,
+    "user_id": "sergioortegadev@gmail.com",
+    "state": "rejected",
+    "decided_at": "2026-11-30T18:30:16.401Z",
+    "kept_state": "infra_failure",
+    "iteration_index": 6,
+    "failure_mode": "infrastructure",
+    "is_billable": false,
+    "supervised_tokens": 0,
+    "billable_tokens": 0,
+    "applied_factors": {
+      "iteration_billable_factor": 0
+    }
+  },
+  {
+    "execution_id": "a2503359-ba5d-42aa-a6a4-a1f8eaade346",
+    "step_id": "prd-creation",
+    "version_sequence": 8,
+    "user_id": "sergioortegadev@gmail.com",
+    "state": "rejected",
+    "decided_at": "2026-11-30T18:30:16.401Z",
+    "kept_state": "infra_failure",
+    "iteration_index": 7,
+    "failure_mode": "infrastructure",
+    "is_billable": false,
+    "supervised_tokens": 0,
+    "billable_tokens": 0,
+    "applied_factors": {
+      "iteration_billable_factor": 0
+    }
+  },
+  {
+    "execution_id": "1263adef-4bdb-47e9-83e6-15bd65c8c3e4",
+    "step_id": "prd-creation",
+    "version_sequence": 9,
+    "user_id": "sergioortegadev@gmail.com",
+    "state": "rejected",
+    "decided_at": "2026-11-30T18:30:16.401Z",
+    "kept_state": "infra_failure",
+    "iteration_index": 8,
+    "failure_mode": "infrastructure",
+    "is_billable": false,
+    "supervised_tokens": 0,
+    "billable_tokens": 0,
+    "applied_factors": {
+      "iteration_billable_factor": 0
+    }
+  },
+  {
+    "execution_id": "aabe13ce-4090-4ba9-bb81-a34a52f8b685",
+    "step_id": "prd-creation",
+    "version_sequence": 10,
+    "user_id": "sergioortegadev@gmail.com",
+    "state": "rejected",
+    "decided_at": "2026-11-30T18:30:16.401Z",
+    "kept_state": "infra_failure",
+    "iteration_index": 9,
+    "failure_mode": "infrastructure",
+    "is_billable": false,
+    "supervised_tokens": 0,
+    "billable_tokens": 0,
+    "applied_factors": {
+      "iteration_billable_factor": 0
+    }
+  },
+  {
+    "execution_id": "91c87b15-162b-4210-aaef-d2b4488c38e8",
+    "step_id": "prd-creation",
+    "version_sequence": 11,
+    "user_id": "sergioortegadev@gmail.com",
+    "state": "rejected",
+    "decided_at": "2026-11-30T18:30:16.401Z",
+    "kept_state": "infra_failure",
+    "iteration_index": 10,
+    "failure_mode": "infrastructure",
+    "is_billable": false,
+    "supervised_tokens": 0,
+    "billable_tokens": 0,
+    "applied_factors": {
+      "iteration_billable_factor": 0
+    }
+  },
+  {
+    "execution_id": "5eb381a2-38a7-4a78-928b-f029bd77c647",
+    "step_id": "prd-creation",
+    "version_sequence": 12,
+    "user_id": "sergioortegadev@gmail.com",
+    "state": "rejected",
+    "decided_at": "2026-11-30T18:30:16.401Z",
+    "kept_state": "infra_failure",
+    "iteration_index": 11,
+    "failure_mode": "infrastructure",
+    "is_billable": false,
+    "supervised_tokens": 0,
+    "billable_tokens": 0,
+    "applied_factors": {
+      "iteration_billable_factor": 0
+    }
+  },
+  {
+    "execution_id": "d63aee9d-fad9-43f7-93cc-2e409189600c",
+    "step_id": "prd-creation",
+    "version_sequence": 13,
+    "user_id": "sergioortegadev@gmail.com",
+    "state": "rejected",
+    "decided_at": "2026-11-30T18:30:16.401Z",
+    "kept_state": "infra_failure",
+    "iteration_index": 12,
+    "failure_mode": "infrastructure",
+    "is_billable": false,
+    "supervised_tokens": 0,
+    "billable_tokens": 0,
+    "applied_factors": {
+      "iteration_billable_factor": 0
+    }
+  },
+  {
+    "execution_id": "7d14e673-a7b2-40d6-8d6d-d30352089d49",
+    "step_id": "prd-creation",
+    "version_sequence": 14,
+    "user_id": "sergioortegadev@gmail.com",
+    "state": "rejected",
+    "decided_at": "2026-11-30T18:30:16.401Z",
+    "kept_state": "infra_failure",
+    "iteration_index": 13,
+    "failure_mode": "infrastructure",
+    "is_billable": false,
+    "supervised_tokens": 0,
+    "billable_tokens": 0,
+    "applied_factors": {
+      "iteration_billable_factor": 0
+    }
+  },
+  {
+    "execution_id": "cf2dff65-5924-42c1-b6fb-ea62c26224b4",
+    "step_id": "prd-creation",
+    "version_sequence": 15,
+    "user_id": "sergioortegadev@gmail.com",
+    "state": "rejected",
+    "decided_at": "2026-11-30T18:30:16.401Z",
+    "kept_state": "infra_failure",
+    "iteration_index": 14,
+    "failure_mode": "infrastructure",
+    "is_billable": false,
+    "supervised_tokens": 0,
+    "billable_tokens": 0,
+    "applied_factors": {
+      "iteration_billable_factor": 0
+    }
+  },
+  {
+    "execution_id": "7ba8032c-16ec-4e55-82a9-457b46efa3a3",
+    "step_id": "prd-creation",
+    "version_sequence": 16,
+    "user_id": "sergioortegadev@gmail.com",
+    "state": "pending",
+    "decided_at": "2026-11-30T18:30:16.401Z",
+    "kept_state": "iteration",
+    "iteration_index": 15,
+    "failure_mode": "none",
+    "is_billable": false,
+    "supervised_tokens": 5205634,
+    "billable_tokens": 0,
+    "applied_factors": {
+      "iteration_billable_factor": 0.1
+    }
+  },
+  {
+    "execution_id": "ad849848-9765-4acb-86e6-f28922ea0254",
+    "step_id": "prd-verification",
+    "version_sequence": 1,
+    "user_id": "sergioortegadev@gmail.com",
+    "state": "pending",
+    "decided_at": "2026-11-30T18:30:16.401Z",
+    "kept_state": "primary",
+    "iteration_index": 0,
+    "failure_mode": "none",
+    "is_billable": false,
+    "supervised_tokens": 0,
+    "billable_tokens": 0,
+    "applied_factors": {
+      "iteration_billable_factor": 1
+    }
+  },
+  {
+    "execution_id": "86365920-c629-4ba5-bdac-a807615ddaa8",
+    "step_id": "prd-creation",
+    "version_sequence": 1,
+    "user_id": "sergioortegadev@gmail.com",
+    "state": "rejected",
+    "decided_at": "2026-11-30T18:50:25.840Z",
+    "kept_state": "infra_failure",
+    "iteration_index": 0,
+    "failure_mode": "infrastructure",
+    "is_billable": false,
+    "supervised_tokens": 0,
+    "billable_tokens": 0,
+    "applied_factors": {
+      "iteration_billable_factor": 0
+    }
+  },
+  {
+    "execution_id": "51e88a54-d76f-4d25-ace7-9cb7fa11adeb",
+    "step_id": "prd-creation",
+    "version_sequence": 2,
+    "user_id": "sergioortegadev@gmail.com",
+    "state": "rejected",
+    "decided_at": "2026-11-30T18:50:25.840Z",
+    "kept_state": "infra_failure",
+    "iteration_index": 1,
+    "failure_mode": "infrastructure",
+    "is_billable": false,
+    "supervised_tokens": 0,
+    "billable_tokens": 0,
+    "applied_factors": {
+      "iteration_billable_factor": 0
+    }
+  },
+  {
+    "execution_id": "d3f2804d-ca15-43b9-9920-6492cd9292a0",
+    "step_id": "prd-creation",
+    "version_sequence": 3,
+    "user_id": "sergioortegadev@gmail.com",
+    "state": "rejected",
+    "decided_at": "2026-11-30T18:50:25.840Z",
+    "kept_state": "infra_failure",
+    "iteration_index": 2,
+    "failure_mode": "infrastructure",
+    "is_billable": false,
+    "supervised_tokens": 0,
+    "billable_tokens": 0,
+    "applied_factors": {
+      "iteration_billable_factor": 0
+    }
+  },
+  {
+    "execution_id": "73aac73d-646f-49a4-808a-c8f69d822638",
+    "step_id": "prd-creation",
+    "version_sequence": 4,
+    "user_id": "sergioortegadev@gmail.com",
+    "state": "rejected",
+    "decided_at": "2026-11-30T18:50:25.840Z",
+    "kept_state": "infra_failure",
+    "iteration_index": 3,
+    "failure_mode": "infrastructure",
+    "is_billable": false,
+    "supervised_tokens": 0,
+    "billable_tokens": 0,
+    "applied_factors": {
+      "iteration_billable_factor": 0
+    }
+  },
+  {
+    "execution_id": "c5f620aa-e0ea-4557-9209-c5de552b6856",
+    "step_id": "prd-creation",
+    "version_sequence": 5,
+    "user_id": "sergioortegadev@gmail.com",
+    "state": "rejected",
+    "decided_at": "2026-11-30T18:50:25.840Z",
+    "kept_state": "infra_failure",
+    "iteration_index": 4,
+    "failure_mode": "infrastructure",
+    "is_billable": false,
+    "supervised_tokens": 0,
+    "billable_tokens": 0,
+    "applied_factors": {
+      "iteration_billable_factor": 0
+    }
+  },
+  {
+    "execution_id": "93f347b2-de5a-42f3-8e97-b95daa6ab701",
+    "step_id": "prd-creation",
+    "version_sequence": 6,
+    "user_id": "sergioortegadev@gmail.com",
+    "state": "rejected",
+    "decided_at": "2026-11-30T18:50:25.840Z",
+    "kept_state": "infra_failure",
+    "iteration_index": 5,
+    "failure_mode": "infrastructure",
+    "is_billable": false,
+    "supervised_tokens": 0,
+    "billable_tokens": 0,
+    "applied_factors": {
+      "iteration_billable_factor": 0
+    }
+  },
+  {
+    "execution_id": "9463a927-2b38-4c0d-b8e7-d59acce411b2",
+    "step_id": "prd-creation",
+    "version_sequence": 7,
+    "user_id": "sergioortegadev@gmail.com",
+    "state": "rejected",
+    "decided_at": "2026-11-30T18:50:25.840Z",
+    "kept_state": "infra_failure",
+    "iteration_index": 6,
+    "failure_mode": "infrastructure",
+    "is_billable": false,
+    "supervised_tokens": 0,
+    "billable_tokens": 0,
+    "applied_factors": {
+      "iteration_billable_factor": 0
+    }
+  },
+  {
+    "execution_id": "a2503359-ba5d-42aa-a6a4-a1f8eaade346",
+    "step_id": "prd-creation",
+    "version_sequence": 8,
+    "user_id": "sergioortegadev@gmail.com",
+    "state": "rejected",
+    "decided_at": "2026-11-30T18:50:25.840Z",
+    "kept_state": "infra_failure",
+    "iteration_index": 7,
+    "failure_mode": "infrastructure",
+    "is_billable": false,
+    "supervised_tokens": 0,
+    "billable_tokens": 0,
+    "applied_factors": {
+      "iteration_billable_factor": 0
+    }
+  },
+  {
+    "execution_id": "1263adef-4bdb-47e9-83e6-15bd65c8c3e4",
+    "step_id": "prd-creation",
+    "version_sequence": 9,
+    "user_id": "sergioortegadev@gmail.com",
+    "state": "rejected",
+    "decided_at": "2026-11-30T18:50:25.840Z",
+    "kept_state": "infra_failure",
+    "iteration_index": 8,
+    "failure_mode": "infrastructure",
+    "is_billable": false,
+    "supervised_tokens": 0,
+    "billable_tokens": 0,
+    "applied_factors": {
+      "iteration_billable_factor": 0
+    }
+  },
+  {
+    "execution_id": "aabe13ce-4090-4ba9-bb81-a34a52f8b685",
+    "step_id": "prd-creation",
+    "version_sequence": 10,
+    "user_id": "sergioortegadev@gmail.com",
+    "state": "rejected",
+    "decided_at": "2026-11-30T18:50:25.840Z",
+    "kept_state": "infra_failure",
+    "iteration_index": 9,
+    "failure_mode": "infrastructure",
+    "is_billable": false,
+    "supervised_tokens": 0,
+    "billable_tokens": 0,
+    "applied_factors": {
+      "iteration_billable_factor": 0
+    }
+  },
+  {
+    "execution_id": "91c87b15-162b-4210-aaef-d2b4488c38e8",
+    "step_id": "prd-creation",
+    "version_sequence": 11,
+    "user_id": "sergioortegadev@gmail.com",
+    "state": "rejected",
+    "decided_at": "2026-11-30T18:50:25.840Z",
+    "kept_state": "infra_failure",
+    "iteration_index": 10,
+    "failure_mode": "infrastructure",
+    "is_billable": false,
+    "supervised_tokens": 0,
+    "billable_tokens": 0,
+    "applied_factors": {
+      "iteration_billable_factor": 0
+    }
+  },
+  {
+    "execution_id": "5eb381a2-38a7-4a78-928b-f029bd77c647",
+    "step_id": "prd-creation",
+    "version_sequence": 12,
+    "user_id": "sergioortegadev@gmail.com",
+    "state": "rejected",
+    "decided_at": "2026-11-30T18:50:25.840Z",
+    "kept_state": "infra_failure",
+    "iteration_index": 11,
+    "failure_mode": "infrastructure",
+    "is_billable": false,
+    "supervised_tokens": 0,
+    "billable_tokens": 0,
+    "applied_factors": {
+      "iteration_billable_factor": 0
+    }
+  },
+  {
+    "execution_id": "d63aee9d-fad9-43f7-93cc-2e409189600c",
+    "step_id": "prd-creation",
+    "version_sequence": 13,
+    "user_id": "sergioortegadev@gmail.com",
+    "state": "rejected",
+    "decided_at": "2026-11-30T18:50:25.840Z",
+    "kept_state": "infra_failure",
+    "iteration_index": 12,
+    "failure_mode": "infrastructure",
+    "is_billable": false,
+    "supervised_tokens": 0,
+    "billable_tokens": 0,
+    "applied_factors": {
+      "iteration_billable_factor": 0
+    }
+  },
+  {
+    "execution_id": "7d14e673-a7b2-40d6-8d6d-d30352089d49",
+    "step_id": "prd-creation",
+    "version_sequence": 14,
+    "user_id": "sergioortegadev@gmail.com",
+    "state": "rejected",
+    "decided_at": "2026-11-30T18:50:25.840Z",
+    "kept_state": "infra_failure",
+    "iteration_index": 13,
+    "failure_mode": "infrastructure",
+    "is_billable": false,
+    "supervised_tokens": 0,
+    "billable_tokens": 0,
+    "applied_factors": {
+      "iteration_billable_factor": 0
+    }
+  },
+  {
+    "execution_id": "cf2dff65-5924-42c1-b6fb-ea62c26224b4",
+    "step_id": "prd-creation",
+    "version_sequence": 15,
+    "user_id": "sergioortegadev@gmail.com",
+    "state": "rejected",
+    "decided_at": "2026-11-30T18:50:25.840Z",
+    "kept_state": "infra_failure",
+    "iteration_index": 14,
+    "failure_mode": "infrastructure",
+    "is_billable": false,
+    "supervised_tokens": 0,
+    "billable_tokens": 0,
+    "applied_factors": {
+      "iteration_billable_factor": 0
+    }
+  },
+  {
+    "execution_id": "7ba8032c-16ec-4e55-82a9-457b46efa3a3",
+    "step_id": "prd-creation",
+    "version_sequence": 16,
+    "user_id": "sergioortegadev@gmail.com",
+    "state": "pending",
+    "decided_at": "2026-11-30T18:50:25.840Z",
+    "kept_state": "iteration",
+    "iteration_index": 15,
+    "failure_mode": "none",
+    "is_billable": false,
+    "supervised_tokens": 5205634,
+    "billable_tokens": 0,
+    "applied_factors": {
+      "iteration_billable_factor": 0.1
+    }
+  },
+  {
+    "execution_id": "1261c250-b4db-46dd-acc1-b6aed65cae00",
+    "step_id": "prd-creation",
+    "version_sequence": 17,
+    "user_id": "sergioortegadev@gmail.com",
+    "state": "pending",
+    "decided_at": "2026-11-30T18:50:25.840Z",
+    "kept_state": "primary",
+    "iteration_index": 16,
+    "failure_mode": "none",
+    "is_billable": false,
+    "supervised_tokens": 5622107,
+    "billable_tokens": 0,
+    "applied_factors": {
+      "iteration_billable_factor": 1
+    }
+  },
+  {
+    "execution_id": "ad849848-9765-4acb-86e6-f28922ea0254",
+    "step_id": "prd-verification",
+    "version_sequence": 1,
+    "user_id": "sergioortegadev@gmail.com",
+    "state": "approved",
+    "decided_at": "2026-11-30T18:50:25.840Z",
+    "kept_state": "iteration",
+    "iteration_index": 0,
+    "failure_mode": "none",
+    "is_billable": true,
+    "supervised_tokens": 0,
+    "billable_tokens": 0,
+    "applied_factors": {
+      "iteration_billable_factor": 0.1
+    }
+  },
+  {
+    "execution_id": "86365920-c629-4ba5-bdac-a807615ddaa8",
+    "step_id": "prd-creation",
+    "version_sequence": 1,
+    "user_id": "sergioortegadev@gmail.com",
+    "state": "rejected",
+    "decided_at": "2026-11-30T18:53:44.172Z",
+    "kept_state": "infra_failure",
+    "iteration_index": 0,
+    "failure_mode": "infrastructure",
+    "is_billable": false,
+    "supervised_tokens": 0,
+    "billable_tokens": 0,
+    "applied_factors": {
+      "iteration_billable_factor": 0
+    }
+  },
+  {
+    "execution_id": "51e88a54-d76f-4d25-ace7-9cb7fa11adeb",
+    "step_id": "prd-creation",
+    "version_sequence": 2,
+    "user_id": "sergioortegadev@gmail.com",
+    "state": "rejected",
+    "decided_at": "2026-11-30T18:53:44.172Z",
+    "kept_state": "infra_failure",
+    "iteration_index": 1,
+    "failure_mode": "infrastructure",
+    "is_billable": false,
+    "supervised_tokens": 0,
+    "billable_tokens": 0,
+    "applied_factors": {
+      "iteration_billable_factor": 0
+    }
+  },
+  {
+    "execution_id": "d3f2804d-ca15-43b9-9920-6492cd9292a0",
+    "step_id": "prd-creation",
+    "version_sequence": 3,
+    "user_id": "sergioortegadev@gmail.com",
+    "state": "rejected",
+    "decided_at": "2026-11-30T18:53:44.172Z",
+    "kept_state": "infra_failure",
+    "iteration_index": 2,
+    "failure_mode": "infrastructure",
+    "is_billable": false,
+    "supervised_tokens": 0,
+    "billable_tokens": 0,
+    "applied_factors": {
+      "iteration_billable_factor": 0
+    }
+  },
+  {
+    "execution_id": "73aac73d-646f-49a4-808a-c8f69d822638",
+    "step_id": "prd-creation",
+    "version_sequence": 4,
+    "user_id": "sergioortegadev@gmail.com",
+    "state": "rejected",
+    "decided_at": "2026-11-30T18:53:44.172Z",
+    "kept_state": "infra_failure",
+    "iteration_index": 3,
+    "failure_mode": "infrastructure",
+    "is_billable": false,
+    "supervised_tokens": 0,
+    "billable_tokens": 0,
+    "applied_factors": {
+      "iteration_billable_factor": 0
+    }
+  },
+  {
+    "execution_id": "c5f620aa-e0ea-4557-9209-c5de552b6856",
+    "step_id": "prd-creation",
+    "version_sequence": 5,
+    "user_id": "sergioortegadev@gmail.com",
+    "state": "rejected",
+    "decided_at": "2026-11-30T18:53:44.172Z",
+    "kept_state": "infra_failure",
+    "iteration_index": 4,
+    "failure_mode": "infrastructure",
+    "is_billable": false,
+    "supervised_tokens": 0,
+    "billable_tokens": 0,
+    "applied_factors": {
+      "iteration_billable_factor": 0
+    }
+  },
+  {
+    "execution_id": "93f347b2-de5a-42f3-8e97-b95daa6ab701",
+    "step_id": "prd-creation",
+    "version_sequence": 6,
+    "user_id": "sergioortegadev@gmail.com",
+    "state": "rejected",
+    "decided_at": "2026-11-30T18:53:44.172Z",
+    "kept_state": "infra_failure",
+    "iteration_index": 5,
+    "failure_mode": "infrastructure",
+    "is_billable": false,
+    "supervised_tokens": 0,
+    "billable_tokens": 0,
+    "applied_factors": {
+      "iteration_billable_factor": 0
+    }
+  },
+  {
+    "execution_id": "9463a927-2b38-4c0d-b8e7-d59acce411b2",
+    "step_id": "prd-creation",
+    "version_sequence": 7,
+    "user_id": "sergioortegadev@gmail.com",
+    "state": "rejected",
+    "decided_at": "2026-11-30T18:53:44.172Z",
+    "kept_state": "infra_failure",
+    "iteration_index": 6,
+    "failure_mode": "infrastructure",
+    "is_billable": false,
+    "supervised_tokens": 0,
+    "billable_tokens": 0,
+    "applied_factors": {
+      "iteration_billable_factor": 0
+    }
+  },
+  {
+    "execution_id": "a2503359-ba5d-42aa-a6a4-a1f8eaade346",
+    "step_id": "prd-creation",
+    "version_sequence": 8,
+    "user_id": "sergioortegadev@gmail.com",
+    "state": "rejected",
+    "decided_at": "2026-11-30T18:53:44.172Z",
+    "kept_state": "infra_failure",
+    "iteration_index": 7,
+    "failure_mode": "infrastructure",
+    "is_billable": false,
+    "supervised_tokens": 0,
+    "billable_tokens": 0,
+    "applied_factors": {
+      "iteration_billable_factor": 0
+    }
+  },
+  {
+    "execution_id": "1263adef-4bdb-47e9-83e6-15bd65c8c3e4",
+    "step_id": "prd-creation",
+    "version_sequence": 9,
+    "user_id": "sergioortegadev@gmail.com",
+    "state": "rejected",
+    "decided_at": "2026-11-30T18:53:44.172Z",
+    "kept_state": "infra_failure",
+    "iteration_index": 8,
+    "failure_mode": "infrastructure",
+    "is_billable": false,
+    "supervised_tokens": 0,
+    "billable_tokens": 0,
+    "applied_factors": {
+      "iteration_billable_factor": 0
+    }
+  },
+  {
+    "execution_id": "aabe13ce-4090-4ba9-bb81-a34a52f8b685",
+    "step_id": "prd-creation",
+    "version_sequence": 10,
+    "user_id": "sergioortegadev@gmail.com",
+    "state": "rejected",
+    "decided_at": "2026-11-30T18:53:44.172Z",
+    "kept_state": "infra_failure",
+    "iteration_index": 9,
+    "failure_mode": "infrastructure",
+    "is_billable": false,
+    "supervised_tokens": 0,
+    "billable_tokens": 0,
+    "applied_factors": {
+      "iteration_billable_factor": 0
+    }
+  },
+  {
+    "execution_id": "91c87b15-162b-4210-aaef-d2b4488c38e8",
+    "step_id": "prd-creation",
+    "version_sequence": 11,
+    "user_id": "sergioortegadev@gmail.com",
+    "state": "rejected",
+    "decided_at": "2026-11-30T18:53:44.172Z",
+    "kept_state": "infra_failure",
+    "iteration_index": 10,
+    "failure_mode": "infrastructure",
+    "is_billable": false,
+    "supervised_tokens": 0,
+    "billable_tokens": 0,
+    "applied_factors": {
+      "iteration_billable_factor": 0
+    }
+  },
+  {
+    "execution_id": "5eb381a2-38a7-4a78-928b-f029bd77c647",
+    "step_id": "prd-creation",
+    "version_sequence": 12,
+    "user_id": "sergioortegadev@gmail.com",
+    "state": "rejected",
+    "decided_at": "2026-11-30T18:53:44.172Z",
+    "kept_state": "infra_failure",
+    "iteration_index": 11,
+    "failure_mode": "infrastructure",
+    "is_billable": false,
+    "supervised_tokens": 0,
+    "billable_tokens": 0,
+    "applied_factors": {
+      "iteration_billable_factor": 0
+    }
+  },
+  {
+    "execution_id": "d63aee9d-fad9-43f7-93cc-2e409189600c",
+    "step_id": "prd-creation",
+    "version_sequence": 13,
+    "user_id": "sergioortegadev@gmail.com",
+    "state": "rejected",
+    "decided_at": "2026-11-30T18:53:44.172Z",
+    "kept_state": "infra_failure",
+    "iteration_index": 12,
+    "failure_mode": "infrastructure",
+    "is_billable": false,
+    "supervised_tokens": 0,
+    "billable_tokens": 0,
+    "applied_factors": {
+      "iteration_billable_factor": 0
+    }
+  },
+  {
+    "execution_id": "7d14e673-a7b2-40d6-8d6d-d30352089d49",
+    "step_id": "prd-creation",
+    "version_sequence": 14,
+    "user_id": "sergioortegadev@gmail.com",
+    "state": "rejected",
+    "decided_at": "2026-11-30T18:53:44.172Z",
+    "kept_state": "infra_failure",
+    "iteration_index": 13,
+    "failure_mode": "infrastructure",
+    "is_billable": false,
+    "supervised_tokens": 0,
+    "billable_tokens": 0,
+    "applied_factors": {
+      "iteration_billable_factor": 0
+    }
+  },
+  {
+    "execution_id": "cf2dff65-5924-42c1-b6fb-ea62c26224b4",
+    "step_id": "prd-creation",
+    "version_sequence": 15,
+    "user_id": "sergioortegadev@gmail.com",
+    "state": "rejected",
+    "decided_at": "2026-11-30T18:53:44.172Z",
+    "kept_state": "infra_failure",
+    "iteration_index": 14,
+    "failure_mode": "infrastructure",
+    "is_billable": false,
+    "supervised_tokens": 0,
+    "billable_tokens": 0,
+    "applied_factors": {
+      "iteration_billable_factor": 0
+    }
+  },
+  {
+    "execution_id": "7ba8032c-16ec-4e55-82a9-457b46efa3a3",
+    "step_id": "prd-creation",
+    "version_sequence": 16,
+    "user_id": "sergioortegadev@gmail.com",
+    "state": "approved",
+    "decided_at": "2026-11-30T18:53:44.172Z",
+    "kept_state": "iteration",
+    "iteration_index": 15,
+    "failure_mode": "none",
+    "is_billable": true,
+    "supervised_tokens": 5205634,
+    "billable_tokens": 520563.4,
+    "applied_factors": {
+      "iteration_billable_factor": 0.1
+    }
+  },
+  {
+    "execution_id": "1261c250-b4db-46dd-acc1-b6aed65cae00",
+    "step_id": "prd-creation",
+    "version_sequence": 17,
+    "user_id": "sergioortegadev@gmail.com",
+    "state": "approved",
+    "decided_at": "2026-11-30T18:53:44.172Z",
+    "kept_state": "primary",
+    "iteration_index": 16,
+    "failure_mode": "none",
+    "is_billable": true,
+    "supervised_tokens": 5622107,
+    "billable_tokens": 5622107,
+    "applied_factors": {
+      "iteration_billable_factor": 1
+    }
+  },
+  {
+    "execution_id": "ad849848-9765-4acb-86e6-f28922ea0254",
+    "step_id": "prd-verification",
+    "version_sequence": 1,
+    "user_id": "sergioortegadev@gmail.com",
+    "state": "approved",
+    "decided_at": "2026-11-30T18:53:44.172Z",
+    "kept_state": "iteration",
+    "iteration_index": 0,
+    "failure_mode": "none",
+    "is_billable": true,
+    "supervised_tokens": 0,
+    "billable_tokens": 0,
+    "applied_factors": {
+      "iteration_billable_factor": 0.1
+    }
+  },
+  {
+    "execution_id": "cc6f5ec6-45b6-4e4b-926f-c5d11b4369d7",
+    "step_id": "prd-verification",
+    "version_sequence": 2,
+    "user_id": "sergioortegadev@gmail.com",
+    "state": "approved",
+    "decided_at": "2026-11-30T18:53:44.172Z",
+    "kept_state": "primary",
+    "iteration_index": 1,
+    "failure_mode": "none",
+    "is_billable": true,
+    "supervised_tokens": 0,
+    "billable_tokens": 0,
+    "applied_factors": {
+      "iteration_billable_factor": 1
+    }
+  },
+  {
+    "execution_id": "86365920-c629-4ba5-bdac-a807615ddaa8",
+    "step_id": "prd-creation",
+    "version_sequence": 1,
+    "user_id": "sergioortegadev@gmail.com",
+    "state": "rejected",
+    "decided_at": "2026-11-30T19:18:39.464Z",
+    "kept_state": "infra_failure",
+    "iteration_index": 0,
+    "failure_mode": "infrastructure",
+    "is_billable": false,
+    "supervised_tokens": 0,
+    "billable_tokens": 0,
+    "applied_factors": {
+      "iteration_billable_factor": 0
+    }
+  },
+  {
+    "execution_id": "51e88a54-d76f-4d25-ace7-9cb7fa11adeb",
+    "step_id": "prd-creation",
+    "version_sequence": 2,
+    "user_id": "sergioortegadev@gmail.com",
+    "state": "rejected",
+    "decided_at": "2026-11-30T19:18:39.464Z",
+    "kept_state": "infra_failure",
+    "iteration_index": 1,
+    "failure_mode": "infrastructure",
+    "is_billable": false,
+    "supervised_tokens": 0,
+    "billable_tokens": 0,
+    "applied_factors": {
+      "iteration_billable_factor": 0
+    }
+  },
+  {
+    "execution_id": "d3f2804d-ca15-43b9-9920-6492cd9292a0",
+    "step_id": "prd-creation",
+    "version_sequence": 3,
+    "user_id": "sergioortegadev@gmail.com",
+    "state": "rejected",
+    "decided_at": "2026-11-30T19:18:39.464Z",
+    "kept_state": "infra_failure",
+    "iteration_index": 2,
+    "failure_mode": "infrastructure",
+    "is_billable": false,
+    "supervised_tokens": 0,
+    "billable_tokens": 0,
+    "applied_factors": {
+      "iteration_billable_factor": 0
+    }
+  },
+  {
+    "execution_id": "73aac73d-646f-49a4-808a-c8f69d822638",
+    "step_id": "prd-creation",
+    "version_sequence": 4,
+    "user_id": "sergioortegadev@gmail.com",
+    "state": "rejected",
+    "decided_at": "2026-11-30T19:18:39.464Z",
+    "kept_state": "infra_failure",
+    "iteration_index": 3,
+    "failure_mode": "infrastructure",
+    "is_billable": false,
+    "supervised_tokens": 0,
+    "billable_tokens": 0,
+    "applied_factors": {
+      "iteration_billable_factor": 0
+    }
+  },
+  {
+    "execution_id": "c5f620aa-e0ea-4557-9209-c5de552b6856",
+    "step_id": "prd-creation",
+    "version_sequence": 5,
+    "user_id": "sergioortegadev@gmail.com",
+    "state": "rejected",
+    "decided_at": "2026-11-30T19:18:39.464Z",
+    "kept_state": "infra_failure",
+    "iteration_index": 4,
+    "failure_mode": "infrastructure",
+    "is_billable": false,
+    "supervised_tokens": 0,
+    "billable_tokens": 0,
+    "applied_factors": {
+      "iteration_billable_factor": 0
+    }
+  },
+  {
+    "execution_id": "93f347b2-de5a-42f3-8e97-b95daa6ab701",
+    "step_id": "prd-creation",
+    "version_sequence": 6,
+    "user_id": "sergioortegadev@gmail.com",
+    "state": "rejected",
+    "decided_at": "2026-11-30T19:18:39.464Z",
+    "kept_state": "infra_failure",
+    "iteration_index": 5,
+    "failure_mode": "infrastructure",
+    "is_billable": false,
+    "supervised_tokens": 0,
+    "billable_tokens": 0,
+    "applied_factors": {
+      "iteration_billable_factor": 0
+    }
+  },
+  {
+    "execution_id": "9463a927-2b38-4c0d-b8e7-d59acce411b2",
+    "step_id": "prd-creation",
+    "version_sequence": 7,
+    "user_id": "sergioortegadev@gmail.com",
+    "state": "rejected",
+    "decided_at": "2026-11-30T19:18:39.464Z",
+    "kept_state": "infra_failure",
+    "iteration_index": 6,
+    "failure_mode": "infrastructure",
+    "is_billable": false,
+    "supervised_tokens": 0,
+    "billable_tokens": 0,
+    "applied_factors": {
+      "iteration_billable_factor": 0
+    }
+  },
+  {
+    "execution_id": "a2503359-ba5d-42aa-a6a4-a1f8eaade346",
+    "step_id": "prd-creation",
+    "version_sequence": 8,
+    "user_id": "sergioortegadev@gmail.com",
+    "state": "rejected",
+    "decided_at": "2026-11-30T19:18:39.464Z",
+    "kept_state": "infra_failure",
+    "iteration_index": 7,
+    "failure_mode": "infrastructure",
+    "is_billable": false,
+    "supervised_tokens": 0,
+    "billable_tokens": 0,
+    "applied_factors": {
+      "iteration_billable_factor": 0
+    }
+  },
+  {
+    "execution_id": "1263adef-4bdb-47e9-83e6-15bd65c8c3e4",
+    "step_id": "prd-creation",
+    "version_sequence": 9,
+    "user_id": "sergioortegadev@gmail.com",
+    "state": "rejected",
+    "decided_at": "2026-11-30T19:18:39.464Z",
+    "kept_state": "infra_failure",
+    "iteration_index": 8,
+    "failure_mode": "infrastructure",
+    "is_billable": false,
+    "supervised_tokens": 0,
+    "billable_tokens": 0,
+    "applied_factors": {
+      "iteration_billable_factor": 0
+    }
+  },
+  {
+    "execution_id": "aabe13ce-4090-4ba9-bb81-a34a52f8b685",
+    "step_id": "prd-creation",
+    "version_sequence": 10,
+    "user_id": "sergioortegadev@gmail.com",
+    "state": "rejected",
+    "decided_at": "2026-11-30T19:18:39.464Z",
+    "kept_state": "infra_failure",
+    "iteration_index": 9,
+    "failure_mode": "infrastructure",
+    "is_billable": false,
+    "supervised_tokens": 0,
+    "billable_tokens": 0,
+    "applied_factors": {
+      "iteration_billable_factor": 0
+    }
+  },
+  {
+    "execution_id": "91c87b15-162b-4210-aaef-d2b4488c38e8",
+    "step_id": "prd-creation",
+    "version_sequence": 11,
+    "user_id": "sergioortegadev@gmail.com",
+    "state": "rejected",
+    "decided_at": "2026-11-30T19:18:39.464Z",
+    "kept_state": "infra_failure",
+    "iteration_index": 10,
+    "failure_mode": "infrastructure",
+    "is_billable": false,
+    "supervised_tokens": 0,
+    "billable_tokens": 0,
+    "applied_factors": {
+      "iteration_billable_factor": 0
+    }
+  },
+  {
+    "execution_id": "5eb381a2-38a7-4a78-928b-f029bd77c647",
+    "step_id": "prd-creation",
+    "version_sequence": 12,
+    "user_id": "sergioortegadev@gmail.com",
+    "state": "rejected",
+    "decided_at": "2026-11-30T19:18:39.464Z",
+    "kept_state": "infra_failure",
+    "iteration_index": 11,
+    "failure_mode": "infrastructure",
+    "is_billable": false,
+    "supervised_tokens": 0,
+    "billable_tokens": 0,
+    "applied_factors": {
+      "iteration_billable_factor": 0
+    }
+  },
+  {
+    "execution_id": "d63aee9d-fad9-43f7-93cc-2e409189600c",
+    "step_id": "prd-creation",
+    "version_sequence": 13,
+    "user_id": "sergioortegadev@gmail.com",
+    "state": "rejected",
+    "decided_at": "2026-11-30T19:18:39.464Z",
+    "kept_state": "infra_failure",
+    "iteration_index": 12,
+    "failure_mode": "infrastructure",
+    "is_billable": false,
+    "supervised_tokens": 0,
+    "billable_tokens": 0,
+    "applied_factors": {
+      "iteration_billable_factor": 0
+    }
+  },
+  {
+    "execution_id": "7d14e673-a7b2-40d6-8d6d-d30352089d49",
+    "step_id": "prd-creation",
+    "version_sequence": 14,
+    "user_id": "sergioortegadev@gmail.com",
+    "state": "rejected",
+    "decided_at": "2026-11-30T19:18:39.464Z",
+    "kept_state": "infra_failure",
+    "iteration_index": 13,
+    "failure_mode": "infrastructure",
+    "is_billable": false,
+    "supervised_tokens": 0,
+    "billable_tokens": 0,
+    "applied_factors": {
+      "iteration_billable_factor": 0
+    }
+  },
+  {
+    "execution_id": "cf2dff65-5924-42c1-b6fb-ea62c26224b4",
+    "step_id": "prd-creation",
+    "version_sequence": 15,
+    "user_id": "sergioortegadev@gmail.com",
+    "state": "rejected",
+    "decided_at": "2026-11-30T19:18:39.464Z",
+    "kept_state": "infra_failure",
+    "iteration_index": 14,
+    "failure_mode": "infrastructure",
+    "is_billable": false,
+    "supervised_tokens": 0,
+    "billable_tokens": 0,
+    "applied_factors": {
+      "iteration_billable_factor": 0
+    }
+  },
+  {
+    "execution_id": "7ba8032c-16ec-4e55-82a9-457b46efa3a3",
+    "step_id": "prd-creation",
+    "version_sequence": 16,
+    "user_id": "sergioortegadev@gmail.com",
+    "state": "approved",
+    "decided_at": "2026-11-30T19:18:39.464Z",
+    "kept_state": "iteration",
+    "iteration_index": 15,
+    "failure_mode": "none",
+    "is_billable": true,
+    "supervised_tokens": 5205634,
+    "billable_tokens": 520563.4,
+    "applied_factors": {
+      "iteration_billable_factor": 0.1
+    }
+  },
+  {
+    "execution_id": "1261c250-b4db-46dd-acc1-b6aed65cae00",
+    "step_id": "prd-creation",
+    "version_sequence": 17,
+    "user_id": "sergioortegadev@gmail.com",
+    "state": "approved",
+    "decided_at": "2026-11-30T19:18:39.464Z",
+    "kept_state": "primary",
+    "iteration_index": 16,
+    "failure_mode": "none",
+    "is_billable": true,
+    "supervised_tokens": 5622107,
+    "billable_tokens": 5622107,
+    "applied_factors": {
+      "iteration_billable_factor": 1
+    }
+  },
+  {
+    "execution_id": "ad849848-9765-4acb-86e6-f28922ea0254",
+    "step_id": "prd-verification",
+    "version_sequence": 1,
+    "user_id": "sergioortegadev@gmail.com",
+    "state": "approved",
+    "decided_at": "2026-11-30T19:18:39.464Z",
+    "kept_state": "iteration",
+    "iteration_index": 0,
+    "failure_mode": "none",
+    "is_billable": true,
+    "supervised_tokens": 0,
+    "billable_tokens": 0,
+    "applied_factors": {
+      "iteration_billable_factor": 0.1
+    }
+  },
+  {
+    "execution_id": "cc6f5ec6-45b6-4e4b-926f-c5d11b4369d7",
+    "step_id": "prd-verification",
+    "version_sequence": 2,
+    "user_id": "sergioortegadev@gmail.com",
+    "state": "approved",
+    "decided_at": "2026-11-30T19:18:39.464Z",
+    "kept_state": "primary",
+    "iteration_index": 1,
+    "failure_mode": "none",
+    "is_billable": true,
+    "supervised_tokens": 0,
+    "billable_tokens": 0,
+    "applied_factors": {
+      "iteration_billable_factor": 1
+    }
+  },
+  {
+    "execution_id": "86365920-c629-4ba5-bdac-a807615ddaa8",
+    "step_id": "prd-creation",
+    "version_sequence": 1,
+    "user_id": "sergioortegadev@gmail.com",
+    "state": "rejected",
+    "decided_at": "2026-12-01T13:48:47.339Z",
+    "kept_state": "infra_failure",
+    "iteration_index": 0,
+    "failure_mode": "infrastructure",
+    "is_billable": false,
+    "supervised_tokens": 0,
+    "billable_tokens": 0,
+    "applied_factors": {
+      "iteration_billable_factor": 0
+    }
+  },
+  {
+    "execution_id": "51e88a54-d76f-4d25-ace7-9cb7fa11adeb",
+    "step_id": "prd-creation",
+    "version_sequence": 2,
+    "user_id": "sergioortegadev@gmail.com",
+    "state": "rejected",
+    "decided_at": "2026-12-01T13:48:47.339Z",
+    "kept_state": "infra_failure",
+    "iteration_index": 1,
+    "failure_mode": "infrastructure",
+    "is_billable": false,
+    "supervised_tokens": 0,
+    "billable_tokens": 0,
+    "applied_factors": {
+      "iteration_billable_factor": 0
+    }
+  },
+  {
+    "execution_id": "d3f2804d-ca15-43b9-9920-6492cd9292a0",
+    "step_id": "prd-creation",
+    "version_sequence": 3,
+    "user_id": "sergioortegadev@gmail.com",
+    "state": "rejected",
+    "decided_at": "2026-12-01T13:48:47.339Z",
+    "kept_state": "infra_failure",
+    "iteration_index": 2,
+    "failure_mode": "infrastructure",
+    "is_billable": false,
+    "supervised_tokens": 0,
+    "billable_tokens": 0,
+    "applied_factors": {
+      "iteration_billable_factor": 0
+    }
+  },
+  {
+    "execution_id": "73aac73d-646f-49a4-808a-c8f69d822638",
+    "step_id": "prd-creation",
+    "version_sequence": 4,
+    "user_id": "sergioortegadev@gmail.com",
+    "state": "rejected",
+    "decided_at": "2026-12-01T13:48:47.339Z",
+    "kept_state": "infra_failure",
+    "iteration_index": 3,
+    "failure_mode": "infrastructure",
+    "is_billable": false,
+    "supervised_tokens": 0,
+    "billable_tokens": 0,
+    "applied_factors": {
+      "iteration_billable_factor": 0
+    }
+  },
+  {
+    "execution_id": "c5f620aa-e0ea-4557-9209-c5de552b6856",
+    "step_id": "prd-creation",
+    "version_sequence": 5,
+    "user_id": "sergioortegadev@gmail.com",
+    "state": "rejected",
+    "decided_at": "2026-12-01T13:48:47.339Z",
+    "kept_state": "infra_failure",
+    "iteration_index": 4,
+    "failure_mode": "infrastructure",
+    "is_billable": false,
+    "supervised_tokens": 0,
+    "billable_tokens": 0,
+    "applied_factors": {
+      "iteration_billable_factor": 0
+    }
+  },
+  {
+    "execution_id": "93f347b2-de5a-42f3-8e97-b95daa6ab701",
+    "step_id": "prd-creation",
+    "version_sequence": 6,
+    "user_id": "sergioortegadev@gmail.com",
+    "state": "rejected",
+    "decided_at": "2026-12-01T13:48:47.339Z",
+    "kept_state": "infra_failure",
+    "iteration_index": 5,
+    "failure_mode": "infrastructure",
+    "is_billable": false,
+    "supervised_tokens": 0,
+    "billable_tokens": 0,
+    "applied_factors": {
+      "iteration_billable_factor": 0
+    }
+  },
+  {
+    "execution_id": "9463a927-2b38-4c0d-b8e7-d59acce411b2",
+    "step_id": "prd-creation",
+    "version_sequence": 7,
+    "user_id": "sergioortegadev@gmail.com",
+    "state": "rejected",
+    "decided_at": "2026-12-01T13:48:47.339Z",
+    "kept_state": "infra_failure",
+    "iteration_index": 6,
+    "failure_mode": "infrastructure",
+    "is_billable": false,
+    "supervised_tokens": 0,
+    "billable_tokens": 0,
+    "applied_factors": {
+      "iteration_billable_factor": 0
+    }
+  },
+  {
+    "execution_id": "a2503359-ba5d-42aa-a6a4-a1f8eaade346",
+    "step_id": "prd-creation",
+    "version_sequence": 8,
+    "user_id": "sergioortegadev@gmail.com",
+    "state": "rejected",
+    "decided_at": "2026-12-01T13:48:47.339Z",
+    "kept_state": "infra_failure",
+    "iteration_index": 7,
+    "failure_mode": "infrastructure",
+    "is_billable": false,
+    "supervised_tokens": 0,
+    "billable_tokens": 0,
+    "applied_factors": {
+      "iteration_billable_factor": 0
+    }
+  },
+  {
+    "execution_id": "1263adef-4bdb-47e9-83e6-15bd65c8c3e4",
+    "step_id": "prd-creation",
+    "version_sequence": 9,
+    "user_id": "sergioortegadev@gmail.com",
+    "state": "rejected",
+    "decided_at": "2026-12-01T13:48:47.339Z",
+    "kept_state": "infra_failure",
+    "iteration_index": 8,
+    "failure_mode": "infrastructure",
+    "is_billable": false,
+    "supervised_tokens": 0,
+    "billable_tokens": 0,
+    "applied_factors": {
+      "iteration_billable_factor": 0
+    }
+  },
+  {
+    "execution_id": "aabe13ce-4090-4ba9-bb81-a34a52f8b685",
+    "step_id": "prd-creation",
+    "version_sequence": 10,
+    "user_id": "sergioortegadev@gmail.com",
+    "state": "rejected",
+    "decided_at": "2026-12-01T13:48:47.339Z",
+    "kept_state": "infra_failure",
+    "iteration_index": 9,
+    "failure_mode": "infrastructure",
+    "is_billable": false,
+    "supervised_tokens": 0,
+    "billable_tokens": 0,
+    "applied_factors": {
+      "iteration_billable_factor": 0
+    }
+  },
+  {
+    "execution_id": "91c87b15-162b-4210-aaef-d2b4488c38e8",
+    "step_id": "prd-creation",
+    "version_sequence": 11,
+    "user_id": "sergioortegadev@gmail.com",
+    "state": "rejected",
+    "decided_at": "2026-12-01T13:48:47.339Z",
+    "kept_state": "infra_failure",
+    "iteration_index": 10,
+    "failure_mode": "infrastructure",
+    "is_billable": false,
+    "supervised_tokens": 0,
+    "billable_tokens": 0,
+    "applied_factors": {
+      "iteration_billable_factor": 0
+    }
+  },
+  {
+    "execution_id": "5eb381a2-38a7-4a78-928b-f029bd77c647",
+    "step_id": "prd-creation",
+    "version_sequence": 12,
+    "user_id": "sergioortegadev@gmail.com",
+    "state": "rejected",
+    "decided_at": "2026-12-01T13:48:47.339Z",
+    "kept_state": "infra_failure",
+    "iteration_index": 11,
+    "failure_mode": "infrastructure",
+    "is_billable": false,
+    "supervised_tokens": 0,
+    "billable_tokens": 0,
+    "applied_factors": {
+      "iteration_billable_factor": 0
+    }
+  },
+  {
+    "execution_id": "d63aee9d-fad9-43f7-93cc-2e409189600c",
+    "step_id": "prd-creation",
+    "version_sequence": 13,
+    "user_id": "sergioortegadev@gmail.com",
+    "state": "rejected",
+    "decided_at": "2026-12-01T13:48:47.339Z",
+    "kept_state": "infra_failure",
+    "iteration_index": 12,
+    "failure_mode": "infrastructure",
+    "is_billable": false,
+    "supervised_tokens": 0,
+    "billable_tokens": 0,
+    "applied_factors": {
+      "iteration_billable_factor": 0
+    }
+  },
+  {
+    "execution_id": "7d14e673-a7b2-40d6-8d6d-d30352089d49",
+    "step_id": "prd-creation",
+    "version_sequence": 14,
+    "user_id": "sergioortegadev@gmail.com",
+    "state": "rejected",
+    "decided_at": "2026-12-01T13:48:47.339Z",
+    "kept_state": "infra_failure",
+    "iteration_index": 13,
+    "failure_mode": "infrastructure",
+    "is_billable": false,
+    "supervised_tokens": 0,
+    "billable_tokens": 0,
+    "applied_factors": {
+      "iteration_billable_factor": 0
+    }
+  },
+  {
+    "execution_id": "cf2dff65-5924-42c1-b6fb-ea62c26224b4",
+    "step_id": "prd-creation",
+    "version_sequence": 15,
+    "user_id": "sergioortegadev@gmail.com",
+    "state": "rejected",
+    "decided_at": "2026-12-01T13:48:47.339Z",
+    "kept_state": "infra_failure",
+    "iteration_index": 14,
+    "failure_mode": "infrastructure",
+    "is_billable": false,
+    "supervised_tokens": 0,
+    "billable_tokens": 0,
+    "applied_factors": {
+      "iteration_billable_factor": 0
+    }
+  },
+  {
+    "execution_id": "7ba8032c-16ec-4e55-82a9-457b46efa3a3",
+    "step_id": "prd-creation",
+    "version_sequence": 16,
+    "user_id": "sergioortegadev@gmail.com",
+    "state": "approved",
+    "decided_at": "2026-12-01T13:48:47.339Z",
+    "kept_state": "iteration",
+    "iteration_index": 15,
+    "failure_mode": "none",
+    "is_billable": true,
+    "supervised_tokens": 5205634,
+    "billable_tokens": 520563.4,
+    "applied_factors": {
+      "iteration_billable_factor": 0.1
+    }
+  },
+  {
+    "execution_id": "1261c250-b4db-46dd-acc1-b6aed65cae00",
+    "step_id": "prd-creation",
+    "version_sequence": 17,
+    "user_id": "sergioortegadev@gmail.com",
+    "state": "approved",
+    "decided_at": "2026-12-01T13:48:47.339Z",
+    "kept_state": "primary",
+    "iteration_index": 16,
+    "failure_mode": "none",
+    "is_billable": true,
+    "supervised_tokens": 5622107,
+    "billable_tokens": 5622107,
+    "applied_factors": {
+      "iteration_billable_factor": 1
+    }
+  },
+  {
+    "execution_id": "ad849848-9765-4acb-86e6-f28922ea0254",
+    "step_id": "prd-verification",
+    "version_sequence": 1,
+    "user_id": "sergioortegadev@gmail.com",
+    "state": "approved",
+    "decided_at": "2026-12-01T13:48:47.339Z",
+    "kept_state": "iteration",
+    "iteration_index": 0,
+    "failure_mode": "none",
+    "is_billable": true,
+    "supervised_tokens": 0,
+    "billable_tokens": 0,
+    "applied_factors": {
+      "iteration_billable_factor": 0.1
+    }
+  },
+  {
+    "execution_id": "cc6f5ec6-45b6-4e4b-926f-c5d11b4369d7",
+    "step_id": "prd-verification",
+    "version_sequence": 2,
+    "user_id": "sergioortegadev@gmail.com",
+    "state": "approved",
+    "decided_at": "2026-12-01T13:48:47.339Z",
+    "kept_state": "primary",
+    "iteration_index": 1,
+    "failure_mode": "none",
+    "is_billable": true,
+    "supervised_tokens": 0,
+    "billable_tokens": 0,
+    "applied_factors": {
+      "iteration_billable_factor": 1
+    }
+  },
+  {
+    "execution_id": "45a56100-2a72-433e-8a84-fa4a18703c67",
+    "step_id": "backlog-epic-generation",
+    "version_sequence": 1,
+    "user_id": "sergioortegadev@gmail.com",
+    "state": "pending",
+    "decided_at": "2026-12-01T13:48:47.339Z",
+    "kept_state": "primary",
+    "iteration_index": 0,
+    "failure_mode": "none",
+    "is_billable": false,
+    "supervised_tokens": 5001027,
+    "billable_tokens": 0,
+    "applied_factors": {
+      "iteration_billable_factor": 1
+    }
+  },
+  {
+    "execution_id": "86365920-c629-4ba5-bdac-a807615ddaa8",
+    "step_id": "prd-creation",
+    "version_sequence": 1,
+    "user_id": "sergioortegadev@gmail.com",
+    "state": "rejected",
+    "decided_at": "2026-12-01T13:52:51.944Z",
+    "kept_state": "infra_failure",
+    "iteration_index": 0,
+    "failure_mode": "infrastructure",
+    "is_billable": false,
+    "supervised_tokens": 0,
+    "billable_tokens": 0,
+    "applied_factors": {
+      "iteration_billable_factor": 0
+    }
+  },
+  {
+    "execution_id": "51e88a54-d76f-4d25-ace7-9cb7fa11adeb",
+    "step_id": "prd-creation",
+    "version_sequence": 2,
+    "user_id": "sergioortegadev@gmail.com",
+    "state": "rejected",
+    "decided_at": "2026-12-01T13:52:51.944Z",
+    "kept_state": "infra_failure",
+    "iteration_index": 1,
+    "failure_mode": "infrastructure",
+    "is_billable": false,
+    "supervised_tokens": 0,
+    "billable_tokens": 0,
+    "applied_factors": {
+      "iteration_billable_factor": 0
+    }
+  },
+  {
+    "execution_id": "d3f2804d-ca15-43b9-9920-6492cd9292a0",
+    "step_id": "prd-creation",
+    "version_sequence": 3,
+    "user_id": "sergioortegadev@gmail.com",
+    "state": "rejected",
+    "decided_at": "2026-12-01T13:52:51.944Z",
+    "kept_state": "infra_failure",
+    "iteration_index": 2,
+    "failure_mode": "infrastructure",
+    "is_billable": false,
+    "supervised_tokens": 0,
+    "billable_tokens": 0,
+    "applied_factors": {
+      "iteration_billable_factor": 0
+    }
+  },
+  {
+    "execution_id": "73aac73d-646f-49a4-808a-c8f69d822638",
+    "step_id": "prd-creation",
+    "version_sequence": 4,
+    "user_id": "sergioortegadev@gmail.com",
+    "state": "rejected",
+    "decided_at": "2026-12-01T13:52:51.944Z",
+    "kept_state": "infra_failure",
+    "iteration_index": 3,
+    "failure_mode": "infrastructure",
+    "is_billable": false,
+    "supervised_tokens": 0,
+    "billable_tokens": 0,
+    "applied_factors": {
+      "iteration_billable_factor": 0
+    }
+  },
+  {
+    "execution_id": "c5f620aa-e0ea-4557-9209-c5de552b6856",
+    "step_id": "prd-creation",
+    "version_sequence": 5,
+    "user_id": "sergioortegadev@gmail.com",
+    "state": "rejected",
+    "decided_at": "2026-12-01T13:52:51.944Z",
+    "kept_state": "infra_failure",
+    "iteration_index": 4,
+    "failure_mode": "infrastructure",
+    "is_billable": false,
+    "supervised_tokens": 0,
+    "billable_tokens": 0,
+    "applied_factors": {
+      "iteration_billable_factor": 0
+    }
+  },
+  {
+    "execution_id": "93f347b2-de5a-42f3-8e97-b95daa6ab701",
+    "step_id": "prd-creation",
+    "version_sequence": 6,
+    "user_id": "sergioortegadev@gmail.com",
+    "state": "rejected",
+    "decided_at": "2026-12-01T13:52:51.944Z",
+    "kept_state": "infra_failure",
+    "iteration_index": 5,
+    "failure_mode": "infrastructure",
+    "is_billable": false,
+    "supervised_tokens": 0,
+    "billable_tokens": 0,
+    "applied_factors": {
+      "iteration_billable_factor": 0
+    }
+  },
+  {
+    "execution_id": "9463a927-2b38-4c0d-b8e7-d59acce411b2",
+    "step_id": "prd-creation",
+    "version_sequence": 7,
+    "user_id": "sergioortegadev@gmail.com",
+    "state": "rejected",
+    "decided_at": "2026-12-01T13:52:51.944Z",
+    "kept_state": "infra_failure",
+    "iteration_index": 6,
+    "failure_mode": "infrastructure",
+    "is_billable": false,
+    "supervised_tokens": 0,
+    "billable_tokens": 0,
+    "applied_factors": {
+      "iteration_billable_factor": 0
+    }
+  },
+  {
+    "execution_id": "a2503359-ba5d-42aa-a6a4-a1f8eaade346",
+    "step_id": "prd-creation",
+    "version_sequence": 8,
+    "user_id": "sergioortegadev@gmail.com",
+    "state": "rejected",
+    "decided_at": "2026-12-01T13:52:51.944Z",
+    "kept_state": "infra_failure",
+    "iteration_index": 7,
+    "failure_mode": "infrastructure",
+    "is_billable": false,
+    "supervised_tokens": 0,
+    "billable_tokens": 0,
+    "applied_factors": {
+      "iteration_billable_factor": 0
+    }
+  },
+  {
+    "execution_id": "1263adef-4bdb-47e9-83e6-15bd65c8c3e4",
+    "step_id": "prd-creation",
+    "version_sequence": 9,
+    "user_id": "sergioortegadev@gmail.com",
+    "state": "rejected",
+    "decided_at": "2026-12-01T13:52:51.944Z",
+    "kept_state": "infra_failure",
+    "iteration_index": 8,
+    "failure_mode": "infrastructure",
+    "is_billable": false,
+    "supervised_tokens": 0,
+    "billable_tokens": 0,
+    "applied_factors": {
+      "iteration_billable_factor": 0
+    }
+  },
+  {
+    "execution_id": "aabe13ce-4090-4ba9-bb81-a34a52f8b685",
+    "step_id": "prd-creation",
+    "version_sequence": 10,
+    "user_id": "sergioortegadev@gmail.com",
+    "state": "rejected",
+    "decided_at": "2026-12-01T13:52:51.944Z",
+    "kept_state": "infra_failure",
+    "iteration_index": 9,
+    "failure_mode": "infrastructure",
+    "is_billable": false,
+    "supervised_tokens": 0,
+    "billable_tokens": 0,
+    "applied_factors": {
+      "iteration_billable_factor": 0
+    }
+  },
+  {
+    "execution_id": "91c87b15-162b-4210-aaef-d2b4488c38e8",
+    "step_id": "prd-creation",
+    "version_sequence": 11,
+    "user_id": "sergioortegadev@gmail.com",
+    "state": "rejected",
+    "decided_at": "2026-12-01T13:52:51.944Z",
+    "kept_state": "infra_failure",
+    "iteration_index": 10,
+    "failure_mode": "infrastructure",
+    "is_billable": false,
+    "supervised_tokens": 0,
+    "billable_tokens": 0,
+    "applied_factors": {
+      "iteration_billable_factor": 0
+    }
+  },
+  {
+    "execution_id": "5eb381a2-38a7-4a78-928b-f029bd77c647",
+    "step_id": "prd-creation",
+    "version_sequence": 12,
+    "user_id": "sergioortegadev@gmail.com",
+    "state": "rejected",
+    "decided_at": "2026-12-01T13:52:51.944Z",
+    "kept_state": "infra_failure",
+    "iteration_index": 11,
+    "failure_mode": "infrastructure",
+    "is_billable": false,
+    "supervised_tokens": 0,
+    "billable_tokens": 0,
+    "applied_factors": {
+      "iteration_billable_factor": 0
+    }
+  },
+  {
+    "execution_id": "d63aee9d-fad9-43f7-93cc-2e409189600c",
+    "step_id": "prd-creation",
+    "version_sequence": 13,
+    "user_id": "sergioortegadev@gmail.com",
+    "state": "rejected",
+    "decided_at": "2026-12-01T13:52:51.944Z",
+    "kept_state": "infra_failure",
+    "iteration_index": 12,
+    "failure_mode": "infrastructure",
+    "is_billable": false,
+    "supervised_tokens": 0,
+    "billable_tokens": 0,
+    "applied_factors": {
+      "iteration_billable_factor": 0
+    }
+  },
+  {
+    "execution_id": "7d14e673-a7b2-40d6-8d6d-d30352089d49",
+    "step_id": "prd-creation",
+    "version_sequence": 14,
+    "user_id": "sergioortegadev@gmail.com",
+    "state": "rejected",
+    "decided_at": "2026-12-01T13:52:51.944Z",
+    "kept_state": "infra_failure",
+    "iteration_index": 13,
+    "failure_mode": "infrastructure",
+    "is_billable": false,
+    "supervised_tokens": 0,
+    "billable_tokens": 0,
+    "applied_factors": {
+      "iteration_billable_factor": 0
+    }
+  },
+  {
+    "execution_id": "cf2dff65-5924-42c1-b6fb-ea62c26224b4",
+    "step_id": "prd-creation",
+    "version_sequence": 15,
+    "user_id": "sergioortegadev@gmail.com",
+    "state": "rejected",
+    "decided_at": "2026-12-01T13:52:51.944Z",
+    "kept_state": "infra_failure",
+    "iteration_index": 14,
+    "failure_mode": "infrastructure",
+    "is_billable": false,
+    "supervised_tokens": 0,
+    "billable_tokens": 0,
+    "applied_factors": {
+      "iteration_billable_factor": 0
+    }
+  },
+  {
+    "execution_id": "7ba8032c-16ec-4e55-82a9-457b46efa3a3",
+    "step_id": "prd-creation",
+    "version_sequence": 16,
+    "user_id": "sergioortegadev@gmail.com",
+    "state": "approved",
+    "decided_at": "2026-12-01T13:52:51.944Z",
+    "kept_state": "iteration",
+    "iteration_index": 15,
+    "failure_mode": "none",
+    "is_billable": true,
+    "supervised_tokens": 5205634,
+    "billable_tokens": 520563.4,
+    "applied_factors": {
+      "iteration_billable_factor": 0.1
+    }
+  },
+  {
+    "execution_id": "1261c250-b4db-46dd-acc1-b6aed65cae00",
+    "step_id": "prd-creation",
+    "version_sequence": 17,
+    "user_id": "sergioortegadev@gmail.com",
+    "state": "approved",
+    "decided_at": "2026-12-01T13:52:51.944Z",
+    "kept_state": "primary",
+    "iteration_index": 16,
+    "failure_mode": "none",
+    "is_billable": true,
+    "supervised_tokens": 5622107,
+    "billable_tokens": 5622107,
+    "applied_factors": {
+      "iteration_billable_factor": 1
+    }
+  },
+  {
+    "execution_id": "ad849848-9765-4acb-86e6-f28922ea0254",
+    "step_id": "prd-verification",
+    "version_sequence": 1,
+    "user_id": "sergioortegadev@gmail.com",
+    "state": "approved",
+    "decided_at": "2026-12-01T13:52:51.944Z",
+    "kept_state": "iteration",
+    "iteration_index": 0,
+    "failure_mode": "none",
+    "is_billable": true,
+    "supervised_tokens": 0,
+    "billable_tokens": 0,
+    "applied_factors": {
+      "iteration_billable_factor": 0.1
+    }
+  },
+  {
+    "execution_id": "cc6f5ec6-45b6-4e4b-926f-c5d11b4369d7",
+    "step_id": "prd-verification",
+    "version_sequence": 2,
+    "user_id": "sergioortegadev@gmail.com",
+    "state": "approved",
+    "decided_at": "2026-12-01T13:52:51.944Z",
+    "kept_state": "primary",
+    "iteration_index": 1,
+    "failure_mode": "none",
+    "is_billable": true,
+    "supervised_tokens": 0,
+    "billable_tokens": 0,
+    "applied_factors": {
+      "iteration_billable_factor": 1
+    }
+  },
+  {
+    "execution_id": "45a56100-2a72-433e-8a84-fa4a18703c67",
+    "step_id": "backlog-epic-generation",
+    "version_sequence": 1,
+    "user_id": "sergioortegadev@gmail.com",
+    "state": "approved",
+    "decided_at": "2026-12-01T13:52:51.944Z",
+    "kept_state": "primary",
+    "iteration_index": 0,
+    "failure_mode": "none",
+    "is_billable": true,
+    "supervised_tokens": 5001027,
+    "billable_tokens": 5001027,
+    "applied_factors": {
+      "iteration_billable_factor": 1
+    }
+  },
+  {
+    "execution_id": "e70d406e-e6b0-4011-a848-44656e6a0184",
+    "step_id": "epics-verification",
+    "version_sequence": 1,
+    "user_id": "sergioortegadev@gmail.com",
+    "state": "approved",
+    "decided_at": "2026-12-01T13:52:51.944Z",
+    "kept_state": "primary",
+    "iteration_index": 0,
+    "failure_mode": "none",
+    "is_billable": true,
+    "supervised_tokens": 0,
+    "billable_tokens": 0,
+    "applied_factors": {
+      "iteration_billable_factor": 1
+    }
+  },
+  {
+    "execution_id": "86365920-c629-4ba5-bdac-a807615ddaa8",
+    "step_id": "prd-creation",
+    "version_sequence": 1,
+    "user_id": "sergioortegadev@gmail.com",
+    "state": "rejected",
+    "decided_at": "2026-12-01T13:57:25.283Z",
+    "kept_state": "infra_failure",
+    "iteration_index": 0,
+    "failure_mode": "infrastructure",
+    "is_billable": false,
+    "supervised_tokens": 0,
+    "billable_tokens": 0,
+    "applied_factors": {
+      "iteration_billable_factor": 0
+    }
+  },
+  {
+    "execution_id": "51e88a54-d76f-4d25-ace7-9cb7fa11adeb",
+    "step_id": "prd-creation",
+    "version_sequence": 2,
+    "user_id": "sergioortegadev@gmail.com",
+    "state": "rejected",
+    "decided_at": "2026-12-01T13:57:25.283Z",
+    "kept_state": "infra_failure",
+    "iteration_index": 1,
+    "failure_mode": "infrastructure",
+    "is_billable": false,
+    "supervised_tokens": 0,
+    "billable_tokens": 0,
+    "applied_factors": {
+      "iteration_billable_factor": 0
+    }
+  },
+  {
+    "execution_id": "d3f2804d-ca15-43b9-9920-6492cd9292a0",
+    "step_id": "prd-creation",
+    "version_sequence": 3,
+    "user_id": "sergioortegadev@gmail.com",
+    "state": "rejected",
+    "decided_at": "2026-12-01T13:57:25.283Z",
+    "kept_state": "infra_failure",
+    "iteration_index": 2,
+    "failure_mode": "infrastructure",
+    "is_billable": false,
+    "supervised_tokens": 0,
+    "billable_tokens": 0,
+    "applied_factors": {
+      "iteration_billable_factor": 0
+    }
+  },
+  {
+    "execution_id": "73aac73d-646f-49a4-808a-c8f69d822638",
+    "step_id": "prd-creation",
+    "version_sequence": 4,
+    "user_id": "sergioortegadev@gmail.com",
+    "state": "rejected",
+    "decided_at": "2026-12-01T13:57:25.283Z",
+    "kept_state": "infra_failure",
+    "iteration_index": 3,
+    "failure_mode": "infrastructure",
+    "is_billable": false,
+    "supervised_tokens": 0,
+    "billable_tokens": 0,
+    "applied_factors": {
+      "iteration_billable_factor": 0
+    }
+  },
+  {
+    "execution_id": "c5f620aa-e0ea-4557-9209-c5de552b6856",
+    "step_id": "prd-creation",
+    "version_sequence": 5,
+    "user_id": "sergioortegadev@gmail.com",
+    "state": "rejected",
+    "decided_at": "2026-12-01T13:57:25.283Z",
+    "kept_state": "infra_failure",
+    "iteration_index": 4,
+    "failure_mode": "infrastructure",
+    "is_billable": false,
+    "supervised_tokens": 0,
+    "billable_tokens": 0,
+    "applied_factors": {
+      "iteration_billable_factor": 0
+    }
+  },
+  {
+    "execution_id": "93f347b2-de5a-42f3-8e97-b95daa6ab701",
+    "step_id": "prd-creation",
+    "version_sequence": 6,
+    "user_id": "sergioortegadev@gmail.com",
+    "state": "rejected",
+    "decided_at": "2026-12-01T13:57:25.283Z",
+    "kept_state": "infra_failure",
+    "iteration_index": 5,
+    "failure_mode": "infrastructure",
+    "is_billable": false,
+    "supervised_tokens": 0,
+    "billable_tokens": 0,
+    "applied_factors": {
+      "iteration_billable_factor": 0
+    }
+  },
+  {
+    "execution_id": "9463a927-2b38-4c0d-b8e7-d59acce411b2",
+    "step_id": "prd-creation",
+    "version_sequence": 7,
+    "user_id": "sergioortegadev@gmail.com",
+    "state": "rejected",
+    "decided_at": "2026-12-01T13:57:25.283Z",
+    "kept_state": "infra_failure",
+    "iteration_index": 6,
+    "failure_mode": "infrastructure",
+    "is_billable": false,
+    "supervised_tokens": 0,
+    "billable_tokens": 0,
+    "applied_factors": {
+      "iteration_billable_factor": 0
+    }
+  },
+  {
+    "execution_id": "a2503359-ba5d-42aa-a6a4-a1f8eaade346",
+    "step_id": "prd-creation",
+    "version_sequence": 8,
+    "user_id": "sergioortegadev@gmail.com",
+    "state": "rejected",
+    "decided_at": "2026-12-01T13:57:25.283Z",
+    "kept_state": "infra_failure",
+    "iteration_index": 7,
+    "failure_mode": "infrastructure",
+    "is_billable": false,
+    "supervised_tokens": 0,
+    "billable_tokens": 0,
+    "applied_factors": {
+      "iteration_billable_factor": 0
+    }
+  },
+  {
+    "execution_id": "1263adef-4bdb-47e9-83e6-15bd65c8c3e4",
+    "step_id": "prd-creation",
+    "version_sequence": 9,
+    "user_id": "sergioortegadev@gmail.com",
+    "state": "rejected",
+    "decided_at": "2026-12-01T13:57:25.283Z",
+    "kept_state": "infra_failure",
+    "iteration_index": 8,
+    "failure_mode": "infrastructure",
+    "is_billable": false,
+    "supervised_tokens": 0,
+    "billable_tokens": 0,
+    "applied_factors": {
+      "iteration_billable_factor": 0
+    }
+  },
+  {
+    "execution_id": "aabe13ce-4090-4ba9-bb81-a34a52f8b685",
+    "step_id": "prd-creation",
+    "version_sequence": 10,
+    "user_id": "sergioortegadev@gmail.com",
+    "state": "rejected",
+    "decided_at": "2026-12-01T13:57:25.283Z",
+    "kept_state": "infra_failure",
+    "iteration_index": 9,
+    "failure_mode": "infrastructure",
+    "is_billable": false,
+    "supervised_tokens": 0,
+    "billable_tokens": 0,
+    "applied_factors": {
+      "iteration_billable_factor": 0
+    }
+  },
+  {
+    "execution_id": "91c87b15-162b-4210-aaef-d2b4488c38e8",
+    "step_id": "prd-creation",
+    "version_sequence": 11,
+    "user_id": "sergioortegadev@gmail.com",
+    "state": "rejected",
+    "decided_at": "2026-12-01T13:57:25.283Z",
+    "kept_state": "infra_failure",
+    "iteration_index": 10,
+    "failure_mode": "infrastructure",
+    "is_billable": false,
+    "supervised_tokens": 0,
+    "billable_tokens": 0,
+    "applied_factors": {
+      "iteration_billable_factor": 0
+    }
+  },
+  {
+    "execution_id": "5eb381a2-38a7-4a78-928b-f029bd77c647",
+    "step_id": "prd-creation",
+    "version_sequence": 12,
+    "user_id": "sergioortegadev@gmail.com",
+    "state": "rejected",
+    "decided_at": "2026-12-01T13:57:25.283Z",
+    "kept_state": "infra_failure",
+    "iteration_index": 11,
+    "failure_mode": "infrastructure",
+    "is_billable": false,
+    "supervised_tokens": 0,
+    "billable_tokens": 0,
+    "applied_factors": {
+      "iteration_billable_factor": 0
+    }
+  },
+  {
+    "execution_id": "d63aee9d-fad9-43f7-93cc-2e409189600c",
+    "step_id": "prd-creation",
+    "version_sequence": 13,
+    "user_id": "sergioortegadev@gmail.com",
+    "state": "rejected",
+    "decided_at": "2026-12-01T13:57:25.283Z",
+    "kept_state": "infra_failure",
+    "iteration_index": 12,
+    "failure_mode": "infrastructure",
+    "is_billable": false,
+    "supervised_tokens": 0,
+    "billable_tokens": 0,
+    "applied_factors": {
+      "iteration_billable_factor": 0
+    }
+  },
+  {
+    "execution_id": "7d14e673-a7b2-40d6-8d6d-d30352089d49",
+    "step_id": "prd-creation",
+    "version_sequence": 14,
+    "user_id": "sergioortegadev@gmail.com",
+    "state": "rejected",
+    "decided_at": "2026-12-01T13:57:25.283Z",
+    "kept_state": "infra_failure",
+    "iteration_index": 13,
+    "failure_mode": "infrastructure",
+    "is_billable": false,
+    "supervised_tokens": 0,
+    "billable_tokens": 0,
+    "applied_factors": {
+      "iteration_billable_factor": 0
+    }
+  },
+  {
+    "execution_id": "cf2dff65-5924-42c1-b6fb-ea62c26224b4",
+    "step_id": "prd-creation",
+    "version_sequence": 15,
+    "user_id": "sergioortegadev@gmail.com",
+    "state": "rejected",
+    "decided_at": "2026-12-01T13:57:25.283Z",
+    "kept_state": "infra_failure",
+    "iteration_index": 14,
+    "failure_mode": "infrastructure",
+    "is_billable": false,
+    "supervised_tokens": 0,
+    "billable_tokens": 0,
+    "applied_factors": {
+      "iteration_billable_factor": 0
+    }
+  },
+  {
+    "execution_id": "7ba8032c-16ec-4e55-82a9-457b46efa3a3",
+    "step_id": "prd-creation",
+    "version_sequence": 16,
+    "user_id": "sergioortegadev@gmail.com",
+    "state": "approved",
+    "decided_at": "2026-12-01T13:57:25.283Z",
+    "kept_state": "iteration",
+    "iteration_index": 15,
+    "failure_mode": "none",
+    "is_billable": true,
+    "supervised_tokens": 5205634,
+    "billable_tokens": 520563.4,
+    "applied_factors": {
+      "iteration_billable_factor": 0.1
+    }
+  },
+  {
+    "execution_id": "1261c250-b4db-46dd-acc1-b6aed65cae00",
+    "step_id": "prd-creation",
+    "version_sequence": 17,
+    "user_id": "sergioortegadev@gmail.com",
+    "state": "approved",
+    "decided_at": "2026-12-01T13:57:25.283Z",
+    "kept_state": "primary",
+    "iteration_index": 16,
+    "failure_mode": "none",
+    "is_billable": true,
+    "supervised_tokens": 5622107,
+    "billable_tokens": 5622107,
+    "applied_factors": {
+      "iteration_billable_factor": 1
+    }
+  },
+  {
+    "execution_id": "ad849848-9765-4acb-86e6-f28922ea0254",
+    "step_id": "prd-verification",
+    "version_sequence": 1,
+    "user_id": "sergioortegadev@gmail.com",
+    "state": "approved",
+    "decided_at": "2026-12-01T13:57:25.283Z",
+    "kept_state": "iteration",
+    "iteration_index": 0,
+    "failure_mode": "none",
+    "is_billable": true,
+    "supervised_tokens": 0,
+    "billable_tokens": 0,
+    "applied_factors": {
+      "iteration_billable_factor": 0.1
+    }
+  },
+  {
+    "execution_id": "cc6f5ec6-45b6-4e4b-926f-c5d11b4369d7",
+    "step_id": "prd-verification",
+    "version_sequence": 2,
+    "user_id": "sergioortegadev@gmail.com",
+    "state": "approved",
+    "decided_at": "2026-12-01T13:57:25.283Z",
+    "kept_state": "primary",
+    "iteration_index": 1,
+    "failure_mode": "none",
+    "is_billable": true,
+    "supervised_tokens": 0,
+    "billable_tokens": 0,
+    "applied_factors": {
+      "iteration_billable_factor": 1
+    }
+  },
+  {
+    "execution_id": "45a56100-2a72-433e-8a84-fa4a18703c67",
+    "step_id": "backlog-epic-generation",
+    "version_sequence": 1,
+    "user_id": "sergioortegadev@gmail.com",
+    "state": "approved",
+    "decided_at": "2026-12-01T13:57:25.283Z",
+    "kept_state": "primary",
+    "iteration_index": 0,
+    "failure_mode": "none",
+    "is_billable": true,
+    "supervised_tokens": 5001027,
+    "billable_tokens": 5001027,
+    "applied_factors": {
+      "iteration_billable_factor": 1
+    }
+  },
+  {
+    "execution_id": "e70d406e-e6b0-4011-a848-44656e6a0184",
+    "step_id": "epics-verification",
+    "version_sequence": 1,
+    "user_id": "sergioortegadev@gmail.com",
+    "state": "approved",
+    "decided_at": "2026-12-01T13:57:25.283Z",
+    "kept_state": "primary",
+    "iteration_index": 0,
+    "failure_mode": "none",
+    "is_billable": true,
+    "supervised_tokens": 0,
+    "billable_tokens": 0,
+    "applied_factors": {
+      "iteration_billable_factor": 1
+    }
+  },
+  {
+    "execution_id": "86365920-c629-4ba5-bdac-a807615ddaa8",
+    "step_id": "prd-creation",
+    "version_sequence": 1,
+    "user_id": "sergioortegadev@gmail.com",
+    "state": "rejected",
+    "decided_at": "2026-12-01T14:45:58.332Z",
+    "kept_state": "infra_failure",
+    "iteration_index": 0,
+    "failure_mode": "infrastructure",
+    "is_billable": false,
+    "supervised_tokens": 0,
+    "billable_tokens": 0,
+    "applied_factors": {
+      "iteration_billable_factor": 0
+    }
+  },
+  {
+    "execution_id": "51e88a54-d76f-4d25-ace7-9cb7fa11adeb",
+    "step_id": "prd-creation",
+    "version_sequence": 2,
+    "user_id": "sergioortegadev@gmail.com",
+    "state": "rejected",
+    "decided_at": "2026-12-01T14:45:58.332Z",
+    "kept_state": "infra_failure",
+    "iteration_index": 1,
+    "failure_mode": "infrastructure",
+    "is_billable": false,
+    "supervised_tokens": 0,
+    "billable_tokens": 0,
+    "applied_factors": {
+      "iteration_billable_factor": 0
+    }
+  },
+  {
+    "execution_id": "d3f2804d-ca15-43b9-9920-6492cd9292a0",
+    "step_id": "prd-creation",
+    "version_sequence": 3,
+    "user_id": "sergioortegadev@gmail.com",
+    "state": "rejected",
+    "decided_at": "2026-12-01T14:45:58.332Z",
+    "kept_state": "infra_failure",
+    "iteration_index": 2,
+    "failure_mode": "infrastructure",
+    "is_billable": false,
+    "supervised_tokens": 0,
+    "billable_tokens": 0,
+    "applied_factors": {
+      "iteration_billable_factor": 0
+    }
+  },
+  {
+    "execution_id": "73aac73d-646f-49a4-808a-c8f69d822638",
+    "step_id": "prd-creation",
+    "version_sequence": 4,
+    "user_id": "sergioortegadev@gmail.com",
+    "state": "rejected",
+    "decided_at": "2026-12-01T14:45:58.332Z",
+    "kept_state": "infra_failure",
+    "iteration_index": 3,
+    "failure_mode": "infrastructure",
+    "is_billable": false,
+    "supervised_tokens": 0,
+    "billable_tokens": 0,
+    "applied_factors": {
+      "iteration_billable_factor": 0
+    }
+  },
+  {
+    "execution_id": "c5f620aa-e0ea-4557-9209-c5de552b6856",
+    "step_id": "prd-creation",
+    "version_sequence": 5,
+    "user_id": "sergioortegadev@gmail.com",
+    "state": "rejected",
+    "decided_at": "2026-12-01T14:45:58.332Z",
+    "kept_state": "infra_failure",
+    "iteration_index": 4,
+    "failure_mode": "infrastructure",
+    "is_billable": false,
+    "supervised_tokens": 0,
+    "billable_tokens": 0,
+    "applied_factors": {
+      "iteration_billable_factor": 0
+    }
+  },
+  {
+    "execution_id": "93f347b2-de5a-42f3-8e97-b95daa6ab701",
+    "step_id": "prd-creation",
+    "version_sequence": 6,
+    "user_id": "sergioortegadev@gmail.com",
+    "state": "rejected",
+    "decided_at": "2026-12-01T14:45:58.332Z",
+    "kept_state": "infra_failure",
+    "iteration_index": 5,
+    "failure_mode": "infrastructure",
+    "is_billable": false,
+    "supervised_tokens": 0,
+    "billable_tokens": 0,
+    "applied_factors": {
+      "iteration_billable_factor": 0
+    }
+  },
+  {
+    "execution_id": "9463a927-2b38-4c0d-b8e7-d59acce411b2",
+    "step_id": "prd-creation",
+    "version_sequence": 7,
+    "user_id": "sergioortegadev@gmail.com",
+    "state": "rejected",
+    "decided_at": "2026-12-01T14:45:58.332Z",
+    "kept_state": "infra_failure",
+    "iteration_index": 6,
+    "failure_mode": "infrastructure",
+    "is_billable": false,
+    "supervised_tokens": 0,
+    "billable_tokens": 0,
+    "applied_factors": {
+      "iteration_billable_factor": 0
+    }
+  },
+  {
+    "execution_id": "a2503359-ba5d-42aa-a6a4-a1f8eaade346",
+    "step_id": "prd-creation",
+    "version_sequence": 8,
+    "user_id": "sergioortegadev@gmail.com",
+    "state": "rejected",
+    "decided_at": "2026-12-01T14:45:58.332Z",
+    "kept_state": "infra_failure",
+    "iteration_index": 7,
+    "failure_mode": "infrastructure",
+    "is_billable": false,
+    "supervised_tokens": 0,
+    "billable_tokens": 0,
+    "applied_factors": {
+      "iteration_billable_factor": 0
+    }
+  },
+  {
+    "execution_id": "1263adef-4bdb-47e9-83e6-15bd65c8c3e4",
+    "step_id": "prd-creation",
+    "version_sequence": 9,
+    "user_id": "sergioortegadev@gmail.com",
+    "state": "rejected",
+    "decided_at": "2026-12-01T14:45:58.332Z",
+    "kept_state": "infra_failure",
+    "iteration_index": 8,
+    "failure_mode": "infrastructure",
+    "is_billable": false,
+    "supervised_tokens": 0,
+    "billable_tokens": 0,
+    "applied_factors": {
+      "iteration_billable_factor": 0
+    }
+  },
+  {
+    "execution_id": "aabe13ce-4090-4ba9-bb81-a34a52f8b685",
+    "step_id": "prd-creation",
+    "version_sequence": 10,
+    "user_id": "sergioortegadev@gmail.com",
+    "state": "rejected",
+    "decided_at": "2026-12-01T14:45:58.332Z",
+    "kept_state": "infra_failure",
+    "iteration_index": 9,
+    "failure_mode": "infrastructure",
+    "is_billable": false,
+    "supervised_tokens": 0,
+    "billable_tokens": 0,
+    "applied_factors": {
+      "iteration_billable_factor": 0
+    }
+  },
+  {
+    "execution_id": "91c87b15-162b-4210-aaef-d2b4488c38e8",
+    "step_id": "prd-creation",
+    "version_sequence": 11,
+    "user_id": "sergioortegadev@gmail.com",
+    "state": "rejected",
+    "decided_at": "2026-12-01T14:45:58.332Z",
+    "kept_state": "infra_failure",
+    "iteration_index": 10,
+    "failure_mode": "infrastructure",
+    "is_billable": false,
+    "supervised_tokens": 0,
+    "billable_tokens": 0,
+    "applied_factors": {
+      "iteration_billable_factor": 0
+    }
+  },
+  {
+    "execution_id": "5eb381a2-38a7-4a78-928b-f029bd77c647",
+    "step_id": "prd-creation",
+    "version_sequence": 12,
+    "user_id": "sergioortegadev@gmail.com",
+    "state": "rejected",
+    "decided_at": "2026-12-01T14:45:58.332Z",
+    "kept_state": "infra_failure",
+    "iteration_index": 11,
+    "failure_mode": "infrastructure",
+    "is_billable": false,
+    "supervised_tokens": 0,
+    "billable_tokens": 0,
+    "applied_factors": {
+      "iteration_billable_factor": 0
+    }
+  },
+  {
+    "execution_id": "d63aee9d-fad9-43f7-93cc-2e409189600c",
+    "step_id": "prd-creation",
+    "version_sequence": 13,
+    "user_id": "sergioortegadev@gmail.com",
+    "state": "rejected",
+    "decided_at": "2026-12-01T14:45:58.332Z",
+    "kept_state": "infra_failure",
+    "iteration_index": 12,
+    "failure_mode": "infrastructure",
+    "is_billable": false,
+    "supervised_tokens": 0,
+    "billable_tokens": 0,
+    "applied_factors": {
+      "iteration_billable_factor": 0
+    }
+  },
+  {
+    "execution_id": "7d14e673-a7b2-40d6-8d6d-d30352089d49",
+    "step_id": "prd-creation",
+    "version_sequence": 14,
+    "user_id": "sergioortegadev@gmail.com",
+    "state": "rejected",
+    "decided_at": "2026-12-01T14:45:58.332Z",
+    "kept_state": "infra_failure",
+    "iteration_index": 13,
+    "failure_mode": "infrastructure",
+    "is_billable": false,
+    "supervised_tokens": 0,
+    "billable_tokens": 0,
+    "applied_factors": {
+      "iteration_billable_factor": 0
+    }
+  },
+  {
+    "execution_id": "cf2dff65-5924-42c1-b6fb-ea62c26224b4",
+    "step_id": "prd-creation",
+    "version_sequence": 15,
+    "user_id": "sergioortegadev@gmail.com",
+    "state": "rejected",
+    "decided_at": "2026-12-01T14:45:58.332Z",
+    "kept_state": "infra_failure",
+    "iteration_index": 14,
+    "failure_mode": "infrastructure",
+    "is_billable": false,
+    "supervised_tokens": 0,
+    "billable_tokens": 0,
+    "applied_factors": {
+      "iteration_billable_factor": 0
+    }
+  },
+  {
+    "execution_id": "7ba8032c-16ec-4e55-82a9-457b46efa3a3",
+    "step_id": "prd-creation",
+    "version_sequence": 16,
+    "user_id": "sergioortegadev@gmail.com",
+    "state": "approved",
+    "decided_at": "2026-12-01T14:45:58.332Z",
+    "kept_state": "iteration",
+    "iteration_index": 15,
+    "failure_mode": "none",
+    "is_billable": true,
+    "supervised_tokens": 5205634,
+    "billable_tokens": 520563.4,
+    "applied_factors": {
+      "iteration_billable_factor": 0.1
+    }
+  },
+  {
+    "execution_id": "1261c250-b4db-46dd-acc1-b6aed65cae00",
+    "step_id": "prd-creation",
+    "version_sequence": 17,
+    "user_id": "sergioortegadev@gmail.com",
+    "state": "approved",
+    "decided_at": "2026-12-01T14:45:58.332Z",
+    "kept_state": "primary",
+    "iteration_index": 16,
+    "failure_mode": "none",
+    "is_billable": true,
+    "supervised_tokens": 5622107,
+    "billable_tokens": 5622107,
+    "applied_factors": {
+      "iteration_billable_factor": 1
+    }
+  },
+  {
+    "execution_id": "ad849848-9765-4acb-86e6-f28922ea0254",
+    "step_id": "prd-verification",
+    "version_sequence": 1,
+    "user_id": "sergioortegadev@gmail.com",
+    "state": "approved",
+    "decided_at": "2026-12-01T14:45:58.332Z",
+    "kept_state": "iteration",
+    "iteration_index": 0,
+    "failure_mode": "none",
+    "is_billable": true,
+    "supervised_tokens": 0,
+    "billable_tokens": 0,
+    "applied_factors": {
+      "iteration_billable_factor": 0.1
+    }
+  },
+  {
+    "execution_id": "cc6f5ec6-45b6-4e4b-926f-c5d11b4369d7",
+    "step_id": "prd-verification",
+    "version_sequence": 2,
+    "user_id": "sergioortegadev@gmail.com",
+    "state": "approved",
+    "decided_at": "2026-12-01T14:45:58.332Z",
+    "kept_state": "primary",
+    "iteration_index": 1,
+    "failure_mode": "none",
+    "is_billable": true,
+    "supervised_tokens": 0,
+    "billable_tokens": 0,
+    "applied_factors": {
+      "iteration_billable_factor": 1
+    }
+  },
+  {
+    "execution_id": "45a56100-2a72-433e-8a84-fa4a18703c67",
+    "step_id": "backlog-epic-generation",
+    "version_sequence": 1,
+    "user_id": "sergioortegadev@gmail.com",
+    "state": "approved",
+    "decided_at": "2026-12-01T14:45:58.332Z",
+    "kept_state": "primary",
+    "iteration_index": 0,
+    "failure_mode": "none",
+    "is_billable": true,
+    "supervised_tokens": 5001027,
+    "billable_tokens": 5001027,
+    "applied_factors": {
+      "iteration_billable_factor": 1
+    }
+  },
+  {
+    "execution_id": "e70d406e-e6b0-4011-a848-44656e6a0184",
+    "step_id": "epics-verification",
+    "version_sequence": 1,
+    "user_id": "sergioortegadev@gmail.com",
+    "state": "approved",
+    "decided_at": "2026-12-01T14:45:58.332Z",
+    "kept_state": "primary",
+    "iteration_index": 0,
+    "failure_mode": "none",
+    "is_billable": true,
+    "supervised_tokens": 0,
+    "billable_tokens": 0,
+    "applied_factors": {
+      "iteration_billable_factor": 1
+    }
+  },
+  {
+    "execution_id": "8ba641cc-9a33-4f03-aff9-9d47fca02015",
+    "step_id": "epic-export",
+    "version_sequence": 1,
+    "user_id": "sergioortegadev@gmail.com",
+    "state": "approved",
+    "decided_at": "2026-12-01T14:45:58.332Z",
+    "kept_state": "primary",
+    "iteration_index": 0,
+    "failure_mode": "none",
+    "is_billable": true,
+    "supervised_tokens": 1829012,
+    "billable_tokens": 1829012,
+    "applied_factors": {
+      "iteration_billable_factor": 1
+    }
+  }
+]

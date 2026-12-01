@@ -1,0 +1,7 @@
+[18:50:25] prd_dir='./artifacts/outputs/product-definition/prd/PRD-SPEC-proj-01-20261130.md' blocker_count='0'
+[18:50:25] RV1: 0 upstream blockers → PASS
+[18:50:25] PRD file: /Users/sergio.ortega/udemy-proy/sw-proj/proj01-blog/artifacts/outputs/product-definition/prd/PRD-SPEC-proj-01-20261130.md
+[18:50:25] lines read: 757
+[18:50:25] RV2: no placeholder text in project_info → PASS
+[18:50:25] RV5: mvp_phasing IDs have accompanying names → PASS
+[18:50:25] verdict: PASSED (blockers_failed=0, warnings_failed=0)

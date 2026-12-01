@@ -1,0 +1,7 @@
+[13:03:42] {"type":"agent_start","payload":{"turnId":"a1da6d09-3632-46b8-b538-dc8be6b080a1"}}
+[13:03:42] {"type":"turn_start","payload":{"turnId":"a1da6d09-3632-46b8-b538-dc8be6b080a1"}}
+[13:03:42] {"type":"error","payload":{"error":"Model 'openai/gemma-4-26b-a4b-it-maas' is no longer available on this provider (it may have been deprecated or renamed).","recoverable":false,"category":"model_unavailable","severity":"fatal"}}
+[13:03:42] {"type":"turn_end","payload":{"turnId":"a1da6d09-3632-46b8-b538-dc8be6b080a1","outcome":"discarded"}}
+[13:03:42] {"type":"agent_end","payload":{"turnId":"a1da6d09-3632-46b8-b538-dc8be6b080a1","breakReason":"no_tool_calls"}}
+[13:03:42] {"type":"session_end","payload":{"sessionId":"918794e9-e17d-4123-9b38-acaa4902cc09"}}
+[13:03:42] {"type":"headless_error","payload":{"status":"error","sessionId":"918794e9-e17d-4123-9b38-acaa4902cc09","model":"gemma-4-26b-a4b-it-maas","provider":"stepwise-model-gemma-4-26b-a4b-it-maas-7f355e12","error":"Model 'openai/gemma-4-26b-a4b-it-maas' is no longer available on this provider (it may have been deprecated or renamed).","durationMs":1049,"timedOut":false}}

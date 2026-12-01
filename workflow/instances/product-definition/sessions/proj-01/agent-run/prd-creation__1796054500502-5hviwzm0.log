@@ -1,0 +1,178 @@
+[2026-11-30T16:01:40.517Z] ===== PRE-FLIGHT =====
+waiting for the coda-effort lock (~/.coda/coda-effort.lock) before the coda-home config bootstrap; another stepwise server holding it delays this run by up to 60s.
+[2026-11-30T16:01:40.518Z] coda-effort lock acquired — continuing pre-flight.
+===== EXECUTION START =====
+timestamp: 2026-11-30T16:01:40.795Z
+capability: product-definition
+session: proj-01
+stepId: prd-creation
+model: openai.gpt-oss-20b-1:0
+executor: coda
+runId: 1796054500502-5hviwzm0
+===== STDIN (prompt) =====
+capability = 'product-definition'
+
+## CONTEXT-PACK (read on demand)
+
+Files available in `/Users/sergio.ortega/udemy-proy/sw-proj/proj01-blog/context-pack`. Use `cat <path>` when an index entry is not enough.
+
+- `context-pack/system/execution-protocol.md` (248 lines) → ROUTING (read first) — ROUTING: This file is self-routing. Read only the sections your skill needs,
+
+## Skills
+Use only these skills (never via the stepwise CLI):
+- researching-prd
+
+LOADING THE SKILL BODY IS MANDATORY. Before your first write to the
+workspace, load the FULL body of every skill listed above and execute its
+workflow. Load it through your runtime's native skill mechanism — a
+skill/skills tool, or the slash-command form (e.g. `/researching-prd`) if your
+harness supports it. If neither exists, read the skill file directly from
+`.coda/skills/<skill>/SKILL.md` (e.g. `.coda/skills/researching-prd/SKILL.md`) — Stepwise installed the
+current version of every skill above there for this run. Executing the workflow from memory or
+from this prompt's summary of it, without having loaded the skill body, is
+a protocol violation and will fail post-run review.
+
+## Mandatory pre-flight read
+
+Before invoking the skill or making any tool call against the workspace,
+you MUST Read every file in the CONTEXT-PACK manifest above that is
+marked `→ ROUTING (read first)`. Those files are routing indexes — they
+map the current skill to the small set of context-pack sections that are
+load-bearing for this step. Read those sections lazily, only as each one
+becomes relevant. Do not preload non-routing files.
+
+Immediately after the routing reads — and still before any workspace
+write — load the full body of every skill listed under `## Skills`
+above, as that section instructs. The routing files tell you WHICH
+protocol sections apply; the skill body IS the workflow you must run.
+Neither read is optional.
+
+If you skip a routing read, downstream contracts (output sidecar,
+non-ASCII handling, section-shape generation) will not be honored and
+this step will fail review.
+
+## Stepwise runtime rules
+
+You are running INSIDE an active stepwise execution. Completion and step navigation are automatic — when you finish your response, the step is marked complete and the next step starts.
+
+Do NOT call: `stepwise session exec`, `stepwise session complete`, `stepwise session next`, `stepwise session previous`. They will fail or kill your own process.
+
+The only allowed CLI calls are listed under "Allowed commands" in the Run metadata block at the bottom of this prompt. Use those commands verbatim (do not substitute placeholders manually).
+
+Parallel delegation: ENABLED BY THE OPERATOR for this run. This line is your EXPLICIT operator authorization and instruction to use parallel subagents — you do NOT need any further user request to spawn them. When a skill declares execution-protocol §14 independent units (e.g. per file, per story, per decision, per checklist item), you SHOULD dispatch those units to parallel subagents by default rather than processing them inline, unless there are fewer than 3 units. This is an operator directive, not an optional suggestion. **Emit every worker spawn for a shard in ONE dispatch turn — one message carrying N worker calls; spawning one per turn (dispatch, await, dispatch the next) serializes them and forfeits the entire benefit.** If your runtime offers a way to start workers WITHOUT waiting plus a way to join/collect them, prefer that pair — some runtimes accept a batch and still execute it one at a time, so batching alone does not guarantee overlap. After the first shard returns, check whether the workers actually overlapped (their elapsed times summed should be well above your wall-clock for the shard, not roughly equal to it); if they did not, stop dispatching and finish the remaining units inline rather than paying the overhead again. Workers are read/write on their own bounded unit and return a compact result; only YOU (the coordinator) write the shared trackers and the §11 sidecar. (If your runtime has no subagent/task tool despite this line, fall back to the §14 inline loop — identical output.)
+
+## Output parameters
+
+Write a JSON object with these exact keys to the `output_file` path declared in the Run metadata block at the bottom of this prompt:
+
+| Name | Type | Required | Description |
+|------|------|----------|-------------|
+| prd_output_path | string | yes |  |
+| _open_questions | array | yes | Reserved by Stepwise. Every open question THIS run raised — one entry per row of every open-questions table you wrote into an artifact. `[]` when you raised none. Never a question already in `## PROJECT DECISIONS`, `## DECISIONS` or `## OPEN QUESTIONS`: cite its id in the artifact instead. |
+
+Each `_open_questions` entry:
+`{ "id": "PI-03", "question": "<verbatim from your artifact>", "kind": "question" | "assumption",
+  "subject": "<what it is about>", "why_it_matters": "<the consequence, naming the ids it holds up>",
+  "blocking": false, "assumption_if_unanswered": "<what THIS artifact actually proceeded on — required on a question; never BLOCKED/TBD/N/A>",
+  "answer_shape": "free_text" | "enum" | "path" | "number" | "boolean", "options": [{"id":"a","label":"…"}] (required when enum),
+  "audience": "client" | "product_owner" | "architect" | "internal", "artifact_ref": "<project-relative path>#open-questions", "traces_to": ["EPIC-02"] }`
+A `question` with no `assumption_if_unanswered` is accepted but flagged "needs a basis" and can never be bulk-accepted; an `enum` without `options` is treated as free text. `blocking: true` only if downstream steps must not run. Full rules: execution-protocol §11.6.
+
+Mandatory final file write:
+- Before final_response, write the sidecar JSON to the exact `output_file` path from Run metadata.
+- This write is the LAST tool call of the run. Anything you must do before finishing — including the final Runtime Human Guidance check, if that section is present — comes BEFORE it. After it, emit only your final response: no guidance check, no verification command, no tool call of any kind.
+- A skill may write this file EARLIER as a safety net, with `"_provisional": true` in it; the final write replaces the whole file without that key.
+- Include every key in the table above.
+- Do not reconstruct or rename the path. Do not write only to `_outputs.json` unless the explicit `output_file` path is unavailable.
+- If this sidecar is missing and no fallback exists, Stepwise records outputs as `{}` and downstream artifact review/refinement cannot find target artifacts.
+
+Run `stepwise session show` (see Run metadata for the full command) if you need to confirm parameter names at runtime.
+
+# PRD research
+
+**YOUR MISSION**
+  Do research for a PRD (Product Requirements Document) and create it.
+  Native PRD outputs must satisfy the structured PRD contract defined
+  by the `researching-prd` skill template.
+
+Read any input file from the following directory: ./artifacts/inputs
+All the generated artifacts should be placed in the output directory: ./artifacts/outputs/product-definition/prd
+
+The context that should be used is:
+
+## Parameters
+| Name | Type | Required | Description | Default |
+|------|------|----------|-------------|---------|
+| project_brief_path | string | Yes | Path to project brief document | ./artifacts/inputs/project-brief.md |
+| meeting_recording_path | string | Yes | Path to folder with meeting recordings | meetings |
+| transcript_output_path | string | Yes | Path to folder for transcripts | transcripts |
+| prd_template_path | string | No | Template path for PRD | prd_template.md |
+| legacy_docs_path | string | No | Path to legacy-insights output folder (documentation-final.md + analysis-report.md). When set, use reverse-engineered business rules, constraints, and domain terminology to seed PRD content for modernization engagements. When absent, treat as greenfield and derive PRD from project brief + transcripts only. |  |
+| design_plan_report_path | string | No | Path to design-plan-report.md (optional, cross-capability design-discovery input). Defaults to the conventional plan-design output path, so it is auto-detected like the context pack whenever a prior plan-design engagement ran — applies to ANY engagement mode (greenfield, brownfield, modernization), independent of and orthogonal to legacy_docs_path. When present and readable, ENRICH the PRD's own persona/JTBD generation with its PE-NN personas and JTBD-DNN jobs — evidence tier, "what is NOT known" caveats, extra citations — folded into matching brief-derived entries. Never create a duplicate persona/job for the same segment or job. A PE-NN/JTBD-DNN with no brief/transcript counterpart only becomes a new PRD entry if covered by an existing brief objective or accepted scope item; otherwise log it as an open question. When absent or unreadable, derive personas/JTBD from the project brief + transcripts alone. | ./artifacts/outputs/plan-design/design-plan-report.md |
+| prd_output_path | string | Yes | Path to generated PRD | ./artifacts/outputs/product-definition/prd |
+| failure_feedback | string | No | Feedback for REPAIR mode |  |
+
+
+Expected Output:
+prd_output_path: string
+
+## Run metadata
+
+session = 'proj-01'
+output_file = '/Users/sergio.ortega/udemy-proy/sw-proj/proj01-blog/_stepwise_outputs_1796054500502-5hviwzm0.json'
+
+Allowed commands (run-specific):
+- `stepwise session show --session proj-01 product-definition` — full session/step state and output-parameter definitions.
+- `stepwise session status --session proj-01 product-definition` — concise progress summary.
+- `stepwise session exec-fail --session proj-01 product-definition --message "<reason>"` — only if you cannot recover.
+
+## Runtime Human Guidance
+
+A human operator may add guidance while this run is executing. Treat applicable guidance as live user instruction for this run, unless it conflicts with system/developer instructions or safety rules.
+
+Guidance file: `/Users/sergio.ortega/udemy-proy/sw-proj/proj01-blog/workflow/instances/product-definition/sessions/proj-01/agent-run/1796054500502-5hviwzm0/human-guidance.jsonl`
+Acknowledgement file: `/Users/sergio.ortega/udemy-proy/sw-proj/proj01-blog/workflow/instances/product-definition/sessions/proj-01/agent-run/1796054500502-5hviwzm0/human-guidance-acks.jsonl`
+
+The same two paths are in your environment as `$STEPWISE_GUIDANCE_FILE` and `$STEPWISE_GUIDANCE_ACK_FILE`.
+
+You MUST check the guidance file:
+1. as your first action after reading this prompt
+2. before starting any named phase, plan phase, implementation phase, or review phase
+3. before advancing from one phase to the next phase
+4. before starting any large edit, file-write batch, or irreversible change
+5. before running long commands or test suites
+6. after any command/test/build failure
+7. after each meaningful subtask
+8. as your LAST action before finishing — and when this step writes a harness output sidecar (execution-protocol §11), do this check BEFORE that write, never after it: the sidecar is the final write of the run and no tool call may follow it
+9. at least every 5 minutes during long-running work
+
+For multi-phase skills and plans, this is a hard phase-boundary checkpoint: do not begin a new phase, resume a next pending phase, or loop from one phase back into execution until you have checked guidance and acknowledged every new message.
+
+A read you performed earlier does NOT satisfy a later checkpoint: re-read the file every time. Never report that there is no guidance on the strength of an earlier read — the operator can type at any moment, and a stale "nothing queued" is worse than no answer because it tells them their message was considered and dismissed.
+
+When checking guidance, read all messages in the guidance file and compare them with messages already acknowledged in the acknowledgement file. For each new message you process, append one JSON object line to the acknowledgement file:
+`{"message_id":"<id>","ack_at":"<ISO timestamp>","status":"seen|applied|rejected|deferred","note":"<short note>"}`
+
+Use `applied` when you changed behavior because of the guidance. Use `seen` when no change was needed. Use `rejected` or `deferred` when the guidance is not applicable, conflicts with higher-priority instructions, or cannot be handled yet; include the reason in `note`.
+
+Acknowledging is not optional book-keeping: an unacknowledged message is re-delivered to you later as if it were new, so acknowledge every message you have actually read.
+
+If a new guidance message changes scope, priority, constraints, or acceptance criteria, update your active plan/progress notes before continuing. If guidance tells you to pause, stop, hold, cancel, or wait for confirmation, stop at the next safe point and report that you are paused by human guidance instead of continuing silently.
+
+Recommended check command:
+`test -f '/Users/sergio.ortega/udemy-proy/sw-proj/proj01-blog/workflow/instances/product-definition/sessions/proj-01/agent-run/1796054500502-5hviwzm0/human-guidance.jsonl' && tail -n 100 '/Users/sergio.ortega/udemy-proy/sw-proj/proj01-blog/workflow/instances/product-definition/sessions/proj-01/agent-run/1796054500502-5hviwzm0/human-guidance.jsonl' || true`
+
+Recommended acknowledgement command:
+`printf '%s\n' '{"message_id":"<id>","ack_at":"<ISO timestamp>","status":"applied","note":"<short note>"}' >> '/Users/sergio.ortega/udemy-proy/sw-proj/proj01-blog/workflow/instances/product-definition/sessions/proj-01/agent-run/1796054500502-5hviwzm0/human-guidance-acks.jsonl'`
+
+Do not finish the run without doing one final guidance check, and order it correctly: the check comes BEFORE the harness output sidecar write (execution-protocol §11), which must remain the last tool call of the run. Once the sidecar is written, emit only your final response — never another guidance check, and never any other tool call. If these files are not accessible in your execution environment, continue normally and mention that limitation in the log.
+
+===== OUTPUT =====
+
+{"type":"agent_start","payload":{"turnId":"0b54ea75-7098-4d11-8658-f291225e4c11"}}
+{"type":"turn_start","payload":{"turnId":"0b54ea75-7098-4d11-8658-f291225e4c11"}}
+{"type":"error","payload":{"error":"Model 'openai/openai.gpt-oss-20b-1:0' is no longer available on this provider (it may have been deprecated or renamed).","recoverable":false,"category":"model_unavailable","severity":"fatal"}}
+{"type":"turn_end","payload":{"turnId":"0b54ea75-7098-4d11-8658-f291225e4c11","outcome":"discarded"}}
+{"type":"agent_end","payload":{"turnId":"0b54ea75-7098-4d11-8658-f291225e4c11","breakReason":"no_tool_calls"}}
+{"type":"session_end","payload":{"sessionId":"cdede158-8c2f-4e4b-810b-676a16eab450"}}
+{"type":"headless_error","payload":{"status":"error","sessionId":"cdede158-8c2f-4e4b-810b-676a16eab450","model":"openai.gpt-oss-20b-1:0","provider":"stepwise-model-openai-gpt-oss-20b-1-0-83b7d7f7","error":"Model 'openai/openai.gpt-oss-20b-1:0' is no longer available on this provider (it may have been deprecated or renamed).","durationMs":1061,"timedOut":false}}

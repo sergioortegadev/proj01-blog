@@ -1,0 +1,151 @@
+[2026-11-30T15:42:19.596Z] ===== PRE-FLIGHT =====
+waiting for the coda-effort lock (~/.coda/coda-effort.lock) before the coda-home config bootstrap; another stepwise server holding it delays this run by up to 60s.
+[2026-11-30T15:42:19.597Z] coda-effort lock acquired — continuing pre-flight.
+===== EXECUTION START =====
+timestamp: 2026-11-30T15:42:19.962Z
+capability: product-definition
+session: proj-01
+stepId: prd-creation
+model: anthropic/claude-sonnet-5
+executor: coda
+runId: 1796053339577-9cvn474a
+resumed_from: c2b7c7bb-d17d-4a79-b8ae-e15ec6bdfcf2
+===== STDIN (prompt) =====
+# Continue this Stepwise session (warm resume)
+
+You are being resumed in the SAME provider session that produced this step's earlier output — the capability prompt, context pack, skills, and protocol you loaded earlier are still in your context. Do NOT re-read the context pack, do NOT re-run pre-flight, and do NOT regenerate work you already did.
+
+This is a CONTINUE turn (execution-protocol §10.6): your previous turn in this session was interrupted before it finished. Pick up where it stopped — the details are below. Do NOT restart the step and do NOT redo completed items.
+
+IMPORTANT — the output sidecar path below is NEW for this run. You MUST write the sidecar JSON to this exact `output_file` path (not the one from the previous turn).
+
+## Output parameters
+
+Write a JSON object with these exact keys to the `output_file` path declared in the Run metadata block at the bottom of this prompt:
+
+| Name | Type | Required | Description |
+|------|------|----------|-------------|
+| prd_output_path | string | yes |  |
+| _open_questions | array | yes | Reserved by Stepwise. Every open question THIS run raised — one entry per row of every open-questions table you wrote into an artifact. `[]` when you raised none. Never a question already in `## PROJECT DECISIONS`, `## DECISIONS` or `## OPEN QUESTIONS`: cite its id in the artifact instead. |
+
+Each `_open_questions` entry:
+`{ "id": "PI-03", "question": "<verbatim from your artifact>", "kind": "question" | "assumption",
+  "subject": "<what it is about>", "why_it_matters": "<the consequence, naming the ids it holds up>",
+  "blocking": false, "assumption_if_unanswered": "<what THIS artifact actually proceeded on — required on a question; never BLOCKED/TBD/N/A>",
+  "answer_shape": "free_text" | "enum" | "path" | "number" | "boolean", "options": [{"id":"a","label":"…"}] (required when enum),
+  "audience": "client" | "product_owner" | "architect" | "internal", "artifact_ref": "<project-relative path>#open-questions", "traces_to": ["EPIC-02"] }`
+A `question` with no `assumption_if_unanswered` is accepted but flagged "needs a basis" and can never be bulk-accepted; an `enum` without `options` is treated as free text. `blocking: true` only if downstream steps must not run. Full rules: execution-protocol §11.6.
+
+Mandatory final file write:
+- Before final_response, write the sidecar JSON to the exact `output_file` path from Run metadata.
+- This write is the LAST tool call of the run. Anything you must do before finishing — including the final Runtime Human Guidance check, if that section is present — comes BEFORE it. After it, emit only your final response: no guidance check, no verification command, no tool call of any kind.
+- A skill may write this file EARLIER as a safety net, with `"_provisional": true` in it; the final write replaces the whole file without that key.
+- Include every key in the table above.
+- Do not reconstruct or rename the path. Do not write only to `_outputs.json` unless the explicit `output_file` path is unavailable.
+- If this sidecar is missing and no fallback exists, Stepwise records outputs as `{}` and downstream artifact review/refinement cannot find target artifacts.
+
+Run `stepwise session show` (see Run metadata for the full command) if you need to confirm parameter names at runtime.
+
+## Run metadata
+
+session = 'proj-01'
+output_file = '/Users/sergio.ortega/udemy-proy/sw-proj/proj01-blog/_stepwise_outputs_1796053339577-9cvn474a.json'
+
+Allowed commands (run-specific):
+- `stepwise session show --session proj-01 product-definition` — full session/step state and output-parameter definitions.
+- `stepwise session status --session proj-01 product-definition` — concise progress summary.
+- `stepwise session exec-fail --session proj-01 product-definition --message "<reason>"` — only if you cannot recover.
+
+## Runtime Human Guidance
+
+A human operator may add guidance while this run is executing. Treat applicable guidance as live user instruction for this run, unless it conflicts with system/developer instructions or safety rules.
+
+Guidance file: `/Users/sergio.ortega/udemy-proy/sw-proj/proj01-blog/workflow/instances/product-definition/sessions/proj-01/agent-run/1796053339577-9cvn474a/human-guidance.jsonl`
+Acknowledgement file: `/Users/sergio.ortega/udemy-proy/sw-proj/proj01-blog/workflow/instances/product-definition/sessions/proj-01/agent-run/1796053339577-9cvn474a/human-guidance-acks.jsonl`
+
+The same two paths are in your environment as `$STEPWISE_GUIDANCE_FILE` and `$STEPWISE_GUIDANCE_ACK_FILE`.
+
+You MUST check the guidance file:
+1. as your first action after reading this prompt
+2. before starting any named phase, plan phase, implementation phase, or review phase
+3. before advancing from one phase to the next phase
+4. before starting any large edit, file-write batch, or irreversible change
+5. before running long commands or test suites
+6. after any command/test/build failure
+7. after each meaningful subtask
+8. as your LAST action before finishing — and when this step writes a harness output sidecar (execution-protocol §11), do this check BEFORE that write, never after it: the sidecar is the final write of the run and no tool call may follow it
+9. at least every 5 minutes during long-running work
+
+For multi-phase skills and plans, this is a hard phase-boundary checkpoint: do not begin a new phase, resume a next pending phase, or loop from one phase back into execution until you have checked guidance and acknowledged every new message.
+
+A read you performed earlier does NOT satisfy a later checkpoint: re-read the file every time. Never report that there is no guidance on the strength of an earlier read — the operator can type at any moment, and a stale "nothing queued" is worse than no answer because it tells them their message was considered and dismissed.
+
+When checking guidance, read all messages in the guidance file and compare them with messages already acknowledged in the acknowledgement file. For each new message you process, append one JSON object line to the acknowledgement file:
+`{"message_id":"<id>","ack_at":"<ISO timestamp>","status":"seen|applied|rejected|deferred","note":"<short note>"}`
+
+Use `applied` when you changed behavior because of the guidance. Use `seen` when no change was needed. Use `rejected` or `deferred` when the guidance is not applicable, conflicts with higher-priority instructions, or cannot be handled yet; include the reason in `note`.
+
+Acknowledging is not optional book-keeping: an unacknowledged message is re-delivered to you later as if it were new, so acknowledge every message you have actually read.
+
+If a new guidance message changes scope, priority, constraints, or acceptance criteria, update your active plan/progress notes before continuing. If guidance tells you to pause, stop, hold, cancel, or wait for confirmation, stop at the next safe point and report that you are paused by human guidance instead of continuing silently.
+
+Recommended check command:
+`test -f '/Users/sergio.ortega/udemy-proy/sw-proj/proj01-blog/workflow/instances/product-definition/sessions/proj-01/agent-run/1796053339577-9cvn474a/human-guidance.jsonl' && tail -n 100 '/Users/sergio.ortega/udemy-proy/sw-proj/proj01-blog/workflow/instances/product-definition/sessions/proj-01/agent-run/1796053339577-9cvn474a/human-guidance.jsonl' || true`
+
+Recommended acknowledgement command:
+`printf '%s\n' '{"message_id":"<id>","ack_at":"<ISO timestamp>","status":"applied","note":"<short note>"}' >> '/Users/sergio.ortega/udemy-proy/sw-proj/proj01-blog/workflow/instances/product-definition/sessions/proj-01/agent-run/1796053339577-9cvn474a/human-guidance-acks.jsonl'`
+
+Do not finish the run without doing one final guidance check, and order it correctly: the check comes BEFORE the harness output sidecar write (execution-protocol §11), which must remain the last tool call of the run. Once the sidecar is written, emit only your final response — never another guidance check, and never any other tool call. If these files are not accessible in your execution environment, continue normally and mention that limitation in the log.
+
+## ▶️ Continue from previous run (RE-ENTRY — do NOT start over)
+
+A previous run of THIS step was interrupted before it finished. Its work is still on disk. You are continuing that work, not beginning it.
+
+This is execution-protocol §10.6 CONTINUE, not §7 REPAIR: the prior run was cut off, not judged deficient. Finish what is unfinished; leave what is already complete alone.
+
+### What happened
+
+- Interrupted at: 2026-11-30T15:35:56.154Z
+- Interrupted run: `1796052590271-71ds6auz`
+- Prior failed attempts: 1
+- Output folder (REUSE IT — do not create a new or dated folder): `./artifacts/outputs/product-definition`
+- Failure text on record: Quota exceeded (code 154)
+  (Advisory only. This field can carry the reason that TRIGGERED the lap rather than what ended it — verify against the evidence below before acting on it.)
+
+### Progress ledger
+
+No `_progress.json` was found for this step. Determine what is already done from the files below before writing anything, and write a progress ledger this time (execution-protocol §2 FIRST ACTION) so a further interruption is recoverable.
+
+### Already on disk
+
+- `artifacts/outputs/product-definition/prd/_progress.json` — 694 bytes, modified 2026-11-30T15:33:30.251Z
+- `artifacts/outputs/product-definition/prd/PRD-SPEC-proj-01-20261130.md` — 8396 bytes, modified 2026-11-30T15:33:26.190Z
+
+### How to continue
+
+1. Read the progress ledger and the files listed above BEFORE any write.
+2. Resume at the first incomplete item, in the ledger's order.
+3. Do NOT regenerate, rewrite, or re-derive anything already marked complete — that is the failure this block exists to prevent, and it burns the budget that ran out last time.
+4. Write into the SAME output folder and the SAME filenames. A new date, suffix, or subfolder produces a duplicate, not a continuation.
+5. Keep the ledger current as you go, so the next interruption is also recoverable.
+6. If the work turns out to be already complete, say so and finish — do not manufacture a second copy to have something to show.
+
+Version/changelog bookkeeping (the Repair-mode rules, if they appear elsewhere in this prompt) applies ONLY to artifacts that were already finished and reviewed. An item the interrupted run left `pending` is completed normally — it is not a repair and needs no version bump.
+
+## 🔧 Repair mode (ACTIVE)
+
+This step is running in REPAIR mode. Do NOT regenerate artifacts from scratch.
+
+- If the Repair feedback below opens with a `## REPAIR TARGET` directive, follow THAT exactly and treat it as overriding the bullets here: it names YOUR step's own output as the repair target and identifies a downstream-reviewed file you must NOT open or edit. Repair your own output so the downstream check passes on re-run.
+- Otherwise, if the Repair feedback names a rejected artifact path, that EXACT file is your repair target: open it, read it, and edit it IN PLACE. Do NOT create a new file at a different path, with a new date, or under a different folder — that produces a duplicate instead of a fix.
+- Otherwise, locate and read the existing artifacts produced by previous runs of this step before changing anything.
+- Apply ONLY the changes required by the feedback (and any prior reviewer comments). Preserve all correct prior work; make minimal, surgical edits.
+- If the named repair target cannot be found where it is expected, STOP and say so explicitly — do NOT silently build a fresh artifact, which would duplicate it.
+- VERSION + CHANGELOG (mandatory, do NOT skip after editing): if the artifact carries a `version` (spec/manifest front-matter) and/or an audit/changelog file, you MUST (a) bump the `version` by one semver patch (e.g. 1.0.0 → 1.0.1), (b) set the audit `mode: REPAIR`, and (c) APPEND a `## Repair History` entry recording version, timestamp, what changed, and what was preserved. This applies even when the content edit only touched a per-section/per-epic/per-unit file — the manifest/spec version and the audit are the single source of truth and MUST be updated in the SAME run.
+- FINAL SELF-CHECK before you finish: confirm the artifact `version` is strictly greater than the version you started from AND the audit/changelog has the new `## Repair History` entry. If either is missing you have only done half the repair — go back and complete the version bump + changelog now, before final_response.
+
+===== OUTPUT =====
+
+{"type":"agent_start","payload":{"turnId":"fefc310e-1ae0-4997-8d56-4d28d2914399"}}
+{"type":"turn_start","payload":{"turnId":"fefc310e-1ae0-4997-8d56-4d28d2914399"}}
+[?1006l[?1002l[?2004l[?1049l]111]11;[?1049l

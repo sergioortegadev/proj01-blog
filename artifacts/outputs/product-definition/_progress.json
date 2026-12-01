@@ -1,0 +1,14 @@
+{
+  "skill": "formatting-platform-export",
+  "session_id": "proj-01",
+  "status": "COMPLETED",
+  "started_at": "2026-12-01T10:53:26Z",
+  "completed_at": "2026-12-01T11:05:00Z",
+  "total": 3,
+  "completed": 3,
+  "items": [
+    { "id": "epics-import-proj-01-20261201.csv", "status": "complete", "file": "artifacts/outputs/product-definition/epics-import-proj-01-20261201.csv" },
+    { "id": "EXPORT-INDEX-proj-01-20261201.md", "status": "complete", "file": "artifacts/outputs/product-definition/EXPORT-INDEX-proj-01-20261201.md" },
+    { "id": "export-audit-trail.md", "status": "complete", "file": "artifacts/outputs/product-definition/export-audit-trail.md" }
+  ]
+}

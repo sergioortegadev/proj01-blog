@@ -1,0 +1,7 @@
+[12:51:32] {"type":"agent_start","payload":{"turnId":"caae6f3a-3525-4156-80a5-d1304231e8e5"}}
+[12:51:32] {"type":"turn_start","payload":{"turnId":"caae6f3a-3525-4156-80a5-d1304231e8e5"}}
+[12:51:33] {"type":"error","payload":{"error":"Quota exceeded (code 154)","recoverable":false,"category":"billing","severity":"user_action","errorCode":"154"}}
+[12:51:33] {"type":"turn_end","payload":{"turnId":"caae6f3a-3525-4156-80a5-d1304231e8e5","outcome":"discarded"}}
+[12:51:33] {"type":"agent_end","payload":{"turnId":"caae6f3a-3525-4156-80a5-d1304231e8e5","breakReason":"no_tool_calls"}}
+[12:51:33] {"type":"session_end","payload":{"sessionId":"b4d17ceb-297f-417d-9ac3-c6eb2777411d"}}
+[12:51:33] {"type":"headless_error","payload":{"status":"error","sessionId":"b4d17ceb-297f-417d-9ac3-c6eb2777411d","model":"anthropic/claude-sonnet-5","provider":"stepwise-model-anthropic-claude-sonnet-5-03b9facf","error":"Quota exceeded (code 154)","durationMs":625,"timedOut":false}}

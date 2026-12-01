@@ -1,0 +1,24 @@
+{
+  "project_root": "/Users/sergio.ortega/udemy-proy/sw-proj/proj01-blog",
+  "scope": [
+    "artifacts/outputs/product-definition"
+  ],
+  "files": {
+    "artifacts/outputs/product-definition/prd/prd-verification/prd_failed_blocker_count.txt": "5feceb66ffc86f38d952786c6d696c79c2dbc239dd4e91b46729d73a27fb57e9",
+    "artifacts/outputs/product-definition/prd/prd-verification/prd-verification-operations.log": "73a3602523c58b8fafae9d7c800a205914d0b0d683112cdf5b12e5fba919730f",
+    "artifacts/outputs/product-definition/prd/prd-verification/prd_verification_verdict.txt": "e5a0eb01db902f451cdd2cbde73f951661b461ca445156da47b65b6d7e4b2106",
+    "artifacts/outputs/product-definition/prd/prd-verification/prd_verification_findings.md": "28982a6b0961887f3b6ef2092affbd7b5cfb1e29dd31fa155944d31d1ee6d73c",
+    "artifacts/outputs/product-definition/prd/prd-verification/_stepwise_extra_instructions.md": "c4885cf5c2d351a4ce9cb0a5f1108149b9ac6d30d6bc49584e909a05604c8a83",
+    "artifacts/outputs/product-definition/prd/prd-verification/prd_verification_findings.json": "d6dae660de580895e227c87671335fa91751d400d57b8381d909900a0a1b28ae",
+    "artifacts/outputs/product-definition/prd/PRD-AUDIT-proj-01-20261130.md": "a892d273c6437ad1c83fddd6fbbbb464d6afa873c7d531a86d5a2298983fe5e6",
+    "artifacts/outputs/product-definition/prd/_progress.json": "3e922fd73750c50ab1ad337db0986b1a1219fbc8a261d396718a7f0b820201d3",
+    "artifacts/outputs/product-definition/prd/PRD-SPEC-proj-01-20261130.md": "4a5214514b8255c775b958f3ce35e980da29e926eb1c015989c29ce974954402",
+    "artifacts/outputs/product-definition/epics/epics-verification/epics_verification_findings.json": "f1142f47d79c8986e1bfa84ba512782d7a275694e6a4ddb10cb934ce47d7749d",
+    "artifacts/outputs/product-definition/epics/epics-verification/epics_verification_verdict.txt": "e5a0eb01db902f451cdd2cbde73f951661b461ca445156da47b65b6d7e4b2106",
+    "artifacts/outputs/product-definition/epics/epics-verification/epics_failed_blocker_count.txt": "5feceb66ffc86f38d952786c6d696c79c2dbc239dd4e91b46729d73a27fb57e9",
+    "artifacts/outputs/product-definition/epics/epics-verification/epics-verification-operations.log": "7cf15796df87658ac7e751a735d746cb40334393e88f9228191dd1619e1a1a02",
+    "artifacts/outputs/product-definition/epics/EPICS-SPEC-proj-01-20261130.md": "7a2dd5b39e40e1920945732dcf3087e83f07dccca7d59a1a17dda87f2b655c03",
+    "artifacts/outputs/product-definition/epics/EPICS-AUDIT-proj-01-20261130.md": "896ad91e90567801dd543a0becda4a5d972ea961fc928a4668de25ba99f8f7ed",
+    "artifacts/outputs/product-definition/epics/_progress.json": "9d5bda445b2887f7a74b5c90d04e7cac71cb0f8bfc530e4a443d389a68cebac2"
+  }
+}

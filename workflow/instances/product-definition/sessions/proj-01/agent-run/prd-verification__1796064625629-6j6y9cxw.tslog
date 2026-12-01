@@ -1,0 +1,2 @@
+[app-executor] product-definition/prd-verification app=prd-validation run=1796064625629-6j6y9cxw
+$ python3 "/Users/sergio.ortega/.ai_pods_stepwise/registry/apps/prd-validation/check_prd_validation.py" --prd-dir "./artifacts/outputs/product-definition/prd/PRD-SPEC-proj-01-20261130.md" --output "/Users/sergio.ortega/udemy-proy/sw-proj/proj01-blog/artifacts/outputs/product-definition/prd/prd-verification"

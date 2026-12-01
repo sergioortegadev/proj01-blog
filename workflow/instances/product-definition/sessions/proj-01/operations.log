@@ -1,0 +1,101 @@
+[2026-11-30 10:04:31] SESSION_INITIALIZED: capability="product-definition", session="proj-01", instance_id="pro-20261130-1gvq17w"
+[2026-11-30 12:29:50] EXECUTION_START: step="prd-creation", model="claude-sonnet-5", timeout=2400
+[2026-11-30 12:35:55] EXECUTION_FAILURE: step="prd-creation", success=false, exitCode=1, error="Quota exceeded (code 154)", stderrLength=2032, stderrPreview="{\"type\":\"agent_start\",\"payload\":{\"turnId\":\"08b9ac7d-b663-4091-a970-27129c86a12f\"}}\n{\"type\":\"turn_start\",\"payload\":{\"turnId\":\"08b9ac7d-b663-4091-a970-27129c86a12f\"}}\n{\"type\":\"thinking_delta\",\"payload\":"
+[2026-11-30 12:35:56] STATUS_CHANGE: step="prd-creation" old="in_progress" new="exec_failed"
+[2026-11-30 12:41:53] STATUS_CHANGE: step="prd-creation" old="exec_failed" new="pending"
+[2026-11-30 12:42:19] EXECUTION_START: step="prd-creation", model="claude-sonnet-5", timeout=2400
+[2026-11-30 12:42:22] EXECUTION_SUCCESS: step="prd-creation", success=true, exitCode=0, stdoutLength=217
+[2026-11-30 12:42:23] STATUS_CHANGE: step="prd-creation" old="in_progress" new="exec_failed"
+[2026-11-30 12:44:04] STATUS_CHANGE: step="prd-creation" old="exec_failed" new="pending"
+[2026-11-30 12:44:08] EXECUTION_START: step="prd-creation", model="gpt-5.0", timeout=2400
+[2026-11-30 12:44:14] EXECUTION_FAILURE: step="prd-creation", success=false, exitCode=1, error="Model 'openai/gpt-5.0' is no longer available on this provider (it may have been deprecated or renamed).", stderrLength=1107, stderrPreview="Warning: Model gpt-5.0 does not support selectable thinking effort. Reasoning effort not applied for this run.\n{\"type\":\"agent_start\",\"payload\":{\"turnId\":\"62216d8d-fb9c-460e-b8d8-6d2ebc363627\"}}\n{\"type"
+[2026-11-30 12:44:15] EXECUTION_START: step="prd-creation", model="gpt-5.0", timeout=2400
+[2026-11-30 12:44:19] EXECUTION_FAILURE: step="prd-creation", success=false, exitCode=1, error="Model 'openai/gpt-5.0' is no longer available on this provider (it may have been deprecated or renamed).", stderrLength=995, stderrPreview="{\"type\":\"agent_start\",\"payload\":{\"turnId\":\"ee17eb33-005d-4c44-a67a-858a79b2ff1b\"}}\n{\"type\":\"turn_start\",\"payload\":{\"turnId\":\"ee17eb33-005d-4c44-a67a-858a79b2ff1b\"}}\n{\"type\":\"error\",\"payload\":{\"error\":"
+[2026-11-30 12:44:19] STATUS_CHANGE: step="prd-creation" old="in_progress" new="exec_failed"
+[2026-11-30 12:45:28] STATUS_CHANGE: step="prd-creation" old="exec_failed" new="pending"
+[2026-11-30 12:45:31] EXECUTION_START: step="prd-creation", model="claude-sonnet-5", timeout=2400
+[2026-11-30 12:45:34] EXECUTION_FAILURE: step="prd-creation", success=false, exitCode=1, error="Quota exceeded (code 154)", stderrLength=887, stderrPreview="{\"type\":\"agent_start\",\"payload\":{\"turnId\":\"80e88c1e-4ffb-460c-b6e6-fc54ff05048d\"}}\n{\"type\":\"turn_start\",\"payload\":{\"turnId\":\"80e88c1e-4ffb-460c-b6e6-fc54ff05048d\"}}\n{\"type\":\"error\",\"payload\":{\"error\":"
+[2026-11-30 12:45:34] STATUS_CHANGE: step="prd-creation" old="in_progress" new="exec_failed"
+[2026-11-30 12:45:45] STATUS_CHANGE: step="prd-creation" old="exec_failed" new="pending"
+[2026-11-30 12:45:49] EXECUTION_START: step="prd-creation", model="claude-sonnet-5", timeout=2400
+[2026-11-30 12:45:51] EXECUTION_FAILURE: step="prd-creation", success=false, exitCode=1, error="Quota exceeded (code 154)", stderrLength=887, stderrPreview="{\"type\":\"agent_start\",\"payload\":{\"turnId\":\"448de8b0-c8f5-4745-8ae1-11bb41cc603b\"}}\n{\"type\":\"turn_start\",\"payload\":{\"turnId\":\"448de8b0-c8f5-4745-8ae1-11bb41cc603b\"}}\n{\"type\":\"error\",\"payload\":{\"error\":"
+[2026-11-30 12:45:51] STATUS_CHANGE: step="prd-creation" old="in_progress" new="exec_failed"
+[2026-11-30 12:46:36] STATUS_CHANGE: step="prd-creation" old="exec_failed" new="pending"
+[2026-11-30 12:46:39] EXECUTION_START: step="prd-creation", model="GLM-5.3-Flash", timeout=2400
+[2026-11-30 12:46:43] EXECUTION_FAILURE: step="prd-creation", success=false, exitCode=1, error="Model 'openai/GLM-5.3-Flash' is no longer available on this provider (it may have been deprecated or renamed).", stderrLength=1137, stderrPreview="Warning: Model GLM-5.3-Flash does not support selectable thinking effort. Reasoning effort not applied for this run.\n{\"type\":\"agent_start\",\"payload\":{\"turnId\":\"7e543a72-8b90-4e83-9920-3e87a24ea1a0\"}}\n"
+[2026-11-30 12:46:43] EXECUTION_START: step="prd-creation", model="GLM-5.3-Flash", timeout=2400
+[2026-11-30 12:46:45] EXECUTION_FAILURE: step="prd-creation", success=false, exitCode=1, error="Model 'openai/GLM-5.3-Flash' is no longer available on this provider (it may have been deprecated or renamed).", stderrLength=1019, stderrPreview="{\"type\":\"agent_start\",\"payload\":{\"turnId\":\"d57f9aef-59e7-4059-9e80-ed7660baad18\"}}\n{\"type\":\"turn_start\",\"payload\":{\"turnId\":\"d57f9aef-59e7-4059-9e80-ed7660baad18\"}}\n{\"type\":\"error\",\"payload\":{\"error\":"
+[2026-11-30 12:46:46] STATUS_CHANGE: step="prd-creation" old="in_progress" new="exec_failed"
+[2026-11-30 12:51:26] STATUS_CHANGE: step="prd-creation" old="exec_failed" new="pending"
+[2026-11-30 12:51:30] EXECUTION_START: step="prd-creation", model="claude-sonnet-5", timeout=2400
+[2026-11-30 12:51:32] EXECUTION_FAILURE: step="prd-creation", success=false, exitCode=1, error="Quota exceeded (code 154)", stderrLength=887, stderrPreview="{\"type\":\"agent_start\",\"payload\":{\"turnId\":\"caae6f3a-3525-4156-80a5-d1304231e8e5\"}}\n{\"type\":\"turn_start\",\"payload\":{\"turnId\":\"caae6f3a-3525-4156-80a5-d1304231e8e5\"}}\n{\"type\":\"error\",\"payload\":{\"error\":"
+[2026-11-30 12:51:33] STATUS_CHANGE: step="prd-creation" old="in_progress" new="exec_failed"
+[2026-11-30 12:59:14] STATUS_CHANGE: step="prd-creation" old="exec_failed" new="pending"
+[2026-11-30 12:59:17] EXECUTION_START: step="prd-creation", model="claude-sonnet-5", timeout=2400
+[2026-11-30 12:59:19] EXECUTION_FAILURE: step="prd-creation", success=false, exitCode=1, error="Quota exceeded (code 154)", stderrLength=887, stderrPreview="{\"type\":\"agent_start\",\"payload\":{\"turnId\":\"6cb08d37-9948-4b70-87f6-a0778a098a4b\"}}\n{\"type\":\"turn_start\",\"payload\":{\"turnId\":\"6cb08d37-9948-4b70-87f6-a0778a098a4b\"}}\n{\"type\":\"error\",\"payload\":{\"error\":"
+[2026-11-30 12:59:19] STATUS_CHANGE: step="prd-creation" old="in_progress" new="exec_failed"
+[2026-11-30 13:00:49] STATUS_CHANGE: step="prd-creation" old="exec_failed" new="pending"
+[2026-11-30 13:00:52] EXECUTION_START: step="prd-creation", model="claude-sonnet-5", timeout=2400
+[2026-11-30 13:00:55] EXECUTION_FAILURE: step="prd-creation", success=false, exitCode=1, error="Quota exceeded (code 154)", stderrLength=887, stderrPreview="{\"type\":\"agent_start\",\"payload\":{\"turnId\":\"0602ae90-3120-4ed2-9bfd-48d178f344a4\"}}\n{\"type\":\"turn_start\",\"payload\":{\"turnId\":\"0602ae90-3120-4ed2-9bfd-48d178f344a4\"}}\n{\"type\":\"error\",\"payload\":{\"error\":"
+[2026-11-30 13:00:55] STATUS_CHANGE: step="prd-creation" old="in_progress" new="exec_failed"
+[2026-11-30 13:01:38] STATUS_CHANGE: step="prd-creation" old="exec_failed" new="pending"
+[2026-11-30 13:01:40] EXECUTION_START: step="prd-creation", model="openai.gpt-oss-20b-1:0", timeout=2400
+[2026-11-30 13:01:44] EXECUTION_FAILURE: step="prd-creation", success=false, exitCode=1, error="Model 'openai/openai.gpt-oss-20b-1:0' is no longer available on this provider (it may have been deprecated or renamed).", stderrLength=1056, stderrPreview="{\"type\":\"agent_start\",\"payload\":{\"turnId\":\"0b54ea75-7098-4d11-8658-f291225e4c11\"}}\n{\"type\":\"turn_start\",\"payload\":{\"turnId\":\"0b54ea75-7098-4d11-8658-f291225e4c11\"}}\n{\"type\":\"error\",\"payload\":{\"error\":"
+[2026-11-30 13:01:44] STATUS_CHANGE: step="prd-creation" old="in_progress" new="exec_failed"
+[2026-11-30 13:03:36] STATUS_CHANGE: step="prd-creation" old="exec_failed" new="pending"
+[2026-11-30 13:03:39] EXECUTION_START: step="prd-creation", model="gemma-4-26b-a4b-it-maas", timeout=2400
+[2026-11-30 13:03:42] EXECUTION_FAILURE: step="prd-creation", success=false, exitCode=1, error="Model 'openai/gemma-4-26b-a4b-it-maas' is no longer available on this provider (it may have been deprecated or renamed).", stderrLength=1060, stderrPreview="{\"type\":\"agent_start\",\"payload\":{\"turnId\":\"a1da6d09-3632-46b8-b538-dc8be6b080a1\"}}\n{\"type\":\"turn_start\",\"payload\":{\"turnId\":\"a1da6d09-3632-46b8-b538-dc8be6b080a1\"}}\n{\"type\":\"error\",\"payload\":{\"error\":"
+[2026-11-30 13:03:42] STATUS_CHANGE: step="prd-creation" old="in_progress" new="exec_failed"
+[2026-11-30 13:04:44] STATUS_CHANGE: step="prd-creation" old="exec_failed" new="pending"
+[2026-11-30 13:04:47] EXECUTION_START: step="prd-creation", model="claude-sonnet-5.5", timeout=2400
+[2026-11-30 13:04:50] EXECUTION_FAILURE: step="prd-creation", success=false, exitCode=1, error="Model 'openai/claude-sonnet-5.5' is no longer available on this provider (it may have been deprecated or renamed).", stderrLength=1036, stderrPreview="{\"type\":\"agent_start\",\"payload\":{\"turnId\":\"a021ae07-05f2-4f53-966b-08ce765dc674\"}}\n{\"type\":\"turn_start\",\"payload\":{\"turnId\":\"a021ae07-05f2-4f53-966b-08ce765dc674\"}}\n{\"type\":\"error\",\"payload\":{\"error\":"
+[2026-11-30 13:04:51] STATUS_CHANGE: step="prd-creation" old="in_progress" new="exec_failed"
+[2026-11-30 13:08:35] STATUS_CHANGE: step="prd-creation" old="exec_failed" new="pending"
+[2026-11-30 13:08:38] EXECUTION_START: step="prd-creation", model="claude-sonnet-5", timeout=2400
+[2026-11-30 13:08:40] EXECUTION_FAILURE: step="prd-creation", success=false, exitCode=1, error="Quota exceeded (code 154)", stderrLength=887, stderrPreview="{\"type\":\"agent_start\",\"payload\":{\"turnId\":\"27af23c4-2f89-4cae-a085-099d310d779a\"}}\n{\"type\":\"turn_start\",\"payload\":{\"turnId\":\"27af23c4-2f89-4cae-a085-099d310d779a\"}}\n{\"type\":\"error\",\"payload\":{\"error\":"
+[2026-11-30 13:08:40] STATUS_CHANGE: step="prd-creation" old="in_progress" new="exec_failed"
+[2026-11-30 13:15:37] STATUS_CHANGE: step="prd-creation" old="exec_failed" new="pending"
+[2026-11-30 13:15:39] EXECUTION_START: step="prd-creation", model="Qwen3.8-27B", timeout=2400
+[2026-11-30 13:15:43] EXECUTION_FAILURE: step="prd-creation", success=false, exitCode=1, error="Model 'openai/Qwen3.8-27B' is no longer available on this provider (it may have been deprecated or renamed).", stderrLength=1012, stderrPreview="{\"type\":\"agent_start\",\"payload\":{\"turnId\":\"e20a6478-bddb-43ce-b186-1c64fb5a4453\"}}\n{\"type\":\"turn_start\",\"payload\":{\"turnId\":\"e20a6478-bddb-43ce-b186-1c64fb5a4453\"}}\n{\"type\":\"error\",\"payload\":{\"error\":"
+[2026-11-30 13:15:43] STATUS_CHANGE: step="prd-creation" old="in_progress" new="exec_failed"
+[2026-11-30 13:23:47] STATUS_CHANGE: step="prd-creation" old="exec_failed" new="pending"
+[2026-11-30 13:23:49] EXECUTION_START: step="prd-creation", model="GLM-5.3-Flash", timeout=2400
+[2026-11-30 14:03:49] EXECUTION_FAILURE: step="prd-creation", success=false, exitCode=null, error="Execution timed out after 2400 seconds", stderrLength=526731, stderrPreview="{\"type\":\"agent_start\",\"payload\":{\"turnId\":\"79eafddb-e2e0-4f33-8ed7-73a3cca4dfea\"}}\n{\"type\":\"turn_start\",\"payload\":{\"turnId\":\"79eafddb-e2e0-4f33-8ed7-73a3cca4dfea\"}}\n{\"type\":\"thinking_delta\",\"payload\":"
+[2026-11-30 14:03:50] STATUS_CHANGE: step="prd-creation" old="in_progress" new="exec_failed"
+[2026-11-30 14:52:37] STATUS_CHANGE: step="prd-creation" old="exec_failed" new="pending"
+[2026-11-30 14:52:43] EXECUTION_START: step="prd-creation", model="GLM-5.3-Flash", timeout=2400
+[2026-11-30 14:56:14] EXECUTION_SUCCESS: step="prd-creation", success=true, exitCode=0, stdoutLength=99332
+[2026-11-30 14:56:14] STATUS_CHANGE: step="prd-creation" old="in_progress" new="completed"
+[2026-11-30 14:56:14] NAVIGATION: from="prd-creation" to="prd-verification"
+[2026-11-30 14:56:14] STATUS_CHANGE: step="prd-verification" old="pending" new="in_progress"
+[2026-11-30 15:26:14] STATUS_CHANGE: step="prd-verification" old="in_progress" new="exec_failed"
+[2026-11-30 15:26:14] NAVIGATION: from="prd-verification" to="prd-creation"
+[2026-11-30 15:26:14] STATUS_CHANGE: step="prd-creation" old="pending" new="in_progress"
+[2026-11-30 15:26:16] EXECUTION_START: step="prd-creation", model="GLM-5.3-Flash", timeout=2400
+[2026-11-30 15:30:16] EXECUTION_SUCCESS: step="prd-creation", success=true, exitCode=0, stdoutLength=102003
+[2026-11-30 15:30:16] STATUS_CHANGE: step="prd-creation" old="in_progress" new="completed"
+[2026-11-30 15:30:16] STATUS_CHANGE: step="prd-verification" old="pending" new="in_progress"
+[2026-11-30 15:30:16] NAVIGATION: from="prd-creation" to="prd-verification"
+[2026-11-30 15:50:25] STATUS_CHANGE: step="prd-verification" old="in_progress" new="completed"
+[2026-11-30 15:50:25] STATUS_CHANGE: step="prd-validation" old="pending" new="in_progress"
+[2026-11-30 15:50:25] NAVIGATION: from="prd-verification" to="prd-validation"
+[2026-11-30 15:53:44] STATUS_CHANGE: step="prd-validation" old="in_progress" new="completed"
+[2026-11-30 15:53:44] REVIEW_ACTION: step="prd-validation", action="approve", validation_action="Approved", billing_state="approved", operator_id="sergio.ortega@globant.com", non_repudiated=true, message="", review_started_at="2026-11-30T18:52:32.427Z"
+[2026-11-30 15:53:54] EXECUTION_START: step="backlog-epic-generation", model="GLM-5.3-Flash", timeout=2400
+[2026-11-30 16:18:39] EXECUTION_SUCCESS: step="backlog-epic-generation", success=true, exitCode=0, stdoutLength=557675
+[2026-11-30 16:18:39] STATUS_CHANGE: step="backlog-epic-generation" old="in_progress" new="completed"
+[2026-11-30 16:18:39] NAVIGATION: from="backlog-epic-generation" to="epics-verification"
+[2026-11-30 16:18:39] STATUS_CHANGE: step="epics-verification" old="pending" new="in_progress"
+[2026-12-01 10:48:47] STATUS_CHANGE: step="epics-verification" old="in_progress" new="completed"
+[2026-12-01 10:48:47] NAVIGATION: from="epics-verification" to="epic-validation"
+[2026-12-01 10:48:47] STATUS_CHANGE: step="epic-validation" old="pending" new="in_progress"
+[2026-12-01 10:52:51] STATUS_CHANGE: step="epic-validation" old="in_progress" new="completed"
+[2026-12-01 10:52:51] REVIEW_ACTION: step="epic-validation", action="approve", validation_action="Approved", billing_state="approved", operator_id="sergio.ortega@globant.com", non_repudiated=true, message="", review_started_at="2026-12-01T13:48:51.868Z"
+[2026-12-01 10:53:18] STATUS_CHANGE: step="epic-export" old="in_progress" new="skipped"
+[2026-12-01 10:53:24] EXECUTION_START: step="epic-export", model="GLM-5.3-Flash", timeout=1800
+[2026-12-01 10:57:24] EXECUTION_SUCCESS: step="epic-export", success=true, exitCode=0, stdoutLength=309674
+[2026-12-01 10:57:25] STATUS_CHANGE: step="epic-export" old="in_progress" new="completed"
+[2026-12-01 10:57:25] NAVIGATION: from="epic-export" to="platform-export-validation"
+[2026-12-01 10:57:25] STATUS_CHANGE: step="platform-export-validation" old="pending" new="in_progress"
+[2026-12-01 11:45:58] REVIEW_ACTION: step="platform-export-validation", action="approve", validation_action="Approved", billing_state="approved", operator_id="sergio.ortega@globant.com", non_repudiated=true, message="", review_started_at="2026-12-01T14:45:14.970Z"
+[2026-12-01 11:45:58] STATUS_CHANGE: step="platform-export-validation" old="in_progress" new="completed"

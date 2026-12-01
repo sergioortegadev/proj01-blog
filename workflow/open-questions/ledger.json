@@ -1,0 +1,518 @@
+{
+  "version": 1,
+  "updated_at": "2026-12-01T13:57:25.209Z",
+  "project_id": "path:default",
+  "questions": [
+    {
+      "key": "7e602052-1e76-55a1-9368-3b29bbdcf1dd",
+      "local_ids": [
+        "PI-01",
+        "PI-E01"
+      ],
+      "question": "¿Qué latencia máxima debe tener el buscador dinámico al escribir 3 o más caracteres?",
+      "subject": "performance",
+      "why_it_matters": "Sin umbral de latencia, NFR-01 no es verificable y el DoD de EPIC-06 (Sitio público SSR) queda sin objetivo medible para el buscador (FR-20)",
+      "blocking": false,
+      "blocking_override": null,
+      "assumption_if_unanswered": "EPIC-06 emite NFR-01 como DoD con búsqueda en tiempo real percibida desde 3 caracteres, sin umbral de latencia comprometido ni SLA de latencia",
+      "answer_shape": "number",
+      "audience": "product_owner",
+      "audience_declared": true,
+      "status": "open",
+      "occurrences": [
+        {
+          "capability": "product-definition",
+          "session": "proj-01",
+          "step_id": "prd-creation",
+          "run_id": "1796063175764-16f860bw",
+          "artifact_ref": "./artifacts/outputs/product-definition/prd/PRD-SPEC-proj-01-20261130.md#open-questions",
+          "traces_to": [
+            "NFR-01",
+            "FR-20"
+          ],
+          "raised_at": "2026-11-30T18:30:16.322Z",
+          "source": "sidecar",
+          "work_item": "session:product-definition/proj-01"
+        },
+        {
+          "capability": "product-definition",
+          "session": "proj-01",
+          "step_id": "backlog-epic-generation",
+          "run_id": "1796064833976-dhopuj3",
+          "artifact_ref": "./artifacts/outputs/product-definition/epics/EPICS-SPEC-proj-01-20261130.md#open-questions",
+          "traces_to": [
+            "EPIC-06",
+            "FR-20",
+            "NFR-01"
+          ],
+          "raised_at": "2026-11-30T19:18:39.420Z",
+          "source": "sidecar",
+          "work_item": "session:product-definition/proj-01"
+        }
+      ],
+      "kind": "question",
+      "created_at": "2026-11-30T17:56:14.732Z",
+      "updated_at": "2026-11-30T19:18:39.420Z"
+    },
+    {
+      "key": "a82971d8-25d3-55f8-b7c8-76178c50a76f",
+      "local_ids": [
+        "PI-02",
+        "PI-E02"
+      ],
+      "question": "¿Qué volumen de usuarios concurrentes, artículos almacenados y datos debe soportar el sistema?",
+      "subject": "scalability",
+      "why_it_matters": "Sin objetivo de capacidad, el DoD de EPIC-08 (Infraestructura y seguridad transversal) no puede validarse contra un objetivo de dimensionamiento (NFR-02)",
+      "blocking": false,
+      "blocking_override": null,
+      "assumption_if_unanswered": "EPIC-08 dimensiona la infraestructura para caso de estudio con carga moderada, sin objetivo de capacidad",
+      "answer_shape": "free_text",
+      "audience": "product_owner",
+      "audience_declared": true,
+      "status": "open",
+      "occurrences": [
+        {
+          "capability": "product-definition",
+          "session": "proj-01",
+          "step_id": "prd-creation",
+          "run_id": "1796063175764-16f860bw",
+          "artifact_ref": "./artifacts/outputs/product-definition/prd/PRD-SPEC-proj-01-20261130.md#open-questions",
+          "traces_to": [
+            "NFR-02"
+          ],
+          "raised_at": "2026-11-30T18:30:16.325Z",
+          "source": "sidecar",
+          "work_item": "session:product-definition/proj-01"
+        },
+        {
+          "capability": "product-definition",
+          "session": "proj-01",
+          "step_id": "backlog-epic-generation",
+          "run_id": "1796064833976-dhopuj3",
+          "artifact_ref": "./artifacts/outputs/product-definition/epics/EPICS-SPEC-proj-01-20261130.md#open-questions",
+          "traces_to": [
+            "EPIC-08",
+            "NFR-02"
+          ],
+          "raised_at": "2026-11-30T19:18:39.420Z",
+          "source": "sidecar",
+          "work_item": "session:product-definition/proj-01"
+        }
+      ],
+      "kind": "question",
+      "created_at": "2026-11-30T17:56:14.735Z",
+      "updated_at": "2026-11-30T19:18:39.420Z"
+    },
+    {
+      "key": "a6f5efd6-c12d-530b-a139-b38546c7fbed",
+      "local_ids": [
+        "PI-03",
+        "PI-E03"
+      ],
+      "question": "¿Qué SLA de disponibilidad se compromete para el sitio público y el Backoffice?",
+      "subject": "availability",
+      "why_it_matters": "Sin SLA, el DoD de EPIC-08 no puede comprometer uptime y el alcance de monitoreo/alertas queda indefinido (NFR-03)",
+      "blocking": false,
+      "blocking_override": null,
+      "assumption_if_unanswered": "EPIC-08 asume disponibilidad del despliegue local Docker sin objetivo de uptime",
+      "answer_shape": "free_text",
+      "audience": "product_owner",
+      "audience_declared": true,
+      "status": "open",
+      "occurrences": [
+        {
+          "capability": "product-definition",
+          "session": "proj-01",
+          "step_id": "prd-creation",
+          "run_id": "1796063175764-16f860bw",
+          "artifact_ref": "./artifacts/outputs/product-definition/prd/PRD-SPEC-proj-01-20261130.md#open-questions",
+          "traces_to": [
+            "NFR-03"
+          ],
+          "raised_at": "2026-11-30T18:30:16.325Z",
+          "source": "sidecar",
+          "work_item": "session:product-definition/proj-01"
+        },
+        {
+          "capability": "product-definition",
+          "session": "proj-01",
+          "step_id": "backlog-epic-generation",
+          "run_id": "1796064833976-dhopuj3",
+          "artifact_ref": "./artifacts/outputs/product-definition/epics/EPICS-SPEC-proj-01-20261130.md#open-questions",
+          "traces_to": [
+            "EPIC-08",
+            "NFR-03"
+          ],
+          "raised_at": "2026-11-30T19:18:39.420Z",
+          "source": "sidecar",
+          "work_item": "session:product-definition/proj-01"
+        }
+      ],
+      "kind": "question",
+      "created_at": "2026-11-30T17:56:14.735Z",
+      "updated_at": "2026-11-30T19:18:39.420Z"
+    },
+    {
+      "key": "e9c34972-1617-524b-add5-1275ee361420",
+      "local_ids": [
+        "PI-04",
+        "PI-E04"
+      ],
+      "question": "¿Qué estándar de accesibilidad debe cumplir la interfaz (p. ej. nivel WCAG)?",
+      "subject": "usability",
+      "why_it_matters": "Sin estándar nombrado, NFR-04 no tiene objetivo verificable y el trabajo de UI de EPIC-01/03/05/06 no puede auditarse contra un nivel de conformidad",
+      "blocking": false,
+      "blocking_override": null,
+      "assumption_if_unanswered": "Los epics con UI (EPIC-01, EPIC-03, EPIC-05, EPIC-06) aplican Mobile-First y español sin certificación de accesibilidad formal",
+      "answer_shape": "enum",
+      "options": [
+        {
+          "id": "wcag_aa",
+          "label": "WCAG 2.1 nivel AA (auditable, mayor esfuerzo de UI)"
+        },
+        {
+          "id": "wcag_a",
+          "label": "WCAG 2.1 nivel A (mínimo verificable)"
+        },
+        {
+          "id": "none",
+          "label": "Sin certificación formal; solo Mobile-First y español"
+        }
+      ],
+      "audience": "product_owner",
+      "audience_declared": true,
+      "status": "open",
+      "occurrences": [
+        {
+          "capability": "product-definition",
+          "session": "proj-01",
+          "step_id": "prd-creation",
+          "run_id": "1796063175764-16f860bw",
+          "artifact_ref": "./artifacts/outputs/product-definition/prd/PRD-SPEC-proj-01-20261130.md#open-questions",
+          "traces_to": [
+            "NFR-04"
+          ],
+          "raised_at": "2026-11-30T18:30:16.325Z",
+          "source": "sidecar",
+          "work_item": "session:product-definition/proj-01"
+        },
+        {
+          "capability": "product-definition",
+          "session": "proj-01",
+          "step_id": "backlog-epic-generation",
+          "run_id": "1796064833976-dhopuj3",
+          "artifact_ref": "./artifacts/outputs/product-definition/epics/EPICS-SPEC-proj-01-20261130.md#open-questions",
+          "traces_to": [
+            "EPIC-01",
+            "EPIC-03",
+            "EPIC-05",
+            "EPIC-06",
+            "NFR-04"
+          ],
+          "raised_at": "2026-11-30T19:18:39.420Z",
+          "source": "sidecar",
+          "work_item": "session:product-definition/proj-01"
+        }
+      ],
+      "kind": "question",
+      "created_at": "2026-11-30T17:56:14.736Z",
+      "updated_at": "2026-11-30T19:18:39.420Z"
+    },
+    {
+      "key": "9b249921-56e5-5a88-9e2e-a36cf63cd966",
+      "local_ids": [
+        "PI-05"
+      ],
+      "question": "¿Existe un techo de presupuesto o costo para el proyecto?",
+      "subject": "Budget constraint (constraints.budget)",
+      "why_it_matters": "Without a budget ceiling, scope trade-offs in MVP phasing cannot be evaluated against cost; holds up the constraints section and MVP phasing decisions.",
+      "blocking": false,
+      "blocking_override": null,
+      "assumption_if_unanswered": "Deferred to Discovery; interim baseline: no budget ceiling assumed — scope treated as uncapped until stated.",
+      "answer_shape": "free_text",
+      "audience": "client",
+      "audience_declared": true,
+      "status": "open",
+      "occurrences": [
+        {
+          "capability": "product-definition",
+          "session": "proj-01",
+          "step_id": "prd-creation",
+          "run_id": "1796063175764-16f860bw",
+          "artifact_ref": "./artifacts/outputs/product-definition/prd/PRD-SPEC-proj-01-20261130.md#open-questions",
+          "traces_to": [
+            "EPIC-PHASE-1"
+          ],
+          "raised_at": "2026-11-30T18:30:16.326Z",
+          "source": "sidecar",
+          "work_item": "session:product-definition/proj-01"
+        }
+      ],
+      "kind": "question",
+      "created_at": "2026-11-30T17:56:14.736Z",
+      "updated_at": "2026-11-30T18:30:16.326Z"
+    },
+    {
+      "key": "ea80ea7a-4e3f-516e-b9b4-984da9f19e11",
+      "local_ids": [
+        "PI-06",
+        "PI-E05"
+      ],
+      "question": "¿Existen hitos o plazos de entrega que condicionen la secuenciación de fases?",
+      "subject": "timeline",
+      "why_it_matters": "Sin hitos, phase_mapping de EPIC-08 y del resto del backlog no puede re-validarse contra presión de calendario (OQ-ea80ea7a)",
+      "blocking": false,
+      "blocking_override": null,
+      "assumption_if_unanswered": "phase_mapping expresa la secuenciación por fases y prioridad MoSCoW sin fechas de calendario",
+      "answer_shape": "free_text",
+      "audience": "product_owner",
+      "audience_declared": true,
+      "status": "open",
+      "occurrences": [
+        {
+          "capability": "product-definition",
+          "session": "proj-01",
+          "step_id": "prd-creation",
+          "run_id": "1796063175764-16f860bw",
+          "artifact_ref": "./artifacts/outputs/product-definition/prd/PRD-SPEC-proj-01-20261130.md#open-questions",
+          "traces_to": [
+            "EPIC-PHASE-1"
+          ],
+          "raised_at": "2026-11-30T18:30:16.326Z",
+          "source": "sidecar",
+          "work_item": "session:product-definition/proj-01"
+        },
+        {
+          "capability": "product-definition",
+          "session": "proj-01",
+          "step_id": "backlog-epic-generation",
+          "run_id": "1796064833976-dhopuj3",
+          "artifact_ref": "./artifacts/outputs/product-definition/epics/EPICS-SPEC-proj-01-20261130.md#open-questions",
+          "traces_to": [
+            "EPIC-08",
+            "DEP-02"
+          ],
+          "raised_at": "2026-11-30T19:18:39.420Z",
+          "source": "sidecar",
+          "work_item": "session:product-definition/proj-01"
+        }
+      ],
+      "kind": "question",
+      "created_at": "2026-11-30T17:56:14.736Z",
+      "updated_at": "2026-11-30T19:18:39.420Z"
+    },
+    {
+      "key": "1cec3fae-5b52-5935-bb75-d2340ef9c688",
+      "local_ids": [
+        "PI-07",
+        "PI-E06"
+      ],
+      "question": "¿Qué capacidad de equipo (personas y roles) está disponible para la construcción?",
+      "subject": "resourcing",
+      "why_it_matters": "Sin capacidad de equipo, la paralelización de workstreams en phase_mapping no puede planificarse (OQ-1cec3fae)",
+      "blocking": false,
+      "blocking_override": null,
+      "assumption_if_unanswered": "phase_mapping no paraleliza workstreams; se asume un equipo de desarrollo sin restricción de staffing declarada",
+      "answer_shape": "free_text",
+      "audience": "product_owner",
+      "audience_declared": true,
+      "status": "open",
+      "occurrences": [
+        {
+          "capability": "product-definition",
+          "session": "proj-01",
+          "step_id": "prd-creation",
+          "run_id": "1796063175764-16f860bw",
+          "artifact_ref": "./artifacts/outputs/product-definition/prd/PRD-SPEC-proj-01-20261130.md#open-questions",
+          "traces_to": [
+            "EPIC-PHASE-1"
+          ],
+          "raised_at": "2026-11-30T18:30:16.326Z",
+          "source": "sidecar",
+          "work_item": "session:product-definition/proj-01"
+        },
+        {
+          "capability": "product-definition",
+          "session": "proj-01",
+          "step_id": "backlog-epic-generation",
+          "run_id": "1796064833976-dhopuj3",
+          "artifact_ref": "./artifacts/outputs/product-definition/epics/EPICS-SPEC-proj-01-20261130.md#open-questions",
+          "traces_to": [
+            "EPIC-08"
+          ],
+          "raised_at": "2026-11-30T19:18:39.420Z",
+          "source": "sidecar",
+          "work_item": "session:product-definition/proj-01"
+        }
+      ],
+      "kind": "question",
+      "created_at": "2026-11-30T17:56:14.736Z",
+      "updated_at": "2026-11-30T19:18:39.420Z"
+    },
+    {
+      "key": "d02f6562-0b2d-584f-9e1b-9b6ccdcd9a7e",
+      "local_ids": [
+        "ASM-E01"
+      ],
+      "question": "La agrupación de FRs en 6 temas y 9 epics es una inferencia de este run (el PRD no define temas ni epics)",
+      "subject": "epic_grouping",
+      "why_it_matters": "Los límites de epic podrían reagruparse en la descomposición de user stories; afecta a T-01..T-06 y a los 9 epics",
+      "blocking": false,
+      "blocking_override": null,
+      "assumption_if_unanswered": "La agrupación de FRs en 6 temas y 9 epics es una inferencia de este run (el PRD no define temas ni epics)",
+      "answer_shape": "free_text",
+      "audience": "product_owner",
+      "audience_declared": true,
+      "status": "open",
+      "occurrences": [
+        {
+          "capability": "product-definition",
+          "session": "proj-01",
+          "step_id": "backlog-epic-generation",
+          "run_id": "1796064833976-dhopuj3",
+          "artifact_ref": "./artifacts/outputs/product-definition/epics/EPICS-SPEC-proj-01-20261130.md#open-questions",
+          "traces_to": [
+            "EPIC-01",
+            "EPIC-02",
+            "EPIC-03",
+            "EPIC-04",
+            "EPIC-05",
+            "EPIC-06",
+            "EPIC-07",
+            "EPIC-08",
+            "EPIC-09"
+          ],
+          "raised_at": "2026-11-30T19:18:39.422Z",
+          "source": "sidecar",
+          "work_item": "session:product-definition/proj-01"
+        }
+      ],
+      "kind": "assumption",
+      "created_at": "2026-11-30T19:18:39.422Z",
+      "updated_at": "2026-11-30T19:18:39.422Z"
+    },
+    {
+      "key": "998ac802-9c25-5e2f-b19d-b2ef8068db77",
+      "local_ids": [
+        "ASM-E02"
+      ],
+      "question": "EPIC-07 (Almacenamiento de imágenes) se secuenció antes que EPIC-03 porque el editor enriquecido necesita subida de imágenes; el PRD declara la dependencia inversa (FR-21 depends_on FR-07)",
+      "subject": "sequencing",
+      "why_it_matters": "El orden de construcción difiere del grafo de dependencias del PRD; el editor puede construirse sin subida de imágenes y añadirla después",
+      "blocking": false,
+      "blocking_override": null,
+      "assumption_if_unanswered": "EPIC-07 (Almacenamiento de imágenes) se secuenció antes que EPIC-03 porque el editor enriquecido necesita subida de imágenes; el PRD declara la dependencia inversa (FR-21 depends_on FR-07)",
+      "answer_shape": "free_text",
+      "audience": "architect",
+      "audience_declared": true,
+      "status": "open",
+      "occurrences": [
+        {
+          "capability": "product-definition",
+          "session": "proj-01",
+          "step_id": "backlog-epic-generation",
+          "run_id": "1796064833976-dhopuj3",
+          "artifact_ref": "./artifacts/outputs/product-definition/epics/EPICS-SPEC-proj-01-20261130.md#open-questions",
+          "traces_to": [
+            "EPIC-01",
+            "EPIC-03",
+            "EPIC-07"
+          ],
+          "raised_at": "2026-11-30T19:18:39.422Z",
+          "source": "sidecar",
+          "work_item": "session:product-definition/proj-01"
+        }
+      ],
+      "kind": "assumption",
+      "created_at": "2026-11-30T19:18:39.422Z",
+      "updated_at": "2026-11-30T19:18:39.422Z"
+    },
+    {
+      "key": "b08fb49f-bbb1-50a4-971d-ba0fe4d0f865",
+      "local_ids": [
+        "PI-X01"
+      ],
+      "question": "The bundled helper's generic-epics Priority transform maps must_have → Highest / should_have → High (reusing jira_priority's 5-value scale), while the legacy generic-epics-schema.md reference doc describes map_generic_priority (must_have → High / should_have → Medium). Which mapping should the export honor?",
+      "subject": "generic-epics Priority value mapping for epic rows",
+      "why_it_matters": "The two sources disagree; the emitted CSV uses the script's mapping (Highest/High). If the platform's Priority field validates against a different option set, all 9 Epic rows could be rejected at import — holds up EPIC-01..EPIC-09 import readiness.",
+      "kind": "assumption",
+      "blocking": false,
+      "blocking_override": null,
+      "assumption_if_unanswered": "The bundled script render_csv_rows.py is the source of truth (its inline comment documents the 5-value scale as the closest universally-accepted option set across Jira/Azure/Asana); the legacy reference doc is treated as outdated documentation.",
+      "answer_shape": "enum",
+      "options": [
+        {
+          "id": "a",
+          "label": "Script mapping (must_have → Highest, should_have → High) — as emitted"
+        },
+        {
+          "id": "b",
+          "label": "Reference-doc mapping (must_have → High / should_have → Medium)"
+        }
+      ],
+      "audience": "internal",
+      "audience_declared": true,
+      "status": "open",
+      "occurrences": [
+        {
+          "capability": "product-definition",
+          "session": "proj-01",
+          "step_id": "epic-export",
+          "run_id": "1796133204257-786o1bkj",
+          "work_item": "session:product-definition/proj-01",
+          "artifact_ref": "./artifacts/outputs/product-definition/export-audit-trail.md#assumptions",
+          "traces_to": [
+            "EPIC-01",
+            "EPIC-02",
+            "EPIC-03",
+            "EPIC-04",
+            "EPIC-05",
+            "EPIC-06",
+            "EPIC-07",
+            "EPIC-08",
+            "EPIC-09"
+          ],
+          "raised_at": "2026-12-01T13:57:25.207Z",
+          "source": "sidecar"
+        }
+      ],
+      "created_at": "2026-12-01T13:57:25.207Z",
+      "updated_at": "2026-12-01T13:57:25.207Z"
+    },
+    {
+      "key": "5f61ce33-46af-522a-ab83-9132d5c85570",
+      "local_ids": [
+        "PI-X02"
+      ],
+      "question": "EPIC-01's composed Description exceeds the helper's 2000-character cap and is truncated mid-sentence in the third Acceptance Criterion ('el registro público crea '). Should the cap be raised, or is the truncated Description acceptable for import?",
+      "subject": "2000-char Description cap truncating EPIC-01's Acceptance Criteria",
+      "why_it_matters": "EPIC-01 is the only epic whose composed description exceeds the cap; its AC list loses the tail of AC-03 and all of AC-04/AC-05 in the import file. Holds up EPIC-01's import fidelity; the other 8 epics are unaffected.",
+      "kind": "assumption",
+      "blocking": false,
+      "blocking_override": null,
+      "assumption_if_unanswered": "Deterministic script behavior left as-is — no field invented, truncation documented in the audit trail; the full ACs remain authoritative in EPICS-SPEC-proj-01-20261130.md.",
+      "answer_shape": "boolean",
+      "audience": "product_owner",
+      "audience_declared": true,
+      "status": "open",
+      "occurrences": [
+        {
+          "capability": "product-definition",
+          "session": "proj-01",
+          "step_id": "epic-export",
+          "run_id": "1796133204257-786o1bkj",
+          "work_item": "session:product-definition/proj-01",
+          "artifact_ref": "./artifacts/outputs/product-definition/export-audit-trail.md#assumptions",
+          "traces_to": [
+            "EPIC-01"
+          ],
+          "raised_at": "2026-12-01T13:57:25.209Z",
+          "source": "sidecar"
+        }
+      ],
+      "created_at": "2026-12-01T13:57:25.209Z",
+      "updated_at": "2026-12-01T13:57:25.209Z"
+    }
+  ],
+  "aliases": {}
+}

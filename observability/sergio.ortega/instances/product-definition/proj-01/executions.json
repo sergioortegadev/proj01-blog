@@ -1,0 +1,783 @@
+[
+  {
+    "execution_id": "86365920-c629-4ba5-bdac-a807615ddaa8",
+    "step_id": "prd-creation",
+    "version_sequence": 1,
+    "session_name": "proj-01",
+    "capability_name": "product-definition",
+    "started_at": "2026-11-30T15:29:50.271Z",
+    "completed_at": "2026-11-30T15:35:56.154Z",
+    "duration_seconds": 366,
+    "status": "Error_Format",
+    "request_type": "Generation",
+    "executor": "coda",
+    "run_id": "1796052590271-71ds6auz",
+    "model": "anthropic/claude-sonnet-5",
+    "model_tier": "orchestrator",
+    "session_resume": {
+      "resumed": false,
+      "cold_reason": "first_run"
+    },
+    "parallel_delegation": {
+      "available": true,
+      "used": false,
+      "count": 0
+    },
+    "error_message": "Quota exceeded (code 154)",
+    "labels": [
+      "backend"
+    ],
+    "user_id_source": "git",
+    "user_id": "sergioortegadev@gmail.com",
+    "user_id_raw": "sergioortegadev@gmail.com",
+    "archetype": "synthesize",
+    "billing_state": "pending"
+  },
+  {
+    "execution_id": "51e88a54-d76f-4d25-ace7-9cb7fa11adeb",
+    "step_id": "prd-creation",
+    "version_sequence": 2,
+    "session_name": "proj-01",
+    "capability_name": "product-definition",
+    "started_at": "2026-11-30T15:42:19.577Z",
+    "completed_at": "2026-11-30T15:42:23.214Z",
+    "duration_seconds": 4,
+    "status": "Cancelled",
+    "request_type": "Fix",
+    "executor": "coda",
+    "run_id": "1796053339577-9cvn474a",
+    "model": "anthropic/claude-sonnet-5",
+    "model_tier": "orchestrator",
+    "session_resume": {
+      "resumed": true,
+      "provider_session_id": "c2b7c7bb-d17d-4a79-b8ae-e15ec6bdfcf2"
+    },
+    "parallel_delegation": {
+      "available": true,
+      "used": false,
+      "count": 0
+    },
+    "error_message": "Execution interrupted by SIGINT — cancelled by user",
+    "labels": [
+      "backend"
+    ],
+    "user_id_source": "git",
+    "user_id": "sergioortegadev@gmail.com",
+    "user_id_raw": "sergioortegadev@gmail.com",
+    "archetype": "synthesize",
+    "billing_state": "pending"
+  },
+  {
+    "execution_id": "d3f2804d-ca15-43b9-9920-6492cd9292a0",
+    "step_id": "prd-creation",
+    "version_sequence": 3,
+    "session_name": "proj-01",
+    "capability_name": "product-definition",
+    "started_at": "2026-11-30T15:44:08.002Z",
+    "completed_at": "2026-11-30T15:44:19.460Z",
+    "duration_seconds": 11,
+    "status": "Error_Format",
+    "request_type": "Fix",
+    "executor": "coda",
+    "run_id": "1796053448002-81xt2edr",
+    "model": "gpt-5.0",
+    "model_tier": "orchestrator",
+    "session_resume": {
+      "resumed": false,
+      "cold_reason": "user_requested_cold"
+    },
+    "parallel_delegation": {
+      "available": true,
+      "used": false,
+      "count": 0
+    },
+    "error_message": "Model 'openai/gpt-5.0' is no longer available on this provider (it may have been deprecated or renamed). [Possible cause: the configured Reasoning Effort ('low') may not be supported by the selected model/executor — Stepwise retried once without it, which also failed, so this is likely unrelated, or the model rejects the parameter entirely. Consider clearing Reasoning Effort in Settings or the step definition.]",
+    "labels": [
+      "backend"
+    ],
+    "user_id_source": "git",
+    "user_id": "sergioortegadev@gmail.com",
+    "user_id_raw": "sergioortegadev@gmail.com",
+    "archetype": "synthesize",
+    "billing_state": "pending"
+  },
+  {
+    "execution_id": "73aac73d-646f-49a4-808a-c8f69d822638",
+    "step_id": "prd-creation",
+    "version_sequence": 4,
+    "session_name": "proj-01",
+    "capability_name": "product-definition",
+    "started_at": "2026-11-30T15:45:31.284Z",
+    "completed_at": "2026-11-30T15:45:34.345Z",
+    "duration_seconds": 3,
+    "status": "Error_Format",
+    "request_type": "Fix",
+    "executor": "coda",
+    "run_id": "1796053531284-ba7vnsxs",
+    "model": "anthropic/claude-sonnet-5",
+    "model_tier": "orchestrator",
+    "session_resume": {
+      "resumed": false,
+      "cold_reason": "user_requested_cold"
+    },
+    "parallel_delegation": {
+      "available": true,
+      "used": false,
+      "count": 0
+    },
+    "error_message": "Quota exceeded (code 154)",
+    "labels": [
+      "backend"
+    ],
+    "user_id_source": "git",
+    "user_id": "sergioortegadev@gmail.com",
+    "user_id_raw": "sergioortegadev@gmail.com",
+    "archetype": "synthesize",
+    "billing_state": "pending"
+  },
+  {
+    "execution_id": "c5f620aa-e0ea-4557-9209-c5de552b6856",
+    "step_id": "prd-creation",
+    "version_sequence": 5,
+    "session_name": "proj-01",
+    "capability_name": "product-definition",
+    "started_at": "2026-11-30T15:45:48.907Z",
+    "completed_at": "2026-11-30T15:45:51.918Z",
+    "duration_seconds": 3,
+    "status": "Error_Format",
+    "request_type": "Generation",
+    "executor": "coda",
+    "run_id": "1796053548907-348ltnot",
+    "model": "anthropic/claude-sonnet-5",
+    "model_tier": "orchestrator",
+    "session_resume": {
+      "resumed": false,
+      "cold_reason": "first_run"
+    },
+    "parallel_delegation": {
+      "available": true,
+      "used": false,
+      "count": 0
+    },
+    "error_message": "Quota exceeded (code 154)",
+    "labels": [
+      "backend"
+    ],
+    "user_id_source": "git",
+    "user_id": "sergioortegadev@gmail.com",
+    "user_id_raw": "sergioortegadev@gmail.com",
+    "archetype": "synthesize",
+    "billing_state": "pending"
+  },
+  {
+    "execution_id": "93f347b2-de5a-42f3-8e97-b95daa6ab701",
+    "step_id": "prd-creation",
+    "version_sequence": 6,
+    "session_name": "proj-01",
+    "capability_name": "product-definition",
+    "started_at": "2026-11-30T15:46:39.356Z",
+    "completed_at": "2026-11-30T15:46:46.228Z",
+    "duration_seconds": 7,
+    "status": "Error_Format",
+    "request_type": "Generation",
+    "executor": "coda",
+    "run_id": "1796053599356-5lao45r9",
+    "model": "GLM-5.3-Flash",
+    "model_tier": "orchestrator",
+    "session_resume": {
+      "resumed": false,
+      "cold_reason": "first_run"
+    },
+    "parallel_delegation": {
+      "available": true,
+      "used": false,
+      "count": 0
+    },
+    "error_message": "Model 'openai/GLM-5.3-Flash' is no longer available on this provider (it may have been deprecated or renamed). [Possible cause: the configured Reasoning Effort ('low') may not be supported by the selected model/executor — Stepwise retried once without it, which also failed, so this is likely unrelated, or the model rejects the parameter entirely. Consider clearing Reasoning Effort in Settings or the step definition.]",
+    "labels": [
+      "backend"
+    ],
+    "user_id_source": "git",
+    "user_id": "sergioortegadev@gmail.com",
+    "user_id_raw": "sergioortegadev@gmail.com",
+    "archetype": "synthesize",
+    "billing_state": "pending"
+  },
+  {
+    "execution_id": "9463a927-2b38-4c0d-b8e7-d59acce411b2",
+    "step_id": "prd-creation",
+    "version_sequence": 7,
+    "session_name": "proj-01",
+    "capability_name": "product-definition",
+    "started_at": "2026-11-30T15:51:30.119Z",
+    "completed_at": "2026-11-30T15:51:33.180Z",
+    "duration_seconds": 3,
+    "status": "Error_Format",
+    "request_type": "Fix",
+    "executor": "coda",
+    "run_id": "1796053890119-bapud23m",
+    "model": "anthropic/claude-sonnet-5",
+    "model_tier": "orchestrator",
+    "session_resume": {
+      "resumed": false,
+      "cold_reason": "model_changed"
+    },
+    "parallel_delegation": {
+      "available": true,
+      "used": false,
+      "count": 0
+    },
+    "error_message": "Quota exceeded (code 154)",
+    "labels": [
+      "backend"
+    ],
+    "user_id_source": "git",
+    "user_id": "sergioortegadev@gmail.com",
+    "user_id_raw": "sergioortegadev@gmail.com",
+    "archetype": "synthesize",
+    "billing_state": "pending"
+  },
+  {
+    "execution_id": "a2503359-ba5d-42aa-a6a4-a1f8eaade346",
+    "step_id": "prd-creation",
+    "version_sequence": 8,
+    "session_name": "proj-01",
+    "capability_name": "product-definition",
+    "started_at": "2026-11-30T15:59:16.858Z",
+    "completed_at": "2026-11-30T15:59:19.934Z",
+    "duration_seconds": 3,
+    "status": "Error_Format",
+    "request_type": "Generation",
+    "executor": "coda",
+    "run_id": "1796054356858-atb086ti",
+    "model": "anthropic/claude-sonnet-5",
+    "model_tier": "orchestrator",
+    "session_resume": {
+      "resumed": false,
+      "cold_reason": "first_run"
+    },
+    "parallel_delegation": {
+      "available": true,
+      "used": false,
+      "count": 0
+    },
+    "error_message": "Quota exceeded (code 154)",
+    "labels": [
+      "backend"
+    ],
+    "user_id_source": "git",
+    "user_id": "sergioortegadev@gmail.com",
+    "user_id_raw": "sergioortegadev@gmail.com",
+    "archetype": "synthesize",
+    "billing_state": "pending"
+  },
+  {
+    "execution_id": "1263adef-4bdb-47e9-83e6-15bd65c8c3e4",
+    "step_id": "prd-creation",
+    "version_sequence": 9,
+    "session_name": "proj-01",
+    "capability_name": "product-definition",
+    "started_at": "2026-11-30T16:00:52.517Z",
+    "completed_at": "2026-11-30T16:00:55.480Z",
+    "duration_seconds": 3,
+    "status": "Error_Format",
+    "request_type": "Generation",
+    "executor": "coda",
+    "run_id": "1796054452517-94j4werr",
+    "model": "anthropic/claude-sonnet-5",
+    "model_tier": "orchestrator",
+    "session_resume": {
+      "resumed": false,
+      "cold_reason": "first_run"
+    },
+    "parallel_delegation": {
+      "available": true,
+      "used": false,
+      "count": 0
+    },
+    "error_message": "Quota exceeded (code 154)",
+    "labels": [
+      "backend"
+    ],
+    "user_id_source": "git",
+    "user_id": "sergioortegadev@gmail.com",
+    "user_id_raw": "sergioortegadev@gmail.com",
+    "archetype": "synthesize",
+    "billing_state": "pending"
+  },
+  {
+    "execution_id": "aabe13ce-4090-4ba9-bb81-a34a52f8b685",
+    "step_id": "prd-creation",
+    "version_sequence": 10,
+    "session_name": "proj-01",
+    "capability_name": "product-definition",
+    "started_at": "2026-11-30T16:01:40.502Z",
+    "completed_at": "2026-11-30T16:01:44.524Z",
+    "duration_seconds": 4,
+    "status": "Error_Format",
+    "request_type": "Generation",
+    "executor": "coda",
+    "run_id": "1796054500502-5hviwzm0",
+    "model": "openai.gpt-oss-20b-1:0",
+    "model_tier": "orchestrator",
+    "session_resume": {
+      "resumed": false,
+      "cold_reason": "first_run"
+    },
+    "parallel_delegation": {
+      "available": true,
+      "used": false,
+      "count": 0
+    },
+    "error_message": "Model 'openai/openai.gpt-oss-20b-1:0' is no longer available on this provider (it may have been deprecated or renamed).",
+    "labels": [
+      "backend"
+    ],
+    "user_id_source": "git",
+    "user_id": "sergioortegadev@gmail.com",
+    "user_id_raw": "sergioortegadev@gmail.com",
+    "archetype": "synthesize",
+    "billing_state": "pending"
+  },
+  {
+    "execution_id": "91c87b15-162b-4210-aaef-d2b4488c38e8",
+    "step_id": "prd-creation",
+    "version_sequence": 11,
+    "session_name": "proj-01",
+    "capability_name": "product-definition",
+    "started_at": "2026-11-30T16:03:38.735Z",
+    "completed_at": "2026-11-30T16:03:42.906Z",
+    "duration_seconds": 4,
+    "status": "Error_Format",
+    "request_type": "Generation",
+    "executor": "coda",
+    "run_id": "1796054618735-30vy44j",
+    "model": "gemma-4-26b-a4b-it-maas",
+    "model_tier": "orchestrator",
+    "session_resume": {
+      "resumed": false,
+      "cold_reason": "first_run"
+    },
+    "parallel_delegation": {
+      "available": true,
+      "used": false,
+      "count": 0
+    },
+    "error_message": "Model 'openai/gemma-4-26b-a4b-it-maas' is no longer available on this provider (it may have been deprecated or renamed).",
+    "labels": [
+      "backend"
+    ],
+    "user_id_source": "git",
+    "user_id": "sergioortegadev@gmail.com",
+    "user_id_raw": "sergioortegadev@gmail.com",
+    "archetype": "synthesize",
+    "billing_state": "pending"
+  },
+  {
+    "execution_id": "5eb381a2-38a7-4a78-928b-f029bd77c647",
+    "step_id": "prd-creation",
+    "version_sequence": 12,
+    "session_name": "proj-01",
+    "capability_name": "product-definition",
+    "started_at": "2026-11-30T16:04:46.315Z",
+    "completed_at": "2026-11-30T16:04:51.154Z",
+    "duration_seconds": 5,
+    "status": "Error_Format",
+    "request_type": "Generation",
+    "executor": "coda",
+    "run_id": "1796054686315-bky3ip4k",
+    "model": "claude-sonnet-5.5",
+    "model_tier": "orchestrator",
+    "session_resume": {
+      "resumed": false,
+      "cold_reason": "first_run"
+    },
+    "parallel_delegation": {
+      "available": true,
+      "used": false,
+      "count": 0
+    },
+    "error_message": "Model 'openai/claude-sonnet-5.5' is no longer available on this provider (it may have been deprecated or renamed).",
+    "labels": [
+      "backend"
+    ],
+    "user_id_source": "git",
+    "user_id": "sergioortegadev@gmail.com",
+    "user_id_raw": "sergioortegadev@gmail.com",
+    "archetype": "synthesize",
+    "billing_state": "pending"
+  },
+  {
+    "execution_id": "d63aee9d-fad9-43f7-93cc-2e409189600c",
+    "step_id": "prd-creation",
+    "version_sequence": 13,
+    "session_name": "proj-01",
+    "capability_name": "product-definition",
+    "started_at": "2026-11-30T16:08:37.724Z",
+    "completed_at": "2026-11-30T16:08:40.965Z",
+    "duration_seconds": 3,
+    "status": "Error_Format",
+    "request_type": "Generation",
+    "executor": "coda",
+    "run_id": "1796054917724-80wxac78",
+    "model": "anthropic/claude-sonnet-5",
+    "model_tier": "orchestrator",
+    "session_resume": {
+      "resumed": false,
+      "cold_reason": "first_run"
+    },
+    "parallel_delegation": {
+      "available": true,
+      "used": false,
+      "count": 0
+    },
+    "error_message": "Quota exceeded (code 154)",
+    "labels": [
+      "backend"
+    ],
+    "user_id_source": "git",
+    "user_id": "sergioortegadev@gmail.com",
+    "user_id_raw": "sergioortegadev@gmail.com",
+    "archetype": "synthesize",
+    "billing_state": "pending"
+  },
+  {
+    "execution_id": "7d14e673-a7b2-40d6-8d6d-d30352089d49",
+    "step_id": "prd-creation",
+    "version_sequence": 14,
+    "session_name": "proj-01",
+    "capability_name": "product-definition",
+    "started_at": "2026-11-30T16:15:39.404Z",
+    "completed_at": "2026-11-30T16:15:43.406Z",
+    "duration_seconds": 4,
+    "status": "Error_Format",
+    "request_type": "Fix",
+    "executor": "coda",
+    "run_id": "1796055339404-4x8xr8po",
+    "model": "Qwen3.8-27B",
+    "model_tier": "orchestrator",
+    "session_resume": {
+      "resumed": false,
+      "cold_reason": "user_requested_cold"
+    },
+    "parallel_delegation": {
+      "available": true,
+      "used": false,
+      "count": 0
+    },
+    "error_message": "Model 'openai/Qwen3.8-27B' is no longer available on this provider (it may have been deprecated or renamed).",
+    "labels": [
+      "backend"
+    ],
+    "user_id_source": "git",
+    "user_id": "sergioortegadev@gmail.com",
+    "user_id_raw": "sergioortegadev@gmail.com",
+    "archetype": "synthesize",
+    "billing_state": "pending"
+  },
+  {
+    "execution_id": "cf2dff65-5924-42c1-b6fb-ea62c26224b4",
+    "step_id": "prd-creation",
+    "version_sequence": 15,
+    "session_name": "proj-01",
+    "capability_name": "product-definition",
+    "started_at": "2026-11-30T16:23:49.448Z",
+    "completed_at": "2026-11-30T17:03:50.249Z",
+    "duration_seconds": 2401,
+    "status": "Error_Timeout",
+    "request_type": "Generation",
+    "executor": "coda",
+    "run_id": "1796055829448-civ7fgld",
+    "model": "globant_dgx/GLM-5.3-Flash",
+    "model_tier": "orchestrator",
+    "session_resume": {
+      "resumed": false,
+      "cold_reason": "first_run"
+    },
+    "parallel_delegation": {
+      "available": true,
+      "used": false,
+      "count": 0
+    },
+    "error_message": "Execution timed out after 2400 seconds",
+    "timed_out": true,
+    "labels": [
+      "backend"
+    ],
+    "user_id_source": "git",
+    "user_id": "sergioortegadev@gmail.com",
+    "user_id_raw": "sergioortegadev@gmail.com",
+    "archetype": "synthesize",
+    "billing_state": "pending"
+  },
+  {
+    "execution_id": "7ba8032c-16ec-4e55-82a9-457b46efa3a3",
+    "step_id": "prd-creation",
+    "version_sequence": 16,
+    "session_name": "proj-01",
+    "capability_name": "product-definition",
+    "started_at": "2026-11-30T17:52:42.798Z",
+    "completed_at": "2026-11-30T17:56:14.716Z",
+    "duration_seconds": 212,
+    "status": "Success",
+    "request_type": "Fix",
+    "executor": "coda",
+    "run_id": "1796061162798-65rvdf3l",
+    "model": "globant_dgx/GLM-5.3-Flash",
+    "model_tier": "orchestrator",
+    "session_resume": {
+      "resumed": true,
+      "provider_session_id": "9d1388e8-9094-47c8-b7bc-7334fc1de76e"
+    },
+    "parallel_delegation": {
+      "available": true,
+      "used": false,
+      "count": 0
+    },
+    "token_usage": {
+      "input_tokens": 4986499,
+      "output_tokens": 43827,
+      "cache_creation_tokens": 0,
+      "cache_read_tokens": 0
+    },
+    "items_spawned": 2,
+    "artifact_group_id": "c4d94034-9b69-499d-81c4-d435b71ac529",
+    "labels": [
+      "backend"
+    ],
+    "user_id_source": "git",
+    "user_id": "sergioortegadev@gmail.com",
+    "user_id_raw": "sergioortegadev@gmail.com",
+    "archetype": "synthesize",
+    "billing_state": "pending"
+  },
+  {
+    "execution_id": "ad849848-9765-4acb-86e6-f28922ea0254",
+    "step_id": "prd-verification",
+    "version_sequence": 1,
+    "session_name": "proj-01",
+    "capability_name": "product-definition",
+    "started_at": "2026-11-30T18:26:14.069Z",
+    "completed_at": "2026-11-30T18:26:14.327Z",
+    "duration_seconds": 0,
+    "status": "Success",
+    "request_type": "Generation",
+    "executor": "app",
+    "run_id": "1796063174069-4s1w2zqy",
+    "model": "app:prd-validation",
+    "requested_model": "anthropic/claude-sonnet-5",
+    "session_resume": {
+      "resumed": false,
+      "cold_reason": "first_run"
+    },
+    "token_usage": {
+      "input_tokens": 0,
+      "output_tokens": 0,
+      "cache_creation_tokens": 0,
+      "cache_read_tokens": 0
+    },
+    "labels": [
+      "backend"
+    ],
+    "user_id_source": "git",
+    "user_id": "sergioortegadev@gmail.com",
+    "user_id_raw": "sergioortegadev@gmail.com",
+    "archetype": "review",
+    "billing_state": "pending"
+  },
+  {
+    "execution_id": "1261c250-b4db-46dd-acc1-b6aed65cae00",
+    "step_id": "prd-creation",
+    "version_sequence": 17,
+    "session_name": "proj-01",
+    "capability_name": "product-definition",
+    "started_at": "2026-11-30T18:26:15.764Z",
+    "completed_at": "2026-11-30T18:30:16.314Z",
+    "duration_seconds": 241,
+    "status": "Success",
+    "request_type": "Iteration",
+    "executor": "coda",
+    "run_id": "1796063175764-16f860bw",
+    "model": "globant_dgx/GLM-5.3-Flash",
+    "model_tier": "orchestrator",
+    "session_resume": {
+      "resumed": true,
+      "provider_session_id": "9d1388e8-9094-47c8-b7bc-7334fc1de76e"
+    },
+    "parallel_delegation": {
+      "available": true,
+      "used": false,
+      "count": 0
+    },
+    "token_usage": {
+      "input_tokens": 5384362,
+      "output_tokens": 47549,
+      "cache_creation_tokens": 0,
+      "cache_read_tokens": 0
+    },
+    "items_spawned": 2,
+    "artifact_group_id": "c4d94034-9b69-499d-81c4-d435b71ac529",
+    "labels": [
+      "backend"
+    ],
+    "user_id_source": "git",
+    "user_id": "sergioortegadev@gmail.com",
+    "user_id_raw": "sergioortegadev@gmail.com",
+    "archetype": "synthesize",
+    "billing_state": "pending"
+  },
+  {
+    "execution_id": "cc6f5ec6-45b6-4e4b-926f-c5d11b4369d7",
+    "step_id": "prd-verification",
+    "version_sequence": 2,
+    "session_name": "proj-01",
+    "capability_name": "product-definition",
+    "started_at": "2026-11-30T18:50:25.629Z",
+    "completed_at": "2026-11-30T18:50:25.834Z",
+    "duration_seconds": 0,
+    "status": "Success",
+    "request_type": "Generation",
+    "executor": "app",
+    "run_id": "1796064625629-6j6y9cxw",
+    "model": "app:prd-validation",
+    "requested_model": "anthropic/claude-sonnet-5",
+    "session_resume": {
+      "resumed": false,
+      "cold_reason": "first_run"
+    },
+    "token_usage": {
+      "input_tokens": 0,
+      "output_tokens": 0,
+      "cache_creation_tokens": 0,
+      "cache_read_tokens": 0
+    },
+    "items_spawned": 1,
+    "artifact_group_id": "9986775e-0183-467b-8026-27f856c7665f",
+    "labels": [
+      "backend"
+    ],
+    "user_id_source": "git",
+    "user_id": "sergioortegadev@gmail.com",
+    "user_id_raw": "sergioortegadev@gmail.com",
+    "archetype": "review",
+    "billing_state": "pending"
+  },
+  {
+    "execution_id": "45a56100-2a72-433e-8a84-fa4a18703c67",
+    "step_id": "backlog-epic-generation",
+    "version_sequence": 1,
+    "session_name": "proj-01",
+    "capability_name": "product-definition",
+    "started_at": "2026-11-30T18:53:53.976Z",
+    "completed_at": "2026-11-30T19:18:39.386Z",
+    "duration_seconds": 1485,
+    "status": "Success",
+    "request_type": "Generation",
+    "executor": "coda",
+    "run_id": "1796064833976-dhopuj3",
+    "model": "globant_dgx/GLM-5.3-Flash",
+    "model_tier": "worker",
+    "session_resume": {
+      "resumed": false,
+      "cold_reason": "first_run"
+    },
+    "parallel_delegation": {
+      "available": true,
+      "used": false,
+      "count": 0
+    },
+    "token_usage": {
+      "input_tokens": 4806077,
+      "output_tokens": 38990,
+      "cache_creation_tokens": 0,
+      "cache_read_tokens": 0
+    },
+    "items_spawned": 3,
+    "artifact_group_id": "50166c3f-38f0-4f8b-b75c-d3938487f6fc",
+    "labels": [
+      "backend"
+    ],
+    "user_id_source": "git",
+    "user_id": "sergioortegadev@gmail.com",
+    "user_id_raw": "sergioortegadev@gmail.com",
+    "archetype": "generate",
+    "billing_state": "pending"
+  },
+  {
+    "execution_id": "e70d406e-e6b0-4011-a848-44656e6a0184",
+    "step_id": "epics-verification",
+    "version_sequence": 1,
+    "session_name": "proj-01",
+    "capability_name": "product-definition",
+    "started_at": "2026-12-01T13:48:46.900Z",
+    "completed_at": "2026-12-01T13:48:47.320Z",
+    "duration_seconds": 0,
+    "status": "Success",
+    "request_type": "Generation",
+    "executor": "app",
+    "run_id": "1796132926900-9b83e5b5",
+    "model": "app:epics-verification",
+    "requested_model": "anthropic/claude-sonnet-5",
+    "session_resume": {
+      "resumed": false,
+      "cold_reason": "first_run"
+    },
+    "token_usage": {
+      "input_tokens": 0,
+      "output_tokens": 0,
+      "cache_creation_tokens": 0,
+      "cache_read_tokens": 0
+    },
+    "items_spawned": 1,
+    "artifact_group_id": "c742fde5-5479-419d-8ebc-93310e566bf1",
+    "labels": [
+      "backend"
+    ],
+    "user_id_source": "git",
+    "user_id": "sergioortegadev@gmail.com",
+    "user_id_raw": "sergioortegadev@gmail.com",
+    "archetype": "review",
+    "billing_state": "pending"
+  },
+  {
+    "execution_id": "8ba641cc-9a33-4f03-aff9-9d47fca02015",
+    "step_id": "epic-export",
+    "version_sequence": 1,
+    "session_name": "proj-01",
+    "capability_name": "product-definition",
+    "started_at": "2026-12-01T13:53:24.257Z",
+    "completed_at": "2026-12-01T13:57:25.182Z",
+    "duration_seconds": 241,
+    "status": "Success",
+    "request_type": "Fix",
+    "executor": "coda",
+    "run_id": "1796133204257-786o1bkj",
+    "model": "globant_dgx/GLM-5.3-Flash",
+    "model_tier": "worker",
+    "session_resume": {
+      "resumed": false,
+      "cold_reason": "first_run"
+    },
+    "parallel_delegation": {
+      "available": true,
+      "used": false,
+      "count": 0
+    },
+    "token_usage": {
+      "input_tokens": 1786917,
+      "output_tokens": 8419,
+      "cache_creation_tokens": 0,
+      "cache_read_tokens": 0
+    },
+    "items_spawned": 4,
+    "artifact_group_id": "d82313b3-b574-4709-8618-94e246e55e48",
+    "labels": [
+      "backend"
+    ],
+    "user_id_source": "git",
+    "user_id": "sergioortegadev@gmail.com",
+    "user_id_raw": "sergioortegadev@gmail.com",
+    "archetype": "transform",
+    "billing_state": "pending"
+  }
+]

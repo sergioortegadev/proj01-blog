@@ -1,0 +1,2 @@
+[app-executor] product-definition/epics-verification app=epics-verification run=1796132926900-9b83e5b5
+$ python3 "/Users/sergio.ortega/.ai_pods_stepwise/registry/apps/epics-verification/check_epics.py" --artifact-path "./artifacts/outputs/product-definition/epics" --companion-artifact-path "./artifacts/outputs/product-definition/epics" --output "/Users/sergio.ortega/udemy-proy/sw-proj/proj01-blog/artifacts/outputs/product-definition/epics/epics-verification"

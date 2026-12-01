@@ -1,0 +1,7 @@
+[13:04:50] {"type":"agent_start","payload":{"turnId":"a021ae07-05f2-4f53-966b-08ce765dc674"}}
+[13:04:50] {"type":"turn_start","payload":{"turnId":"a021ae07-05f2-4f53-966b-08ce765dc674"}}
+[13:04:50] {"type":"error","payload":{"error":"Model 'openai/claude-sonnet-5.5' is no longer available on this provider (it may have been deprecated or renamed).","recoverable":false,"category":"model_unavailable","severity":"fatal"}}
+[13:04:50] {"type":"turn_end","payload":{"turnId":"a021ae07-05f2-4f53-966b-08ce765dc674","outcome":"discarded"}}
+[13:04:50] {"type":"agent_end","payload":{"turnId":"a021ae07-05f2-4f53-966b-08ce765dc674","breakReason":"no_tool_calls"}}
+[13:04:51] {"type":"session_end","payload":{"sessionId":"aefb8b85-e67f-4b10-9181-4c051ac04ef6"}}
+[13:04:51] {"type":"headless_error","payload":{"status":"error","sessionId":"aefb8b85-e67f-4b10-9181-4c051ac04ef6","model":"claude-sonnet-5.5","provider":"stepwise-model-claude-sonnet-5-5-6ec763d4","error":"Model 'openai/claude-sonnet-5.5' is no longer available on this provider (it may have been deprecated or renamed).","durationMs":1030,"timedOut":false}}

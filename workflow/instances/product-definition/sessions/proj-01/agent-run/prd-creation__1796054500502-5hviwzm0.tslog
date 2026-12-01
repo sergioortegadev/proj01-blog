@@ -1,0 +1,7 @@
+[13:01:43] {"type":"agent_start","payload":{"turnId":"0b54ea75-7098-4d11-8658-f291225e4c11"}}
+[13:01:43] {"type":"turn_start","payload":{"turnId":"0b54ea75-7098-4d11-8658-f291225e4c11"}}
+[13:01:44] {"type":"error","payload":{"error":"Model 'openai/openai.gpt-oss-20b-1:0' is no longer available on this provider (it may have been deprecated or renamed).","recoverable":false,"category":"model_unavailable","severity":"fatal"}}
+[13:01:44] {"type":"turn_end","payload":{"turnId":"0b54ea75-7098-4d11-8658-f291225e4c11","outcome":"discarded"}}
+[13:01:44] {"type":"agent_end","payload":{"turnId":"0b54ea75-7098-4d11-8658-f291225e4c11","breakReason":"no_tool_calls"}}
+[13:01:44] {"type":"session_end","payload":{"sessionId":"cdede158-8c2f-4e4b-810b-676a16eab450"}}
+[13:01:44] {"type":"headless_error","payload":{"status":"error","sessionId":"cdede158-8c2f-4e4b-810b-676a16eab450","model":"openai.gpt-oss-20b-1:0","provider":"stepwise-model-openai-gpt-oss-20b-1-0-83b7d7f7","error":"Model 'openai/openai.gpt-oss-20b-1:0' is no longer available on this provider (it may have been deprecated or renamed).","durationMs":1061,"timedOut":false}}

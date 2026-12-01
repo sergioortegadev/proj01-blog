@@ -1,0 +1,2267 @@
+===== INTERACTIVE REFINEMENT START =====
+timestamp: 2026-11-30T17:04:10.719Z
+capability: producer
+session: producer
+stepId: producer
+executor: coda
+model: anthropic/claude-sonnet-5
+cwd: /Users/sergio.ortega/udemy-proy/sw-proj/proj01-blog
+===== TRANSCRIPT =====
+
+[system] Refinement session ready. Messages run through the configured executor protocol adapter.
+
+
+===== TURN 1 RAW START =====
+{"type":"agent_start","payload":{"turnId":"d01bf21d-d569-4df8-8095-5245349b051e"}}
+{"type":"turn_start","payload":{"turnId":"d01bf21d-d569-4df8-8095-5245349b051e"}}
+{"type":"error","payload":{"error":"Quota exceeded (code 154)","recoverable":false,"category":"billing","severity":"user_action","errorCode":"154"}}
+{"type":"turn_end","payload":{"turnId":"d01bf21d-d569-4df8-8095-5245349b051e","outcome":"discarded"}}
+{"type":"agent_end","payload":{"turnId":"d01bf21d-d569-4df8-8095-5245349b051e","breakReason":"no_tool_calls"}}
+{"type":"session_end","payload":{"sessionId":"7453ec1e-0cc0-490b-935a-78ea03ab5676"}}
+{"type":"headless_error","payload":{"status":"error","sessionId":"7453ec1e-0cc0-490b-935a-78ea03ab5676","model":"anthropic/claude-sonnet-5","provider":"stepwise-model-anthropic-claude-sonnet-5-03b9facf","error":"Quota exceeded (code 154)","durationMs":802,"timedOut":false}}
+
+===== TURN 1 RAW EXIT exitCode=1 =====
+
+===== TURN 2 RAW START =====
+{"type":"agent_start","payload":{"turnId":"530e70ef-db0b-4921-93d2-0ef17e5a8b2b"}}
+{"type":"turn_start","payload":{"turnId":"530e70ef-db0b-4921-93d2-0ef17e5a8b2b"}}
+{"type":"error","payload":{"error":"Quota exceeded (code 154)","recoverable":false,"category":"billing","severity":"user_action","errorCode":"154"}}
+{"type":"turn_end","payload":{"turnId":"530e70ef-db0b-4921-93d2-0ef17e5a8b2b","outcome":"discarded"}}
+{"type":"agent_end","payload":{"turnId":"530e70ef-db0b-4921-93d2-0ef17e5a8b2b","breakReason":"no_tool_calls"}}
+{"type":"session_end","payload":{"sessionId":"7453ec1e-0cc0-490b-935a-78ea03ab5676"}}
+{"type":"headless_error","payload":{"status":"error","sessionId":"7453ec1e-0cc0-490b-935a-78ea03ab5676","model":"anthropic/claude-sonnet-5","provider":"stepwise-model-anthropic-claude-sonnet-5-03b9facf","error":"Quota exceeded (code 154)","durationMs":818,"timedOut":false}}
+
+===== TURN 2 RAW EXIT exitCode=1 =====
+
+===== TURN 3 RAW START =====
+{"type":"agent_start","payload":{"turnId":"6e55d35b-dc75-4a17-8be4-a69df3bf9663"}}
+{"type":"turn_start","payload":{"turnId":"6e55d35b-dc75-4a17-8be4-a69df3bf9663"}}
+{"type":"error","payload":{"error":"Quota exceeded (code 154)","recoverable":false,"category":"billing","severity":"user_action","errorCode":"154"}}
+{"type":"turn_end","payload":{"turnId":"6e55d35b-dc75-4a17-8be4-a69df3bf9663","outcome":"discarded"}}
+{"type":"agent_end","payload":{"turnId":"6e55d35b-dc75-4a17-8be4-a69df3bf9663","breakReason":"no_tool_calls"}}
+{"type":"session_end","payload":{"sessionId":"7453ec1e-0cc0-490b-935a-78ea03ab5676"}}
+{"type":"headless_error","payload":{"status":"error","sessionId":"7453ec1e-0cc0-490b-935a-78ea03ab5676","model":"anthropic/claude-sonnet-5","provider":"stepwise-model-anthropic-claude-sonnet-5-03b9facf","error":"Quota exceeded (code 154)","durationMs":809,"timedOut":false}}
+
+===== TURN 3 RAW EXIT exitCode=1 =====
+
+===== TURN 4 RAW START =====
+{"type":"agent_start","payload":{"turnId":"5abb5c5a-4eb8-4ecc-9360-c9e771010ba9"}}
+{"type":"turn_start","payload":{"turnId":"5abb5c5a-4eb8-4ecc-9360-c9e771010ba9"}}
+{"type":"error","payload":{"error":"Quota exceeded (code 154)","recoverable":false,"category":"billing","severity":"user_action","errorCode":"154"}}
+{"type":"turn_end","payload":{"turnId":"5abb5c5a-4eb8-4ecc-9360-c9e771010ba9","outcome":"discarded"}}
+{"type":"agent_end","payload":{"turnId":"5abb5c5a-4eb8-4ecc-9360-c9e771010ba9","breakReason":"no_tool_calls"}}
+{"type":"session_end","payload":{"sessionId":"7453ec1e-0cc0-490b-935a-78ea03ab5676"}}
+{"type":"headless_error","payload":{"status":"error","sessionId":"7453ec1e-0cc0-490b-935a-78ea03ab5676","model":"anthropic/claude-sonnet-5","provider":"stepwise-model-anthropic-claude-sonnet-5-03b9facf","error":"Quota exceeded (code 154)","durationMs":863,"timedOut":false}}
+
+===== TURN 4 RAW EXIT exitCode=1 =====
+
+===== TURN 5 RAW START =====
+{"type":"agent_start","payload":{"turnId":"febff833-2b03-4f91-8f50-cf2340a7ced3"}}
+{"type":"turn_start","payload":{"turnId":"febff833-2b03-4f91-8f50-cf2340a7ced3"}}
+{"type":"error","payload":{"error":"Quota exceeded (code 154)","recoverable":false,"category":"billing","severity":"user_action","errorCode":"154"}}
+{"type":"turn_end","payload":{"turnId":"febff833-2b03-4f91-8f50-cf2340a7ced3","outcome":"discarded"}}
+{"type":"agent_end","payload":{"turnId":"febff833-2b03-4f91-8f50-cf2340a7ced3","breakReason":"no_tool_calls"}}
+{"type":"session_end","payload":{"sessionId":"7453ec1e-0cc0-490b-935a-78ea03ab5676"}}
+{"type":"headless_error","payload":{"status":"error","sessionId":"7453ec1e-0cc0-490b-935a-78ea03ab5676","model":"anthropic/claude-sonnet-5","provider":"stepwise-model-anthropic-claude-sonnet-5-03b9facf","error":"Quota exceeded (code 154)","durationMs":904,"timedOut":false}}
+
+===== TURN 5 RAW EXIT exitCode=1 =====
+
+===== TURN 6 RAW START =====
+{"type":"agent_start","payload":{"turnId":"757b3860-bd21-4e4b-a69c-7cdc48bf81b2"}}
+{"type":"turn_start","payload":{"turnId":"757b3860-bd21-4e4b-a69c-7cdc48bf81b2"}}
+{"type":"error","payload":{"error":"Quota exceeded (code 154)","recoverable":false,"category":"billing","severity":"user_action","errorCode":"154"}}
+{"type":"turn_end","payload":{"turnId":"757b3860-bd21-4e4b-a69c-7cdc48bf81b2","outcome":"discarded"}}
+{"type":"agent_end","payload":{"turnId":"757b3860-bd21-4e4b-a69c-7cdc48bf81b2","breakReason":"no_tool_calls"}}
+{"type":"session_end","payload":{"sessionId":"7453ec1e-0cc0-490b-935a-78ea03ab5676"}}
+{"type":"headless_error","payload":{"status":"error","sessionId":"7453ec1e-0cc0-490b-935a-78ea03ab5676","model":"anthropic/claude-sonnet-5","provider":"stepwise-model-anthropic-claude-sonnet-5-03b9facf","error":"Quota exceeded (code 154)","durationMs":811,"timedOut":false}}
+
+===== TURN 6 RAW EXIT exitCode=1 =====
+
+===== TURN 7 RAW START =====
+{"type":"agent_start","payload":{"turnId":"3246fea9-cdee-4bf1-af11-69c5ae5a8533"}}
+{"type":"turn_start","payload":{"turnId":"3246fea9-cdee-4bf1-af11-69c5ae5a8533"}}
+{"type":"error","payload":{"error":"Quota exceeded (code 154)","recoverable":false,"category":"billing","severity":"user_action","errorCode":"154"}}
+{"type":"turn_end","payload":{"turnId":"3246fea9-cdee-4bf1-af11-69c5ae5a8533","outcome":"discarded"}}
+{"type":"agent_end","payload":{"turnId":"3246fea9-cdee-4bf1-af11-69c5ae5a8533","breakReason":"no_tool_calls"}}
+{"type":"session_end","payload":{"sessionId":"7453ec1e-0cc0-490b-935a-78ea03ab5676"}}
+{"type":"headless_error","payload":{"status":"error","sessionId":"7453ec1e-0cc0-490b-935a-78ea03ab5676","model":"anthropic/claude-sonnet-5","provider":"stepwise-model-anthropic-claude-sonnet-5-03b9facf","error":"Quota exceeded (code 154)","durationMs":787,"timedOut":false}}
+
+===== TURN 7 RAW EXIT exitCode=1 =====
+
+===== TURN 8 RAW START =====
+{"type":"agent_start","payload":{"turnId":"f854a554-7924-42e9-bdfa-7c6ac110d353"}}
+{"type":"turn_start","payload":{"turnId":"f854a554-7924-42e9-bdfa-7c6ac110d353"}}
+{"type":"error","payload":{"error":"Quota exceeded (code 154)","recoverable":false,"category":"billing","severity":"user_action","errorCode":"154"}}
+{"type":"turn_end","payload":{"turnId":"f854a554-7924-42e9-bdfa-7c6ac110d353","outcome":"discarded"}}
+{"type":"agent_end","payload":{"turnId":"f854a554-7924-42e9-bdfa-7c6ac110d353","breakReason":"no_tool_calls"}}
+{"type":"session_end","payload":{"sessionId":"7453ec1e-0cc0-490b-935a-78ea03ab5676"}}
+{"type":"headless_error","payload":{"status":"error","sessionId":"7453ec1e-0cc0-490b-935a-78ea03ab5676","model":"anthropic/claude-sonnet-5","provider":"stepwise-model-anthropic-claude-sonnet-5-03b9facf","error":"Quota exceeded (code 154)","durationMs":813,"timedOut":false}}
+
+===== TURN 8 RAW EXIT exitCode=1 =====
+
+===== TURN 9 RAW START =====
+{"type":"agent_start","payload":{"turnId":"6dd87a52-bcf2-4290-a319-4808ae4f771f"}}
+{"type":"turn_start","payload":{"turnId":"6dd87a52-bcf2-4290-a319-4808ae4f771f"}}
+{"type":"error","payload":{"error":"Quota exceeded (code 154)","recoverable":false,"category":"billing","severity":"user_action","errorCode":"154"}}
+{"type":"turn_end","payload":{"turnId":"6dd87a52-bcf2-4290-a319-4808ae4f771f","outcome":"discarded"}}
+{"type":"agent_end","payload":{"turnId":"6dd87a52-bcf2-4290-a319-4808ae4f771f","breakReason":"no_tool_calls"}}
+{"type":"session_end","payload":{"sessionId":"7453ec1e-0cc0-490b-935a-78ea03ab5676"}}
+{"type":"headless_error","payload":{"status":"error","sessionId":"7453ec1e-0cc0-490b-935a-78ea03ab5676","model":"anthropic/claude-sonnet-5","provider":"stepwise-model-anthropic-claude-sonnet-5-03b9facf","error":"Quota exceeded (code 154)","durationMs":884,"timedOut":false}}
+
+===== TURN 9 RAW EXIT exitCode=1 =====
+
+===== TURN 10 RAW START =====
+{"type":"agent_start","payload":{"turnId":"12ce1996-fe7f-4e3d-b2cb-4957a74600c4"}}
+{"type":"turn_start","payload":{"turnId":"12ce1996-fe7f-4e3d-b2cb-4957a74600c4"}}
+{"type":"error","payload":{"error":"Quota exceeded (code 154)","recoverable":false,"category":"billing","severity":"user_action","errorCode":"154"}}
+{"type":"turn_end","payload":{"turnId":"12ce1996-fe7f-4e3d-b2cb-4957a74600c4","outcome":"discarded"}}
+{"type":"agent_end","payload":{"turnId":"12ce1996-fe7f-4e3d-b2cb-4957a74600c4","breakReason":"no_tool_calls"}}
+{"type":"session_end","payload":{"sessionId":"7453ec1e-0cc0-490b-935a-78ea03ab5676"}}
+{"type":"headless_error","payload":{"status":"error","sessionId":"7453ec1e-0cc0-490b-935a-78ea03ab5676","model":"anthropic/claude-sonnet-5","provider":"stepwise-model-anthropic-claude-sonnet-5-03b9facf","error":"Quota exceeded (code 154)","durationMs":800,"timedOut":false}}
+
+===== TURN 10 RAW EXIT exitCode=1 =====
+
+===== TURN 11 RAW START =====
+{"type":"agent_start","payload":{"turnId":"eb333e90-8cec-4886-877a-1c0cef577aa4"}}
+{"type":"turn_start","payload":{"turnId":"eb333e90-8cec-4886-877a-1c0cef577aa4"}}
+{"type":"error","payload":{"error":"Quota exceeded (code 154)","recoverable":false,"category":"billing","severity":"user_action","errorCode":"154"}}
+{"type":"turn_end","payload":{"turnId":"eb333e90-8cec-4886-877a-1c0cef577aa4","outcome":"discarded"}}
+{"type":"agent_end","payload":{"turnId":"eb333e90-8cec-4886-877a-1c0cef577aa4","breakReason":"no_tool_calls"}}
+{"type":"session_end","payload":{"sessionId":"7453ec1e-0cc0-490b-935a-78ea03ab5676"}}
+{"type":"headless_error","payload":{"status":"error","sessionId":"7453ec1e-0cc0-490b-935a-78ea03ab5676","model":"anthropic/claude-sonnet-5","provider":"stepwise-model-anthropic-claude-sonnet-5-03b9facf","error":"Quota exceeded (code 154)","durationMs":818,"timedOut":false}}
+
+===== TURN 11 RAW EXIT exitCode=1 =====
+
+===== TURN 12 RAW START =====
+{"type":"agent_start","payload":{"turnId":"1189ffed-e59a-4586-bde3-d4d279621593"}}
+{"type":"turn_start","payload":{"turnId":"1189ffed-e59a-4586-bde3-d4d279621593"}}
+{"type":"error","payload":{"error":"Quota exceeded (code 154)","recoverable":false,"category":"billing","severity":"user_action","errorCode":"154"}}
+{"type":"turn_end","payload":{"turnId":"1189ffed-e59a-4586-bde3-d4d279621593","outcome":"discarded"}}
+{"type":"agent_end","payload":{"turnId":"1189ffed-e59a-4586-bde3-d4d279621593","breakReason":"no_tool_calls"}}
+{"type":"session_end","payload":{"sessionId":"7453ec1e-0cc0-490b-935a-78ea03ab5676"}}
+{"type":"headless_error","payload":{"status":"error","sessionId":"7453ec1e-0cc0-490b-935a-78ea03ab5676","model":"anthropic/claude-sonnet-5","provider":"stepwise-model-anthropic-claude-sonnet-5-03b9facf","error":"Quota exceeded (code 154)","durationMs":785,"timedOut":false}}
+
+===== TURN 12 RAW EXIT exitCode=1 =====
+
+===== TURN 13 RAW START =====
+{"type":"agent_start","payload":{"turnId":"6bf22613-ae02-4718-b961-129445827c1a"}}
+{"type":"turn_start","payload":{"turnId":"6bf22613-ae02-4718-b961-129445827c1a"}}
+{"type":"error","payload":{"error":"Quota exceeded (code 154)","recoverable":false,"category":"billing","severity":"user_action","errorCode":"154"}}
+{"type":"turn_end","payload":{"turnId":"6bf22613-ae02-4718-b961-129445827c1a","outcome":"discarded"}}
+{"type":"agent_end","payload":{"turnId":"6bf22613-ae02-4718-b961-129445827c1a","breakReason":"no_tool_calls"}}
+{"type":"session_end","payload":{"sessionId":"7453ec1e-0cc0-490b-935a-78ea03ab5676"}}
+{"type":"headless_error","payload":{"status":"error","sessionId":"7453ec1e-0cc0-490b-935a-78ea03ab5676","model":"anthropic/claude-sonnet-5","provider":"stepwise-model-anthropic-claude-sonnet-5-03b9facf","error":"Quota exceeded (code 154)","durationMs":818,"timedOut":false}}
+
+===== TURN 13 RAW EXIT exitCode=1 =====
+
+===== TURN 14 RAW START =====
+{"type":"agent_start","payload":{"turnId":"4d95381c-dadd-4e17-a2b5-ef49707c39e2"}}
+{"type":"turn_start","payload":{"turnId":"4d95381c-dadd-4e17-a2b5-ef49707c39e2"}}
+{"type":"error","payload":{"error":"Quota exceeded (code 154)","recoverable":false,"category":"billing","severity":"user_action","errorCode":"154"}}
+{"type":"turn_end","payload":{"turnId":"4d95381c-dadd-4e17-a2b5-ef49707c39e2","outcome":"discarded"}}
+{"type":"agent_end","payload":{"turnId":"4d95381c-dadd-4e17-a2b5-ef49707c39e2","breakReason":"no_tool_calls"}}
+{"type":"session_end","payload":{"sessionId":"7453ec1e-0cc0-490b-935a-78ea03ab5676"}}
+{"type":"headless_error","payload":{"status":"error","sessionId":"7453ec1e-0cc0-490b-935a-78ea03ab5676","model":"anthropic/claude-sonnet-5","provider":"stepwise-model-anthropic-claude-sonnet-5-03b9facf","error":"Quota exceeded (code 154)","durationMs":935,"timedOut":false}}
+
+===== TURN 14 RAW EXIT exitCode=1 =====
+
+===== TURN 15 RAW START =====
+{"type":"agent_start","payload":{"turnId":"ba0c1f6e-8ff0-4d32-89e9-0d4bb77058e6"}}
+{"type":"turn_start","payload":{"turnId":"ba0c1f6e-8ff0-4d32-89e9-0d4bb77058e6"}}
+{"type":"error","payload":{"error":"Quota exceeded (code 154)","recoverable":false,"category":"billing","severity":"user_action","errorCode":"154"}}
+{"type":"turn_end","payload":{"turnId":"ba0c1f6e-8ff0-4d32-89e9-0d4bb77058e6","outcome":"discarded"}}
+{"type":"agent_end","payload":{"turnId":"ba0c1f6e-8ff0-4d32-89e9-0d4bb77058e6","breakReason":"no_tool_calls"}}
+{"type":"session_end","payload":{"sessionId":"7453ec1e-0cc0-490b-935a-78ea03ab5676"}}
+{"type":"headless_error","payload":{"status":"error","sessionId":"7453ec1e-0cc0-490b-935a-78ea03ab5676","model":"anthropic/claude-sonnet-5","provider":"stepwise-model-anthropic-claude-sonnet-5-03b9facf","error":"Quota exceeded (code 154)","durationMs":802,"timedOut":false}}
+
+===== TURN 15 RAW EXIT exitCode=1 =====
+
+===== TURN 16 RAW START =====
+{"type":"agent_start","payload":{"turnId":"c8dad4e6-5b86-47ba-904a-2ff9c101765e"}}
+{"type":"turn_start","payload":{"turnId":"c8dad4e6-5b86-47ba-904a-2ff9c101765e"}}
+{"type":"error","payload":{"error":"Quota exceeded (code 154)","recoverable":false,"category":"billing","severity":"user_action","errorCode":"154"}}
+{"type":"turn_end","payload":{"turnId":"c8dad4e6-5b86-47ba-904a-2ff9c101765e","outcome":"discarded"}}
+{"type":"agent_end","payload":{"turnId":"c8dad4e6-5b86-47ba-904a-2ff9c101765e","breakReason":"no_tool_calls"}}
+{"type":"session_end","payload":{"sessionId":"7453ec1e-0cc0-490b-935a-78ea03ab5676"}}
+{"type":"headless_error","payload":{"status":"error","sessionId":"7453ec1e-0cc0-490b-935a-78ea03ab5676","model":"anthropic/claude-sonnet-5","provider":"stepwise-model-anthropic-claude-sonnet-5-03b9facf","error":"Quota exceeded (code 154)","durationMs":857,"timedOut":false}}
+
+===== TURN 16 RAW EXIT exitCode=1 =====
+
+===== TURN 17 RAW START =====
+{"type":"agent_start","payload":{"turnId":"7310f550-dc10-4b99-a9d4-905e4a422653"}}
+{"type":"turn_start","payload":{"turnId":"7310f550-dc10-4b99-a9d4-905e4a422653"}}
+{"type":"error","payload":{"error":"Quota exceeded (code 154)","recoverable":false,"category":"billing","severity":"user_action","errorCode":"154"}}
+{"type":"turn_end","payload":{"turnId":"7310f550-dc10-4b99-a9d4-905e4a422653","outcome":"discarded"}}
+{"type":"agent_end","payload":{"turnId":"7310f550-dc10-4b99-a9d4-905e4a422653","breakReason":"no_tool_calls"}}
+{"type":"session_end","payload":{"sessionId":"7453ec1e-0cc0-490b-935a-78ea03ab5676"}}
+{"type":"headless_error","payload":{"status":"error","sessionId":"7453ec1e-0cc0-490b-935a-78ea03ab5676","model":"anthropic/claude-sonnet-5","provider":"stepwise-model-anthropic-claude-sonnet-5-03b9facf","error":"Quota exceeded (code 154)","durationMs":818,"timedOut":false}}
+
+===== TURN 17 RAW EXIT exitCode=1 =====
+
+===== TURN 18 RAW START =====
+{"type":"agent_start","payload":{"turnId":"d1ddf241-3c32-46b3-8e36-0440ffe9c270"}}
+{"type":"turn_start","payload":{"turnId":"d1ddf241-3c32-46b3-8e36-0440ffe9c270"}}
+{"type":"error","payload":{"error":"Quota exceeded (code 154)","recoverable":false,"category":"billing","severity":"user_action","errorCode":"154"}}
+{"type":"turn_end","payload":{"turnId":"d1ddf241-3c32-46b3-8e36-0440ffe9c270","outcome":"discarded"}}
+{"type":"agent_end","payload":{"turnId":"d1ddf241-3c32-46b3-8e36-0440ffe9c270","breakReason":"no_tool_calls"}}
+{"type":"session_end","payload":{"sessionId":"7453ec1e-0cc0-490b-935a-78ea03ab5676"}}
+{"type":"headless_error","payload":{"status":"error","sessionId":"7453ec1e-0cc0-490b-935a-78ea03ab5676","model":"anthropic/claude-sonnet-5","provider":"stepwise-model-anthropic-claude-sonnet-5-03b9facf","error":"Quota exceeded (code 154)","durationMs":811,"timedOut":false}}
+
+===== TURN 18 RAW EXIT exitCode=1 =====
+
+===== TURN 19 RAW START =====
+{"type":"agent_start","payload":{"turnId":"cae137b3-5feb-4050-9795-49efbaef7f6c"}}
+{"type":"turn_start","payload":{"turnId":"cae137b3-5feb-4050-9795-49efbaef7f6c"}}
+{"type":"error","payload":{"error":"Quota exceeded (code 154)","recoverable":false,"category":"billing","severity":"user_action","errorCode":"154"}}
+{"type":"turn_end","payload":{"turnId":"cae137b3-5feb-4050-9795-49efbaef7f6c","outcome":"discarded"}}
+{"type":"agent_end","payload":{"turnId":"cae137b3-5feb-4050-9795-49efbaef7f6c","breakReason":"no_tool_calls"}}
+{"type":"session_end","payload":{"sessionId":"7453ec1e-0cc0-490b-935a-78ea03ab5676"}}
+{"type":"headless_error","payload":{"status":"error","sessionId":"7453ec1e-0cc0-490b-935a-78ea03ab5676","model":"anthropic/claude-sonnet-5","provider":"stepwise-model-anthropic-claude-sonnet-5-03b9facf","error":"Quota exceeded (code 154)","durationMs":815,"timedOut":false}}
+
+===== TURN 19 RAW EXIT exitCode=1 =====
+
+===== TURN 20 RAW START =====
+{"type":"agent_start","payload":{"turnId":"97a177eb-f0f3-4c8e-9ac6-b017ebcd1fae"}}
+{"type":"turn_start","payload":{"turnId":"97a177eb-f0f3-4c8e-9ac6-b017ebcd1fae"}}
+{"type":"error","payload":{"error":"Quota exceeded (code 154)","recoverable":false,"category":"billing","severity":"user_action","errorCode":"154"}}
+{"type":"turn_end","payload":{"turnId":"97a177eb-f0f3-4c8e-9ac6-b017ebcd1fae","outcome":"discarded"}}
+{"type":"agent_end","payload":{"turnId":"97a177eb-f0f3-4c8e-9ac6-b017ebcd1fae","breakReason":"no_tool_calls"}}
+{"type":"session_end","payload":{"sessionId":"7453ec1e-0cc0-490b-935a-78ea03ab5676"}}
+{"type":"headless_error","payload":{"status":"error","sessionId":"7453ec1e-0cc0-490b-935a-78ea03ab5676","model":"anthropic/claude-sonnet-5","provider":"stepwise-model-anthropic-claude-sonnet-5-03b9facf","error":"Quota exceeded (code 154)","durationMs":813,"timedOut":false}}
+
+===== TURN 20 RAW EXIT exitCode=1 =====
+
+===== TURN 21 RAW START =====
+{"type":"agent_start","payload":{"turnId":"ad1e4d04-d1ad-488c-a0a0-39b197b79c53"}}
+{"type":"turn_start","payload":{"turnId":"ad1e4d04-d1ad-488c-a0a0-39b197b79c53"}}
+{"type":"error","payload":{"error":"Quota exceeded (code 154)","recoverable":false,"category":"billing","severity":"user_action","errorCode":"154"}}
+{"type":"turn_end","payload":{"turnId":"ad1e4d04-d1ad-488c-a0a0-39b197b79c53","outcome":"discarded"}}
+{"type":"agent_end","payload":{"turnId":"ad1e4d04-d1ad-488c-a0a0-39b197b79c53","breakReason":"no_tool_calls"}}
+{"type":"session_end","payload":{"sessionId":"7453ec1e-0cc0-490b-935a-78ea03ab5676"}}
+{"type":"headless_error","payload":{"status":"error","sessionId":"7453ec1e-0cc0-490b-935a-78ea03ab5676","model":"anthropic/claude-sonnet-5","provider":"stepwise-model-anthropic-claude-sonnet-5-03b9facf","error":"Quota exceeded (code 154)","durationMs":810,"timedOut":false}}
+
+===== TURN 21 RAW EXIT exitCode=1 =====
+
+===== TURN 22 RAW START =====
+{"type":"agent_start","payload":{"turnId":"227f6ed1-8dc6-4eef-b478-7d8647d163c9"}}
+{"type":"turn_start","payload":{"turnId":"227f6ed1-8dc6-4eef-b478-7d8647d163c9"}}
+{"type":"error","payload":{"error":"Quota exceeded (code 154)","recoverable":false,"category":"billing","severity":"user_action","errorCode":"154"}}
+{"type":"turn_end","payload":{"turnId":"227f6ed1-8dc6-4eef-b478-7d8647d163c9","outcome":"discarded"}}
+{"type":"agent_end","payload":{"turnId":"227f6ed1-8dc6-4eef-b478-7d8647d163c9","breakReason":"no_tool_calls"}}
+{"type":"session_end","payload":{"sessionId":"7453ec1e-0cc0-490b-935a-78ea03ab5676"}}
+{"type":"headless_error","payload":{"status":"error","sessionId":"7453ec1e-0cc0-490b-935a-78ea03ab5676","model":"anthropic/claude-sonnet-5","provider":"stepwise-model-anthropic-claude-sonnet-5-03b9facf","error":"Quota exceeded (code 154)","durationMs":821,"timedOut":false}}
+
+===== TURN 22 RAW EXIT exitCode=1 =====
+
+===== TURN 23 RAW START =====
+{"type":"agent_start","payload":{"turnId":"cd3431a1-7f3c-4d6b-bdc2-f7962fc60ecf"}}
+{"type":"turn_start","payload":{"turnId":"cd3431a1-7f3c-4d6b-bdc2-f7962fc60ecf"}}
+{"type":"error","payload":{"error":"Quota exceeded (code 154)","recoverable":false,"category":"billing","severity":"user_action","errorCode":"154"}}
+{"type":"turn_end","payload":{"turnId":"cd3431a1-7f3c-4d6b-bdc2-f7962fc60ecf","outcome":"discarded"}}
+{"type":"agent_end","payload":{"turnId":"cd3431a1-7f3c-4d6b-bdc2-f7962fc60ecf","breakReason":"no_tool_calls"}}
+{"type":"session_end","payload":{"sessionId":"7453ec1e-0cc0-490b-935a-78ea03ab5676"}}
+{"type":"headless_error","payload":{"status":"error","sessionId":"7453ec1e-0cc0-490b-935a-78ea03ab5676","model":"anthropic/claude-sonnet-5","provider":"stepwise-model-anthropic-claude-sonnet-5-03b9facf","error":"Quota exceeded (code 154)","durationMs":811,"timedOut":false}}
+
+===== TURN 23 RAW EXIT exitCode=1 =====
+
+===== TURN 24 RAW START =====
+{"type":"agent_start","payload":{"turnId":"ca0d6ad3-0b3a-4d43-8007-539112d75d64"}}
+{"type":"turn_start","payload":{"turnId":"ca0d6ad3-0b3a-4d43-8007-539112d75d64"}}
+{"type":"error","payload":{"error":"Quota exceeded (code 154)","recoverable":false,"category":"billing","severity":"user_action","errorCode":"154"}}
+{"type":"turn_end","payload":{"turnId":"ca0d6ad3-0b3a-4d43-8007-539112d75d64","outcome":"discarded"}}
+{"type":"agent_end","payload":{"turnId":"ca0d6ad3-0b3a-4d43-8007-539112d75d64","breakReason":"no_tool_calls"}}
+{"type":"session_end","payload":{"sessionId":"7453ec1e-0cc0-490b-935a-78ea03ab5676"}}
+{"type":"headless_error","payload":{"status":"error","sessionId":"7453ec1e-0cc0-490b-935a-78ea03ab5676","model":"anthropic/claude-sonnet-5","provider":"stepwise-model-anthropic-claude-sonnet-5-03b9facf","error":"Quota exceeded (code 154)","durationMs":892,"timedOut":false}}
+
+===== TURN 24 RAW EXIT exitCode=1 =====
+
+===== TURN 25 RAW START =====
+{"type":"agent_start","payload":{"turnId":"6700b449-9591-484e-b579-478b38b245d4"}}
+{"type":"turn_start","payload":{"turnId":"6700b449-9591-484e-b579-478b38b245d4"}}
+{"type":"error","payload":{"error":"Quota exceeded (code 154)","recoverable":false,"category":"billing","severity":"user_action","errorCode":"154"}}
+{"type":"turn_end","payload":{"turnId":"6700b449-9591-484e-b579-478b38b245d4","outcome":"discarded"}}
+{"type":"agent_end","payload":{"turnId":"6700b449-9591-484e-b579-478b38b245d4","breakReason":"no_tool_calls"}}
+{"type":"session_end","payload":{"sessionId":"7453ec1e-0cc0-490b-935a-78ea03ab5676"}}
+{"type":"headless_error","payload":{"status":"error","sessionId":"7453ec1e-0cc0-490b-935a-78ea03ab5676","model":"anthropic/claude-sonnet-5","provider":"stepwise-model-anthropic-claude-sonnet-5-03b9facf","error":"Quota exceeded (code 154)","durationMs":859,"timedOut":false}}
+
+===== TURN 25 RAW EXIT exitCode=1 =====
+
+===== TURN 26 RAW START =====
+{"type":"agent_start","payload":{"turnId":"ccca8a23-4cce-48b3-b5d8-ddddf85ade35"}}
+{"type":"turn_start","payload":{"turnId":"ccca8a23-4cce-48b3-b5d8-ddddf85ade35"}}
+{"type":"error","payload":{"error":"Quota exceeded (code 154)","recoverable":false,"category":"billing","severity":"user_action","errorCode":"154"}}
+{"type":"turn_end","payload":{"turnId":"ccca8a23-4cce-48b3-b5d8-ddddf85ade35","outcome":"discarded"}}
+{"type":"agent_end","payload":{"turnId":"ccca8a23-4cce-48b3-b5d8-ddddf85ade35","breakReason":"no_tool_calls"}}
+{"type":"session_end","payload":{"sessionId":"7453ec1e-0cc0-490b-935a-78ea03ab5676"}}
+{"type":"headless_error","payload":{"status":"error","sessionId":"7453ec1e-0cc0-490b-935a-78ea03ab5676","model":"anthropic/claude-sonnet-5","provider":"stepwise-model-anthropic-claude-sonnet-5-03b9facf","error":"Quota exceeded (code 154)","durationMs":805,"timedOut":false}}
+
+===== TURN 26 RAW EXIT exitCode=1 =====
+
+===== TURN 27 RAW START =====
+{"type":"agent_start","payload":{"turnId":"00f2cda5-d577-4682-84d3-aa7685c3f7a4"}}
+{"type":"turn_start","payload":{"turnId":"00f2cda5-d577-4682-84d3-aa7685c3f7a4"}}
+{"type":"error","payload":{"error":"Quota exceeded (code 154)","recoverable":false,"category":"billing","severity":"user_action","errorCode":"154"}}
+{"type":"turn_end","payload":{"turnId":"00f2cda5-d577-4682-84d3-aa7685c3f7a4","outcome":"discarded"}}
+{"type":"agent_end","payload":{"turnId":"00f2cda5-d577-4682-84d3-aa7685c3f7a4","breakReason":"no_tool_calls"}}
+{"type":"session_end","payload":{"sessionId":"7453ec1e-0cc0-490b-935a-78ea03ab5676"}}
+{"type":"headless_error","payload":{"status":"error","sessionId":"7453ec1e-0cc0-490b-935a-78ea03ab5676","model":"anthropic/claude-sonnet-5","provider":"stepwise-model-anthropic-claude-sonnet-5-03b9facf","error":"Quota exceeded (code 154)","durationMs":817,"timedOut":false}}
+
+===== TURN 27 RAW EXIT exitCode=1 =====
+
+===== TURN 28 RAW START =====
+{"type":"agent_start","payload":{"turnId":"8d986fbb-b799-4148-80f9-b06bd2f5ead1"}}
+{"type":"turn_start","payload":{"turnId":"8d986fbb-b799-4148-80f9-b06bd2f5ead1"}}
+{"type":"error","payload":{"error":"Quota exceeded (code 154)","recoverable":false,"category":"billing","severity":"user_action","errorCode":"154"}}
+{"type":"turn_end","payload":{"turnId":"8d986fbb-b799-4148-80f9-b06bd2f5ead1","outcome":"discarded"}}
+{"type":"agent_end","payload":{"turnId":"8d986fbb-b799-4148-80f9-b06bd2f5ead1","breakReason":"no_tool_calls"}}
+{"type":"session_end","payload":{"sessionId":"7453ec1e-0cc0-490b-935a-78ea03ab5676"}}
+{"type":"headless_error","payload":{"status":"error","sessionId":"7453ec1e-0cc0-490b-935a-78ea03ab5676","model":"anthropic/claude-sonnet-5","provider":"stepwise-model-anthropic-claude-sonnet-5-03b9facf","error":"Quota exceeded (code 154)","durationMs":3162,"timedOut":false}}
+
+===== TURN 28 RAW EXIT exitCode=1 =====
+
+===== TURN 29 RAW START =====
+{"type":"agent_start","payload":{"turnId":"3c6ff102-f26f-47aa-9fe9-e25b760c4265"}}
+{"type":"turn_start","payload":{"turnId":"3c6ff102-f26f-47aa-9fe9-e25b760c4265"}}
+{"type":"error","payload":{"error":"Quota exceeded (code 154)","recoverable":false,"category":"billing","severity":"user_action","errorCode":"154"}}
+{"type":"turn_end","payload":{"turnId":"3c6ff102-f26f-47aa-9fe9-e25b760c4265","outcome":"discarded"}}
+{"type":"agent_end","payload":{"turnId":"3c6ff102-f26f-47aa-9fe9-e25b760c4265","breakReason":"no_tool_calls"}}
+{"type":"session_end","payload":{"sessionId":"7453ec1e-0cc0-490b-935a-78ea03ab5676"}}
+{"type":"headless_error","payload":{"status":"error","sessionId":"7453ec1e-0cc0-490b-935a-78ea03ab5676","model":"anthropic/claude-sonnet-5","provider":"stepwise-model-anthropic-claude-sonnet-5-03b9facf","error":"Quota exceeded (code 154)","durationMs":798,"timedOut":false}}
+
+===== TURN 29 RAW EXIT exitCode=1 =====
+
+===== TURN 30 RAW START =====
+{"type":"agent_start","payload":{"turnId":"0aeb7b7f-ba77-4497-bd59-0d154a7df83c"}}
+{"type":"turn_start","payload":{"turnId":"0aeb7b7f-ba77-4497-bd59-0d154a7df83c"}}
+{"type":"error","payload":{"error":"Quota exceeded (code 154)","recoverable":false,"category":"billing","severity":"user_action","errorCode":"154"}}
+{"type":"turn_end","payload":{"turnId":"0aeb7b7f-ba77-4497-bd59-0d154a7df83c","outcome":"discarded"}}
+{"type":"agent_end","payload":{"turnId":"0aeb7b7f-ba77-4497-bd59-0d154a7df83c","breakReason":"no_tool_calls"}}
+{"type":"session_end","payload":{"sessionId":"7453ec1e-0cc0-490b-935a-78ea03ab5676"}}
+{"type":"headless_error","payload":{"status":"error","sessionId":"7453ec1e-0cc0-490b-935a-78ea03ab5676","model":"anthropic/claude-sonnet-5","provider":"stepwise-model-anthropic-claude-sonnet-5-03b9facf","error":"Quota exceeded (code 154)","durationMs":813,"timedOut":false}}
+
+===== TURN 30 RAW EXIT exitCode=1 =====
+
+===== TURN 31 RAW START =====
+{"type":"agent_start","payload":{"turnId":"05223e95-2465-4b05-96d6-ad5e291d86fa"}}
+{"type":"turn_start","payload":{"turnId":"05223e95-2465-4b05-96d6-ad5e291d86fa"}}
+{"type":"error","payload":{"error":"Quota exceeded (code 154)","recoverable":false,"category":"billing","severity":"user_action","errorCode":"154"}}
+{"type":"turn_end","payload":{"turnId":"05223e95-2465-4b05-96d6-ad5e291d86fa","outcome":"discarded"}}
+{"type":"agent_end","payload":{"turnId":"05223e95-2465-4b05-96d6-ad5e291d86fa","breakReason":"no_tool_calls"}}
+{"type":"session_end","payload":{"sessionId":"7453ec1e-0cc0-490b-935a-78ea03ab5676"}}
+{"type":"headless_error","payload":{"status":"error","sessionId":"7453ec1e-0cc0-490b-935a-78ea03ab5676","model":"anthropic/claude-sonnet-5","provider":"stepwise-model-anthropic-claude-sonnet-5-03b9facf","error":"Quota exceeded (code 154)","durationMs":840,"timedOut":false}}
+
+===== TURN 31 RAW EXIT exitCode=1 =====
+
+===== TURN 32 RAW START =====
+{"type":"agent_start","payload":{"turnId":"6cabc118-1c28-40fb-aa7f-640e48657ed5"}}
+{"type":"turn_start","payload":{"turnId":"6cabc118-1c28-40fb-aa7f-640e48657ed5"}}
+{"type":"error","payload":{"error":"Quota exceeded (code 154)","recoverable":false,"category":"billing","severity":"user_action","errorCode":"154"}}
+{"type":"turn_end","payload":{"turnId":"6cabc118-1c28-40fb-aa7f-640e48657ed5","outcome":"discarded"}}
+{"type":"agent_end","payload":{"turnId":"6cabc118-1c28-40fb-aa7f-640e48657ed5","breakReason":"no_tool_calls"}}
+{"type":"session_end","payload":{"sessionId":"7453ec1e-0cc0-490b-935a-78ea03ab5676"}}
+{"type":"headless_error","payload":{"status":"error","sessionId":"7453ec1e-0cc0-490b-935a-78ea03ab5676","model":"anthropic/claude-sonnet-5","provider":"stepwise-model-anthropic-claude-sonnet-5-03b9facf","error":"Quota exceeded (code 154)","durationMs":854,"timedOut":false}}
+
+===== TURN 32 RAW EXIT exitCode=1 =====
+
+===== TURN 33 RAW START =====
+{"type":"agent_start","payload":{"turnId":"bac3d0c9-56c9-4fe5-8b61-24f038f88ccf"}}
+{"type":"turn_start","payload":{"turnId":"bac3d0c9-56c9-4fe5-8b61-24f038f88ccf"}}
+{"type":"error","payload":{"error":"Quota exceeded (code 154)","recoverable":false,"category":"billing","severity":"user_action","errorCode":"154"}}
+{"type":"turn_end","payload":{"turnId":"bac3d0c9-56c9-4fe5-8b61-24f038f88ccf","outcome":"discarded"}}
+{"type":"agent_end","payload":{"turnId":"bac3d0c9-56c9-4fe5-8b61-24f038f88ccf","breakReason":"no_tool_calls"}}
+{"type":"session_end","payload":{"sessionId":"7453ec1e-0cc0-490b-935a-78ea03ab5676"}}
+{"type":"headless_error","payload":{"status":"error","sessionId":"7453ec1e-0cc0-490b-935a-78ea03ab5676","model":"anthropic/claude-sonnet-5","provider":"stepwise-model-anthropic-claude-sonnet-5-03b9facf","error":"Quota exceeded (code 154)","durationMs":826,"timedOut":false}}
+
+===== TURN 33 RAW EXIT exitCode=1 =====
+
+===== TURN 34 RAW START =====
+{"type":"agent_start","payload":{"turnId":"013a6d2c-e3f7-4d54-9238-4eeb0dccdadc"}}
+{"type":"turn_start","payload":{"turnId":"013a6d2c-e3f7-4d54-9238-4eeb0dccdadc"}}
+{"type":"error","payload":{"error":"Quota exceeded (code 154)","recoverable":false,"category":"billing","severity":"user_action","errorCode":"154"}}
+{"type":"turn_end","payload":{"turnId":"013a6d2c-e3f7-4d54-9238-4eeb0dccdadc","outcome":"discarded"}}
+{"type":"agent_end","payload":{"turnId":"013a6d2c-e3f7-4d54-9238-4eeb0dccdadc","breakReason":"no_tool_calls"}}
+{"type":"session_end","payload":{"sessionId":"7453ec1e-0cc0-490b-935a-78ea03ab5676"}}
+{"type":"headless_error","payload":{"status":"error","sessionId":"7453ec1e-0cc0-490b-935a-78ea03ab5676","model":"anthropic/claude-sonnet-5","provider":"stepwise-model-anthropic-claude-sonnet-5-03b9facf","error":"Quota exceeded (code 154)","durationMs":838,"timedOut":false}}
+
+===== TURN 34 RAW EXIT exitCode=1 =====
+
+===== TURN 35 RAW START =====
+{"type":"agent_start","payload":{"turnId":"6bf9288e-23d5-4721-b9fd-71355d5920af"}}
+{"type":"turn_start","payload":{"turnId":"6bf9288e-23d5-4721-b9fd-71355d5920af"}}
+{"type":"error","payload":{"error":"Quota exceeded (code 154)","recoverable":false,"category":"billing","severity":"user_action","errorCode":"154"}}
+{"type":"turn_end","payload":{"turnId":"6bf9288e-23d5-4721-b9fd-71355d5920af","outcome":"discarded"}}
+{"type":"agent_end","payload":{"turnId":"6bf9288e-23d5-4721-b9fd-71355d5920af","breakReason":"no_tool_calls"}}
+{"type":"session_end","payload":{"sessionId":"7453ec1e-0cc0-490b-935a-78ea03ab5676"}}
+{"type":"headless_error","payload":{"status":"error","sessionId":"7453ec1e-0cc0-490b-935a-78ea03ab5676","model":"anthropic/claude-sonnet-5","provider":"stepwise-model-anthropic-claude-sonnet-5-03b9facf","error":"Quota exceeded (code 154)","durationMs":796,"timedOut":false}}
+
+===== TURN 35 RAW EXIT exitCode=1 =====
+
+===== TURN 36 RAW START =====
+{"type":"agent_start","payload":{"turnId":"093ec63b-986f-4828-bd16-6c89fcc5e7be"}}
+{"type":"turn_start","payload":{"turnId":"093ec63b-986f-4828-bd16-6c89fcc5e7be"}}
+{"type":"error","payload":{"error":"Quota exceeded (code 154)","recoverable":false,"category":"billing","severity":"user_action","errorCode":"154"}}
+{"type":"turn_end","payload":{"turnId":"093ec63b-986f-4828-bd16-6c89fcc5e7be","outcome":"discarded"}}
+{"type":"agent_end","payload":{"turnId":"093ec63b-986f-4828-bd16-6c89fcc5e7be","breakReason":"no_tool_calls"}}
+{"type":"session_end","payload":{"sessionId":"7453ec1e-0cc0-490b-935a-78ea03ab5676"}}
+{"type":"headless_error","payload":{"status":"error","sessionId":"7453ec1e-0cc0-490b-935a-78ea03ab5676","model":"anthropic/claude-sonnet-5","provider":"stepwise-model-anthropic-claude-sonnet-5-03b9facf","error":"Quota exceeded (code 154)","durationMs":882,"timedOut":false}}
+
+===== TURN 36 RAW EXIT exitCode=1 =====
+
+===== TURN 37 RAW START =====
+{"type":"agent_start","payload":{"turnId":"0aceb1ed-498b-4044-a51c-43c1ad094e40"}}
+{"type":"turn_start","payload":{"turnId":"0aceb1ed-498b-4044-a51c-43c1ad094e40"}}
+{"type":"error","payload":{"error":"Quota exceeded (code 154)","recoverable":false,"category":"billing","severity":"user_action","errorCode":"154"}}
+{"type":"turn_end","payload":{"turnId":"0aceb1ed-498b-4044-a51c-43c1ad094e40","outcome":"discarded"}}
+{"type":"agent_end","payload":{"turnId":"0aceb1ed-498b-4044-a51c-43c1ad094e40","breakReason":"no_tool_calls"}}
+{"type":"session_end","payload":{"sessionId":"7453ec1e-0cc0-490b-935a-78ea03ab5676"}}
+{"type":"headless_error","payload":{"status":"error","sessionId":"7453ec1e-0cc0-490b-935a-78ea03ab5676","model":"anthropic/claude-sonnet-5","provider":"stepwise-model-anthropic-claude-sonnet-5-03b9facf","error":"Quota exceeded (code 154)","durationMs":816,"timedOut":false}}
+
+===== TURN 37 RAW EXIT exitCode=1 =====
+
+===== TURN 38 RAW START =====
+{"type":"agent_start","payload":{"turnId":"b7c684af-17f3-4104-9657-61cd7728663a"}}
+{"type":"turn_start","payload":{"turnId":"b7c684af-17f3-4104-9657-61cd7728663a"}}
+{"type":"error","payload":{"error":"Quota exceeded (code 154)","recoverable":false,"category":"billing","severity":"user_action","errorCode":"154"}}
+{"type":"turn_end","payload":{"turnId":"b7c684af-17f3-4104-9657-61cd7728663a","outcome":"discarded"}}
+{"type":"agent_end","payload":{"turnId":"b7c684af-17f3-4104-9657-61cd7728663a","breakReason":"no_tool_calls"}}
+{"type":"session_end","payload":{"sessionId":"7453ec1e-0cc0-490b-935a-78ea03ab5676"}}
+{"type":"headless_error","payload":{"status":"error","sessionId":"7453ec1e-0cc0-490b-935a-78ea03ab5676","model":"anthropic/claude-sonnet-5","provider":"stepwise-model-anthropic-claude-sonnet-5-03b9facf","error":"Quota exceeded (code 154)","durationMs":827,"timedOut":false}}
+
+===== TURN 38 RAW EXIT exitCode=1 =====
+
+===== TURN 39 RAW START =====
+{"type":"agent_start","payload":{"turnId":"c2aab0de-c8f0-4276-b704-5768d6b45be8"}}
+{"type":"turn_start","payload":{"turnId":"c2aab0de-c8f0-4276-b704-5768d6b45be8"}}
+{"type":"error","payload":{"error":"Quota exceeded (code 154)","recoverable":false,"category":"billing","severity":"user_action","errorCode":"154"}}
+{"type":"turn_end","payload":{"turnId":"c2aab0de-c8f0-4276-b704-5768d6b45be8","outcome":"discarded"}}
+{"type":"agent_end","payload":{"turnId":"c2aab0de-c8f0-4276-b704-5768d6b45be8","breakReason":"no_tool_calls"}}
+{"type":"session_end","payload":{"sessionId":"7453ec1e-0cc0-490b-935a-78ea03ab5676"}}
+{"type":"headless_error","payload":{"status":"error","sessionId":"7453ec1e-0cc0-490b-935a-78ea03ab5676","model":"anthropic/claude-sonnet-5","provider":"stepwise-model-anthropic-claude-sonnet-5-03b9facf","error":"Quota exceeded (code 154)","durationMs":815,"timedOut":false}}
+
+===== TURN 39 RAW EXIT exitCode=1 =====
+
+===== TURN 40 RAW START =====
+{"type":"agent_start","payload":{"turnId":"0f437310-704e-42e9-8179-8612ba31f408"}}
+{"type":"turn_start","payload":{"turnId":"0f437310-704e-42e9-8179-8612ba31f408"}}
+{"type":"error","payload":{"error":"Quota exceeded (code 154)","recoverable":false,"category":"billing","severity":"user_action","errorCode":"154"}}
+{"type":"turn_end","payload":{"turnId":"0f437310-704e-42e9-8179-8612ba31f408","outcome":"discarded"}}
+{"type":"agent_end","payload":{"turnId":"0f437310-704e-42e9-8179-8612ba31f408","breakReason":"no_tool_calls"}}
+{"type":"session_end","payload":{"sessionId":"7453ec1e-0cc0-490b-935a-78ea03ab5676"}}
+{"type":"headless_error","payload":{"status":"error","sessionId":"7453ec1e-0cc0-490b-935a-78ea03ab5676","model":"anthropic/claude-sonnet-5","provider":"stepwise-model-anthropic-claude-sonnet-5-03b9facf","error":"Quota exceeded (code 154)","durationMs":1737,"timedOut":false}}
+
+===== TURN 40 RAW EXIT exitCode=1 =====
+
+===== TURN 41 RAW START =====
+{"type":"agent_start","payload":{"turnId":"05f38d8c-fcc5-4d5c-bf84-da9b856c7599"}}
+{"type":"turn_start","payload":{"turnId":"05f38d8c-fcc5-4d5c-bf84-da9b856c7599"}}
+{"type":"error","payload":{"error":"Quota exceeded (code 154)","recoverable":false,"category":"billing","severity":"user_action","errorCode":"154"}}
+{"type":"turn_end","payload":{"turnId":"05f38d8c-fcc5-4d5c-bf84-da9b856c7599","outcome":"discarded"}}
+{"type":"agent_end","payload":{"turnId":"05f38d8c-fcc5-4d5c-bf84-da9b856c7599","breakReason":"no_tool_calls"}}
+{"type":"session_end","payload":{"sessionId":"7453ec1e-0cc0-490b-935a-78ea03ab5676"}}
+{"type":"headless_error","payload":{"status":"error","sessionId":"7453ec1e-0cc0-490b-935a-78ea03ab5676","model":"anthropic/claude-sonnet-5","provider":"stepwise-model-anthropic-claude-sonnet-5-03b9facf","error":"Quota exceeded (code 154)","durationMs":970,"timedOut":false}}
+
+===== TURN 41 RAW EXIT exitCode=1 =====
+
+===== TURN 42 RAW START =====
+{"type":"agent_start","payload":{"turnId":"97024a03-919a-472f-82c9-8c1a1129adec"}}
+{"type":"turn_start","payload":{"turnId":"97024a03-919a-472f-82c9-8c1a1129adec"}}
+{"type":"error","payload":{"error":"Quota exceeded (code 154)","recoverable":false,"category":"billing","severity":"user_action","errorCode":"154"}}
+{"type":"turn_end","payload":{"turnId":"97024a03-919a-472f-82c9-8c1a1129adec","outcome":"discarded"}}
+{"type":"agent_end","payload":{"turnId":"97024a03-919a-472f-82c9-8c1a1129adec","breakReason":"no_tool_calls"}}
+{"type":"session_end","payload":{"sessionId":"7453ec1e-0cc0-490b-935a-78ea03ab5676"}}
+{"type":"headless_error","payload":{"status":"error","sessionId":"7453ec1e-0cc0-490b-935a-78ea03ab5676","model":"anthropic/claude-sonnet-5","provider":"stepwise-model-anthropic-claude-sonnet-5-03b9facf","error":"Quota exceeded (code 154)","durationMs":959,"timedOut":false}}
+
+===== TURN 42 RAW EXIT exitCode=1 =====
+
+===== TURN 43 RAW START =====
+{"type":"agent_start","payload":{"turnId":"44b925d9-00f2-4a5c-8570-3da023dfcad6"}}
+{"type":"turn_start","payload":{"turnId":"44b925d9-00f2-4a5c-8570-3da023dfcad6"}}
+{"type":"error","payload":{"error":"Quota exceeded (code 154)","recoverable":false,"category":"billing","severity":"user_action","errorCode":"154"}}
+{"type":"turn_end","payload":{"turnId":"44b925d9-00f2-4a5c-8570-3da023dfcad6","outcome":"discarded"}}
+{"type":"agent_end","payload":{"turnId":"44b925d9-00f2-4a5c-8570-3da023dfcad6","breakReason":"no_tool_calls"}}
+{"type":"session_end","payload":{"sessionId":"7453ec1e-0cc0-490b-935a-78ea03ab5676"}}
+{"type":"headless_error","payload":{"status":"error","sessionId":"7453ec1e-0cc0-490b-935a-78ea03ab5676","model":"anthropic/claude-sonnet-5","provider":"stepwise-model-anthropic-claude-sonnet-5-03b9facf","error":"Quota exceeded (code 154)","durationMs":993,"timedOut":false}}
+
+===== TURN 43 RAW EXIT exitCode=1 =====
+
+===== TURN 44 RAW START =====
+{"type":"agent_start","payload":{"turnId":"5f30fb1a-4897-425a-a509-6cafd808f3ef"}}
+{"type":"turn_start","payload":{"turnId":"5f30fb1a-4897-425a-a509-6cafd808f3ef"}}
+{"type":"error","payload":{"error":"Quota exceeded (code 154)","recoverable":false,"category":"billing","severity":"user_action","errorCode":"154"}}
+{"type":"turn_end","payload":{"turnId":"5f30fb1a-4897-425a-a509-6cafd808f3ef","outcome":"discarded"}}
+{"type":"agent_end","payload":{"turnId":"5f30fb1a-4897-425a-a509-6cafd808f3ef","breakReason":"no_tool_calls"}}
+{"type":"session_end","payload":{"sessionId":"7453ec1e-0cc0-490b-935a-78ea03ab5676"}}
+{"type":"headless_error","payload":{"status":"error","sessionId":"7453ec1e-0cc0-490b-935a-78ea03ab5676","model":"anthropic/claude-sonnet-5","provider":"stepwise-model-anthropic-claude-sonnet-5-03b9facf","error":"Quota exceeded (code 154)","durationMs":1046,"timedOut":false}}
+
+===== TURN 44 RAW EXIT exitCode=1 =====
+
+===== TURN 45 RAW START =====
+{"type":"agent_start","payload":{"turnId":"f926e0f3-1e2d-415b-9b7e-fa7320507c4b"}}
+{"type":"turn_start","payload":{"turnId":"f926e0f3-1e2d-415b-9b7e-fa7320507c4b"}}
+{"type":"error","payload":{"error":"Quota exceeded (code 154)","recoverable":false,"category":"billing","severity":"user_action","errorCode":"154"}}
+{"type":"turn_end","payload":{"turnId":"f926e0f3-1e2d-415b-9b7e-fa7320507c4b","outcome":"discarded"}}
+{"type":"agent_end","payload":{"turnId":"f926e0f3-1e2d-415b-9b7e-fa7320507c4b","breakReason":"no_tool_calls"}}
+{"type":"session_end","payload":{"sessionId":"7453ec1e-0cc0-490b-935a-78ea03ab5676"}}
+{"type":"headless_error","payload":{"status":"error","sessionId":"7453ec1e-0cc0-490b-935a-78ea03ab5676","model":"anthropic/claude-sonnet-5","provider":"stepwise-model-anthropic-claude-sonnet-5-03b9facf","error":"Quota exceeded (code 154)","durationMs":973,"timedOut":false}}
+
+===== TURN 45 RAW EXIT exitCode=1 =====
+
+===== TURN 46 RAW START =====
+{"type":"agent_start","payload":{"turnId":"b83ebe0d-5e6c-4356-b223-1d2442c8eb7d"}}
+{"type":"turn_start","payload":{"turnId":"b83ebe0d-5e6c-4356-b223-1d2442c8eb7d"}}
+{"type":"error","payload":{"error":"Quota exceeded (code 154)","recoverable":false,"category":"billing","severity":"user_action","errorCode":"154"}}
+{"type":"turn_end","payload":{"turnId":"b83ebe0d-5e6c-4356-b223-1d2442c8eb7d","outcome":"discarded"}}
+{"type":"agent_end","payload":{"turnId":"b83ebe0d-5e6c-4356-b223-1d2442c8eb7d","breakReason":"no_tool_calls"}}
+{"type":"session_end","payload":{"sessionId":"7453ec1e-0cc0-490b-935a-78ea03ab5676"}}
+{"type":"headless_error","payload":{"status":"error","sessionId":"7453ec1e-0cc0-490b-935a-78ea03ab5676","model":"anthropic/claude-sonnet-5","provider":"stepwise-model-anthropic-claude-sonnet-5-03b9facf","error":"Quota exceeded (code 154)","durationMs":977,"timedOut":false}}
+
+===== TURN 46 RAW EXIT exitCode=1 =====
+
+===== TURN 47 RAW START =====
+{"type":"agent_start","payload":{"turnId":"1cf1fd47-b0af-4af7-9e65-fe8195093751"}}
+{"type":"turn_start","payload":{"turnId":"1cf1fd47-b0af-4af7-9e65-fe8195093751"}}
+{"type":"error","payload":{"error":"Quota exceeded (code 154)","recoverable":false,"category":"billing","severity":"user_action","errorCode":"154"}}
+{"type":"turn_end","payload":{"turnId":"1cf1fd47-b0af-4af7-9e65-fe8195093751","outcome":"discarded"}}
+{"type":"agent_end","payload":{"turnId":"1cf1fd47-b0af-4af7-9e65-fe8195093751","breakReason":"no_tool_calls"}}
+{"type":"session_end","payload":{"sessionId":"7453ec1e-0cc0-490b-935a-78ea03ab5676"}}
+{"type":"headless_error","payload":{"status":"error","sessionId":"7453ec1e-0cc0-490b-935a-78ea03ab5676","model":"anthropic/claude-sonnet-5","provider":"stepwise-model-anthropic-claude-sonnet-5-03b9facf","error":"Quota exceeded (code 154)","durationMs":1059,"timedOut":false}}
+
+===== TURN 47 RAW EXIT exitCode=1 =====
+
+===== TURN 48 RAW START =====
+{"type":"agent_start","payload":{"turnId":"5486d01d-37b5-4764-8287-0ef94244489b"}}
+{"type":"turn_start","payload":{"turnId":"5486d01d-37b5-4764-8287-0ef94244489b"}}
+{"type":"error","payload":{"error":"Quota exceeded (code 154)","recoverable":false,"category":"billing","severity":"user_action","errorCode":"154"}}
+{"type":"turn_end","payload":{"turnId":"5486d01d-37b5-4764-8287-0ef94244489b","outcome":"discarded"}}
+{"type":"agent_end","payload":{"turnId":"5486d01d-37b5-4764-8287-0ef94244489b","breakReason":"no_tool_calls"}}
+{"type":"session_end","payload":{"sessionId":"7453ec1e-0cc0-490b-935a-78ea03ab5676"}}
+{"type":"headless_error","payload":{"status":"error","sessionId":"7453ec1e-0cc0-490b-935a-78ea03ab5676","model":"anthropic/claude-sonnet-5","provider":"stepwise-model-anthropic-claude-sonnet-5-03b9facf","error":"Quota exceeded (code 154)","durationMs":1262,"timedOut":false}}
+
+===== TURN 48 RAW EXIT exitCode=1 =====
+
+===== TURN 49 RAW START =====
+{"type":"agent_start","payload":{"turnId":"b8fd4df7-bc13-43a5-87f6-ddf3e6c218bf"}}
+{"type":"turn_start","payload":{"turnId":"b8fd4df7-bc13-43a5-87f6-ddf3e6c218bf"}}
+{"type":"error","payload":{"error":"Quota exceeded (code 154)","recoverable":false,"category":"billing","severity":"user_action","errorCode":"154"}}
+{"type":"turn_end","payload":{"turnId":"b8fd4df7-bc13-43a5-87f6-ddf3e6c218bf","outcome":"discarded"}}
+{"type":"agent_end","payload":{"turnId":"b8fd4df7-bc13-43a5-87f6-ddf3e6c218bf","breakReason":"no_tool_calls"}}
+{"type":"session_end","payload":{"sessionId":"7453ec1e-0cc0-490b-935a-78ea03ab5676"}}
+{"type":"headless_error","payload":{"status":"error","sessionId":"7453ec1e-0cc0-490b-935a-78ea03ab5676","model":"anthropic/claude-sonnet-5","provider":"stepwise-model-anthropic-claude-sonnet-5-03b9facf","error":"Quota exceeded (code 154)","durationMs":973,"timedOut":false}}
+
+===== TURN 49 RAW EXIT exitCode=1 =====
+
+===== TURN 50 RAW START =====
+{"type":"agent_start","payload":{"turnId":"396230cf-917b-4002-a345-a916918fe180"}}
+{"type":"turn_start","payload":{"turnId":"396230cf-917b-4002-a345-a916918fe180"}}
+{"type":"error","payload":{"error":"Quota exceeded (code 154)","recoverable":false,"category":"billing","severity":"user_action","errorCode":"154"}}
+{"type":"turn_end","payload":{"turnId":"396230cf-917b-4002-a345-a916918fe180","outcome":"discarded"}}
+{"type":"agent_end","payload":{"turnId":"396230cf-917b-4002-a345-a916918fe180","breakReason":"no_tool_calls"}}
+{"type":"session_end","payload":{"sessionId":"7453ec1e-0cc0-490b-935a-78ea03ab5676"}}
+{"type":"headless_error","payload":{"status":"error","sessionId":"7453ec1e-0cc0-490b-935a-78ea03ab5676","model":"anthropic/claude-sonnet-5","provider":"stepwise-model-anthropic-claude-sonnet-5-03b9facf","error":"Quota exceeded (code 154)","durationMs":980,"timedOut":false}}
+
+===== TURN 50 RAW EXIT exitCode=1 =====
+
+===== TURN 51 RAW START =====
+{"type":"agent_start","payload":{"turnId":"266fdb24-1ecb-409e-855b-2cda537906ef"}}
+{"type":"turn_start","payload":{"turnId":"266fdb24-1ecb-409e-855b-2cda537906ef"}}
+{"type":"error","payload":{"error":"Quota exceeded (code 154)","recoverable":false,"category":"billing","severity":"user_action","errorCode":"154"}}
+{"type":"turn_end","payload":{"turnId":"266fdb24-1ecb-409e-855b-2cda537906ef","outcome":"discarded"}}
+{"type":"agent_end","payload":{"turnId":"266fdb24-1ecb-409e-855b-2cda537906ef","breakReason":"no_tool_calls"}}
+{"type":"session_end","payload":{"sessionId":"7453ec1e-0cc0-490b-935a-78ea03ab5676"}}
+{"type":"headless_error","payload":{"status":"error","sessionId":"7453ec1e-0cc0-490b-935a-78ea03ab5676","model":"anthropic/claude-sonnet-5","provider":"stepwise-model-anthropic-claude-sonnet-5-03b9facf","error":"Quota exceeded (code 154)","durationMs":1036,"timedOut":false}}
+
+===== TURN 51 RAW EXIT exitCode=1 =====
+
+===== TURN 52 RAW START =====
+{"type":"agent_start","payload":{"turnId":"fdfca040-298f-4529-ab2d-78c2a06937f8"}}
+{"type":"turn_start","payload":{"turnId":"fdfca040-298f-4529-ab2d-78c2a06937f8"}}
+{"type":"error","payload":{"error":"Quota exceeded (code 154)","recoverable":false,"category":"billing","severity":"user_action","errorCode":"154"}}
+{"type":"turn_end","payload":{"turnId":"fdfca040-298f-4529-ab2d-78c2a06937f8","outcome":"discarded"}}
+{"type":"agent_end","payload":{"turnId":"fdfca040-298f-4529-ab2d-78c2a06937f8","breakReason":"no_tool_calls"}}
+{"type":"session_end","payload":{"sessionId":"7453ec1e-0cc0-490b-935a-78ea03ab5676"}}
+{"type":"headless_error","payload":{"status":"error","sessionId":"7453ec1e-0cc0-490b-935a-78ea03ab5676","model":"anthropic/claude-sonnet-5","provider":"stepwise-model-anthropic-claude-sonnet-5-03b9facf","error":"Quota exceeded (code 154)","durationMs":959,"timedOut":false}}
+
+===== TURN 52 RAW EXIT exitCode=1 =====
+
+===== TURN 53 RAW START =====
+{"type":"agent_start","payload":{"turnId":"408c52a4-a9cc-4df0-b6b0-844f59265900"}}
+{"type":"turn_start","payload":{"turnId":"408c52a4-a9cc-4df0-b6b0-844f59265900"}}
+{"type":"error","payload":{"error":"Quota exceeded (code 154)","recoverable":false,"category":"billing","severity":"user_action","errorCode":"154"}}
+{"type":"turn_end","payload":{"turnId":"408c52a4-a9cc-4df0-b6b0-844f59265900","outcome":"discarded"}}
+{"type":"agent_end","payload":{"turnId":"408c52a4-a9cc-4df0-b6b0-844f59265900","breakReason":"no_tool_calls"}}
+{"type":"session_end","payload":{"sessionId":"7453ec1e-0cc0-490b-935a-78ea03ab5676"}}
+{"type":"headless_error","payload":{"status":"error","sessionId":"7453ec1e-0cc0-490b-935a-78ea03ab5676","model":"anthropic/claude-sonnet-5","provider":"stepwise-model-anthropic-claude-sonnet-5-03b9facf","error":"Quota exceeded (code 154)","durationMs":1062,"timedOut":false}}
+
+===== TURN 53 RAW EXIT exitCode=1 =====
+
+===== TURN 54 RAW START =====
+{"type":"agent_start","payload":{"turnId":"8b59d325-e29e-417e-9ddc-cc7d65751137"}}
+{"type":"turn_start","payload":{"turnId":"8b59d325-e29e-417e-9ddc-cc7d65751137"}}
+{"type":"error","payload":{"error":"Quota exceeded (code 154)","recoverable":false,"category":"billing","severity":"user_action","errorCode":"154"}}
+{"type":"turn_end","payload":{"turnId":"8b59d325-e29e-417e-9ddc-cc7d65751137","outcome":"discarded"}}
+{"type":"agent_end","payload":{"turnId":"8b59d325-e29e-417e-9ddc-cc7d65751137","breakReason":"no_tool_calls"}}
+{"type":"session_end","payload":{"sessionId":"7453ec1e-0cc0-490b-935a-78ea03ab5676"}}
+{"type":"headless_error","payload":{"status":"error","sessionId":"7453ec1e-0cc0-490b-935a-78ea03ab5676","model":"anthropic/claude-sonnet-5","provider":"stepwise-model-anthropic-claude-sonnet-5-03b9facf","error":"Quota exceeded (code 154)","durationMs":1063,"timedOut":false}}
+
+===== TURN 54 RAW EXIT exitCode=1 =====
+
+===== TURN 55 RAW START =====
+{"type":"agent_start","payload":{"turnId":"a9047eaa-b251-4183-af6b-a5d5f2c32bec"}}
+{"type":"turn_start","payload":{"turnId":"a9047eaa-b251-4183-af6b-a5d5f2c32bec"}}
+{"type":"error","payload":{"error":"Quota exceeded (code 154)","recoverable":false,"category":"billing","severity":"user_action","errorCode":"154"}}
+{"type":"turn_end","payload":{"turnId":"a9047eaa-b251-4183-af6b-a5d5f2c32bec","outcome":"discarded"}}
+{"type":"agent_end","payload":{"turnId":"a9047eaa-b251-4183-af6b-a5d5f2c32bec","breakReason":"no_tool_calls"}}
+{"type":"session_end","payload":{"sessionId":"7453ec1e-0cc0-490b-935a-78ea03ab5676"}}
+{"type":"headless_error","payload":{"status":"error","sessionId":"7453ec1e-0cc0-490b-935a-78ea03ab5676","model":"anthropic/claude-sonnet-5","provider":"stepwise-model-anthropic-claude-sonnet-5-03b9facf","error":"Quota exceeded (code 154)","durationMs":1119,"timedOut":false}}
+
+===== TURN 55 RAW EXIT exitCode=1 =====
+
+===== TURN 56 RAW START =====
+{"type":"agent_start","payload":{"turnId":"c606bb48-1ab4-4a38-8b31-22447fd0cff7"}}
+{"type":"turn_start","payload":{"turnId":"c606bb48-1ab4-4a38-8b31-22447fd0cff7"}}
+{"type":"error","payload":{"error":"Quota exceeded (code 154)","recoverable":false,"category":"billing","severity":"user_action","errorCode":"154"}}
+{"type":"turn_end","payload":{"turnId":"c606bb48-1ab4-4a38-8b31-22447fd0cff7","outcome":"discarded"}}
+{"type":"agent_end","payload":{"turnId":"c606bb48-1ab4-4a38-8b31-22447fd0cff7","breakReason":"no_tool_calls"}}
+{"type":"session_end","payload":{"sessionId":"7453ec1e-0cc0-490b-935a-78ea03ab5676"}}
+{"type":"headless_error","payload":{"status":"error","sessionId":"7453ec1e-0cc0-490b-935a-78ea03ab5676","model":"anthropic/claude-sonnet-5","provider":"stepwise-model-anthropic-claude-sonnet-5-03b9facf","error":"Quota exceeded (code 154)","durationMs":953,"timedOut":false}}
+
+===== TURN 56 RAW EXIT exitCode=1 =====
+
+===== TURN 57 RAW START =====
+{"type":"agent_start","payload":{"turnId":"c62d8da8-f647-498a-a294-edfb526acb55"}}
+{"type":"turn_start","payload":{"turnId":"c62d8da8-f647-498a-a294-edfb526acb55"}}
+{"type":"error","payload":{"error":"Quota exceeded (code 154)","recoverable":false,"category":"billing","severity":"user_action","errorCode":"154"}}
+{"type":"turn_end","payload":{"turnId":"c62d8da8-f647-498a-a294-edfb526acb55","outcome":"discarded"}}
+{"type":"agent_end","payload":{"turnId":"c62d8da8-f647-498a-a294-edfb526acb55","breakReason":"no_tool_calls"}}
+{"type":"session_end","payload":{"sessionId":"7453ec1e-0cc0-490b-935a-78ea03ab5676"}}
+{"type":"headless_error","payload":{"status":"error","sessionId":"7453ec1e-0cc0-490b-935a-78ea03ab5676","model":"anthropic/claude-sonnet-5","provider":"stepwise-model-anthropic-claude-sonnet-5-03b9facf","error":"Quota exceeded (code 154)","durationMs":1266,"timedOut":false}}
+
+===== TURN 57 RAW EXIT exitCode=1 =====
+
+===== TURN 58 RAW START =====
+{"type":"agent_start","payload":{"turnId":"19b1b480-1853-440c-a341-37a63195022d"}}
+{"type":"turn_start","payload":{"turnId":"19b1b480-1853-440c-a341-37a63195022d"}}
+{"type":"error","payload":{"error":"Quota exceeded (code 154)","recoverable":false,"category":"billing","severity":"user_action","errorCode":"154"}}
+{"type":"turn_end","payload":{"turnId":"19b1b480-1853-440c-a341-37a63195022d","outcome":"discarded"}}
+{"type":"agent_end","payload":{"turnId":"19b1b480-1853-440c-a341-37a63195022d","breakReason":"no_tool_calls"}}
+{"type":"session_end","payload":{"sessionId":"7453ec1e-0cc0-490b-935a-78ea03ab5676"}}
+{"type":"headless_error","payload":{"status":"error","sessionId":"7453ec1e-0cc0-490b-935a-78ea03ab5676","model":"anthropic/claude-sonnet-5","provider":"stepwise-model-anthropic-claude-sonnet-5-03b9facf","error":"Quota exceeded (code 154)","durationMs":1033,"timedOut":false}}
+
+===== TURN 58 RAW EXIT exitCode=1 =====
+
+===== TURN 59 RAW START =====
+{"type":"agent_start","payload":{"turnId":"0707e162-efc2-466c-a51d-aa9a33fbb719"}}
+{"type":"turn_start","payload":{"turnId":"0707e162-efc2-466c-a51d-aa9a33fbb719"}}
+{"type":"error","payload":{"error":"Quota exceeded (code 154)","recoverable":false,"category":"billing","severity":"user_action","errorCode":"154"}}
+{"type":"turn_end","payload":{"turnId":"0707e162-efc2-466c-a51d-aa9a33fbb719","outcome":"discarded"}}
+{"type":"agent_end","payload":{"turnId":"0707e162-efc2-466c-a51d-aa9a33fbb719","breakReason":"no_tool_calls"}}
+{"type":"session_end","payload":{"sessionId":"7453ec1e-0cc0-490b-935a-78ea03ab5676"}}
+{"type":"headless_error","payload":{"status":"error","sessionId":"7453ec1e-0cc0-490b-935a-78ea03ab5676","model":"anthropic/claude-sonnet-5","provider":"stepwise-model-anthropic-claude-sonnet-5-03b9facf","error":"Quota exceeded (code 154)","durationMs":1050,"timedOut":false}}
+
+===== TURN 59 RAW EXIT exitCode=1 =====
+
+===== TURN 60 RAW START =====
+{"type":"agent_start","payload":{"turnId":"8b106cd9-cd1c-43c7-9269-ac087d164205"}}
+{"type":"turn_start","payload":{"turnId":"8b106cd9-cd1c-43c7-9269-ac087d164205"}}
+{"type":"error","payload":{"error":"Quota exceeded (code 154)","recoverable":false,"category":"billing","severity":"user_action","errorCode":"154"}}
+{"type":"turn_end","payload":{"turnId":"8b106cd9-cd1c-43c7-9269-ac087d164205","outcome":"discarded"}}
+{"type":"agent_end","payload":{"turnId":"8b106cd9-cd1c-43c7-9269-ac087d164205","breakReason":"no_tool_calls"}}
+{"type":"session_end","payload":{"sessionId":"7453ec1e-0cc0-490b-935a-78ea03ab5676"}}
+{"type":"headless_error","payload":{"status":"error","sessionId":"7453ec1e-0cc0-490b-935a-78ea03ab5676","model":"anthropic/claude-sonnet-5","provider":"stepwise-model-anthropic-claude-sonnet-5-03b9facf","error":"Quota exceeded (code 154)","durationMs":999,"timedOut":false}}
+
+===== TURN 60 RAW EXIT exitCode=1 =====
+
+===== TURN 61 RAW START =====
+{"type":"agent_start","payload":{"turnId":"d7ab8682-aa0c-4893-ae47-38f749017d73"}}
+{"type":"turn_start","payload":{"turnId":"d7ab8682-aa0c-4893-ae47-38f749017d73"}}
+{"type":"error","payload":{"error":"Quota exceeded (code 154)","recoverable":false,"category":"billing","severity":"user_action","errorCode":"154"}}
+{"type":"turn_end","payload":{"turnId":"d7ab8682-aa0c-4893-ae47-38f749017d73","outcome":"discarded"}}
+{"type":"agent_end","payload":{"turnId":"d7ab8682-aa0c-4893-ae47-38f749017d73","breakReason":"no_tool_calls"}}
+{"type":"session_end","payload":{"sessionId":"7453ec1e-0cc0-490b-935a-78ea03ab5676"}}
+{"type":"headless_error","payload":{"status":"error","sessionId":"7453ec1e-0cc0-490b-935a-78ea03ab5676","model":"anthropic/claude-sonnet-5","provider":"stepwise-model-anthropic-claude-sonnet-5-03b9facf","error":"Quota exceeded (code 154)","durationMs":1049,"timedOut":false}}
+
+===== TURN 61 RAW EXIT exitCode=1 =====
+
+===== TURN 62 RAW START =====
+{"type":"agent_start","payload":{"turnId":"4096ab0b-f80e-41a2-9576-ffdcf4a5419e"}}
+{"type":"turn_start","payload":{"turnId":"4096ab0b-f80e-41a2-9576-ffdcf4a5419e"}}
+{"type":"error","payload":{"error":"Quota exceeded (code 154)","recoverable":false,"category":"billing","severity":"user_action","errorCode":"154"}}
+{"type":"turn_end","payload":{"turnId":"4096ab0b-f80e-41a2-9576-ffdcf4a5419e","outcome":"discarded"}}
+{"type":"agent_end","payload":{"turnId":"4096ab0b-f80e-41a2-9576-ffdcf4a5419e","breakReason":"no_tool_calls"}}
+{"type":"session_end","payload":{"sessionId":"7453ec1e-0cc0-490b-935a-78ea03ab5676"}}
+{"type":"headless_error","payload":{"status":"error","sessionId":"7453ec1e-0cc0-490b-935a-78ea03ab5676","model":"anthropic/claude-sonnet-5","provider":"stepwise-model-anthropic-claude-sonnet-5-03b9facf","error":"Quota exceeded (code 154)","durationMs":974,"timedOut":false}}
+
+===== TURN 62 RAW EXIT exitCode=1 =====
+
+===== TURN 63 RAW START =====
+{"type":"agent_start","payload":{"turnId":"9a57e6e4-5602-4f58-80c9-95e33b72d4bd"}}
+{"type":"turn_start","payload":{"turnId":"9a57e6e4-5602-4f58-80c9-95e33b72d4bd"}}
+{"type":"error","payload":{"error":"Quota exceeded (code 154)","recoverable":false,"category":"billing","severity":"user_action","errorCode":"154"}}
+{"type":"turn_end","payload":{"turnId":"9a57e6e4-5602-4f58-80c9-95e33b72d4bd","outcome":"discarded"}}
+{"type":"agent_end","payload":{"turnId":"9a57e6e4-5602-4f58-80c9-95e33b72d4bd","breakReason":"no_tool_calls"}}
+{"type":"session_end","payload":{"sessionId":"7453ec1e-0cc0-490b-935a-78ea03ab5676"}}
+{"type":"headless_error","payload":{"status":"error","sessionId":"7453ec1e-0cc0-490b-935a-78ea03ab5676","model":"anthropic/claude-sonnet-5","provider":"stepwise-model-anthropic-claude-sonnet-5-03b9facf","error":"Quota exceeded (code 154)","durationMs":1069,"timedOut":false}}
+
+===== TURN 63 RAW EXIT exitCode=1 =====
+
+===== TURN 64 RAW START =====
+{"type":"agent_start","payload":{"turnId":"46bf0eea-ce89-40ee-9257-37cce2b1b45e"}}
+{"type":"turn_start","payload":{"turnId":"46bf0eea-ce89-40ee-9257-37cce2b1b45e"}}
+{"type":"error","payload":{"error":"Quota exceeded (code 154)","recoverable":false,"category":"billing","severity":"user_action","errorCode":"154"}}
+{"type":"turn_end","payload":{"turnId":"46bf0eea-ce89-40ee-9257-37cce2b1b45e","outcome":"discarded"}}
+{"type":"agent_end","payload":{"turnId":"46bf0eea-ce89-40ee-9257-37cce2b1b45e","breakReason":"no_tool_calls"}}
+{"type":"session_end","payload":{"sessionId":"7453ec1e-0cc0-490b-935a-78ea03ab5676"}}
+{"type":"headless_error","payload":{"status":"error","sessionId":"7453ec1e-0cc0-490b-935a-78ea03ab5676","model":"anthropic/claude-sonnet-5","provider":"stepwise-model-anthropic-claude-sonnet-5-03b9facf","error":"Quota exceeded (code 154)","durationMs":991,"timedOut":false}}
+
+===== TURN 64 RAW EXIT exitCode=1 =====
+
+===== TURN 65 RAW START =====
+{"type":"agent_start","payload":{"turnId":"12b6ad7b-cab1-447d-a10e-c9a8999b56c8"}}
+{"type":"turn_start","payload":{"turnId":"12b6ad7b-cab1-447d-a10e-c9a8999b56c8"}}
+{"type":"error","payload":{"error":"Quota exceeded (code 154)","recoverable":false,"category":"billing","severity":"user_action","errorCode":"154"}}
+{"type":"turn_end","payload":{"turnId":"12b6ad7b-cab1-447d-a10e-c9a8999b56c8","outcome":"discarded"}}
+{"type":"agent_end","payload":{"turnId":"12b6ad7b-cab1-447d-a10e-c9a8999b56c8","breakReason":"no_tool_calls"}}
+{"type":"session_end","payload":{"sessionId":"7453ec1e-0cc0-490b-935a-78ea03ab5676"}}
+{"type":"headless_error","payload":{"status":"error","sessionId":"7453ec1e-0cc0-490b-935a-78ea03ab5676","model":"anthropic/claude-sonnet-5","provider":"stepwise-model-anthropic-claude-sonnet-5-03b9facf","error":"Quota exceeded (code 154)","durationMs":1045,"timedOut":false}}
+
+===== TURN 65 RAW EXIT exitCode=1 =====
+
+===== TURN 66 RAW START =====
+{"type":"agent_start","payload":{"turnId":"1c6f989f-13b5-4c72-8594-1950b36a200c"}}
+{"type":"turn_start","payload":{"turnId":"1c6f989f-13b5-4c72-8594-1950b36a200c"}}
+{"type":"error","payload":{"error":"Quota exceeded (code 154)","recoverable":false,"category":"billing","severity":"user_action","errorCode":"154"}}
+{"type":"turn_end","payload":{"turnId":"1c6f989f-13b5-4c72-8594-1950b36a200c","outcome":"discarded"}}
+{"type":"agent_end","payload":{"turnId":"1c6f989f-13b5-4c72-8594-1950b36a200c","breakReason":"no_tool_calls"}}
+{"type":"session_end","payload":{"sessionId":"7453ec1e-0cc0-490b-935a-78ea03ab5676"}}
+{"type":"headless_error","payload":{"status":"error","sessionId":"7453ec1e-0cc0-490b-935a-78ea03ab5676","model":"anthropic/claude-sonnet-5","provider":"stepwise-model-anthropic-claude-sonnet-5-03b9facf","error":"Quota exceeded (code 154)","durationMs":1060,"timedOut":false}}
+
+===== TURN 66 RAW EXIT exitCode=1 =====
+
+===== TURN 67 RAW START =====
+{"type":"agent_start","payload":{"turnId":"db64364d-6d07-447b-aa24-e551ed250f57"}}
+{"type":"turn_start","payload":{"turnId":"db64364d-6d07-447b-aa24-e551ed250f57"}}
+{"type":"error","payload":{"error":"Quota exceeded (code 154)","recoverable":false,"category":"billing","severity":"user_action","errorCode":"154"}}
+{"type":"turn_end","payload":{"turnId":"db64364d-6d07-447b-aa24-e551ed250f57","outcome":"discarded"}}
+{"type":"agent_end","payload":{"turnId":"db64364d-6d07-447b-aa24-e551ed250f57","breakReason":"no_tool_calls"}}
+{"type":"session_end","payload":{"sessionId":"7453ec1e-0cc0-490b-935a-78ea03ab5676"}}
+{"type":"headless_error","payload":{"status":"error","sessionId":"7453ec1e-0cc0-490b-935a-78ea03ab5676","model":"anthropic/claude-sonnet-5","provider":"stepwise-model-anthropic-claude-sonnet-5-03b9facf","error":"Quota exceeded (code 154)","durationMs":971,"timedOut":false}}
+
+===== TURN 67 RAW EXIT exitCode=1 =====
+
+===== TURN 68 RAW START =====
+{"type":"agent_start","payload":{"turnId":"b741f77e-9562-47df-8148-05c488c59f6e"}}
+{"type":"turn_start","payload":{"turnId":"b741f77e-9562-47df-8148-05c488c59f6e"}}
+{"type":"error","payload":{"error":"Quota exceeded (code 154)","recoverable":false,"category":"billing","severity":"user_action","errorCode":"154"}}
+{"type":"turn_end","payload":{"turnId":"b741f77e-9562-47df-8148-05c488c59f6e","outcome":"discarded"}}
+{"type":"agent_end","payload":{"turnId":"b741f77e-9562-47df-8148-05c488c59f6e","breakReason":"no_tool_calls"}}
+{"type":"session_end","payload":{"sessionId":"7453ec1e-0cc0-490b-935a-78ea03ab5676"}}
+{"type":"headless_error","payload":{"status":"error","sessionId":"7453ec1e-0cc0-490b-935a-78ea03ab5676","model":"anthropic/claude-sonnet-5","provider":"stepwise-model-anthropic-claude-sonnet-5-03b9facf","error":"Quota exceeded (code 154)","durationMs":2088,"timedOut":false}}
+
+===== TURN 68 RAW EXIT exitCode=1 =====
+
+===== TURN 69 RAW START =====
+{"type":"agent_start","payload":{"turnId":"88ccd77d-f319-4b82-8839-5ae2bf4df60e"}}
+{"type":"turn_start","payload":{"turnId":"88ccd77d-f319-4b82-8839-5ae2bf4df60e"}}
+{"type":"error","payload":{"error":"Quota exceeded (code 154)","recoverable":false,"category":"billing","severity":"user_action","errorCode":"154"}}
+{"type":"turn_end","payload":{"turnId":"88ccd77d-f319-4b82-8839-5ae2bf4df60e","outcome":"discarded"}}
+{"type":"agent_end","payload":{"turnId":"88ccd77d-f319-4b82-8839-5ae2bf4df60e","breakReason":"no_tool_calls"}}
+{"type":"session_end","payload":{"sessionId":"7453ec1e-0cc0-490b-935a-78ea03ab5676"}}
+{"type":"headless_error","payload":{"status":"error","sessionId":"7453ec1e-0cc0-490b-935a-78ea03ab5676","model":"anthropic/claude-sonnet-5","provider":"stepwise-model-anthropic-claude-sonnet-5-03b9facf","error":"Quota exceeded (code 154)","durationMs":987,"timedOut":false}}
+
+===== TURN 69 RAW EXIT exitCode=1 =====
+
+===== TURN 70 RAW START =====
+{"type":"agent_start","payload":{"turnId":"b7433239-63c9-4cf3-b64b-d85ac03fc15c"}}
+{"type":"turn_start","payload":{"turnId":"b7433239-63c9-4cf3-b64b-d85ac03fc15c"}}
+{"type":"error","payload":{"error":"Quota exceeded (code 154)","recoverable":false,"category":"billing","severity":"user_action","errorCode":"154"}}
+{"type":"turn_end","payload":{"turnId":"b7433239-63c9-4cf3-b64b-d85ac03fc15c","outcome":"discarded"}}
+{"type":"agent_end","payload":{"turnId":"b7433239-63c9-4cf3-b64b-d85ac03fc15c","breakReason":"no_tool_calls"}}
+{"type":"session_end","payload":{"sessionId":"7453ec1e-0cc0-490b-935a-78ea03ab5676"}}
+{"type":"headless_error","payload":{"status":"error","sessionId":"7453ec1e-0cc0-490b-935a-78ea03ab5676","model":"anthropic/claude-sonnet-5","provider":"stepwise-model-anthropic-claude-sonnet-5-03b9facf","error":"Quota exceeded (code 154)","durationMs":1034,"timedOut":false}}
+
+===== TURN 70 RAW EXIT exitCode=1 =====
+
+===== TURN 71 RAW START =====
+{"type":"agent_start","payload":{"turnId":"bb2fa6b5-061f-4a4c-a00d-8f5b3e065ab7"}}
+{"type":"turn_start","payload":{"turnId":"bb2fa6b5-061f-4a4c-a00d-8f5b3e065ab7"}}
+{"type":"error","payload":{"error":"Quota exceeded (code 154)","recoverable":false,"category":"billing","severity":"user_action","errorCode":"154"}}
+{"type":"turn_end","payload":{"turnId":"bb2fa6b5-061f-4a4c-a00d-8f5b3e065ab7","outcome":"discarded"}}
+{"type":"agent_end","payload":{"turnId":"bb2fa6b5-061f-4a4c-a00d-8f5b3e065ab7","breakReason":"no_tool_calls"}}
+{"type":"session_end","payload":{"sessionId":"7453ec1e-0cc0-490b-935a-78ea03ab5676"}}
+{"type":"headless_error","payload":{"status":"error","sessionId":"7453ec1e-0cc0-490b-935a-78ea03ab5676","model":"anthropic/claude-sonnet-5","provider":"stepwise-model-anthropic-claude-sonnet-5-03b9facf","error":"Quota exceeded (code 154)","durationMs":1020,"timedOut":false}}
+
+===== TURN 71 RAW EXIT exitCode=1 =====
+
+===== TURN 72 RAW START =====
+{"type":"agent_start","payload":{"turnId":"549793c0-ffc4-46c2-b2ed-7422360987db"}}
+{"type":"turn_start","payload":{"turnId":"549793c0-ffc4-46c2-b2ed-7422360987db"}}
+{"type":"error","payload":{"error":"Quota exceeded (code 154)","recoverable":false,"category":"billing","severity":"user_action","errorCode":"154"}}
+{"type":"turn_end","payload":{"turnId":"549793c0-ffc4-46c2-b2ed-7422360987db","outcome":"discarded"}}
+{"type":"agent_end","payload":{"turnId":"549793c0-ffc4-46c2-b2ed-7422360987db","breakReason":"no_tool_calls"}}
+{"type":"session_end","payload":{"sessionId":"7453ec1e-0cc0-490b-935a-78ea03ab5676"}}
+{"type":"headless_error","payload":{"status":"error","sessionId":"7453ec1e-0cc0-490b-935a-78ea03ab5676","model":"anthropic/claude-sonnet-5","provider":"stepwise-model-anthropic-claude-sonnet-5-03b9facf","error":"Quota exceeded (code 154)","durationMs":1046,"timedOut":false}}
+
+===== TURN 72 RAW EXIT exitCode=1 =====
+
+===== TURN 73 RAW START =====
+{"type":"agent_start","payload":{"turnId":"58be36cd-991d-40c2-a9d0-3449d7d46c07"}}
+{"type":"turn_start","payload":{"turnId":"58be36cd-991d-40c2-a9d0-3449d7d46c07"}}
+{"type":"error","payload":{"error":"Quota exceeded (code 154)","recoverable":false,"category":"billing","severity":"user_action","errorCode":"154"}}
+{"type":"turn_end","payload":{"turnId":"58be36cd-991d-40c2-a9d0-3449d7d46c07","outcome":"discarded"}}
+{"type":"agent_end","payload":{"turnId":"58be36cd-991d-40c2-a9d0-3449d7d46c07","breakReason":"no_tool_calls"}}
+{"type":"session_end","payload":{"sessionId":"7453ec1e-0cc0-490b-935a-78ea03ab5676"}}
+{"type":"headless_error","payload":{"status":"error","sessionId":"7453ec1e-0cc0-490b-935a-78ea03ab5676","model":"anthropic/claude-sonnet-5","provider":"stepwise-model-anthropic-claude-sonnet-5-03b9facf","error":"Quota exceeded (code 154)","durationMs":971,"timedOut":false}}
+
+===== TURN 73 RAW EXIT exitCode=1 =====
+
+===== TURN 74 RAW START =====
+{"type":"agent_start","payload":{"turnId":"bb369a30-a39e-42c4-aaef-195e37243418"}}
+{"type":"turn_start","payload":{"turnId":"bb369a30-a39e-42c4-aaef-195e37243418"}}
+{"type":"error","payload":{"error":"Quota exceeded (code 154)","recoverable":false,"category":"billing","severity":"user_action","errorCode":"154"}}
+{"type":"turn_end","payload":{"turnId":"bb369a30-a39e-42c4-aaef-195e37243418","outcome":"discarded"}}
+{"type":"agent_end","payload":{"turnId":"bb369a30-a39e-42c4-aaef-195e37243418","breakReason":"no_tool_calls"}}
+{"type":"session_end","payload":{"sessionId":"7453ec1e-0cc0-490b-935a-78ea03ab5676"}}
+{"type":"headless_error","payload":{"status":"error","sessionId":"7453ec1e-0cc0-490b-935a-78ea03ab5676","model":"anthropic/claude-sonnet-5","provider":"stepwise-model-anthropic-claude-sonnet-5-03b9facf","error":"Quota exceeded (code 154)","durationMs":993,"timedOut":false}}
+
+===== TURN 74 RAW EXIT exitCode=1 =====
+
+===== TURN 75 RAW START =====
+{"type":"agent_start","payload":{"turnId":"84804e2b-6f3e-42d7-8687-27f2dee91818"}}
+{"type":"turn_start","payload":{"turnId":"84804e2b-6f3e-42d7-8687-27f2dee91818"}}
+{"type":"error","payload":{"error":"Quota exceeded (code 154)","recoverable":false,"category":"billing","severity":"user_action","errorCode":"154"}}
+{"type":"turn_end","payload":{"turnId":"84804e2b-6f3e-42d7-8687-27f2dee91818","outcome":"discarded"}}
+{"type":"agent_end","payload":{"turnId":"84804e2b-6f3e-42d7-8687-27f2dee91818","breakReason":"no_tool_calls"}}
+{"type":"session_end","payload":{"sessionId":"7453ec1e-0cc0-490b-935a-78ea03ab5676"}}
+{"type":"headless_error","payload":{"status":"error","sessionId":"7453ec1e-0cc0-490b-935a-78ea03ab5676","model":"anthropic/claude-sonnet-5","provider":"stepwise-model-anthropic-claude-sonnet-5-03b9facf","error":"Quota exceeded (code 154)","durationMs":1029,"timedOut":false}}
+
+===== TURN 75 RAW EXIT exitCode=1 =====
+
+===== TURN 76 RAW START =====
+{"type":"agent_start","payload":{"turnId":"ce6b320f-1bd2-44b3-a9ec-3da896eecf1c"}}
+{"type":"turn_start","payload":{"turnId":"ce6b320f-1bd2-44b3-a9ec-3da896eecf1c"}}
+{"type":"error","payload":{"error":"Quota exceeded (code 154)","recoverable":false,"category":"billing","severity":"user_action","errorCode":"154"}}
+{"type":"turn_end","payload":{"turnId":"ce6b320f-1bd2-44b3-a9ec-3da896eecf1c","outcome":"discarded"}}
+{"type":"agent_end","payload":{"turnId":"ce6b320f-1bd2-44b3-a9ec-3da896eecf1c","breakReason":"no_tool_calls"}}
+{"type":"session_end","payload":{"sessionId":"7453ec1e-0cc0-490b-935a-78ea03ab5676"}}
+{"type":"headless_error","payload":{"status":"error","sessionId":"7453ec1e-0cc0-490b-935a-78ea03ab5676","model":"anthropic/claude-sonnet-5","provider":"stepwise-model-anthropic-claude-sonnet-5-03b9facf","error":"Quota exceeded (code 154)","durationMs":1020,"timedOut":false}}
+
+===== TURN 76 RAW EXIT exitCode=1 =====
+
+===== TURN 77 RAW START =====
+{"type":"agent_start","payload":{"turnId":"34277885-c861-47fc-992a-0e4ff34ad1dd"}}
+{"type":"turn_start","payload":{"turnId":"34277885-c861-47fc-992a-0e4ff34ad1dd"}}
+{"type":"error","payload":{"error":"Quota exceeded (code 154)","recoverable":false,"category":"billing","severity":"user_action","errorCode":"154"}}
+{"type":"turn_end","payload":{"turnId":"34277885-c861-47fc-992a-0e4ff34ad1dd","outcome":"discarded"}}
+{"type":"agent_end","payload":{"turnId":"34277885-c861-47fc-992a-0e4ff34ad1dd","breakReason":"no_tool_calls"}}
+{"type":"session_end","payload":{"sessionId":"7453ec1e-0cc0-490b-935a-78ea03ab5676"}}
+{"type":"headless_error","payload":{"status":"error","sessionId":"7453ec1e-0cc0-490b-935a-78ea03ab5676","model":"anthropic/claude-sonnet-5","provider":"stepwise-model-anthropic-claude-sonnet-5-03b9facf","error":"Quota exceeded (code 154)","durationMs":996,"timedOut":false}}
+
+===== TURN 77 RAW EXIT exitCode=1 =====
+
+===== TURN 78 RAW START =====
+{"type":"agent_start","payload":{"turnId":"4a06c8ee-c4aa-4d90-89ef-2fc8e17518f3"}}
+{"type":"turn_start","payload":{"turnId":"4a06c8ee-c4aa-4d90-89ef-2fc8e17518f3"}}
+{"type":"error","payload":{"error":"Quota exceeded (code 154)","recoverable":false,"category":"billing","severity":"user_action","errorCode":"154"}}
+{"type":"turn_end","payload":{"turnId":"4a06c8ee-c4aa-4d90-89ef-2fc8e17518f3","outcome":"discarded"}}
+{"type":"agent_end","payload":{"turnId":"4a06c8ee-c4aa-4d90-89ef-2fc8e17518f3","breakReason":"no_tool_calls"}}
+{"type":"session_end","payload":{"sessionId":"7453ec1e-0cc0-490b-935a-78ea03ab5676"}}
+{"type":"headless_error","payload":{"status":"error","sessionId":"7453ec1e-0cc0-490b-935a-78ea03ab5676","model":"anthropic/claude-sonnet-5","provider":"stepwise-model-anthropic-claude-sonnet-5-03b9facf","error":"Quota exceeded (code 154)","durationMs":991,"timedOut":false}}
+
+===== TURN 78 RAW EXIT exitCode=1 =====
+
+===== TURN 79 RAW START =====
+{"type":"agent_start","payload":{"turnId":"8dd05eed-69db-4160-975e-c55cc82facbf"}}
+{"type":"turn_start","payload":{"turnId":"8dd05eed-69db-4160-975e-c55cc82facbf"}}
+{"type":"error","payload":{"error":"Quota exceeded (code 154)","recoverable":false,"category":"billing","severity":"user_action","errorCode":"154"}}
+{"type":"turn_end","payload":{"turnId":"8dd05eed-69db-4160-975e-c55cc82facbf","outcome":"discarded"}}
+{"type":"agent_end","payload":{"turnId":"8dd05eed-69db-4160-975e-c55cc82facbf","breakReason":"no_tool_calls"}}
+{"type":"session_end","payload":{"sessionId":"7453ec1e-0cc0-490b-935a-78ea03ab5676"}}
+{"type":"headless_error","payload":{"status":"error","sessionId":"7453ec1e-0cc0-490b-935a-78ea03ab5676","model":"anthropic/claude-sonnet-5","provider":"stepwise-model-anthropic-claude-sonnet-5-03b9facf","error":"Quota exceeded (code 154)","durationMs":1014,"timedOut":false}}
+
+===== TURN 79 RAW EXIT exitCode=1 =====
+
+===== TURN 80 RAW START =====
+{"type":"agent_start","payload":{"turnId":"92c8e05d-cb28-4ecb-aa64-97bd19469732"}}
+{"type":"turn_start","payload":{"turnId":"92c8e05d-cb28-4ecb-aa64-97bd19469732"}}
+{"type":"error","payload":{"error":"Quota exceeded (code 154)","recoverable":false,"category":"billing","severity":"user_action","errorCode":"154"}}
+{"type":"turn_end","payload":{"turnId":"92c8e05d-cb28-4ecb-aa64-97bd19469732","outcome":"discarded"}}
+{"type":"agent_end","payload":{"turnId":"92c8e05d-cb28-4ecb-aa64-97bd19469732","breakReason":"no_tool_calls"}}
+{"type":"session_end","payload":{"sessionId":"7453ec1e-0cc0-490b-935a-78ea03ab5676"}}
+{"type":"headless_error","payload":{"status":"error","sessionId":"7453ec1e-0cc0-490b-935a-78ea03ab5676","model":"anthropic/claude-sonnet-5","provider":"stepwise-model-anthropic-claude-sonnet-5-03b9facf","error":"Quota exceeded (code 154)","durationMs":1067,"timedOut":false}}
+
+===== TURN 80 RAW EXIT exitCode=1 =====
+
+===== TURN 81 RAW START =====
+{"type":"agent_start","payload":{"turnId":"b281b2e4-0e2b-4594-9620-87f3b6e71029"}}
+{"type":"turn_start","payload":{"turnId":"b281b2e4-0e2b-4594-9620-87f3b6e71029"}}
+{"type":"error","payload":{"error":"Quota exceeded (code 154)","recoverable":false,"category":"billing","severity":"user_action","errorCode":"154"}}
+{"type":"turn_end","payload":{"turnId":"b281b2e4-0e2b-4594-9620-87f3b6e71029","outcome":"discarded"}}
+{"type":"agent_end","payload":{"turnId":"b281b2e4-0e2b-4594-9620-87f3b6e71029","breakReason":"no_tool_calls"}}
+{"type":"session_end","payload":{"sessionId":"7453ec1e-0cc0-490b-935a-78ea03ab5676"}}
+{"type":"headless_error","payload":{"status":"error","sessionId":"7453ec1e-0cc0-490b-935a-78ea03ab5676","model":"anthropic/claude-sonnet-5","provider":"stepwise-model-anthropic-claude-sonnet-5-03b9facf","error":"Quota exceeded (code 154)","durationMs":1001,"timedOut":false}}
+
+===== TURN 81 RAW EXIT exitCode=1 =====
+
+===== TURN 82 RAW START =====
+{"type":"agent_start","payload":{"turnId":"9f9490c0-78fc-4c2b-8ba4-c66378a86bbc"}}
+{"type":"turn_start","payload":{"turnId":"9f9490c0-78fc-4c2b-8ba4-c66378a86bbc"}}
+{"type":"error","payload":{"error":"Quota exceeded (code 154)","recoverable":false,"category":"billing","severity":"user_action","errorCode":"154"}}
+{"type":"turn_end","payload":{"turnId":"9f9490c0-78fc-4c2b-8ba4-c66378a86bbc","outcome":"discarded"}}
+{"type":"agent_end","payload":{"turnId":"9f9490c0-78fc-4c2b-8ba4-c66378a86bbc","breakReason":"no_tool_calls"}}
+{"type":"session_end","payload":{"sessionId":"7453ec1e-0cc0-490b-935a-78ea03ab5676"}}
+{"type":"headless_error","payload":{"status":"error","sessionId":"7453ec1e-0cc0-490b-935a-78ea03ab5676","model":"anthropic/claude-sonnet-5","provider":"stepwise-model-anthropic-claude-sonnet-5-03b9facf","error":"Quota exceeded (code 154)","durationMs":1053,"timedOut":false}}
+
+===== TURN 82 RAW EXIT exitCode=1 =====
+
+===== TURN 83 RAW START =====
+{"type":"agent_start","payload":{"turnId":"cd162861-394b-4b69-b76b-04f1c88e44e8"}}
+{"type":"turn_start","payload":{"turnId":"cd162861-394b-4b69-b76b-04f1c88e44e8"}}
+{"type":"error","payload":{"error":"Quota exceeded (code 154)","recoverable":false,"category":"billing","severity":"user_action","errorCode":"154"}}
+{"type":"turn_end","payload":{"turnId":"cd162861-394b-4b69-b76b-04f1c88e44e8","outcome":"discarded"}}
+{"type":"agent_end","payload":{"turnId":"cd162861-394b-4b69-b76b-04f1c88e44e8","breakReason":"no_tool_calls"}}
+{"type":"session_end","payload":{"sessionId":"7453ec1e-0cc0-490b-935a-78ea03ab5676"}}
+{"type":"headless_error","payload":{"status":"error","sessionId":"7453ec1e-0cc0-490b-935a-78ea03ab5676","model":"anthropic/claude-sonnet-5","provider":"stepwise-model-anthropic-claude-sonnet-5-03b9facf","error":"Quota exceeded (code 154)","durationMs":971,"timedOut":false}}
+
+===== TURN 83 RAW EXIT exitCode=1 =====
+
+===== TURN 84 RAW START =====
+{"type":"agent_start","payload":{"turnId":"b9f4983e-9f39-457c-afa4-913648e33682"}}
+{"type":"turn_start","payload":{"turnId":"b9f4983e-9f39-457c-afa4-913648e33682"}}
+{"type":"error","payload":{"error":"Quota exceeded (code 154)","recoverable":false,"category":"billing","severity":"user_action","errorCode":"154"}}
+{"type":"turn_end","payload":{"turnId":"b9f4983e-9f39-457c-afa4-913648e33682","outcome":"discarded"}}
+{"type":"agent_end","payload":{"turnId":"b9f4983e-9f39-457c-afa4-913648e33682","breakReason":"no_tool_calls"}}
+{"type":"session_end","payload":{"sessionId":"7453ec1e-0cc0-490b-935a-78ea03ab5676"}}
+{"type":"headless_error","payload":{"status":"error","sessionId":"7453ec1e-0cc0-490b-935a-78ea03ab5676","model":"anthropic/claude-sonnet-5","provider":"stepwise-model-anthropic-claude-sonnet-5-03b9facf","error":"Quota exceeded (code 154)","durationMs":1085,"timedOut":false}}
+
+===== TURN 84 RAW EXIT exitCode=1 =====
+
+===== TURN 85 RAW START =====
+{"type":"agent_start","payload":{"turnId":"47a696a1-eca6-4f2a-8cd2-80c6925e1c18"}}
+{"type":"turn_start","payload":{"turnId":"47a696a1-eca6-4f2a-8cd2-80c6925e1c18"}}
+{"type":"error","payload":{"error":"Quota exceeded (code 154)","recoverable":false,"category":"billing","severity":"user_action","errorCode":"154"}}
+{"type":"turn_end","payload":{"turnId":"47a696a1-eca6-4f2a-8cd2-80c6925e1c18","outcome":"discarded"}}
+{"type":"agent_end","payload":{"turnId":"47a696a1-eca6-4f2a-8cd2-80c6925e1c18","breakReason":"no_tool_calls"}}
+{"type":"session_end","payload":{"sessionId":"7453ec1e-0cc0-490b-935a-78ea03ab5676"}}
+{"type":"headless_error","payload":{"status":"error","sessionId":"7453ec1e-0cc0-490b-935a-78ea03ab5676","model":"anthropic/claude-sonnet-5","provider":"stepwise-model-anthropic-claude-sonnet-5-03b9facf","error":"Quota exceeded (code 154)","durationMs":1075,"timedOut":false}}
+
+===== TURN 85 RAW EXIT exitCode=1 =====
+
+===== TURN 86 RAW START =====
+{"type":"agent_start","payload":{"turnId":"3130f602-7774-41cd-bee1-bb6d80345a4a"}}
+{"type":"turn_start","payload":{"turnId":"3130f602-7774-41cd-bee1-bb6d80345a4a"}}
+{"type":"error","payload":{"error":"Quota exceeded (code 154)","recoverable":false,"category":"billing","severity":"user_action","errorCode":"154"}}
+{"type":"turn_end","payload":{"turnId":"3130f602-7774-41cd-bee1-bb6d80345a4a","outcome":"discarded"}}
+{"type":"agent_end","payload":{"turnId":"3130f602-7774-41cd-bee1-bb6d80345a4a","breakReason":"no_tool_calls"}}
+{"type":"session_end","payload":{"sessionId":"7453ec1e-0cc0-490b-935a-78ea03ab5676"}}
+{"type":"headless_error","payload":{"status":"error","sessionId":"7453ec1e-0cc0-490b-935a-78ea03ab5676","model":"anthropic/claude-sonnet-5","provider":"stepwise-model-anthropic-claude-sonnet-5-03b9facf","error":"Quota exceeded (code 154)","durationMs":1049,"timedOut":false}}
+
+===== TURN 86 RAW EXIT exitCode=1 =====
+
+===== TURN 87 RAW START =====
+{"type":"agent_start","payload":{"turnId":"e748a03d-f2cd-4544-bbd9-6b36313b4c38"}}
+{"type":"turn_start","payload":{"turnId":"e748a03d-f2cd-4544-bbd9-6b36313b4c38"}}
+{"type":"error","payload":{"error":"Quota exceeded (code 154)","recoverable":false,"category":"billing","severity":"user_action","errorCode":"154"}}
+{"type":"turn_end","payload":{"turnId":"e748a03d-f2cd-4544-bbd9-6b36313b4c38","outcome":"discarded"}}
+{"type":"agent_end","payload":{"turnId":"e748a03d-f2cd-4544-bbd9-6b36313b4c38","breakReason":"no_tool_calls"}}
+{"type":"session_end","payload":{"sessionId":"7453ec1e-0cc0-490b-935a-78ea03ab5676"}}
+{"type":"headless_error","payload":{"status":"error","sessionId":"7453ec1e-0cc0-490b-935a-78ea03ab5676","model":"anthropic/claude-sonnet-5","provider":"stepwise-model-anthropic-claude-sonnet-5-03b9facf","error":"Quota exceeded (code 154)","durationMs":986,"timedOut":false}}
+
+===== TURN 87 RAW EXIT exitCode=1 =====
+
+===== TURN 88 RAW START =====
+{"type":"agent_start","payload":{"turnId":"fd3a2e50-1e77-4bcf-94cd-549136a14182"}}
+{"type":"turn_start","payload":{"turnId":"fd3a2e50-1e77-4bcf-94cd-549136a14182"}}
+{"type":"error","payload":{"error":"Quota exceeded (code 154)","recoverable":false,"category":"billing","severity":"user_action","errorCode":"154"}}
+{"type":"turn_end","payload":{"turnId":"fd3a2e50-1e77-4bcf-94cd-549136a14182","outcome":"discarded"}}
+{"type":"agent_end","payload":{"turnId":"fd3a2e50-1e77-4bcf-94cd-549136a14182","breakReason":"no_tool_calls"}}
+{"type":"session_end","payload":{"sessionId":"7453ec1e-0cc0-490b-935a-78ea03ab5676"}}
+{"type":"headless_error","payload":{"status":"error","sessionId":"7453ec1e-0cc0-490b-935a-78ea03ab5676","model":"anthropic/claude-sonnet-5","provider":"stepwise-model-anthropic-claude-sonnet-5-03b9facf","error":"Quota exceeded (code 154)","durationMs":1010,"timedOut":false}}
+
+===== TURN 88 RAW EXIT exitCode=1 =====
+
+===== TURN 89 RAW START =====
+{"type":"agent_start","payload":{"turnId":"44281a0e-25b2-43c9-841d-5cbb0b691097"}}
+{"type":"turn_start","payload":{"turnId":"44281a0e-25b2-43c9-841d-5cbb0b691097"}}
+{"type":"error","payload":{"error":"Quota exceeded (code 154)","recoverable":false,"category":"billing","severity":"user_action","errorCode":"154"}}
+{"type":"turn_end","payload":{"turnId":"44281a0e-25b2-43c9-841d-5cbb0b691097","outcome":"discarded"}}
+{"type":"agent_end","payload":{"turnId":"44281a0e-25b2-43c9-841d-5cbb0b691097","breakReason":"no_tool_calls"}}
+{"type":"session_end","payload":{"sessionId":"7453ec1e-0cc0-490b-935a-78ea03ab5676"}}
+{"type":"headless_error","payload":{"status":"error","sessionId":"7453ec1e-0cc0-490b-935a-78ea03ab5676","model":"anthropic/claude-sonnet-5","provider":"stepwise-model-anthropic-claude-sonnet-5-03b9facf","error":"Quota exceeded (code 154)","durationMs":1067,"timedOut":false}}
+
+===== TURN 89 RAW EXIT exitCode=1 =====
+
+===== TURN 90 RAW START =====
+{"type":"agent_start","payload":{"turnId":"18737881-8c0b-4039-a50a-802c589056b0"}}
+{"type":"turn_start","payload":{"turnId":"18737881-8c0b-4039-a50a-802c589056b0"}}
+{"type":"error","payload":{"error":"Quota exceeded (code 154)","recoverable":false,"category":"billing","severity":"user_action","errorCode":"154"}}
+{"type":"turn_end","payload":{"turnId":"18737881-8c0b-4039-a50a-802c589056b0","outcome":"discarded"}}
+{"type":"agent_end","payload":{"turnId":"18737881-8c0b-4039-a50a-802c589056b0","breakReason":"no_tool_calls"}}
+{"type":"session_end","payload":{"sessionId":"7453ec1e-0cc0-490b-935a-78ea03ab5676"}}
+{"type":"headless_error","payload":{"status":"error","sessionId":"7453ec1e-0cc0-490b-935a-78ea03ab5676","model":"anthropic/claude-sonnet-5","provider":"stepwise-model-anthropic-claude-sonnet-5-03b9facf","error":"Quota exceeded (code 154)","durationMs":1010,"timedOut":false}}
+
+===== TURN 90 RAW EXIT exitCode=1 =====
+
+===== TURN 91 RAW START =====
+{"type":"agent_start","payload":{"turnId":"f64a861e-ed10-4516-8df8-8799d74d769a"}}
+{"type":"turn_start","payload":{"turnId":"f64a861e-ed10-4516-8df8-8799d74d769a"}}
+{"type":"error","payload":{"error":"Quota exceeded (code 154)","recoverable":false,"category":"billing","severity":"user_action","errorCode":"154"}}
+{"type":"turn_end","payload":{"turnId":"f64a861e-ed10-4516-8df8-8799d74d769a","outcome":"discarded"}}
+{"type":"agent_end","payload":{"turnId":"f64a861e-ed10-4516-8df8-8799d74d769a","breakReason":"no_tool_calls"}}
+{"type":"session_end","payload":{"sessionId":"7453ec1e-0cc0-490b-935a-78ea03ab5676"}}
+{"type":"headless_error","payload":{"status":"error","sessionId":"7453ec1e-0cc0-490b-935a-78ea03ab5676","model":"anthropic/claude-sonnet-5","provider":"stepwise-model-anthropic-claude-sonnet-5-03b9facf","error":"Quota exceeded (code 154)","durationMs":997,"timedOut":false}}
+
+===== TURN 91 RAW EXIT exitCode=1 =====
+
+===== TURN 92 RAW START =====
+{"type":"agent_start","payload":{"turnId":"2e9d9fa4-8466-4410-ad47-eb974c55ef40"}}
+{"type":"turn_start","payload":{"turnId":"2e9d9fa4-8466-4410-ad47-eb974c55ef40"}}
+{"type":"error","payload":{"error":"Quota exceeded (code 154)","recoverable":false,"category":"billing","severity":"user_action","errorCode":"154"}}
+{"type":"turn_end","payload":{"turnId":"2e9d9fa4-8466-4410-ad47-eb974c55ef40","outcome":"discarded"}}
+{"type":"agent_end","payload":{"turnId":"2e9d9fa4-8466-4410-ad47-eb974c55ef40","breakReason":"no_tool_calls"}}
+{"type":"session_end","payload":{"sessionId":"7453ec1e-0cc0-490b-935a-78ea03ab5676"}}
+{"type":"headless_error","payload":{"status":"error","sessionId":"7453ec1e-0cc0-490b-935a-78ea03ab5676","model":"anthropic/claude-sonnet-5","provider":"stepwise-model-anthropic-claude-sonnet-5-03b9facf","error":"Quota exceeded (code 154)","durationMs":998,"timedOut":false}}
+
+===== TURN 92 RAW EXIT exitCode=1 =====
+
+===== TURN 93 RAW START =====
+{"type":"agent_start","payload":{"turnId":"638fc351-9d05-4845-ad91-164cce6700fe"}}
+{"type":"turn_start","payload":{"turnId":"638fc351-9d05-4845-ad91-164cce6700fe"}}
+{"type":"error","payload":{"error":"Quota exceeded (code 154)","recoverable":false,"category":"billing","severity":"user_action","errorCode":"154"}}
+{"type":"turn_end","payload":{"turnId":"638fc351-9d05-4845-ad91-164cce6700fe","outcome":"discarded"}}
+{"type":"agent_end","payload":{"turnId":"638fc351-9d05-4845-ad91-164cce6700fe","breakReason":"no_tool_calls"}}
+{"type":"session_end","payload":{"sessionId":"7453ec1e-0cc0-490b-935a-78ea03ab5676"}}
+{"type":"headless_error","payload":{"status":"error","sessionId":"7453ec1e-0cc0-490b-935a-78ea03ab5676","model":"anthropic/claude-sonnet-5","provider":"stepwise-model-anthropic-claude-sonnet-5-03b9facf","error":"Quota exceeded (code 154)","durationMs":1041,"timedOut":false}}
+
+===== TURN 93 RAW EXIT exitCode=1 =====
+
+===== TURN 94 RAW START =====
+{"type":"agent_start","payload":{"turnId":"7953798b-0c86-49ef-9edb-0bc75b7eebf8"}}
+{"type":"turn_start","payload":{"turnId":"7953798b-0c86-49ef-9edb-0bc75b7eebf8"}}
+{"type":"error","payload":{"error":"Quota exceeded (code 154)","recoverable":false,"category":"billing","severity":"user_action","errorCode":"154"}}
+{"type":"turn_end","payload":{"turnId":"7953798b-0c86-49ef-9edb-0bc75b7eebf8","outcome":"discarded"}}
+{"type":"agent_end","payload":{"turnId":"7953798b-0c86-49ef-9edb-0bc75b7eebf8","breakReason":"no_tool_calls"}}
+{"type":"session_end","payload":{"sessionId":"7453ec1e-0cc0-490b-935a-78ea03ab5676"}}
+{"type":"headless_error","payload":{"status":"error","sessionId":"7453ec1e-0cc0-490b-935a-78ea03ab5676","model":"anthropic/claude-sonnet-5","provider":"stepwise-model-anthropic-claude-sonnet-5-03b9facf","error":"Quota exceeded (code 154)","durationMs":1000,"timedOut":false}}
+
+===== TURN 94 RAW EXIT exitCode=1 =====
+
+===== TURN 95 RAW START =====
+{"type":"agent_start","payload":{"turnId":"4b6a139a-d2a5-4a30-8e41-8830e5a9c311"}}
+{"type":"turn_start","payload":{"turnId":"4b6a139a-d2a5-4a30-8e41-8830e5a9c311"}}
+{"type":"error","payload":{"error":"Quota exceeded (code 154)","recoverable":false,"category":"billing","severity":"user_action","errorCode":"154"}}
+{"type":"turn_end","payload":{"turnId":"4b6a139a-d2a5-4a30-8e41-8830e5a9c311","outcome":"discarded"}}
+{"type":"agent_end","payload":{"turnId":"4b6a139a-d2a5-4a30-8e41-8830e5a9c311","breakReason":"no_tool_calls"}}
+{"type":"session_end","payload":{"sessionId":"7453ec1e-0cc0-490b-935a-78ea03ab5676"}}
+{"type":"headless_error","payload":{"status":"error","sessionId":"7453ec1e-0cc0-490b-935a-78ea03ab5676","model":"anthropic/claude-sonnet-5","provider":"stepwise-model-anthropic-claude-sonnet-5-03b9facf","error":"Quota exceeded (code 154)","durationMs":1002,"timedOut":false}}
+
+===== TURN 95 RAW EXIT exitCode=1 =====
+
+===== TURN 96 RAW START =====
+{"type":"agent_start","payload":{"turnId":"e73f6713-9f92-4d13-bfa1-2879a85041e9"}}
+{"type":"turn_start","payload":{"turnId":"e73f6713-9f92-4d13-bfa1-2879a85041e9"}}
+{"type":"error","payload":{"error":"Quota exceeded (code 154)","recoverable":false,"category":"billing","severity":"user_action","errorCode":"154"}}
+{"type":"turn_end","payload":{"turnId":"e73f6713-9f92-4d13-bfa1-2879a85041e9","outcome":"discarded"}}
+{"type":"agent_end","payload":{"turnId":"e73f6713-9f92-4d13-bfa1-2879a85041e9","breakReason":"no_tool_calls"}}
+{"type":"session_end","payload":{"sessionId":"7453ec1e-0cc0-490b-935a-78ea03ab5676"}}
+{"type":"headless_error","payload":{"status":"error","sessionId":"7453ec1e-0cc0-490b-935a-78ea03ab5676","model":"anthropic/claude-sonnet-5","provider":"stepwise-model-anthropic-claude-sonnet-5-03b9facf","error":"Quota exceeded (code 154)","durationMs":1011,"timedOut":false}}
+
+===== TURN 96 RAW EXIT exitCode=1 =====
+
+===== TURN 97 RAW START =====
+{"type":"agent_start","payload":{"turnId":"86394409-93b8-4692-8882-668edb1a718c"}}
+{"type":"turn_start","payload":{"turnId":"86394409-93b8-4692-8882-668edb1a718c"}}
+{"type":"error","payload":{"error":"Quota exceeded (code 154)","recoverable":false,"category":"billing","severity":"user_action","errorCode":"154"}}
+{"type":"turn_end","payload":{"turnId":"86394409-93b8-4692-8882-668edb1a718c","outcome":"discarded"}}
+{"type":"agent_end","payload":{"turnId":"86394409-93b8-4692-8882-668edb1a718c","breakReason":"no_tool_calls"}}
+{"type":"session_end","payload":{"sessionId":"7453ec1e-0cc0-490b-935a-78ea03ab5676"}}
+{"type":"headless_error","payload":{"status":"error","sessionId":"7453ec1e-0cc0-490b-935a-78ea03ab5676","model":"anthropic/claude-sonnet-5","provider":"stepwise-model-anthropic-claude-sonnet-5-03b9facf","error":"Quota exceeded (code 154)","durationMs":1063,"timedOut":false}}
+
+===== TURN 97 RAW EXIT exitCode=1 =====
+
+===== TURN 98 RAW START =====
+{"type":"agent_start","payload":{"turnId":"56447848-0cdd-42ef-93a3-c56b9424690d"}}
+{"type":"turn_start","payload":{"turnId":"56447848-0cdd-42ef-93a3-c56b9424690d"}}
+{"type":"error","payload":{"error":"Quota exceeded (code 154)","recoverable":false,"category":"billing","severity":"user_action","errorCode":"154"}}
+{"type":"turn_end","payload":{"turnId":"56447848-0cdd-42ef-93a3-c56b9424690d","outcome":"discarded"}}
+{"type":"agent_end","payload":{"turnId":"56447848-0cdd-42ef-93a3-c56b9424690d","breakReason":"no_tool_calls"}}
+{"type":"session_end","payload":{"sessionId":"7453ec1e-0cc0-490b-935a-78ea03ab5676"}}
+{"type":"headless_error","payload":{"status":"error","sessionId":"7453ec1e-0cc0-490b-935a-78ea03ab5676","model":"anthropic/claude-sonnet-5","provider":"stepwise-model-anthropic-claude-sonnet-5-03b9facf","error":"Quota exceeded (code 154)","durationMs":1004,"timedOut":false}}
+
+===== TURN 98 RAW EXIT exitCode=1 =====
+
+===== TURN 99 RAW START =====
+{"type":"agent_start","payload":{"turnId":"b293149a-93c0-40d4-8a3b-4cdadd16df3d"}}
+{"type":"turn_start","payload":{"turnId":"b293149a-93c0-40d4-8a3b-4cdadd16df3d"}}
+{"type":"error","payload":{"error":"Quota exceeded (code 154)","recoverable":false,"category":"billing","severity":"user_action","errorCode":"154"}}
+{"type":"turn_end","payload":{"turnId":"b293149a-93c0-40d4-8a3b-4cdadd16df3d","outcome":"discarded"}}
+{"type":"agent_end","payload":{"turnId":"b293149a-93c0-40d4-8a3b-4cdadd16df3d","breakReason":"no_tool_calls"}}
+{"type":"session_end","payload":{"sessionId":"7453ec1e-0cc0-490b-935a-78ea03ab5676"}}
+{"type":"headless_error","payload":{"status":"error","sessionId":"7453ec1e-0cc0-490b-935a-78ea03ab5676","model":"anthropic/claude-sonnet-5","provider":"stepwise-model-anthropic-claude-sonnet-5-03b9facf","error":"Quota exceeded (code 154)","durationMs":1000,"timedOut":false}}
+
+===== TURN 99 RAW EXIT exitCode=1 =====
+
+===== TURN 100 RAW START =====
+{"type":"agent_start","payload":{"turnId":"534fee4b-6fc4-4ed7-888d-1af128dc0738"}}
+{"type":"turn_start","payload":{"turnId":"534fee4b-6fc4-4ed7-888d-1af128dc0738"}}
+{"type":"error","payload":{"error":"Quota exceeded (code 154)","recoverable":false,"category":"billing","severity":"user_action","errorCode":"154"}}
+{"type":"turn_end","payload":{"turnId":"534fee4b-6fc4-4ed7-888d-1af128dc0738","outcome":"discarded"}}
+{"type":"agent_end","payload":{"turnId":"534fee4b-6fc4-4ed7-888d-1af128dc0738","breakReason":"no_tool_calls"}}
+{"type":"session_end","payload":{"sessionId":"7453ec1e-0cc0-490b-935a-78ea03ab5676"}}
+{"type":"headless_error","payload":{"status":"error","sessionId":"7453ec1e-0cc0-490b-935a-78ea03ab5676","model":"anthropic/claude-sonnet-5","provider":"stepwise-model-anthropic-claude-sonnet-5-03b9facf","error":"Quota exceeded (code 154)","durationMs":1065,"timedOut":false}}
+
+===== TURN 100 RAW EXIT exitCode=1 =====
+
+===== TURN 101 RAW START =====
+{"type":"agent_start","payload":{"turnId":"b07f96e0-bc24-47da-a4af-c3d3039a79aa"}}
+{"type":"turn_start","payload":{"turnId":"b07f96e0-bc24-47da-a4af-c3d3039a79aa"}}
+{"type":"error","payload":{"error":"Quota exceeded (code 154)","recoverable":false,"category":"billing","severity":"user_action","errorCode":"154"}}
+{"type":"turn_end","payload":{"turnId":"b07f96e0-bc24-47da-a4af-c3d3039a79aa","outcome":"discarded"}}
+{"type":"agent_end","payload":{"turnId":"b07f96e0-bc24-47da-a4af-c3d3039a79aa","breakReason":"no_tool_calls"}}
+{"type":"session_end","payload":{"sessionId":"7453ec1e-0cc0-490b-935a-78ea03ab5676"}}
+{"type":"headless_error","payload":{"status":"error","sessionId":"7453ec1e-0cc0-490b-935a-78ea03ab5676","model":"anthropic/claude-sonnet-5","provider":"stepwise-model-anthropic-claude-sonnet-5-03b9facf","error":"Quota exceeded (code 154)","durationMs":1100,"timedOut":false}}
+
+===== TURN 101 RAW EXIT exitCode=1 =====
+
+===== TURN 102 RAW START =====
+{"type":"agent_start","payload":{"turnId":"dcf613b1-1453-4cf7-970c-b0872a57e3b9"}}
+{"type":"turn_start","payload":{"turnId":"dcf613b1-1453-4cf7-970c-b0872a57e3b9"}}
+{"type":"error","payload":{"error":"Quota exceeded (code 154)","recoverable":false,"category":"billing","severity":"user_action","errorCode":"154"}}
+{"type":"turn_end","payload":{"turnId":"dcf613b1-1453-4cf7-970c-b0872a57e3b9","outcome":"discarded"}}
+{"type":"agent_end","payload":{"turnId":"dcf613b1-1453-4cf7-970c-b0872a57e3b9","breakReason":"no_tool_calls"}}
+{"type":"session_end","payload":{"sessionId":"7453ec1e-0cc0-490b-935a-78ea03ab5676"}}
+{"type":"headless_error","payload":{"status":"error","sessionId":"7453ec1e-0cc0-490b-935a-78ea03ab5676","model":"anthropic/claude-sonnet-5","provider":"stepwise-model-anthropic-claude-sonnet-5-03b9facf","error":"Quota exceeded (code 154)","durationMs":1359,"timedOut":false}}
+
+===== TURN 102 RAW EXIT exitCode=1 =====
+
+===== TURN 103 RAW START =====
+{"type":"agent_start","payload":{"turnId":"e0d9d3c0-4bdc-46e4-970e-1799c6886301"}}
+{"type":"turn_start","payload":{"turnId":"e0d9d3c0-4bdc-46e4-970e-1799c6886301"}}
+{"type":"error","payload":{"error":"Quota exceeded (code 154)","recoverable":false,"category":"billing","severity":"user_action","errorCode":"154"}}
+{"type":"turn_end","payload":{"turnId":"e0d9d3c0-4bdc-46e4-970e-1799c6886301","outcome":"discarded"}}
+{"type":"agent_end","payload":{"turnId":"e0d9d3c0-4bdc-46e4-970e-1799c6886301","breakReason":"no_tool_calls"}}
+{"type":"session_end","payload":{"sessionId":"7453ec1e-0cc0-490b-935a-78ea03ab5676"}}
+{"type":"headless_error","payload":{"status":"error","sessionId":"7453ec1e-0cc0-490b-935a-78ea03ab5676","model":"anthropic/claude-sonnet-5","provider":"stepwise-model-anthropic-claude-sonnet-5-03b9facf","error":"Quota exceeded (code 154)","durationMs":1087,"timedOut":false}}
+
+===== TURN 103 RAW EXIT exitCode=1 =====
+
+===== TURN 104 RAW START =====
+{"type":"agent_start","payload":{"turnId":"22d228c7-9ab3-4646-85e2-a548a0beb17b"}}
+{"type":"turn_start","payload":{"turnId":"22d228c7-9ab3-4646-85e2-a548a0beb17b"}}
+{"type":"error","payload":{"error":"Quota exceeded (code 154)","recoverable":false,"category":"billing","severity":"user_action","errorCode":"154"}}
+{"type":"turn_end","payload":{"turnId":"22d228c7-9ab3-4646-85e2-a548a0beb17b","outcome":"discarded"}}
+{"type":"agent_end","payload":{"turnId":"22d228c7-9ab3-4646-85e2-a548a0beb17b","breakReason":"no_tool_calls"}}
+{"type":"session_end","payload":{"sessionId":"7453ec1e-0cc0-490b-935a-78ea03ab5676"}}
+{"type":"headless_error","payload":{"status":"error","sessionId":"7453ec1e-0cc0-490b-935a-78ea03ab5676","model":"anthropic/claude-sonnet-5","provider":"stepwise-model-anthropic-claude-sonnet-5-03b9facf","error":"Quota exceeded (code 154)","durationMs":1104,"timedOut":false}}
+
+===== TURN 104 RAW EXIT exitCode=1 =====
+
+===== TURN 105 RAW START =====
+{"type":"agent_start","payload":{"turnId":"110fb056-4862-4fb4-99ff-0ee38305f3e9"}}
+{"type":"turn_start","payload":{"turnId":"110fb056-4862-4fb4-99ff-0ee38305f3e9"}}
+{"type":"error","payload":{"error":"Quota exceeded (code 154)","recoverable":false,"category":"billing","severity":"user_action","errorCode":"154"}}
+{"type":"turn_end","payload":{"turnId":"110fb056-4862-4fb4-99ff-0ee38305f3e9","outcome":"discarded"}}
+{"type":"agent_end","payload":{"turnId":"110fb056-4862-4fb4-99ff-0ee38305f3e9","breakReason":"no_tool_calls"}}
+{"type":"session_end","payload":{"sessionId":"7453ec1e-0cc0-490b-935a-78ea03ab5676"}}
+{"type":"headless_error","payload":{"status":"error","sessionId":"7453ec1e-0cc0-490b-935a-78ea03ab5676","model":"anthropic/claude-sonnet-5","provider":"stepwise-model-anthropic-claude-sonnet-5-03b9facf","error":"Quota exceeded (code 154)","durationMs":1086,"timedOut":false}}
+
+===== TURN 105 RAW EXIT exitCode=1 =====
+
+===== TURN 106 RAW START =====
+{"type":"agent_start","payload":{"turnId":"d8936dd3-2261-492e-816d-7615c91917b9"}}
+{"type":"turn_start","payload":{"turnId":"d8936dd3-2261-492e-816d-7615c91917b9"}}
+{"type":"error","payload":{"error":"Quota exceeded (code 154)","recoverable":false,"category":"billing","severity":"user_action","errorCode":"154"}}
+{"type":"turn_end","payload":{"turnId":"d8936dd3-2261-492e-816d-7615c91917b9","outcome":"discarded"}}
+{"type":"agent_end","payload":{"turnId":"d8936dd3-2261-492e-816d-7615c91917b9","breakReason":"no_tool_calls"}}
+{"type":"session_end","payload":{"sessionId":"7453ec1e-0cc0-490b-935a-78ea03ab5676"}}
+{"type":"headless_error","payload":{"status":"error","sessionId":"7453ec1e-0cc0-490b-935a-78ea03ab5676","model":"anthropic/claude-sonnet-5","provider":"stepwise-model-anthropic-claude-sonnet-5-03b9facf","error":"Quota exceeded (code 154)","durationMs":1144,"timedOut":false}}
+
+===== TURN 106 RAW EXIT exitCode=1 =====
+
+===== TURN 107 RAW START =====
+{"type":"agent_start","payload":{"turnId":"329c5f5f-1a1a-40a4-acb9-31c83f53f7c6"}}
+{"type":"turn_start","payload":{"turnId":"329c5f5f-1a1a-40a4-acb9-31c83f53f7c6"}}
+{"type":"error","payload":{"error":"Quota exceeded (code 154)","recoverable":false,"category":"billing","severity":"user_action","errorCode":"154"}}
+{"type":"turn_end","payload":{"turnId":"329c5f5f-1a1a-40a4-acb9-31c83f53f7c6","outcome":"discarded"}}
+{"type":"agent_end","payload":{"turnId":"329c5f5f-1a1a-40a4-acb9-31c83f53f7c6","breakReason":"no_tool_calls"}}
+{"type":"session_end","payload":{"sessionId":"7453ec1e-0cc0-490b-935a-78ea03ab5676"}}
+{"type":"headless_error","payload":{"status":"error","sessionId":"7453ec1e-0cc0-490b-935a-78ea03ab5676","model":"anthropic/claude-sonnet-5","provider":"stepwise-model-anthropic-claude-sonnet-5-03b9facf","error":"Quota exceeded (code 154)","durationMs":997,"timedOut":false}}
+
+===== TURN 107 RAW EXIT exitCode=1 =====
+
+===== TURN 108 RAW START =====
+{"type":"agent_start","payload":{"turnId":"ebe3fae8-8474-4f85-94d3-9d1cc5215576"}}
+{"type":"turn_start","payload":{"turnId":"ebe3fae8-8474-4f85-94d3-9d1cc5215576"}}
+{"type":"error","payload":{"error":"Quota exceeded (code 154)","recoverable":false,"category":"billing","severity":"user_action","errorCode":"154"}}
+{"type":"turn_end","payload":{"turnId":"ebe3fae8-8474-4f85-94d3-9d1cc5215576","outcome":"discarded"}}
+{"type":"agent_end","payload":{"turnId":"ebe3fae8-8474-4f85-94d3-9d1cc5215576","breakReason":"no_tool_calls"}}
+{"type":"session_end","payload":{"sessionId":"7453ec1e-0cc0-490b-935a-78ea03ab5676"}}
+{"type":"headless_error","payload":{"status":"error","sessionId":"7453ec1e-0cc0-490b-935a-78ea03ab5676","model":"anthropic/claude-sonnet-5","provider":"stepwise-model-anthropic-claude-sonnet-5-03b9facf","error":"Quota exceeded (code 154)","durationMs":1220,"timedOut":false}}
+
+===== TURN 108 RAW EXIT exitCode=1 =====
+
+===== TURN 109 RAW START =====
+{"type":"agent_start","payload":{"turnId":"9b2593aa-4e0a-4dc1-9783-a4fde69ccd34"}}
+{"type":"turn_start","payload":{"turnId":"9b2593aa-4e0a-4dc1-9783-a4fde69ccd34"}}
+{"type":"error","payload":{"error":"Quota exceeded (code 154)","recoverable":false,"category":"billing","severity":"user_action","errorCode":"154"}}
+{"type":"turn_end","payload":{"turnId":"9b2593aa-4e0a-4dc1-9783-a4fde69ccd34","outcome":"discarded"}}
+{"type":"agent_end","payload":{"turnId":"9b2593aa-4e0a-4dc1-9783-a4fde69ccd34","breakReason":"no_tool_calls"}}
+{"type":"session_end","payload":{"sessionId":"7453ec1e-0cc0-490b-935a-78ea03ab5676"}}
+{"type":"headless_error","payload":{"status":"error","sessionId":"7453ec1e-0cc0-490b-935a-78ea03ab5676","model":"anthropic/claude-sonnet-5","provider":"stepwise-model-anthropic-claude-sonnet-5-03b9facf","error":"Quota exceeded (code 154)","durationMs":1032,"timedOut":false}}
+
+===== TURN 109 RAW EXIT exitCode=1 =====
+
+===== TURN 110 RAW START =====
+{"type":"agent_start","payload":{"turnId":"a733df8b-6a86-4b10-9618-9851a4046bae"}}
+{"type":"turn_start","payload":{"turnId":"a733df8b-6a86-4b10-9618-9851a4046bae"}}
+{"type":"error","payload":{"error":"Quota exceeded (code 154)","recoverable":false,"category":"billing","severity":"user_action","errorCode":"154"}}
+{"type":"turn_end","payload":{"turnId":"a733df8b-6a86-4b10-9618-9851a4046bae","outcome":"discarded"}}
+{"type":"agent_end","payload":{"turnId":"a733df8b-6a86-4b10-9618-9851a4046bae","breakReason":"no_tool_calls"}}
+{"type":"session_end","payload":{"sessionId":"7453ec1e-0cc0-490b-935a-78ea03ab5676"}}
+{"type":"headless_error","payload":{"status":"error","sessionId":"7453ec1e-0cc0-490b-935a-78ea03ab5676","model":"anthropic/claude-sonnet-5","provider":"stepwise-model-anthropic-claude-sonnet-5-03b9facf","error":"Quota exceeded (code 154)","durationMs":1022,"timedOut":false}}
+
+===== TURN 110 RAW EXIT exitCode=1 =====
+
+===== TURN 111 RAW START =====
+{"type":"agent_start","payload":{"turnId":"14db8220-530a-480d-a874-2d1415028ee3"}}
+{"type":"turn_start","payload":{"turnId":"14db8220-530a-480d-a874-2d1415028ee3"}}
+{"type":"error","payload":{"error":"Quota exceeded (code 154)","recoverable":false,"category":"billing","severity":"user_action","errorCode":"154"}}
+{"type":"turn_end","payload":{"turnId":"14db8220-530a-480d-a874-2d1415028ee3","outcome":"discarded"}}
+{"type":"agent_end","payload":{"turnId":"14db8220-530a-480d-a874-2d1415028ee3","breakReason":"no_tool_calls"}}
+{"type":"session_end","payload":{"sessionId":"7453ec1e-0cc0-490b-935a-78ea03ab5676"}}
+{"type":"headless_error","payload":{"status":"error","sessionId":"7453ec1e-0cc0-490b-935a-78ea03ab5676","model":"anthropic/claude-sonnet-5","provider":"stepwise-model-anthropic-claude-sonnet-5-03b9facf","error":"Quota exceeded (code 154)","durationMs":1081,"timedOut":false}}
+
+===== TURN 111 RAW EXIT exitCode=1 =====
+
+===== TURN 112 RAW START =====
+{"type":"agent_start","payload":{"turnId":"c1faedc5-ca08-491d-b251-d8ce8691504c"}}
+{"type":"turn_start","payload":{"turnId":"c1faedc5-ca08-491d-b251-d8ce8691504c"}}
+{"type":"error","payload":{"error":"Quota exceeded (code 154)","recoverable":false,"category":"billing","severity":"user_action","errorCode":"154"}}
+{"type":"turn_end","payload":{"turnId":"c1faedc5-ca08-491d-b251-d8ce8691504c","outcome":"discarded"}}
+{"type":"agent_end","payload":{"turnId":"c1faedc5-ca08-491d-b251-d8ce8691504c","breakReason":"no_tool_calls"}}
+{"type":"session_end","payload":{"sessionId":"7453ec1e-0cc0-490b-935a-78ea03ab5676"}}
+{"type":"headless_error","payload":{"status":"error","sessionId":"7453ec1e-0cc0-490b-935a-78ea03ab5676","model":"anthropic/claude-sonnet-5","provider":"stepwise-model-anthropic-claude-sonnet-5-03b9facf","error":"Quota exceeded (code 154)","durationMs":1264,"timedOut":false}}
+
+===== TURN 112 RAW EXIT exitCode=1 =====
+
+===== TURN 113 RAW START =====
+{"type":"agent_start","payload":{"turnId":"5f4aa45e-4b11-4621-839b-50410bab5f9b"}}
+{"type":"turn_start","payload":{"turnId":"5f4aa45e-4b11-4621-839b-50410bab5f9b"}}
+{"type":"error","payload":{"error":"Quota exceeded (code 154)","recoverable":false,"category":"billing","severity":"user_action","errorCode":"154"}}
+{"type":"turn_end","payload":{"turnId":"5f4aa45e-4b11-4621-839b-50410bab5f9b","outcome":"discarded"}}
+{"type":"agent_end","payload":{"turnId":"5f4aa45e-4b11-4621-839b-50410bab5f9b","breakReason":"no_tool_calls"}}
+{"type":"session_end","payload":{"sessionId":"7453ec1e-0cc0-490b-935a-78ea03ab5676"}}
+{"type":"headless_error","payload":{"status":"error","sessionId":"7453ec1e-0cc0-490b-935a-78ea03ab5676","model":"anthropic/claude-sonnet-5","provider":"stepwise-model-anthropic-claude-sonnet-5-03b9facf","error":"Quota exceeded (code 154)","durationMs":1137,"timedOut":false}}
+
+===== TURN 113 RAW EXIT exitCode=1 =====
+
+===== TURN 114 RAW START =====
+{"type":"agent_start","payload":{"turnId":"04a261f9-dec1-4b67-a1ae-bdd80bd23d2f"}}
+{"type":"turn_start","payload":{"turnId":"04a261f9-dec1-4b67-a1ae-bdd80bd23d2f"}}
+{"type":"error","payload":{"error":"Quota exceeded (code 154)","recoverable":false,"category":"billing","severity":"user_action","errorCode":"154"}}
+{"type":"turn_end","payload":{"turnId":"04a261f9-dec1-4b67-a1ae-bdd80bd23d2f","outcome":"discarded"}}
+{"type":"agent_end","payload":{"turnId":"04a261f9-dec1-4b67-a1ae-bdd80bd23d2f","breakReason":"no_tool_calls"}}
+{"type":"session_end","payload":{"sessionId":"7453ec1e-0cc0-490b-935a-78ea03ab5676"}}
+{"type":"headless_error","payload":{"status":"error","sessionId":"7453ec1e-0cc0-490b-935a-78ea03ab5676","model":"anthropic/claude-sonnet-5","provider":"stepwise-model-anthropic-claude-sonnet-5-03b9facf","error":"Quota exceeded (code 154)","durationMs":1061,"timedOut":false}}
+
+===== TURN 114 RAW EXIT exitCode=1 =====
+
+===== TURN 115 RAW START =====
+{"type":"agent_start","payload":{"turnId":"af0dd365-2f9d-4138-8d9f-1a2bb2c8495a"}}
+{"type":"turn_start","payload":{"turnId":"af0dd365-2f9d-4138-8d9f-1a2bb2c8495a"}}
+{"type":"error","payload":{"error":"Quota exceeded (code 154)","recoverable":false,"category":"billing","severity":"user_action","errorCode":"154"}}
+{"type":"turn_end","payload":{"turnId":"af0dd365-2f9d-4138-8d9f-1a2bb2c8495a","outcome":"discarded"}}
+{"type":"agent_end","payload":{"turnId":"af0dd365-2f9d-4138-8d9f-1a2bb2c8495a","breakReason":"no_tool_calls"}}
+{"type":"session_end","payload":{"sessionId":"7453ec1e-0cc0-490b-935a-78ea03ab5676"}}
+{"type":"headless_error","payload":{"status":"error","sessionId":"7453ec1e-0cc0-490b-935a-78ea03ab5676","model":"anthropic/claude-sonnet-5","provider":"stepwise-model-anthropic-claude-sonnet-5-03b9facf","error":"Quota exceeded (code 154)","durationMs":1062,"timedOut":false}}
+
+===== TURN 115 RAW EXIT exitCode=1 =====
+
+===== TURN 116 RAW START =====
+{"type":"agent_start","payload":{"turnId":"c64102a5-2cd1-4b5e-af7e-eeed867ca009"}}
+{"type":"turn_start","payload":{"turnId":"c64102a5-2cd1-4b5e-af7e-eeed867ca009"}}
+{"type":"error","payload":{"error":"Quota exceeded (code 154)","recoverable":false,"category":"billing","severity":"user_action","errorCode":"154"}}
+{"type":"turn_end","payload":{"turnId":"c64102a5-2cd1-4b5e-af7e-eeed867ca009","outcome":"discarded"}}
+{"type":"agent_end","payload":{"turnId":"c64102a5-2cd1-4b5e-af7e-eeed867ca009","breakReason":"no_tool_calls"}}
+{"type":"session_end","payload":{"sessionId":"7453ec1e-0cc0-490b-935a-78ea03ab5676"}}
+{"type":"headless_error","payload":{"status":"error","sessionId":"7453ec1e-0cc0-490b-935a-78ea03ab5676","model":"anthropic/claude-sonnet-5","provider":"stepwise-model-anthropic-claude-sonnet-5-03b9facf","error":"Quota exceeded (code 154)","durationMs":1035,"timedOut":false}}
+
+===== TURN 116 RAW EXIT exitCode=1 =====
+
+===== TURN 117 RAW START =====
+{"type":"agent_start","payload":{"turnId":"3f987f3d-29b4-494b-aee9-6085b7ee8f8b"}}
+{"type":"turn_start","payload":{"turnId":"3f987f3d-29b4-494b-aee9-6085b7ee8f8b"}}
+{"type":"error","payload":{"error":"Quota exceeded (code 154)","recoverable":false,"category":"billing","severity":"user_action","errorCode":"154"}}
+{"type":"turn_end","payload":{"turnId":"3f987f3d-29b4-494b-aee9-6085b7ee8f8b","outcome":"discarded"}}
+{"type":"agent_end","payload":{"turnId":"3f987f3d-29b4-494b-aee9-6085b7ee8f8b","breakReason":"no_tool_calls"}}
+{"type":"session_end","payload":{"sessionId":"7453ec1e-0cc0-490b-935a-78ea03ab5676"}}
+{"type":"headless_error","payload":{"status":"error","sessionId":"7453ec1e-0cc0-490b-935a-78ea03ab5676","model":"anthropic/claude-sonnet-5","provider":"stepwise-model-anthropic-claude-sonnet-5-03b9facf","error":"Quota exceeded (code 154)","durationMs":1007,"timedOut":false}}
+
+===== TURN 117 RAW EXIT exitCode=1 =====
+
+===== TURN 118 RAW START =====
+{"type":"agent_start","payload":{"turnId":"6d5b102a-64b3-473e-a5c5-eeb991675873"}}
+{"type":"turn_start","payload":{"turnId":"6d5b102a-64b3-473e-a5c5-eeb991675873"}}
+{"type":"error","payload":{"error":"Quota exceeded (code 154)","recoverable":false,"category":"billing","severity":"user_action","errorCode":"154"}}
+{"type":"turn_end","payload":{"turnId":"6d5b102a-64b3-473e-a5c5-eeb991675873","outcome":"discarded"}}
+{"type":"agent_end","payload":{"turnId":"6d5b102a-64b3-473e-a5c5-eeb991675873","breakReason":"no_tool_calls"}}
+{"type":"session_end","payload":{"sessionId":"7453ec1e-0cc0-490b-935a-78ea03ab5676"}}
+{"type":"headless_error","payload":{"status":"error","sessionId":"7453ec1e-0cc0-490b-935a-78ea03ab5676","model":"anthropic/claude-sonnet-5","provider":"stepwise-model-anthropic-claude-sonnet-5-03b9facf","error":"Quota exceeded (code 154)","durationMs":1034,"timedOut":false}}
+
+===== TURN 118 RAW EXIT exitCode=1 =====
+
+===== TURN 119 RAW START =====
+{"type":"agent_start","payload":{"turnId":"7e93703a-8234-4fc4-bdc9-a2289f33d744"}}
+{"type":"turn_start","payload":{"turnId":"7e93703a-8234-4fc4-bdc9-a2289f33d744"}}
+{"type":"error","payload":{"error":"Quota exceeded (code 154)","recoverable":false,"category":"billing","severity":"user_action","errorCode":"154"}}
+{"type":"turn_end","payload":{"turnId":"7e93703a-8234-4fc4-bdc9-a2289f33d744","outcome":"discarded"}}
+{"type":"agent_end","payload":{"turnId":"7e93703a-8234-4fc4-bdc9-a2289f33d744","breakReason":"no_tool_calls"}}
+{"type":"session_end","payload":{"sessionId":"7453ec1e-0cc0-490b-935a-78ea03ab5676"}}
+{"type":"headless_error","payload":{"status":"error","sessionId":"7453ec1e-0cc0-490b-935a-78ea03ab5676","model":"anthropic/claude-sonnet-5","provider":"stepwise-model-anthropic-claude-sonnet-5-03b9facf","error":"Quota exceeded (code 154)","durationMs":1061,"timedOut":false}}
+
+===== TURN 119 RAW EXIT exitCode=1 =====
+
+===== TURN 120 RAW START =====
+{"type":"agent_start","payload":{"turnId":"b7e887ea-52de-4255-81dd-a500c1102598"}}
+{"type":"turn_start","payload":{"turnId":"b7e887ea-52de-4255-81dd-a500c1102598"}}
+{"type":"error","payload":{"error":"Quota exceeded (code 154)","recoverable":false,"category":"billing","severity":"user_action","errorCode":"154"}}
+{"type":"turn_end","payload":{"turnId":"b7e887ea-52de-4255-81dd-a500c1102598","outcome":"discarded"}}
+{"type":"agent_end","payload":{"turnId":"b7e887ea-52de-4255-81dd-a500c1102598","breakReason":"no_tool_calls"}}
+{"type":"session_end","payload":{"sessionId":"7453ec1e-0cc0-490b-935a-78ea03ab5676"}}
+{"type":"headless_error","payload":{"status":"error","sessionId":"7453ec1e-0cc0-490b-935a-78ea03ab5676","model":"anthropic/claude-sonnet-5","provider":"stepwise-model-anthropic-claude-sonnet-5-03b9facf","error":"Quota exceeded (code 154)","durationMs":1119,"timedOut":false}}
+
+===== TURN 120 RAW EXIT exitCode=1 =====
+
+===== TURN 121 RAW START =====
+{"type":"agent_start","payload":{"turnId":"f47ec457-53c5-48bb-aa4c-722bb506ac38"}}
+{"type":"turn_start","payload":{"turnId":"f47ec457-53c5-48bb-aa4c-722bb506ac38"}}
+{"type":"error","payload":{"error":"Quota exceeded (code 154)","recoverable":false,"category":"billing","severity":"user_action","errorCode":"154"}}
+{"type":"turn_end","payload":{"turnId":"f47ec457-53c5-48bb-aa4c-722bb506ac38","outcome":"discarded"}}
+{"type":"agent_end","payload":{"turnId":"f47ec457-53c5-48bb-aa4c-722bb506ac38","breakReason":"no_tool_calls"}}
+{"type":"session_end","payload":{"sessionId":"7453ec1e-0cc0-490b-935a-78ea03ab5676"}}
+{"type":"headless_error","payload":{"status":"error","sessionId":"7453ec1e-0cc0-490b-935a-78ea03ab5676","model":"anthropic/claude-sonnet-5","provider":"stepwise-model-anthropic-claude-sonnet-5-03b9facf","error":"Quota exceeded (code 154)","durationMs":1009,"timedOut":false}}
+
+===== TURN 121 RAW EXIT exitCode=1 =====
+
+===== TURN 122 RAW START =====
+{"type":"agent_start","payload":{"turnId":"69f1cee1-c676-4432-9e87-635a984fca45"}}
+{"type":"turn_start","payload":{"turnId":"69f1cee1-c676-4432-9e87-635a984fca45"}}
+{"type":"error","payload":{"error":"Quota exceeded (code 154)","recoverable":false,"category":"billing","severity":"user_action","errorCode":"154"}}
+{"type":"turn_end","payload":{"turnId":"69f1cee1-c676-4432-9e87-635a984fca45","outcome":"discarded"}}
+{"type":"agent_end","payload":{"turnId":"69f1cee1-c676-4432-9e87-635a984fca45","breakReason":"no_tool_calls"}}
+{"type":"session_end","payload":{"sessionId":"7453ec1e-0cc0-490b-935a-78ea03ab5676"}}
+{"type":"headless_error","payload":{"status":"error","sessionId":"7453ec1e-0cc0-490b-935a-78ea03ab5676","model":"anthropic/claude-sonnet-5","provider":"stepwise-model-anthropic-claude-sonnet-5-03b9facf","error":"Quota exceeded (code 154)","durationMs":1091,"timedOut":false}}
+
+===== TURN 122 RAW EXIT exitCode=1 =====
+
+===== TURN 123 RAW START =====
+{"type":"agent_start","payload":{"turnId":"8a76e388-b9be-4517-8395-253b125f45a8"}}
+{"type":"turn_start","payload":{"turnId":"8a76e388-b9be-4517-8395-253b125f45a8"}}
+{"type":"error","payload":{"error":"Quota exceeded (code 154)","recoverable":false,"category":"billing","severity":"user_action","errorCode":"154"}}
+{"type":"turn_end","payload":{"turnId":"8a76e388-b9be-4517-8395-253b125f45a8","outcome":"discarded"}}
+{"type":"agent_end","payload":{"turnId":"8a76e388-b9be-4517-8395-253b125f45a8","breakReason":"no_tool_calls"}}
+{"type":"session_end","payload":{"sessionId":"7453ec1e-0cc0-490b-935a-78ea03ab5676"}}
+{"type":"headless_error","payload":{"status":"error","sessionId":"7453ec1e-0cc0-490b-935a-78ea03ab5676","model":"anthropic/claude-sonnet-5","provider":"stepwise-model-anthropic-claude-sonnet-5-03b9facf","error":"Quota exceeded (code 154)","durationMs":1022,"timedOut":false}}
+
+===== TURN 123 RAW EXIT exitCode=1 =====
+
+===== TURN 124 RAW START =====
+{"type":"agent_start","payload":{"turnId":"cb9e381d-8ccf-4336-9ee1-f06601226dcb"}}
+{"type":"turn_start","payload":{"turnId":"cb9e381d-8ccf-4336-9ee1-f06601226dcb"}}
+{"type":"error","payload":{"error":"Quota exceeded (code 154)","recoverable":false,"category":"billing","severity":"user_action","errorCode":"154"}}
+{"type":"turn_end","payload":{"turnId":"cb9e381d-8ccf-4336-9ee1-f06601226dcb","outcome":"discarded"}}
+{"type":"agent_end","payload":{"turnId":"cb9e381d-8ccf-4336-9ee1-f06601226dcb","breakReason":"no_tool_calls"}}
+{"type":"session_end","payload":{"sessionId":"7453ec1e-0cc0-490b-935a-78ea03ab5676"}}
+{"type":"headless_error","payload":{"status":"error","sessionId":"7453ec1e-0cc0-490b-935a-78ea03ab5676","model":"anthropic/claude-sonnet-5","provider":"stepwise-model-anthropic-claude-sonnet-5-03b9facf","error":"Quota exceeded (code 154)","durationMs":1031,"timedOut":false}}
+
+===== TURN 124 RAW EXIT exitCode=1 =====
+
+===== TURN 125 RAW START =====
+{"type":"agent_start","payload":{"turnId":"a1b014c9-d33f-4dfb-95ab-7b122c34011b"}}
+{"type":"turn_start","payload":{"turnId":"a1b014c9-d33f-4dfb-95ab-7b122c34011b"}}
+{"type":"error","payload":{"error":"Quota exceeded (code 154)","recoverable":false,"category":"billing","severity":"user_action","errorCode":"154"}}
+{"type":"turn_end","payload":{"turnId":"a1b014c9-d33f-4dfb-95ab-7b122c34011b","outcome":"discarded"}}
+{"type":"agent_end","payload":{"turnId":"a1b014c9-d33f-4dfb-95ab-7b122c34011b","breakReason":"no_tool_calls"}}
+{"type":"session_end","payload":{"sessionId":"7453ec1e-0cc0-490b-935a-78ea03ab5676"}}
+{"type":"headless_error","payload":{"status":"error","sessionId":"7453ec1e-0cc0-490b-935a-78ea03ab5676","model":"anthropic/claude-sonnet-5","provider":"stepwise-model-anthropic-claude-sonnet-5-03b9facf","error":"Quota exceeded (code 154)","durationMs":1129,"timedOut":false}}
+
+===== TURN 125 RAW EXIT exitCode=1 =====
+
+===== TURN 126 RAW START =====
+{"type":"agent_start","payload":{"turnId":"01bdc58e-b159-4455-892f-d80109b6ac38"}}
+{"type":"turn_start","payload":{"turnId":"01bdc58e-b159-4455-892f-d80109b6ac38"}}
+{"type":"error","payload":{"error":"Quota exceeded (code 154)","recoverable":false,"category":"billing","severity":"user_action","errorCode":"154"}}
+{"type":"turn_end","payload":{"turnId":"01bdc58e-b159-4455-892f-d80109b6ac38","outcome":"discarded"}}
+{"type":"agent_end","payload":{"turnId":"01bdc58e-b159-4455-892f-d80109b6ac38","breakReason":"no_tool_calls"}}
+{"type":"session_end","payload":{"sessionId":"7453ec1e-0cc0-490b-935a-78ea03ab5676"}}
+{"type":"headless_error","payload":{"status":"error","sessionId":"7453ec1e-0cc0-490b-935a-78ea03ab5676","model":"anthropic/claude-sonnet-5","provider":"stepwise-model-anthropic-claude-sonnet-5-03b9facf","error":"Quota exceeded (code 154)","durationMs":1015,"timedOut":false}}
+
+===== TURN 126 RAW EXIT exitCode=1 =====
+
+===== TURN 127 RAW START =====
+{"type":"agent_start","payload":{"turnId":"b78ce022-56ad-4946-948a-b38e0dd4d540"}}
+{"type":"turn_start","payload":{"turnId":"b78ce022-56ad-4946-948a-b38e0dd4d540"}}
+{"type":"error","payload":{"error":"Quota exceeded (code 154)","recoverable":false,"category":"billing","severity":"user_action","errorCode":"154"}}
+{"type":"turn_end","payload":{"turnId":"b78ce022-56ad-4946-948a-b38e0dd4d540","outcome":"discarded"}}
+{"type":"agent_end","payload":{"turnId":"b78ce022-56ad-4946-948a-b38e0dd4d540","breakReason":"no_tool_calls"}}
+{"type":"session_end","payload":{"sessionId":"7453ec1e-0cc0-490b-935a-78ea03ab5676"}}
+{"type":"headless_error","payload":{"status":"error","sessionId":"7453ec1e-0cc0-490b-935a-78ea03ab5676","model":"anthropic/claude-sonnet-5","provider":"stepwise-model-anthropic-claude-sonnet-5-03b9facf","error":"Quota exceeded (code 154)","durationMs":1054,"timedOut":false}}
+
+===== TURN 127 RAW EXIT exitCode=1 =====
+
+===== TURN 128 RAW START =====
+{"type":"agent_start","payload":{"turnId":"2c137b55-72a8-45cf-b09c-3a1fcc5a712c"}}
+{"type":"turn_start","payload":{"turnId":"2c137b55-72a8-45cf-b09c-3a1fcc5a712c"}}
+{"type":"error","payload":{"error":"Quota exceeded (code 154)","recoverable":false,"category":"billing","severity":"user_action","errorCode":"154"}}
+{"type":"turn_end","payload":{"turnId":"2c137b55-72a8-45cf-b09c-3a1fcc5a712c","outcome":"discarded"}}
+{"type":"agent_end","payload":{"turnId":"2c137b55-72a8-45cf-b09c-3a1fcc5a712c","breakReason":"no_tool_calls"}}
+{"type":"session_end","payload":{"sessionId":"7453ec1e-0cc0-490b-935a-78ea03ab5676"}}
+{"type":"headless_error","payload":{"status":"error","sessionId":"7453ec1e-0cc0-490b-935a-78ea03ab5676","model":"anthropic/claude-sonnet-5","provider":"stepwise-model-anthropic-claude-sonnet-5-03b9facf","error":"Quota exceeded (code 154)","durationMs":1017,"timedOut":false}}
+
+===== TURN 128 RAW EXIT exitCode=1 =====
+
+===== TURN 129 RAW START =====
+{"type":"agent_start","payload":{"turnId":"8383c960-e83c-498c-a9d4-9f2d00c03506"}}
+{"type":"turn_start","payload":{"turnId":"8383c960-e83c-498c-a9d4-9f2d00c03506"}}
+{"type":"error","payload":{"error":"Quota exceeded (code 154)","recoverable":false,"category":"billing","severity":"user_action","errorCode":"154"}}
+{"type":"turn_end","payload":{"turnId":"8383c960-e83c-498c-a9d4-9f2d00c03506","outcome":"discarded"}}
+{"type":"agent_end","payload":{"turnId":"8383c960-e83c-498c-a9d4-9f2d00c03506","breakReason":"no_tool_calls"}}
+{"type":"session_end","payload":{"sessionId":"7453ec1e-0cc0-490b-935a-78ea03ab5676"}}
+{"type":"headless_error","payload":{"status":"error","sessionId":"7453ec1e-0cc0-490b-935a-78ea03ab5676","model":"anthropic/claude-sonnet-5","provider":"stepwise-model-anthropic-claude-sonnet-5-03b9facf","error":"Quota exceeded (code 154)","durationMs":1010,"timedOut":false}}
+
+===== TURN 129 RAW EXIT exitCode=1 =====
+
+===== TURN 130 RAW START =====
+{"type":"agent_start","payload":{"turnId":"dd4fffe3-d154-4550-adbe-4305075f82ab"}}
+{"type":"turn_start","payload":{"turnId":"dd4fffe3-d154-4550-adbe-4305075f82ab"}}
+{"type":"error","payload":{"error":"Quota exceeded (code 154)","recoverable":false,"category":"billing","severity":"user_action","errorCode":"154"}}
+{"type":"turn_end","payload":{"turnId":"dd4fffe3-d154-4550-adbe-4305075f82ab","outcome":"discarded"}}
+{"type":"agent_end","payload":{"turnId":"dd4fffe3-d154-4550-adbe-4305075f82ab","breakReason":"no_tool_calls"}}
+{"type":"session_end","payload":{"sessionId":"7453ec1e-0cc0-490b-935a-78ea03ab5676"}}
+{"type":"headless_error","payload":{"status":"error","sessionId":"7453ec1e-0cc0-490b-935a-78ea03ab5676","model":"anthropic/claude-sonnet-5","provider":"stepwise-model-anthropic-claude-sonnet-5-03b9facf","error":"Quota exceeded (code 154)","durationMs":1026,"timedOut":false}}
+
+===== TURN 130 RAW EXIT exitCode=1 =====
+
+===== TURN 131 RAW START =====
+{"type":"agent_start","payload":{"turnId":"670463b0-0f22-4ba4-928f-d2c2aa3de805"}}
+{"type":"turn_start","payload":{"turnId":"670463b0-0f22-4ba4-928f-d2c2aa3de805"}}
+{"type":"error","payload":{"error":"Quota exceeded (code 154)","recoverable":false,"category":"billing","severity":"user_action","errorCode":"154"}}
+{"type":"turn_end","payload":{"turnId":"670463b0-0f22-4ba4-928f-d2c2aa3de805","outcome":"discarded"}}
+{"type":"agent_end","payload":{"turnId":"670463b0-0f22-4ba4-928f-d2c2aa3de805","breakReason":"no_tool_calls"}}
+{"type":"session_end","payload":{"sessionId":"7453ec1e-0cc0-490b-935a-78ea03ab5676"}}
+{"type":"headless_error","payload":{"status":"error","sessionId":"7453ec1e-0cc0-490b-935a-78ea03ab5676","model":"anthropic/claude-sonnet-5","provider":"stepwise-model-anthropic-claude-sonnet-5-03b9facf","error":"Quota exceeded (code 154)","durationMs":1087,"timedOut":false}}
+
+===== TURN 131 RAW EXIT exitCode=1 =====
+
+===== TURN 132 RAW START =====
+{"type":"agent_start","payload":{"turnId":"52183def-e262-4203-bab4-63063ed67188"}}
+{"type":"turn_start","payload":{"turnId":"52183def-e262-4203-bab4-63063ed67188"}}
+{"type":"error","payload":{"error":"Quota exceeded (code 154)","recoverable":false,"category":"billing","severity":"user_action","errorCode":"154"}}
+{"type":"turn_end","payload":{"turnId":"52183def-e262-4203-bab4-63063ed67188","outcome":"discarded"}}
+{"type":"agent_end","payload":{"turnId":"52183def-e262-4203-bab4-63063ed67188","breakReason":"no_tool_calls"}}
+{"type":"session_end","payload":{"sessionId":"7453ec1e-0cc0-490b-935a-78ea03ab5676"}}
+{"type":"headless_error","payload":{"status":"error","sessionId":"7453ec1e-0cc0-490b-935a-78ea03ab5676","model":"anthropic/claude-sonnet-5","provider":"stepwise-model-anthropic-claude-sonnet-5-03b9facf","error":"Quota exceeded (code 154)","durationMs":1035,"timedOut":false}}
+
+===== TURN 132 RAW EXIT exitCode=1 =====
+
+===== TURN 133 RAW START =====
+{"type":"agent_start","payload":{"turnId":"1e0ce861-f035-4c9d-9e64-dc33cb0592a1"}}
+{"type":"turn_start","payload":{"turnId":"1e0ce861-f035-4c9d-9e64-dc33cb0592a1"}}
+{"type":"error","payload":{"error":"Quota exceeded (code 154)","recoverable":false,"category":"billing","severity":"user_action","errorCode":"154"}}
+{"type":"turn_end","payload":{"turnId":"1e0ce861-f035-4c9d-9e64-dc33cb0592a1","outcome":"discarded"}}
+{"type":"agent_end","payload":{"turnId":"1e0ce861-f035-4c9d-9e64-dc33cb0592a1","breakReason":"no_tool_calls"}}
+{"type":"session_end","payload":{"sessionId":"7453ec1e-0cc0-490b-935a-78ea03ab5676"}}
+{"type":"headless_error","payload":{"status":"error","sessionId":"7453ec1e-0cc0-490b-935a-78ea03ab5676","model":"anthropic/claude-sonnet-5","provider":"stepwise-model-anthropic-claude-sonnet-5-03b9facf","error":"Quota exceeded (code 154)","durationMs":1295,"timedOut":false}}
+
+===== TURN 133 RAW EXIT exitCode=1 =====
+
+===== TURN 134 RAW START =====
+{"type":"agent_start","payload":{"turnId":"0d745a64-6a2f-4b0c-a0fd-3f809653cd42"}}
+{"type":"turn_start","payload":{"turnId":"0d745a64-6a2f-4b0c-a0fd-3f809653cd42"}}
+{"type":"error","payload":{"error":"Quota exceeded (code 154)","recoverable":false,"category":"billing","severity":"user_action","errorCode":"154"}}
+{"type":"turn_end","payload":{"turnId":"0d745a64-6a2f-4b0c-a0fd-3f809653cd42","outcome":"discarded"}}
+{"type":"agent_end","payload":{"turnId":"0d745a64-6a2f-4b0c-a0fd-3f809653cd42","breakReason":"no_tool_calls"}}
+{"type":"session_end","payload":{"sessionId":"7453ec1e-0cc0-490b-935a-78ea03ab5676"}}
+{"type":"headless_error","payload":{"status":"error","sessionId":"7453ec1e-0cc0-490b-935a-78ea03ab5676","model":"anthropic/claude-sonnet-5","provider":"stepwise-model-anthropic-claude-sonnet-5-03b9facf","error":"Quota exceeded (code 154)","durationMs":1169,"timedOut":false}}
+
+===== TURN 134 RAW EXIT exitCode=1 =====
+
+===== TURN 135 RAW START =====
+{"type":"agent_start","payload":{"turnId":"0b465068-1b1f-49f8-8df3-53dc848d3cc7"}}
+{"type":"turn_start","payload":{"turnId":"0b465068-1b1f-49f8-8df3-53dc848d3cc7"}}
+{"type":"error","payload":{"error":"Quota exceeded (code 154)","recoverable":false,"category":"billing","severity":"user_action","errorCode":"154"}}
+{"type":"turn_end","payload":{"turnId":"0b465068-1b1f-49f8-8df3-53dc848d3cc7","outcome":"discarded"}}
+{"type":"agent_end","payload":{"turnId":"0b465068-1b1f-49f8-8df3-53dc848d3cc7","breakReason":"no_tool_calls"}}
+{"type":"session_end","payload":{"sessionId":"7453ec1e-0cc0-490b-935a-78ea03ab5676"}}
+{"type":"headless_error","payload":{"status":"error","sessionId":"7453ec1e-0cc0-490b-935a-78ea03ab5676","model":"anthropic/claude-sonnet-5","provider":"stepwise-model-anthropic-claude-sonnet-5-03b9facf","error":"Quota exceeded (code 154)","durationMs":1138,"timedOut":false}}
+
+===== TURN 135 RAW EXIT exitCode=1 =====
+
+===== TURN 136 RAW START =====
+{"type":"agent_start","payload":{"turnId":"a77c728f-fee8-47d9-89b6-37bf9d0cfce5"}}
+{"type":"turn_start","payload":{"turnId":"a77c728f-fee8-47d9-89b6-37bf9d0cfce5"}}
+{"type":"error","payload":{"error":"Quota exceeded (code 154)","recoverable":false,"category":"billing","severity":"user_action","errorCode":"154"}}
+{"type":"turn_end","payload":{"turnId":"a77c728f-fee8-47d9-89b6-37bf9d0cfce5","outcome":"discarded"}}
+{"type":"agent_end","payload":{"turnId":"a77c728f-fee8-47d9-89b6-37bf9d0cfce5","breakReason":"no_tool_calls"}}
+{"type":"session_end","payload":{"sessionId":"7453ec1e-0cc0-490b-935a-78ea03ab5676"}}
+{"type":"headless_error","payload":{"status":"error","sessionId":"7453ec1e-0cc0-490b-935a-78ea03ab5676","model":"anthropic/claude-sonnet-5","provider":"stepwise-model-anthropic-claude-sonnet-5-03b9facf","error":"Quota exceeded (code 154)","durationMs":1037,"timedOut":false}}
+
+===== TURN 136 RAW EXIT exitCode=1 =====
+
+===== TURN 137 RAW START =====
+{"type":"agent_start","payload":{"turnId":"79256894-d586-47d4-87d9-61f8644d6094"}}
+{"type":"turn_start","payload":{"turnId":"79256894-d586-47d4-87d9-61f8644d6094"}}
+{"type":"error","payload":{"error":"Quota exceeded (code 154)","recoverable":false,"category":"billing","severity":"user_action","errorCode":"154"}}
+{"type":"turn_end","payload":{"turnId":"79256894-d586-47d4-87d9-61f8644d6094","outcome":"discarded"}}
+{"type":"agent_end","payload":{"turnId":"79256894-d586-47d4-87d9-61f8644d6094","breakReason":"no_tool_calls"}}
+{"type":"session_end","payload":{"sessionId":"7453ec1e-0cc0-490b-935a-78ea03ab5676"}}
+{"type":"headless_error","payload":{"status":"error","sessionId":"7453ec1e-0cc0-490b-935a-78ea03ab5676","model":"anthropic/claude-sonnet-5","provider":"stepwise-model-anthropic-claude-sonnet-5-03b9facf","error":"Quota exceeded (code 154)","durationMs":1275,"timedOut":false}}
+
+===== TURN 137 RAW EXIT exitCode=1 =====
+
+===== TURN 138 RAW START =====
+{"type":"agent_start","payload":{"turnId":"363ab777-5837-4f13-827d-099791479794"}}
+{"type":"turn_start","payload":{"turnId":"363ab777-5837-4f13-827d-099791479794"}}
+{"type":"error","payload":{"error":"Quota exceeded (code 154)","recoverable":false,"category":"billing","severity":"user_action","errorCode":"154"}}
+{"type":"turn_end","payload":{"turnId":"363ab777-5837-4f13-827d-099791479794","outcome":"discarded"}}
+{"type":"agent_end","payload":{"turnId":"363ab777-5837-4f13-827d-099791479794","breakReason":"no_tool_calls"}}
+{"type":"session_end","payload":{"sessionId":"7453ec1e-0cc0-490b-935a-78ea03ab5676"}}
+{"type":"headless_error","payload":{"status":"error","sessionId":"7453ec1e-0cc0-490b-935a-78ea03ab5676","model":"anthropic/claude-sonnet-5","provider":"stepwise-model-anthropic-claude-sonnet-5-03b9facf","error":"Quota exceeded (code 154)","durationMs":1298,"timedOut":false}}
+
+===== TURN 138 RAW EXIT exitCode=1 =====
+
+===== TURN 139 RAW START =====
+{"type":"agent_start","payload":{"turnId":"a8d6a9e2-b0e3-4d6a-b555-0bed86bc272d"}}
+{"type":"turn_start","payload":{"turnId":"a8d6a9e2-b0e3-4d6a-b555-0bed86bc272d"}}
+{"type":"error","payload":{"error":"Quota exceeded (code 154)","recoverable":false,"category":"billing","severity":"user_action","errorCode":"154"}}
+{"type":"turn_end","payload":{"turnId":"a8d6a9e2-b0e3-4d6a-b555-0bed86bc272d","outcome":"discarded"}}
+{"type":"agent_end","payload":{"turnId":"a8d6a9e2-b0e3-4d6a-b555-0bed86bc272d","breakReason":"no_tool_calls"}}
+{"type":"session_end","payload":{"sessionId":"7453ec1e-0cc0-490b-935a-78ea03ab5676"}}
+{"type":"headless_error","payload":{"status":"error","sessionId":"7453ec1e-0cc0-490b-935a-78ea03ab5676","model":"anthropic/claude-sonnet-5","provider":"stepwise-model-anthropic-claude-sonnet-5-03b9facf","error":"Quota exceeded (code 154)","durationMs":6701,"timedOut":false}}
+
+===== TURN 139 RAW EXIT exitCode=1 =====
+
+===== TURN 140 RAW START =====
+{"type":"agent_start","payload":{"turnId":"85984e23-7d12-4141-a25a-b32805d7f8c9"}}
+{"type":"turn_start","payload":{"turnId":"85984e23-7d12-4141-a25a-b32805d7f8c9"}}
+{"type":"error","payload":{"error":"Quota exceeded (code 154)","recoverable":false,"category":"billing","severity":"user_action","errorCode":"154"}}
+{"type":"turn_end","payload":{"turnId":"85984e23-7d12-4141-a25a-b32805d7f8c9","outcome":"discarded"}}
+{"type":"agent_end","payload":{"turnId":"85984e23-7d12-4141-a25a-b32805d7f8c9","breakReason":"no_tool_calls"}}
+{"type":"session_end","payload":{"sessionId":"7453ec1e-0cc0-490b-935a-78ea03ab5676"}}
+{"type":"headless_error","payload":{"status":"error","sessionId":"7453ec1e-0cc0-490b-935a-78ea03ab5676","model":"anthropic/claude-sonnet-5","provider":"stepwise-model-anthropic-claude-sonnet-5-03b9facf","error":"Quota exceeded (code 154)","durationMs":4282,"timedOut":false}}
+
+===== TURN 140 RAW EXIT exitCode=1 =====
+
+===== TURN 141 RAW START =====
+{"type":"agent_start","payload":{"turnId":"b9bbd5a0-da8e-4e7c-85ca-984b5bc6ae46"}}
+{"type":"turn_start","payload":{"turnId":"b9bbd5a0-da8e-4e7c-85ca-984b5bc6ae46"}}
+{"type":"error","payload":{"error":"Quota exceeded (code 154)","recoverable":false,"category":"billing","severity":"user_action","errorCode":"154"}}
+{"type":"turn_end","payload":{"turnId":"b9bbd5a0-da8e-4e7c-85ca-984b5bc6ae46","outcome":"discarded"}}
+{"type":"agent_end","payload":{"turnId":"b9bbd5a0-da8e-4e7c-85ca-984b5bc6ae46","breakReason":"no_tool_calls"}}
+{"type":"session_end","payload":{"sessionId":"7453ec1e-0cc0-490b-935a-78ea03ab5676"}}
+{"type":"headless_error","payload":{"status":"error","sessionId":"7453ec1e-0cc0-490b-935a-78ea03ab5676","model":"anthropic/claude-sonnet-5","provider":"stepwise-model-anthropic-claude-sonnet-5-03b9facf","error":"Quota exceeded (code 154)","durationMs":2220,"timedOut":false}}
+
+===== TURN 141 RAW EXIT exitCode=1 =====
+
+===== TURN 142 RAW START =====
+{"type":"agent_start","payload":{"turnId":"06700c4e-c515-4c57-89ba-05e1dcc85b2a"}}
+{"type":"turn_start","payload":{"turnId":"06700c4e-c515-4c57-89ba-05e1dcc85b2a"}}
+{"type":"error","payload":{"error":"Quota exceeded (code 154)","recoverable":false,"category":"billing","severity":"user_action","errorCode":"154"}}
+{"type":"turn_end","payload":{"turnId":"06700c4e-c515-4c57-89ba-05e1dcc85b2a","outcome":"discarded"}}
+{"type":"agent_end","payload":{"turnId":"06700c4e-c515-4c57-89ba-05e1dcc85b2a","breakReason":"no_tool_calls"}}
+{"type":"session_end","payload":{"sessionId":"7453ec1e-0cc0-490b-935a-78ea03ab5676"}}
+{"type":"headless_error","payload":{"status":"error","sessionId":"7453ec1e-0cc0-490b-935a-78ea03ab5676","model":"anthropic/claude-sonnet-5","provider":"stepwise-model-anthropic-claude-sonnet-5-03b9facf","error":"Quota exceeded (code 154)","durationMs":6406,"timedOut":false}}
+
+===== TURN 142 RAW EXIT exitCode=1 =====
+
+===== TURN 143 RAW START =====
+{"type":"agent_start","payload":{"turnId":"1ccacfe6-82ac-4c41-b461-7760f0008a3e"}}
+{"type":"turn_start","payload":{"turnId":"1ccacfe6-82ac-4c41-b461-7760f0008a3e"}}
+{"type":"error","payload":{"error":"Quota exceeded (code 154)","recoverable":false,"category":"billing","severity":"user_action","errorCode":"154"}}
+{"type":"turn_end","payload":{"turnId":"1ccacfe6-82ac-4c41-b461-7760f0008a3e","outcome":"discarded"}}
+{"type":"agent_end","payload":{"turnId":"1ccacfe6-82ac-4c41-b461-7760f0008a3e","breakReason":"no_tool_calls"}}
+{"type":"session_end","payload":{"sessionId":"7453ec1e-0cc0-490b-935a-78ea03ab5676"}}
+{"type":"headless_error","payload":{"status":"error","sessionId":"7453ec1e-0cc0-490b-935a-78ea03ab5676","model":"anthropic/claude-sonnet-5","provider":"stepwise-model-anthropic-claude-sonnet-5-03b9facf","error":"Quota exceeded (code 154)","durationMs":1453,"timedOut":false}}
+
+===== TURN 143 RAW EXIT exitCode=1 =====
+
+===== TURN 144 RAW START =====
+{"type":"agent_start","payload":{"turnId":"f0c36cdf-d7f3-499f-bd30-b4e8919734b7"}}
+{"type":"turn_start","payload":{"turnId":"f0c36cdf-d7f3-499f-bd30-b4e8919734b7"}}
+{"type":"error","payload":{"error":"Quota exceeded (code 154)","recoverable":false,"category":"billing","severity":"user_action","errorCode":"154"}}
+{"type":"turn_end","payload":{"turnId":"f0c36cdf-d7f3-499f-bd30-b4e8919734b7","outcome":"discarded"}}
+{"type":"agent_end","payload":{"turnId":"f0c36cdf-d7f3-499f-bd30-b4e8919734b7","breakReason":"no_tool_calls"}}
+{"type":"session_end","payload":{"sessionId":"7453ec1e-0cc0-490b-935a-78ea03ab5676"}}
+{"type":"headless_error","payload":{"status":"error","sessionId":"7453ec1e-0cc0-490b-935a-78ea03ab5676","model":"anthropic/claude-sonnet-5","provider":"stepwise-model-anthropic-claude-sonnet-5-03b9facf","error":"Quota exceeded (code 154)","durationMs":1766,"timedOut":false}}
+
+===== TURN 144 RAW EXIT exitCode=1 =====
+
+===== TURN 145 RAW START =====
+{"type":"agent_start","payload":{"turnId":"d80fbfdc-5c6d-4816-952f-92ea1c2246ec"}}
+{"type":"turn_start","payload":{"turnId":"d80fbfdc-5c6d-4816-952f-92ea1c2246ec"}}
+{"type":"error","payload":{"error":"Quota exceeded (code 154)","recoverable":false,"category":"billing","severity":"user_action","errorCode":"154"}}
+{"type":"turn_end","payload":{"turnId":"d80fbfdc-5c6d-4816-952f-92ea1c2246ec","outcome":"discarded"}}
+{"type":"agent_end","payload":{"turnId":"d80fbfdc-5c6d-4816-952f-92ea1c2246ec","breakReason":"no_tool_calls"}}
+{"type":"session_end","payload":{"sessionId":"7453ec1e-0cc0-490b-935a-78ea03ab5676"}}
+{"type":"headless_error","payload":{"status":"error","sessionId":"7453ec1e-0cc0-490b-935a-78ea03ab5676","model":"anthropic/claude-sonnet-5","provider":"stepwise-model-anthropic-claude-sonnet-5-03b9facf","error":"Quota exceeded (code 154)","durationMs":1880,"timedOut":false}}
+
+===== TURN 145 RAW EXIT exitCode=1 =====
+
+===== TURN 146 RAW START =====
+{"type":"agent_start","payload":{"turnId":"c6e1ddbf-967b-4f84-bf7d-8ea9b3856274"}}
+{"type":"turn_start","payload":{"turnId":"c6e1ddbf-967b-4f84-bf7d-8ea9b3856274"}}
+{"type":"error","payload":{"error":"Quota exceeded (code 154)","recoverable":false,"category":"billing","severity":"user_action","errorCode":"154"}}
+{"type":"turn_end","payload":{"turnId":"c6e1ddbf-967b-4f84-bf7d-8ea9b3856274","outcome":"discarded"}}
+{"type":"agent_end","payload":{"turnId":"c6e1ddbf-967b-4f84-bf7d-8ea9b3856274","breakReason":"no_tool_calls"}}
+{"type":"session_end","payload":{"sessionId":"7453ec1e-0cc0-490b-935a-78ea03ab5676"}}
+{"type":"headless_error","payload":{"status":"error","sessionId":"7453ec1e-0cc0-490b-935a-78ea03ab5676","model":"anthropic/claude-sonnet-5","provider":"stepwise-model-anthropic-claude-sonnet-5-03b9facf","error":"Quota exceeded (code 154)","durationMs":2519,"timedOut":false}}
+
+===== TURN 146 RAW EXIT exitCode=1 =====
+
+===== TURN 147 RAW START =====
+{"type":"agent_start","payload":{"turnId":"91520d38-471d-4ca2-a3c9-41f8c8d318f4"}}
+{"type":"turn_start","payload":{"turnId":"91520d38-471d-4ca2-a3c9-41f8c8d318f4"}}
+{"type":"error","payload":{"error":"Quota exceeded (code 154)","recoverable":false,"category":"billing","severity":"user_action","errorCode":"154"}}
+{"type":"turn_end","payload":{"turnId":"91520d38-471d-4ca2-a3c9-41f8c8d318f4","outcome":"discarded"}}
+{"type":"agent_end","payload":{"turnId":"91520d38-471d-4ca2-a3c9-41f8c8d318f4","breakReason":"no_tool_calls"}}
+{"type":"session_end","payload":{"sessionId":"7453ec1e-0cc0-490b-935a-78ea03ab5676"}}
+{"type":"headless_error","payload":{"status":"error","sessionId":"7453ec1e-0cc0-490b-935a-78ea03ab5676","model":"anthropic/claude-sonnet-5","provider":"stepwise-model-anthropic-claude-sonnet-5-03b9facf","error":"Quota exceeded (code 154)","durationMs":1192,"timedOut":false}}
+
+===== TURN 147 RAW EXIT exitCode=1 =====
+
+===== TURN 148 RAW START =====
+{"type":"agent_start","payload":{"turnId":"548257c8-f0bb-4e7e-b577-8d19e555e3bd"}}
+{"type":"turn_start","payload":{"turnId":"548257c8-f0bb-4e7e-b577-8d19e555e3bd"}}
+{"type":"error","payload":{"error":"Quota exceeded (code 154)","recoverable":false,"category":"billing","severity":"user_action","errorCode":"154"}}
+{"type":"turn_end","payload":{"turnId":"548257c8-f0bb-4e7e-b577-8d19e555e3bd","outcome":"discarded"}}
+{"type":"agent_end","payload":{"turnId":"548257c8-f0bb-4e7e-b577-8d19e555e3bd","breakReason":"no_tool_calls"}}
+{"type":"session_end","payload":{"sessionId":"7453ec1e-0cc0-490b-935a-78ea03ab5676"}}
+{"type":"headless_error","payload":{"status":"error","sessionId":"7453ec1e-0cc0-490b-935a-78ea03ab5676","model":"anthropic/claude-sonnet-5","provider":"stepwise-model-anthropic-claude-sonnet-5-03b9facf","error":"Quota exceeded (code 154)","durationMs":1363,"timedOut":false}}
+
+===== TURN 148 RAW EXIT exitCode=1 =====
+
+===== TURN 149 RAW START =====
+{"type":"agent_start","payload":{"turnId":"9412d97f-7143-4979-a2ac-cff23adcd6b3"}}
+{"type":"turn_start","payload":{"turnId":"9412d97f-7143-4979-a2ac-cff23adcd6b3"}}
+{"type":"error","payload":{"error":"Quota exceeded (code 154)","recoverable":false,"category":"billing","severity":"user_action","errorCode":"154"}}
+{"type":"turn_end","payload":{"turnId":"9412d97f-7143-4979-a2ac-cff23adcd6b3","outcome":"discarded"}}
+{"type":"agent_end","payload":{"turnId":"9412d97f-7143-4979-a2ac-cff23adcd6b3","breakReason":"no_tool_calls"}}
+{"type":"session_end","payload":{"sessionId":"7453ec1e-0cc0-490b-935a-78ea03ab5676"}}
+{"type":"headless_error","payload":{"status":"error","sessionId":"7453ec1e-0cc0-490b-935a-78ea03ab5676","model":"anthropic/claude-sonnet-5","provider":"stepwise-model-anthropic-claude-sonnet-5-03b9facf","error":"Quota exceeded (code 154)","durationMs":1416,"timedOut":false}}
+
+===== TURN 149 RAW EXIT exitCode=1 =====
+
+===== TURN 150 RAW START =====
+{"type":"agent_start","payload":{"turnId":"55d509d1-e9a4-4c0f-8728-88a0fb2f3227"}}
+{"type":"turn_start","payload":{"turnId":"55d509d1-e9a4-4c0f-8728-88a0fb2f3227"}}
+{"type":"error","payload":{"error":"Quota exceeded (code 154)","recoverable":false,"category":"billing","severity":"user_action","errorCode":"154"}}
+{"type":"turn_end","payload":{"turnId":"55d509d1-e9a4-4c0f-8728-88a0fb2f3227","outcome":"discarded"}}
+{"type":"agent_end","payload":{"turnId":"55d509d1-e9a4-4c0f-8728-88a0fb2f3227","breakReason":"no_tool_calls"}}
+{"type":"session_end","payload":{"sessionId":"7453ec1e-0cc0-490b-935a-78ea03ab5676"}}
+{"type":"headless_error","payload":{"status":"error","sessionId":"7453ec1e-0cc0-490b-935a-78ea03ab5676","model":"anthropic/claude-sonnet-5","provider":"stepwise-model-anthropic-claude-sonnet-5-03b9facf","error":"Quota exceeded (code 154)","durationMs":1297,"timedOut":false}}
+
+===== TURN 150 RAW EXIT exitCode=1 =====
+
+===== TURN 151 RAW START =====
+{"type":"agent_start","payload":{"turnId":"33d8b8f3-7bac-4fd0-9e5e-a4e84e9d4446"}}
+{"type":"turn_start","payload":{"turnId":"33d8b8f3-7bac-4fd0-9e5e-a4e84e9d4446"}}
+{"type":"error","payload":{"error":"Quota exceeded (code 154)","recoverable":false,"category":"billing","severity":"user_action","errorCode":"154"}}
+{"type":"turn_end","payload":{"turnId":"33d8b8f3-7bac-4fd0-9e5e-a4e84e9d4446","outcome":"discarded"}}
+{"type":"agent_end","payload":{"turnId":"33d8b8f3-7bac-4fd0-9e5e-a4e84e9d4446","breakReason":"no_tool_calls"}}
+{"type":"session_end","payload":{"sessionId":"7453ec1e-0cc0-490b-935a-78ea03ab5676"}}
+{"type":"headless_error","payload":{"status":"error","sessionId":"7453ec1e-0cc0-490b-935a-78ea03ab5676","model":"anthropic/claude-sonnet-5","provider":"stepwise-model-anthropic-claude-sonnet-5-03b9facf","error":"Quota exceeded (code 154)","durationMs":1515,"timedOut":false}}
+
+===== TURN 151 RAW EXIT exitCode=1 =====
+
+===== TURN 152 RAW START =====
+{"type":"agent_start","payload":{"turnId":"3db32ba7-4e83-45a4-ad55-b173aeabab6e"}}
+{"type":"turn_start","payload":{"turnId":"3db32ba7-4e83-45a4-ad55-b173aeabab6e"}}
+{"type":"error","payload":{"error":"Quota exceeded (code 154)","recoverable":false,"category":"billing","severity":"user_action","errorCode":"154"}}
+{"type":"turn_end","payload":{"turnId":"3db32ba7-4e83-45a4-ad55-b173aeabab6e","outcome":"discarded"}}
+{"type":"agent_end","payload":{"turnId":"3db32ba7-4e83-45a4-ad55-b173aeabab6e","breakReason":"no_tool_calls"}}
+{"type":"session_end","payload":{"sessionId":"7453ec1e-0cc0-490b-935a-78ea03ab5676"}}
+{"type":"headless_error","payload":{"status":"error","sessionId":"7453ec1e-0cc0-490b-935a-78ea03ab5676","model":"anthropic/claude-sonnet-5","provider":"stepwise-model-anthropic-claude-sonnet-5-03b9facf","error":"Quota exceeded (code 154)","durationMs":1260,"timedOut":false}}
+
+===== TURN 152 RAW EXIT exitCode=1 =====
+
+===== TURN 153 RAW START =====
+{"type":"agent_start","payload":{"turnId":"8c444d76-ba47-48eb-9e5b-78e9a1f4647b"}}
+{"type":"turn_start","payload":{"turnId":"8c444d76-ba47-48eb-9e5b-78e9a1f4647b"}}
+{"type":"error","payload":{"error":"Quota exceeded (code 154)","recoverable":false,"category":"billing","severity":"user_action","errorCode":"154"}}
+{"type":"turn_end","payload":{"turnId":"8c444d76-ba47-48eb-9e5b-78e9a1f4647b","outcome":"discarded"}}
+{"type":"agent_end","payload":{"turnId":"8c444d76-ba47-48eb-9e5b-78e9a1f4647b","breakReason":"no_tool_calls"}}
+{"type":"session_end","payload":{"sessionId":"7453ec1e-0cc0-490b-935a-78ea03ab5676"}}
+{"type":"headless_error","payload":{"status":"error","sessionId":"7453ec1e-0cc0-490b-935a-78ea03ab5676","model":"anthropic/claude-sonnet-5","provider":"stepwise-model-anthropic-claude-sonnet-5-03b9facf","error":"Quota exceeded (code 154)","durationMs":1245,"timedOut":false}}
+
+===== TURN 153 RAW EXIT exitCode=1 =====
+
+===== TURN 154 RAW START =====
+{"type":"agent_start","payload":{"turnId":"2af4b910-4b50-446b-a28a-1deb1195ffd5"}}
+{"type":"turn_start","payload":{"turnId":"2af4b910-4b50-446b-a28a-1deb1195ffd5"}}
+{"type":"error","payload":{"error":"Quota exceeded (code 154)","recoverable":false,"category":"billing","severity":"user_action","errorCode":"154"}}
+{"type":"turn_end","payload":{"turnId":"2af4b910-4b50-446b-a28a-1deb1195ffd5","outcome":"discarded"}}
+{"type":"agent_end","payload":{"turnId":"2af4b910-4b50-446b-a28a-1deb1195ffd5","breakReason":"no_tool_calls"}}
+{"type":"session_end","payload":{"sessionId":"7453ec1e-0cc0-490b-935a-78ea03ab5676"}}
+{"type":"headless_error","payload":{"status":"error","sessionId":"7453ec1e-0cc0-490b-935a-78ea03ab5676","model":"anthropic/claude-sonnet-5","provider":"stepwise-model-anthropic-claude-sonnet-5-03b9facf","error":"Quota exceeded (code 154)","durationMs":1283,"timedOut":false}}
+
+===== TURN 154 RAW EXIT exitCode=1 =====
+
+===== TURN 155 RAW START =====
+{"type":"agent_start","payload":{"turnId":"fe5f37b1-2ff2-49a7-9f63-81a48aaabe47"}}
+{"type":"turn_start","payload":{"turnId":"fe5f37b1-2ff2-49a7-9f63-81a48aaabe47"}}
+{"type":"error","payload":{"error":"Quota exceeded (code 154)","recoverable":false,"category":"billing","severity":"user_action","errorCode":"154"}}
+{"type":"turn_end","payload":{"turnId":"fe5f37b1-2ff2-49a7-9f63-81a48aaabe47","outcome":"discarded"}}
+{"type":"agent_end","payload":{"turnId":"fe5f37b1-2ff2-49a7-9f63-81a48aaabe47","breakReason":"no_tool_calls"}}
+{"type":"session_end","payload":{"sessionId":"7453ec1e-0cc0-490b-935a-78ea03ab5676"}}
+{"type":"headless_error","payload":{"status":"error","sessionId":"7453ec1e-0cc0-490b-935a-78ea03ab5676","model":"anthropic/claude-sonnet-5","provider":"stepwise-model-anthropic-claude-sonnet-5-03b9facf","error":"Quota exceeded (code 154)","durationMs":1433,"timedOut":false}}
+
+===== TURN 155 RAW EXIT exitCode=1 =====
+
+===== TURN 156 RAW START =====
+{"type":"agent_start","payload":{"turnId":"f837d757-73de-4255-9cc4-ac3c6e7edd97"}}
+{"type":"turn_start","payload":{"turnId":"f837d757-73de-4255-9cc4-ac3c6e7edd97"}}
+{"type":"error","payload":{"error":"Quota exceeded (code 154)","recoverable":false,"category":"billing","severity":"user_action","errorCode":"154"}}
+{"type":"turn_end","payload":{"turnId":"f837d757-73de-4255-9cc4-ac3c6e7edd97","outcome":"discarded"}}
+{"type":"agent_end","payload":{"turnId":"f837d757-73de-4255-9cc4-ac3c6e7edd97","breakReason":"no_tool_calls"}}
+{"type":"session_end","payload":{"sessionId":"7453ec1e-0cc0-490b-935a-78ea03ab5676"}}
+{"type":"headless_error","payload":{"status":"error","sessionId":"7453ec1e-0cc0-490b-935a-78ea03ab5676","model":"anthropic/claude-sonnet-5","provider":"stepwise-model-anthropic-claude-sonnet-5-03b9facf","error":"Quota exceeded (code 154)","durationMs":1615,"timedOut":false}}
+
+===== TURN 156 RAW EXIT exitCode=1 =====
+
+===== TURN 157 RAW START =====
+{"type":"agent_start","payload":{"turnId":"4dc9a89c-32df-4f87-bbf0-c5df1471f66e"}}
+{"type":"turn_start","payload":{"turnId":"4dc9a89c-32df-4f87-bbf0-c5df1471f66e"}}
+{"type":"error","payload":{"error":"Quota exceeded (code 154)","recoverable":false,"category":"billing","severity":"user_action","errorCode":"154"}}
+{"type":"turn_end","payload":{"turnId":"4dc9a89c-32df-4f87-bbf0-c5df1471f66e","outcome":"discarded"}}
+{"type":"agent_end","payload":{"turnId":"4dc9a89c-32df-4f87-bbf0-c5df1471f66e","breakReason":"no_tool_calls"}}
+{"type":"session_end","payload":{"sessionId":"7453ec1e-0cc0-490b-935a-78ea03ab5676"}}
+{"type":"headless_error","payload":{"status":"error","sessionId":"7453ec1e-0cc0-490b-935a-78ea03ab5676","model":"anthropic/claude-sonnet-5","provider":"stepwise-model-anthropic-claude-sonnet-5-03b9facf","error":"Quota exceeded (code 154)","durationMs":1724,"timedOut":false}}
+
+===== TURN 157 RAW EXIT exitCode=1 =====
+
+===== TURN 158 RAW START =====
+{"type":"agent_start","payload":{"turnId":"d8178efc-2634-4088-ac0b-95c0a5ae2fd1"}}
+{"type":"turn_start","payload":{"turnId":"d8178efc-2634-4088-ac0b-95c0a5ae2fd1"}}
+{"type":"error","payload":{"error":"Quota exceeded (code 154)","recoverable":false,"category":"billing","severity":"user_action","errorCode":"154"}}
+{"type":"turn_end","payload":{"turnId":"d8178efc-2634-4088-ac0b-95c0a5ae2fd1","outcome":"discarded"}}
+{"type":"agent_end","payload":{"turnId":"d8178efc-2634-4088-ac0b-95c0a5ae2fd1","breakReason":"no_tool_calls"}}
+{"type":"session_end","payload":{"sessionId":"7453ec1e-0cc0-490b-935a-78ea03ab5676"}}
+{"type":"headless_error","payload":{"status":"error","sessionId":"7453ec1e-0cc0-490b-935a-78ea03ab5676","model":"anthropic/claude-sonnet-5","provider":"stepwise-model-anthropic-claude-sonnet-5-03b9facf","error":"Quota exceeded (code 154)","durationMs":1442,"timedOut":false}}
+
+===== TURN 158 RAW EXIT exitCode=1 =====
+
+===== TURN 159 RAW START =====
+{"type":"agent_start","payload":{"turnId":"f03bc57b-d625-45c0-9211-317b49e1c312"}}
+{"type":"turn_start","payload":{"turnId":"f03bc57b-d625-45c0-9211-317b49e1c312"}}
+{"type":"error","payload":{"error":"Quota exceeded (code 154)","recoverable":false,"category":"billing","severity":"user_action","errorCode":"154"}}
+{"type":"turn_end","payload":{"turnId":"f03bc57b-d625-45c0-9211-317b49e1c312","outcome":"discarded"}}
+{"type":"agent_end","payload":{"turnId":"f03bc57b-d625-45c0-9211-317b49e1c312","breakReason":"no_tool_calls"}}
+{"type":"session_end","payload":{"sessionId":"7453ec1e-0cc0-490b-935a-78ea03ab5676"}}
+{"type":"headless_error","payload":{"status":"error","sessionId":"7453ec1e-0cc0-490b-935a-78ea03ab5676","model":"anthropic/claude-sonnet-5","provider":"stepwise-model-anthropic-claude-sonnet-5-03b9facf","error":"Quota exceeded (code 154)","durationMs":1231,"timedOut":false}}
+
+===== TURN 159 RAW EXIT exitCode=1 =====
+
+===== TURN 160 RAW START =====
+{"type":"agent_start","payload":{"turnId":"2f3ab557-5c2a-45be-9e19-fce9a49b85c2"}}
+{"type":"turn_start","payload":{"turnId":"2f3ab557-5c2a-45be-9e19-fce9a49b85c2"}}
+{"type":"error","payload":{"error":"Quota exceeded (code 154)","recoverable":false,"category":"billing","severity":"user_action","errorCode":"154"}}
+{"type":"turn_end","payload":{"turnId":"2f3ab557-5c2a-45be-9e19-fce9a49b85c2","outcome":"discarded"}}
+{"type":"agent_end","payload":{"turnId":"2f3ab557-5c2a-45be-9e19-fce9a49b85c2","breakReason":"no_tool_calls"}}
+{"type":"session_end","payload":{"sessionId":"7453ec1e-0cc0-490b-935a-78ea03ab5676"}}
+{"type":"headless_error","payload":{"status":"error","sessionId":"7453ec1e-0cc0-490b-935a-78ea03ab5676","model":"anthropic/claude-sonnet-5","provider":"stepwise-model-anthropic-claude-sonnet-5-03b9facf","error":"Quota exceeded (code 154)","durationMs":1969,"timedOut":false}}
+
+===== TURN 160 RAW EXIT exitCode=1 =====
+
+===== TURN 161 RAW START =====
+{"type":"agent_start","payload":{"turnId":"68c39706-128e-448a-a36d-1b904cb9f952"}}
+{"type":"turn_start","payload":{"turnId":"68c39706-128e-448a-a36d-1b904cb9f952"}}
+{"type":"error","payload":{"error":"Quota exceeded (code 154)","recoverable":false,"category":"billing","severity":"user_action","errorCode":"154"}}
+{"type":"turn_end","payload":{"turnId":"68c39706-128e-448a-a36d-1b904cb9f952","outcome":"discarded"}}
+{"type":"agent_end","payload":{"turnId":"68c39706-128e-448a-a36d-1b904cb9f952","breakReason":"no_tool_calls"}}
+{"type":"session_end","payload":{"sessionId":"7453ec1e-0cc0-490b-935a-78ea03ab5676"}}
+{"type":"headless_error","payload":{"status":"error","sessionId":"7453ec1e-0cc0-490b-935a-78ea03ab5676","model":"anthropic/claude-sonnet-5","provider":"stepwise-model-anthropic-claude-sonnet-5-03b9facf","error":"Quota exceeded (code 154)","durationMs":3316,"timedOut":false}}
+
+===== TURN 161 RAW EXIT exitCode=1 =====
+
+===== TURN 162 RAW START =====
+{"type":"agent_start","payload":{"turnId":"78bfae12-3309-47cf-8b78-896dce234944"}}
+{"type":"turn_start","payload":{"turnId":"78bfae12-3309-47cf-8b78-896dce234944"}}
+{"type":"error","payload":{"error":"Quota exceeded (code 154)","recoverable":false,"category":"billing","severity":"user_action","errorCode":"154"}}
+{"type":"turn_end","payload":{"turnId":"78bfae12-3309-47cf-8b78-896dce234944","outcome":"discarded"}}
+{"type":"agent_end","payload":{"turnId":"78bfae12-3309-47cf-8b78-896dce234944","breakReason":"no_tool_calls"}}
+{"type":"session_end","payload":{"sessionId":"7453ec1e-0cc0-490b-935a-78ea03ab5676"}}
+{"type":"headless_error","payload":{"status":"error","sessionId":"7453ec1e-0cc0-490b-935a-78ea03ab5676","model":"anthropic/claude-sonnet-5","provider":"stepwise-model-anthropic-claude-sonnet-5-03b9facf","error":"Quota exceeded (code 154)","durationMs":1216,"timedOut":false}}
+
+===== TURN 162 RAW EXIT exitCode=1 =====
+
+===== TURN 163 RAW START =====
+{"type":"agent_start","payload":{"turnId":"b8d87b92-e563-48ab-9b89-1106c9654f96"}}
+{"type":"turn_start","payload":{"turnId":"b8d87b92-e563-48ab-9b89-1106c9654f96"}}
+{"type":"error","payload":{"error":"Quota exceeded (code 154)","recoverable":false,"category":"billing","severity":"user_action","errorCode":"154"}}
+{"type":"turn_end","payload":{"turnId":"b8d87b92-e563-48ab-9b89-1106c9654f96","outcome":"discarded"}}
+{"type":"agent_end","payload":{"turnId":"b8d87b92-e563-48ab-9b89-1106c9654f96","breakReason":"no_tool_calls"}}
+{"type":"session_end","payload":{"sessionId":"7453ec1e-0cc0-490b-935a-78ea03ab5676"}}
+{"type":"headless_error","payload":{"status":"error","sessionId":"7453ec1e-0cc0-490b-935a-78ea03ab5676","model":"anthropic/claude-sonnet-5","provider":"stepwise-model-anthropic-claude-sonnet-5-03b9facf","error":"Quota exceeded (code 154)","durationMs":1237,"timedOut":false}}
+
+===== TURN 163 RAW EXIT exitCode=1 =====
+
+===== TURN 164 RAW START =====
+{"type":"agent_start","payload":{"turnId":"46aaf872-980b-471d-9e0c-1823cf4fb9dc"}}
+{"type":"turn_start","payload":{"turnId":"46aaf872-980b-471d-9e0c-1823cf4fb9dc"}}
+{"type":"error","payload":{"error":"Quota exceeded (code 154)","recoverable":false,"category":"billing","severity":"user_action","errorCode":"154"}}
+{"type":"turn_end","payload":{"turnId":"46aaf872-980b-471d-9e0c-1823cf4fb9dc","outcome":"discarded"}}
+{"type":"agent_end","payload":{"turnId":"46aaf872-980b-471d-9e0c-1823cf4fb9dc","breakReason":"no_tool_calls"}}
+{"type":"session_end","payload":{"sessionId":"7453ec1e-0cc0-490b-935a-78ea03ab5676"}}
+{"type":"headless_error","payload":{"status":"error","sessionId":"7453ec1e-0cc0-490b-935a-78ea03ab5676","model":"anthropic/claude-sonnet-5","provider":"stepwise-model-anthropic-claude-sonnet-5-03b9facf","error":"Quota exceeded (code 154)","durationMs":1196,"timedOut":false}}
+
+===== TURN 164 RAW EXIT exitCode=1 =====
+
+===== TURN 165 RAW START =====
+{"type":"agent_start","payload":{"turnId":"3480237d-f5c3-426a-accc-2eea9b3f9b35"}}
+{"type":"turn_start","payload":{"turnId":"3480237d-f5c3-426a-accc-2eea9b3f9b35"}}
+{"type":"error","payload":{"error":"Quota exceeded (code 154)","recoverable":false,"category":"billing","severity":"user_action","errorCode":"154"}}
+{"type":"turn_end","payload":{"turnId":"3480237d-f5c3-426a-accc-2eea9b3f9b35","outcome":"discarded"}}
+{"type":"agent_end","payload":{"turnId":"3480237d-f5c3-426a-accc-2eea9b3f9b35","breakReason":"no_tool_calls"}}
+{"type":"session_end","payload":{"sessionId":"7453ec1e-0cc0-490b-935a-78ea03ab5676"}}
+{"type":"headless_error","payload":{"status":"error","sessionId":"7453ec1e-0cc0-490b-935a-78ea03ab5676","model":"anthropic/claude-sonnet-5","provider":"stepwise-model-anthropic-claude-sonnet-5-03b9facf","error":"Quota exceeded (code 154)","durationMs":1228,"timedOut":false}}
+
+===== TURN 165 RAW EXIT exitCode=1 =====
+
+===== TURN 166 RAW START =====
+{"type":"agent_start","payload":{"turnId":"d2a339d2-1dee-45dc-9cf2-f96d3b493c0e"}}
+{"type":"turn_start","payload":{"turnId":"d2a339d2-1dee-45dc-9cf2-f96d3b493c0e"}}
+{"type":"error","payload":{"error":"Quota exceeded (code 154)","recoverable":false,"category":"billing","severity":"user_action","errorCode":"154"}}
+{"type":"turn_end","payload":{"turnId":"d2a339d2-1dee-45dc-9cf2-f96d3b493c0e","outcome":"discarded"}}
+{"type":"agent_end","payload":{"turnId":"d2a339d2-1dee-45dc-9cf2-f96d3b493c0e","breakReason":"no_tool_calls"}}
+{"type":"session_end","payload":{"sessionId":"7453ec1e-0cc0-490b-935a-78ea03ab5676"}}
+{"type":"headless_error","payload":{"status":"error","sessionId":"7453ec1e-0cc0-490b-935a-78ea03ab5676","model":"anthropic/claude-sonnet-5","provider":"stepwise-model-anthropic-claude-sonnet-5-03b9facf","error":"Quota exceeded (code 154)","durationMs":1197,"timedOut":false}}
+
+===== TURN 166 RAW EXIT exitCode=1 =====
+
+===== TURN 167 RAW START =====
+{"type":"agent_start","payload":{"turnId":"f65b1fde-9168-4ea0-a4d2-6322937ab808"}}
+{"type":"turn_start","payload":{"turnId":"f65b1fde-9168-4ea0-a4d2-6322937ab808"}}
+{"type":"error","payload":{"error":"Quota exceeded (code 154)","recoverable":false,"category":"billing","severity":"user_action","errorCode":"154"}}
+{"type":"turn_end","payload":{"turnId":"f65b1fde-9168-4ea0-a4d2-6322937ab808","outcome":"discarded"}}
+{"type":"agent_end","payload":{"turnId":"f65b1fde-9168-4ea0-a4d2-6322937ab808","breakReason":"no_tool_calls"}}
+{"type":"session_end","payload":{"sessionId":"7453ec1e-0cc0-490b-935a-78ea03ab5676"}}
+{"type":"headless_error","payload":{"status":"error","sessionId":"7453ec1e-0cc0-490b-935a-78ea03ab5676","model":"anthropic/claude-sonnet-5","provider":"stepwise-model-anthropic-claude-sonnet-5-03b9facf","error":"Quota exceeded (code 154)","durationMs":1216,"timedOut":false}}
+
+===== TURN 167 RAW EXIT exitCode=1 =====
+
+===== TURN 168 RAW START =====
+{"type":"agent_start","payload":{"turnId":"60861406-ab99-407a-a4cf-d035f20349fc"}}
+{"type":"turn_start","payload":{"turnId":"60861406-ab99-407a-a4cf-d035f20349fc"}}
+{"type":"error","payload":{"error":"Quota exceeded (code 154)","recoverable":false,"category":"billing","severity":"user_action","errorCode":"154"}}
+{"type":"turn_end","payload":{"turnId":"60861406-ab99-407a-a4cf-d035f20349fc","outcome":"discarded"}}
+{"type":"agent_end","payload":{"turnId":"60861406-ab99-407a-a4cf-d035f20349fc","breakReason":"no_tool_calls"}}
+{"type":"session_end","payload":{"sessionId":"7453ec1e-0cc0-490b-935a-78ea03ab5676"}}
+{"type":"headless_error","payload":{"status":"error","sessionId":"7453ec1e-0cc0-490b-935a-78ea03ab5676","model":"anthropic/claude-sonnet-5","provider":"stepwise-model-anthropic-claude-sonnet-5-03b9facf","error":"Quota exceeded (code 154)","durationMs":1702,"timedOut":false}}
+
+===== TURN 168 RAW EXIT exitCode=1 =====
+
+===== TURN 169 RAW START =====
+{"type":"agent_start","payload":{"turnId":"6c7cec7b-d62b-4cc1-8441-1784fc8ff815"}}
+{"type":"turn_start","payload":{"turnId":"6c7cec7b-d62b-4cc1-8441-1784fc8ff815"}}
+{"type":"error","payload":{"error":"Quota exceeded (code 154)","recoverable":false,"category":"billing","severity":"user_action","errorCode":"154"}}
+{"type":"turn_end","payload":{"turnId":"6c7cec7b-d62b-4cc1-8441-1784fc8ff815","outcome":"discarded"}}
+{"type":"agent_end","payload":{"turnId":"6c7cec7b-d62b-4cc1-8441-1784fc8ff815","breakReason":"no_tool_calls"}}
+{"type":"session_end","payload":{"sessionId":"7453ec1e-0cc0-490b-935a-78ea03ab5676"}}
+{"type":"headless_error","payload":{"status":"error","sessionId":"7453ec1e-0cc0-490b-935a-78ea03ab5676","model":"anthropic/claude-sonnet-5","provider":"stepwise-model-anthropic-claude-sonnet-5-03b9facf","error":"Quota exceeded (code 154)","durationMs":7752,"timedOut":false}}
+
+===== TURN 169 RAW EXIT exitCode=1 =====
+
+===== TURN 170 RAW START =====
+{"type":"agent_start","payload":{"turnId":"ebcc9fb7-7be0-4c09-a340-84ed35341b09"}}
+{"type":"turn_start","payload":{"turnId":"ebcc9fb7-7be0-4c09-a340-84ed35341b09"}}
+{"type":"error","payload":{"error":"Quota exceeded (code 154)","recoverable":false,"category":"billing","severity":"user_action","errorCode":"154"}}
+{"type":"turn_end","payload":{"turnId":"ebcc9fb7-7be0-4c09-a340-84ed35341b09","outcome":"discarded"}}
+{"type":"agent_end","payload":{"turnId":"ebcc9fb7-7be0-4c09-a340-84ed35341b09","breakReason":"no_tool_calls"}}
+{"type":"session_end","payload":{"sessionId":"7453ec1e-0cc0-490b-935a-78ea03ab5676"}}
+{"type":"headless_error","payload":{"status":"error","sessionId":"7453ec1e-0cc0-490b-935a-78ea03ab5676","model":"anthropic/claude-sonnet-5","provider":"stepwise-model-anthropic-claude-sonnet-5-03b9facf","error":"Quota exceeded (code 154)","durationMs":1173,"timedOut":false}}
+
+===== TURN 170 RAW EXIT exitCode=1 =====
+
+===== TURN 171 RAW START =====
+{"type":"agent_start","payload":{"turnId":"da255d91-4e6c-4c58-9f84-d528a880dc55"}}
+{"type":"turn_start","payload":{"turnId":"da255d91-4e6c-4c58-9f84-d528a880dc55"}}
+{"type":"error","payload":{"error":"Quota exceeded (code 154)","recoverable":false,"category":"billing","severity":"user_action","errorCode":"154"}}
+{"type":"turn_end","payload":{"turnId":"da255d91-4e6c-4c58-9f84-d528a880dc55","outcome":"discarded"}}
+{"type":"agent_end","payload":{"turnId":"da255d91-4e6c-4c58-9f84-d528a880dc55","breakReason":"no_tool_calls"}}
+{"type":"session_end","payload":{"sessionId":"7453ec1e-0cc0-490b-935a-78ea03ab5676"}}
+{"type":"headless_error","payload":{"status":"error","sessionId":"7453ec1e-0cc0-490b-935a-78ea03ab5676","model":"anthropic/claude-sonnet-5","provider":"stepwise-model-anthropic-claude-sonnet-5-03b9facf","error":"Quota exceeded (code 154)","durationMs":1231,"timedOut":false}}
+
+===== TURN 171 RAW EXIT exitCode=1 =====
+
+===== TURN 172 RAW START =====
+{"type":"agent_start","payload":{"turnId":"c871aa47-fb53-44c3-922c-dbb07e641065"}}
+{"type":"turn_start","payload":{"turnId":"c871aa47-fb53-44c3-922c-dbb07e641065"}}
+{"type":"error","payload":{"error":"Quota exceeded (code 154)","recoverable":false,"category":"billing","severity":"user_action","errorCode":"154"}}
+{"type":"turn_end","payload":{"turnId":"c871aa47-fb53-44c3-922c-dbb07e641065","outcome":"discarded"}}
+{"type":"agent_end","payload":{"turnId":"c871aa47-fb53-44c3-922c-dbb07e641065","breakReason":"no_tool_calls"}}
+{"type":"session_end","payload":{"sessionId":"7453ec1e-0cc0-490b-935a-78ea03ab5676"}}
+{"type":"headless_error","payload":{"status":"error","sessionId":"7453ec1e-0cc0-490b-935a-78ea03ab5676","model":"anthropic/claude-sonnet-5","provider":"stepwise-model-anthropic-claude-sonnet-5-03b9facf","error":"Quota exceeded (code 154)","durationMs":1258,"timedOut":false}}
+
+===== TURN 172 RAW EXIT exitCode=1 =====
+
+===== TURN 173 RAW START =====
+{"type":"agent_start","payload":{"turnId":"e6ed297f-792f-4f28-8b1e-e27a140a2f14"}}
+{"type":"turn_start","payload":{"turnId":"e6ed297f-792f-4f28-8b1e-e27a140a2f14"}}
+{"type":"error","payload":{"error":"Quota exceeded (code 154)","recoverable":false,"category":"billing","severity":"user_action","errorCode":"154"}}
+{"type":"turn_end","payload":{"turnId":"e6ed297f-792f-4f28-8b1e-e27a140a2f14","outcome":"discarded"}}
+{"type":"agent_end","payload":{"turnId":"e6ed297f-792f-4f28-8b1e-e27a140a2f14","breakReason":"no_tool_calls"}}
+{"type":"session_end","payload":{"sessionId":"7453ec1e-0cc0-490b-935a-78ea03ab5676"}}
+{"type":"headless_error","payload":{"status":"error","sessionId":"7453ec1e-0cc0-490b-935a-78ea03ab5676","model":"anthropic/claude-sonnet-5","provider":"stepwise-model-anthropic-claude-sonnet-5-03b9facf","error":"Quota exceeded (code 154)","durationMs":1290,"timedOut":false}}
+
+===== TURN 173 RAW EXIT exitCode=1 =====
+
+===== TURN 174 RAW START =====
+{"type":"agent_start","payload":{"turnId":"ad5ad498-9833-414f-943d-ed58fa579e69"}}
+{"type":"turn_start","payload":{"turnId":"ad5ad498-9833-414f-943d-ed58fa579e69"}}
+{"type":"error","payload":{"error":"Quota exceeded (code 154)","recoverable":false,"category":"billing","severity":"user_action","errorCode":"154"}}
+{"type":"turn_end","payload":{"turnId":"ad5ad498-9833-414f-943d-ed58fa579e69","outcome":"discarded"}}
+{"type":"agent_end","payload":{"turnId":"ad5ad498-9833-414f-943d-ed58fa579e69","breakReason":"no_tool_calls"}}
+{"type":"session_end","payload":{"sessionId":"7453ec1e-0cc0-490b-935a-78ea03ab5676"}}
+{"type":"headless_error","payload":{"status":"error","sessionId":"7453ec1e-0cc0-490b-935a-78ea03ab5676","model":"anthropic/claude-sonnet-5","provider":"stepwise-model-anthropic-claude-sonnet-5-03b9facf","error":"Quota exceeded (code 154)","durationMs":1220,"timedOut":false}}
+
+===== TURN 174 RAW EXIT exitCode=1 =====
+
+===== TURN 175 RAW START =====
+{"type":"agent_start","payload":{"turnId":"d17feeff-0376-49aa-a5dd-456f7e930052"}}
+{"type":"turn_start","payload":{"turnId":"d17feeff-0376-49aa-a5dd-456f7e930052"}}
+{"type":"error","payload":{"error":"Quota exceeded (code 154)","recoverable":false,"category":"billing","severity":"user_action","errorCode":"154"}}
+{"type":"turn_end","payload":{"turnId":"d17feeff-0376-49aa-a5dd-456f7e930052","outcome":"discarded"}}
+{"type":"agent_end","payload":{"turnId":"d17feeff-0376-49aa-a5dd-456f7e930052","breakReason":"no_tool_calls"}}
+{"type":"session_end","payload":{"sessionId":"7453ec1e-0cc0-490b-935a-78ea03ab5676"}}
+{"type":"headless_error","payload":{"status":"error","sessionId":"7453ec1e-0cc0-490b-935a-78ea03ab5676","model":"anthropic/claude-sonnet-5","provider":"stepwise-model-anthropic-claude-sonnet-5-03b9facf","error":"Quota exceeded (code 154)","durationMs":1207,"timedOut":false}}
+
+===== TURN 175 RAW EXIT exitCode=1 =====
+
+===== TURN 176 RAW START =====
+{"type":"agent_start","payload":{"turnId":"db9f1778-d00c-4939-910e-be29672c2ef4"}}
+{"type":"turn_start","payload":{"turnId":"db9f1778-d00c-4939-910e-be29672c2ef4"}}
+{"type":"error","payload":{"error":"Quota exceeded (code 154)","recoverable":false,"category":"billing","severity":"user_action","errorCode":"154"}}
+{"type":"turn_end","payload":{"turnId":"db9f1778-d00c-4939-910e-be29672c2ef4","outcome":"discarded"}}
+{"type":"agent_end","payload":{"turnId":"db9f1778-d00c-4939-910e-be29672c2ef4","breakReason":"no_tool_calls"}}
+{"type":"session_end","payload":{"sessionId":"7453ec1e-0cc0-490b-935a-78ea03ab5676"}}
+{"type":"headless_error","payload":{"status":"error","sessionId":"7453ec1e-0cc0-490b-935a-78ea03ab5676","model":"anthropic/claude-sonnet-5","provider":"stepwise-model-anthropic-claude-sonnet-5-03b9facf","error":"Quota exceeded (code 154)","durationMs":1222,"timedOut":false}}
+
+===== TURN 176 RAW EXIT exitCode=1 =====
+
+===== TURN 177 RAW START =====
+{"type":"agent_start","payload":{"turnId":"80d153c6-39ab-4626-9ae0-4bfcef680918"}}
+{"type":"turn_start","payload":{"turnId":"80d153c6-39ab-4626-9ae0-4bfcef680918"}}
+{"type":"error","payload":{"error":"Quota exceeded (code 154)","recoverable":false,"category":"billing","severity":"user_action","errorCode":"154"}}
+{"type":"turn_end","payload":{"turnId":"80d153c6-39ab-4626-9ae0-4bfcef680918","outcome":"discarded"}}
+{"type":"agent_end","payload":{"turnId":"80d153c6-39ab-4626-9ae0-4bfcef680918","breakReason":"no_tool_calls"}}
+{"type":"session_end","payload":{"sessionId":"7453ec1e-0cc0-490b-935a-78ea03ab5676"}}
+{"type":"headless_error","payload":{"status":"error","sessionId":"7453ec1e-0cc0-490b-935a-78ea03ab5676","model":"anthropic/claude-sonnet-5","provider":"stepwise-model-anthropic-claude-sonnet-5-03b9facf","error":"Quota exceeded (code 154)","durationMs":1311,"timedOut":false}}
+
+===== TURN 177 RAW EXIT exitCode=1 =====
+
+===== TURN 178 RAW START =====
+{"type":"agent_start","payload":{"turnId":"d22838b0-74a8-4ca0-8ea0-ba0691d7d8c1"}}
+{"type":"turn_start","payload":{"turnId":"d22838b0-74a8-4ca0-8ea0-ba0691d7d8c1"}}
+{"type":"error","payload":{"error":"Quota exceeded (code 154)","recoverable":false,"category":"billing","severity":"user_action","errorCode":"154"}}
+{"type":"turn_end","payload":{"turnId":"d22838b0-74a8-4ca0-8ea0-ba0691d7d8c1","outcome":"discarded"}}
+{"type":"agent_end","payload":{"turnId":"d22838b0-74a8-4ca0-8ea0-ba0691d7d8c1","breakReason":"no_tool_calls"}}
+{"type":"session_end","payload":{"sessionId":"7453ec1e-0cc0-490b-935a-78ea03ab5676"}}
+{"type":"headless_error","payload":{"status":"error","sessionId":"7453ec1e-0cc0-490b-935a-78ea03ab5676","model":"anthropic/claude-sonnet-5","provider":"stepwise-model-anthropic-claude-sonnet-5-03b9facf","error":"Quota exceeded (code 154)","durationMs":1225,"timedOut":false}}
+
+===== TURN 178 RAW EXIT exitCode=1 =====
+
+===== TURN 179 RAW START =====
+{"type":"agent_start","payload":{"turnId":"3fbe738d-b5a8-4f8f-9d7d-201567c82c02"}}
+{"type":"turn_start","payload":{"turnId":"3fbe738d-b5a8-4f8f-9d7d-201567c82c02"}}
+{"type":"error","payload":{"error":"Quota exceeded (code 154)","recoverable":false,"category":"billing","severity":"user_action","errorCode":"154"}}
+{"type":"turn_end","payload":{"turnId":"3fbe738d-b5a8-4f8f-9d7d-201567c82c02","outcome":"discarded"}}
+{"type":"agent_end","payload":{"turnId":"3fbe738d-b5a8-4f8f-9d7d-201567c82c02","breakReason":"no_tool_calls"}}
+{"type":"session_end","payload":{"sessionId":"7453ec1e-0cc0-490b-935a-78ea03ab5676"}}
+{"type":"headless_error","payload":{"status":"error","sessionId":"7453ec1e-0cc0-490b-935a-78ea03ab5676","model":"anthropic/claude-sonnet-5","provider":"stepwise-model-anthropic-claude-sonnet-5-03b9facf","error":"Quota exceeded (code 154)","durationMs":2046,"timedOut":false}}
+
+===== TURN 179 RAW EXIT exitCode=1 =====
+
+===== TURN 180 RAW START =====
+{"type":"agent_start","payload":{"turnId":"42371e8a-c7b1-48c8-ba2b-e0fb9f6615f6"}}
+{"type":"turn_start","payload":{"turnId":"42371e8a-c7b1-48c8-ba2b-e0fb9f6615f6"}}
+{"type":"error","payload":{"error":"Quota exceeded (code 154)","recoverable":false,"category":"billing","severity":"user_action","errorCode":"154"}}
+{"type":"turn_end","payload":{"turnId":"42371e8a-c7b1-48c8-ba2b-e0fb9f6615f6","outcome":"discarded"}}
+{"type":"agent_end","payload":{"turnId":"42371e8a-c7b1-48c8-ba2b-e0fb9f6615f6","breakReason":"no_tool_calls"}}
+{"type":"session_end","payload":{"sessionId":"7453ec1e-0cc0-490b-935a-78ea03ab5676"}}
+{"type":"headless_error","payload":{"status":"error","sessionId":"7453ec1e-0cc0-490b-935a-78ea03ab5676","model":"anthropic/claude-sonnet-5","provider":"stepwise-model-anthropic-claude-sonnet-5-03b9facf","error":"Quota exceeded (code 154)","durationMs":1600,"timedOut":false}}
+
+===== TURN 180 RAW EXIT exitCode=1 =====
+
+===== TURN 181 RAW START =====
+{"type":"agent_start","payload":{"turnId":"0768fbff-3df1-42b5-a8a2-fb632f272c08"}}
+{"type":"turn_start","payload":{"turnId":"0768fbff-3df1-42b5-a8a2-fb632f272c08"}}
+{"type":"error","payload":{"error":"Quota exceeded (code 154)","recoverable":false,"category":"billing","severity":"user_action","errorCode":"154"}}
+{"type":"turn_end","payload":{"turnId":"0768fbff-3df1-42b5-a8a2-fb632f272c08","outcome":"discarded"}}
+{"type":"agent_end","payload":{"turnId":"0768fbff-3df1-42b5-a8a2-fb632f272c08","breakReason":"no_tool_calls"}}
+{"type":"session_end","payload":{"sessionId":"7453ec1e-0cc0-490b-935a-78ea03ab5676"}}
+{"type":"headless_error","payload":{"status":"error","sessionId":"7453ec1e-0cc0-490b-935a-78ea03ab5676","model":"anthropic/claude-sonnet-5","provider":"stepwise-model-anthropic-claude-sonnet-5-03b9facf","error":"Quota exceeded (code 154)","durationMs":1207,"timedOut":false}}
+
+===== TURN 181 RAW EXIT exitCode=1 =====
+
+===== TURN 182 RAW START =====
+{"type":"agent_start","payload":{"turnId":"d89d8884-b2db-4661-9d36-a16e821aa04b"}}
+{"type":"turn_start","payload":{"turnId":"d89d8884-b2db-4661-9d36-a16e821aa04b"}}
+{"type":"error","payload":{"error":"Quota exceeded (code 154)","recoverable":false,"category":"billing","severity":"user_action","errorCode":"154"}}
+{"type":"turn_end","payload":{"turnId":"d89d8884-b2db-4661-9d36-a16e821aa04b","outcome":"discarded"}}
+{"type":"agent_end","payload":{"turnId":"d89d8884-b2db-4661-9d36-a16e821aa04b","breakReason":"no_tool_calls"}}
+{"type":"session_end","payload":{"sessionId":"7453ec1e-0cc0-490b-935a-78ea03ab5676"}}
+{"type":"headless_error","payload":{"status":"error","sessionId":"7453ec1e-0cc0-490b-935a-78ea03ab5676","model":"anthropic/claude-sonnet-5","provider":"stepwise-model-anthropic-claude-sonnet-5-03b9facf","error":"Quota exceeded (code 154)","durationMs":1232,"timedOut":false}}
+
+===== TURN 182 RAW EXIT exitCode=1 =====
+
+===== TURN 183 RAW START =====
+{"type":"agent_start","payload":{"turnId":"75f14d35-ec6a-413c-bf9e-08f370b0d6be"}}
+{"type":"turn_start","payload":{"turnId":"75f14d35-ec6a-413c-bf9e-08f370b0d6be"}}
+{"type":"error","payload":{"error":"Quota exceeded (code 154)","recoverable":false,"category":"billing","severity":"user_action","errorCode":"154"}}
+{"type":"turn_end","payload":{"turnId":"75f14d35-ec6a-413c-bf9e-08f370b0d6be","outcome":"discarded"}}
+{"type":"agent_end","payload":{"turnId":"75f14d35-ec6a-413c-bf9e-08f370b0d6be","breakReason":"no_tool_calls"}}
+{"type":"session_end","payload":{"sessionId":"7453ec1e-0cc0-490b-935a-78ea03ab5676"}}
+{"type":"headless_error","payload":{"status":"error","sessionId":"7453ec1e-0cc0-490b-935a-78ea03ab5676","model":"anthropic/claude-sonnet-5","provider":"stepwise-model-anthropic-claude-sonnet-5-03b9facf","error":"Quota exceeded (code 154)","durationMs":1249,"timedOut":false}}
+
+===== TURN 183 RAW EXIT exitCode=1 =====
+
+===== TURN 184 RAW START =====
+{"type":"agent_start","payload":{"turnId":"62d01f3c-5b05-4123-a46a-e584e59135da"}}
+{"type":"turn_start","payload":{"turnId":"62d01f3c-5b05-4123-a46a-e584e59135da"}}
+{"type":"error","payload":{"error":"Quota exceeded (code 154)","recoverable":false,"category":"billing","severity":"user_action","errorCode":"154"}}
+{"type":"turn_end","payload":{"turnId":"62d01f3c-5b05-4123-a46a-e584e59135da","outcome":"discarded"}}
+{"type":"agent_end","payload":{"turnId":"62d01f3c-5b05-4123-a46a-e584e59135da","breakReason":"no_tool_calls"}}
+{"type":"session_end","payload":{"sessionId":"7453ec1e-0cc0-490b-935a-78ea03ab5676"}}
+{"type":"headless_error","payload":{"status":"error","sessionId":"7453ec1e-0cc0-490b-935a-78ea03ab5676","model":"anthropic/claude-sonnet-5","provider":"stepwise-model-anthropic-claude-sonnet-5-03b9facf","error":"Quota exceeded (code 154)","durationMs":1282,"timedOut":false}}
+
+===== TURN 184 RAW EXIT exitCode=1 =====
+
+===== TURN 185 RAW START =====
+{"type":"agent_start","payload":{"turnId":"cce27a0a-68f0-49a7-88a3-3bdcbe0baece"}}
+{"type":"turn_start","payload":{"turnId":"cce27a0a-68f0-49a7-88a3-3bdcbe0baece"}}
+{"type":"error","payload":{"error":"Quota exceeded (code 154)","recoverable":false,"category":"billing","severity":"user_action","errorCode":"154"}}
+{"type":"turn_end","payload":{"turnId":"cce27a0a-68f0-49a7-88a3-3bdcbe0baece","outcome":"discarded"}}
+{"type":"agent_end","payload":{"turnId":"cce27a0a-68f0-49a7-88a3-3bdcbe0baece","breakReason":"no_tool_calls"}}
+{"type":"session_end","payload":{"sessionId":"7453ec1e-0cc0-490b-935a-78ea03ab5676"}}
+{"type":"headless_error","payload":{"status":"error","sessionId":"7453ec1e-0cc0-490b-935a-78ea03ab5676","model":"anthropic/claude-sonnet-5","provider":"stepwise-model-anthropic-claude-sonnet-5-03b9facf","error":"Quota exceeded (code 154)","durationMs":1288,"timedOut":false}}
+
+===== TURN 185 RAW EXIT exitCode=1 =====
+
+===== TURN 186 RAW START =====
+{"type":"agent_start","payload":{"turnId":"b4dd22ae-117d-44ee-a737-69cc668a12f9"}}
+{"type":"turn_start","payload":{"turnId":"b4dd22ae-117d-44ee-a737-69cc668a12f9"}}
+{"type":"error","payload":{"error":"Quota exceeded (code 154)","recoverable":false,"category":"billing","severity":"user_action","errorCode":"154"}}
+{"type":"turn_end","payload":{"turnId":"b4dd22ae-117d-44ee-a737-69cc668a12f9","outcome":"discarded"}}
+{"type":"agent_end","payload":{"turnId":"b4dd22ae-117d-44ee-a737-69cc668a12f9","breakReason":"no_tool_calls"}}
+{"type":"session_end","payload":{"sessionId":"7453ec1e-0cc0-490b-935a-78ea03ab5676"}}
+{"type":"headless_error","payload":{"status":"error","sessionId":"7453ec1e-0cc0-490b-935a-78ea03ab5676","model":"anthropic/claude-sonnet-5","provider":"stepwise-model-anthropic-claude-sonnet-5-03b9facf","error":"Quota exceeded (code 154)","durationMs":1188,"timedOut":false}}
+
+===== TURN 186 RAW EXIT exitCode=1 =====
+
+===== TURN 187 RAW START =====
+{"type":"agent_start","payload":{"turnId":"3bb45795-5253-4164-af8f-5dd93be14ed7"}}
+{"type":"turn_start","payload":{"turnId":"3bb45795-5253-4164-af8f-5dd93be14ed7"}}
+{"type":"error","payload":{"error":"Quota exceeded (code 154)","recoverable":false,"category":"billing","severity":"user_action","errorCode":"154"}}
+{"type":"turn_end","payload":{"turnId":"3bb45795-5253-4164-af8f-5dd93be14ed7","outcome":"discarded"}}
+{"type":"agent_end","payload":{"turnId":"3bb45795-5253-4164-af8f-5dd93be14ed7","breakReason":"no_tool_calls"}}
+{"type":"session_end","payload":{"sessionId":"7453ec1e-0cc0-490b-935a-78ea03ab5676"}}
+{"type":"headless_error","payload":{"status":"error","sessionId":"7453ec1e-0cc0-490b-935a-78ea03ab5676","model":"anthropic/claude-sonnet-5","provider":"stepwise-model-anthropic-claude-sonnet-5-03b9facf","error":"Quota exceeded (code 154)","durationMs":1308,"timedOut":false}}
+
+===== TURN 187 RAW EXIT exitCode=1 =====
+
+===== TURN 188 RAW START =====
+{"type":"agent_start","payload":{"turnId":"479bc7af-9561-45c2-8e31-85872026c884"}}
+{"type":"turn_start","payload":{"turnId":"479bc7af-9561-45c2-8e31-85872026c884"}}
+{"type":"error","payload":{"error":"Quota exceeded (code 154)","recoverable":false,"category":"billing","severity":"user_action","errorCode":"154"}}
+{"type":"turn_end","payload":{"turnId":"479bc7af-9561-45c2-8e31-85872026c884","outcome":"discarded"}}
+{"type":"agent_end","payload":{"turnId":"479bc7af-9561-45c2-8e31-85872026c884","breakReason":"no_tool_calls"}}
+{"type":"session_end","payload":{"sessionId":"7453ec1e-0cc0-490b-935a-78ea03ab5676"}}
+{"type":"headless_error","payload":{"status":"error","sessionId":"7453ec1e-0cc0-490b-935a-78ea03ab5676","model":"anthropic/claude-sonnet-5","provider":"stepwise-model-anthropic-claude-sonnet-5-03b9facf","error":"Quota exceeded (code 154)","durationMs":1981,"timedOut":false}}
+
+===== TURN 188 RAW EXIT exitCode=1 =====
+
+===== TURN 189 RAW START =====
+{"type":"agent_start","payload":{"turnId":"c071687e-a8bc-49bc-bc74-4b02f25050df"}}
+{"type":"turn_start","payload":{"turnId":"c071687e-a8bc-49bc-bc74-4b02f25050df"}}
+{"type":"error","payload":{"error":"Quota exceeded (code 154)","recoverable":false,"category":"billing","severity":"user_action","errorCode":"154"}}
+{"type":"turn_end","payload":{"turnId":"c071687e-a8bc-49bc-bc74-4b02f25050df","outcome":"discarded"}}
+{"type":"agent_end","payload":{"turnId":"c071687e-a8bc-49bc-bc74-4b02f25050df","breakReason":"no_tool_calls"}}
+{"type":"session_end","payload":{"sessionId":"7453ec1e-0cc0-490b-935a-78ea03ab5676"}}
+{"type":"headless_error","payload":{"status":"error","sessionId":"7453ec1e-0cc0-490b-935a-78ea03ab5676","model":"anthropic/claude-sonnet-5","provider":"stepwise-model-anthropic-claude-sonnet-5-03b9facf","error":"Quota exceeded (code 154)","durationMs":1312,"timedOut":false}}
+
+===== TURN 189 RAW EXIT exitCode=1 =====
+
+===== TURN 190 RAW START =====
+{"type":"agent_start","payload":{"turnId":"5ef2da61-b1af-4a44-b15e-d35b3d4af810"}}
+{"type":"turn_start","payload":{"turnId":"5ef2da61-b1af-4a44-b15e-d35b3d4af810"}}
+{"type":"error","payload":{"error":"Quota exceeded (code 154)","recoverable":false,"category":"billing","severity":"user_action","errorCode":"154"}}
+{"type":"turn_end","payload":{"turnId":"5ef2da61-b1af-4a44-b15e-d35b3d4af810","outcome":"discarded"}}
+{"type":"agent_end","payload":{"turnId":"5ef2da61-b1af-4a44-b15e-d35b3d4af810","breakReason":"no_tool_calls"}}
+{"type":"session_end","payload":{"sessionId":"7453ec1e-0cc0-490b-935a-78ea03ab5676"}}
+{"type":"headless_error","payload":{"status":"error","sessionId":"7453ec1e-0cc0-490b-935a-78ea03ab5676","model":"anthropic/claude-sonnet-5","provider":"stepwise-model-anthropic-claude-sonnet-5-03b9facf","error":"Quota exceeded (code 154)","durationMs":1178,"timedOut":false}}
+
+===== TURN 190 RAW EXIT exitCode=1 =====
+
+===== TURN 191 RAW START =====
+{"type":"agent_start","payload":{"turnId":"64f3e581-4c86-4706-890d-455bbdbd903c"}}
+{"type":"turn_start","payload":{"turnId":"64f3e581-4c86-4706-890d-455bbdbd903c"}}
+{"type":"error","payload":{"error":"Quota exceeded (code 154)","recoverable":false,"category":"billing","severity":"user_action","errorCode":"154"}}
+{"type":"turn_end","payload":{"turnId":"64f3e581-4c86-4706-890d-455bbdbd903c","outcome":"discarded"}}
+{"type":"agent_end","payload":{"turnId":"64f3e581-4c86-4706-890d-455bbdbd903c","breakReason":"no_tool_calls"}}
+{"type":"session_end","payload":{"sessionId":"7453ec1e-0cc0-490b-935a-78ea03ab5676"}}
+{"type":"headless_error","payload":{"status":"error","sessionId":"7453ec1e-0cc0-490b-935a-78ea03ab5676","model":"anthropic/claude-sonnet-5","provider":"stepwise-model-anthropic-claude-sonnet-5-03b9facf","error":"Quota exceeded (code 154)","durationMs":1244,"timedOut":false}}
+
+===== TURN 191 RAW EXIT exitCode=1 =====
+
+===== TURN 192 RAW START =====
+{"type":"agent_start","payload":{"turnId":"35e41596-1c0c-431c-9469-170eccb92e4b"}}
+{"type":"turn_start","payload":{"turnId":"35e41596-1c0c-431c-9469-170eccb92e4b"}}
+{"type":"error","payload":{"error":"Quota exceeded (code 154)","recoverable":false,"category":"billing","severity":"user_action","errorCode":"154"}}
+{"type":"turn_end","payload":{"turnId":"35e41596-1c0c-431c-9469-170eccb92e4b","outcome":"discarded"}}
+{"type":"agent_end","payload":{"turnId":"35e41596-1c0c-431c-9469-170eccb92e4b","breakReason":"no_tool_calls"}}
+{"type":"session_end","payload":{"sessionId":"7453ec1e-0cc0-490b-935a-78ea03ab5676"}}
+{"type":"headless_error","payload":{"status":"error","sessionId":"7453ec1e-0cc0-490b-935a-78ea03ab5676","model":"anthropic/claude-sonnet-5","provider":"stepwise-model-anthropic-claude-sonnet-5-03b9facf","error":"Quota exceeded (code 154)","durationMs":1222,"timedOut":false}}
+
+===== TURN 192 RAW EXIT exitCode=1 =====
+
+===== TURN 193 RAW START =====
+{"type":"agent_start","payload":{"turnId":"dd38441c-f136-4393-a18d-0a0090c52637"}}
+{"type":"turn_start","payload":{"turnId":"dd38441c-f136-4393-a18d-0a0090c52637"}}
+{"type":"error","payload":{"error":"Quota exceeded (code 154)","recoverable":false,"category":"billing","severity":"user_action","errorCode":"154"}}
+{"type":"turn_end","payload":{"turnId":"dd38441c-f136-4393-a18d-0a0090c52637","outcome":"discarded"}}
+{"type":"agent_end","payload":{"turnId":"dd38441c-f136-4393-a18d-0a0090c52637","breakReason":"no_tool_calls"}}
+{"type":"session_end","payload":{"sessionId":"7453ec1e-0cc0-490b-935a-78ea03ab5676"}}
+{"type":"headless_error","payload":{"status":"error","sessionId":"7453ec1e-0cc0-490b-935a-78ea03ab5676","model":"anthropic/claude-sonnet-5","provider":"stepwise-model-anthropic-claude-sonnet-5-03b9facf","error":"Quota exceeded (code 154)","durationMs":1249,"timedOut":false}}
+
+===== TURN 193 RAW EXIT exitCode=1 =====
+
+===== TURN 194 RAW START =====
+{"type":"agent_start","payload":{"turnId":"1025c075-954e-4d7b-bcf7-39ef8593a71e"}}
+{"type":"turn_start","payload":{"turnId":"1025c075-954e-4d7b-bcf7-39ef8593a71e"}}
+{"type":"error","payload":{"error":"Quota exceeded (code 154)","recoverable":false,"category":"billing","severity":"user_action","errorCode":"154"}}
+{"type":"turn_end","payload":{"turnId":"1025c075-954e-4d7b-bcf7-39ef8593a71e","outcome":"discarded"}}
+{"type":"agent_end","payload":{"turnId":"1025c075-954e-4d7b-bcf7-39ef8593a71e","breakReason":"no_tool_calls"}}
+{"type":"session_end","payload":{"sessionId":"7453ec1e-0cc0-490b-935a-78ea03ab5676"}}
+{"type":"headless_error","payload":{"status":"error","sessionId":"7453ec1e-0cc0-490b-935a-78ea03ab5676","model":"anthropic/claude-sonnet-5","provider":"stepwise-model-anthropic-claude-sonnet-5-03b9facf","error":"Quota exceeded (code 154)","durationMs":1212,"timedOut":false}}
+
+===== TURN 194 RAW EXIT exitCode=1 =====
+
+===== TURN 195 RAW START =====
+{"type":"agent_start","payload":{"turnId":"4e30f43d-6f83-4325-95ae-763432bfda8e"}}
+{"type":"turn_start","payload":{"turnId":"4e30f43d-6f83-4325-95ae-763432bfda8e"}}
+{"type":"error","payload":{"error":"Quota exceeded (code 154)","recoverable":false,"category":"billing","severity":"user_action","errorCode":"154"}}
+{"type":"turn_end","payload":{"turnId":"4e30f43d-6f83-4325-95ae-763432bfda8e","outcome":"discarded"}}
+{"type":"agent_end","payload":{"turnId":"4e30f43d-6f83-4325-95ae-763432bfda8e","breakReason":"no_tool_calls"}}
+{"type":"session_end","payload":{"sessionId":"7453ec1e-0cc0-490b-935a-78ea03ab5676"}}
+{"type":"headless_error","payload":{"status":"error","sessionId":"7453ec1e-0cc0-490b-935a-78ea03ab5676","model":"anthropic/claude-sonnet-5","provider":"stepwise-model-anthropic-claude-sonnet-5-03b9facf","error":"Quota exceeded (code 154)","durationMs":2617,"timedOut":false}}
+
+===== TURN 195 RAW EXIT exitCode=1 =====
+
+===== TURN 196 RAW START =====
+{"type":"agent_start","payload":{"turnId":"daa73715-d41e-4f05-94bd-e01d4a41d37f"}}
+{"type":"turn_start","payload":{"turnId":"daa73715-d41e-4f05-94bd-e01d4a41d37f"}}
+{"type":"error","payload":{"error":"Quota exceeded (code 154)","recoverable":false,"category":"billing","severity":"user_action","errorCode":"154"}}
+{"type":"turn_end","payload":{"turnId":"daa73715-d41e-4f05-94bd-e01d4a41d37f","outcome":"discarded"}}
+{"type":"agent_end","payload":{"turnId":"daa73715-d41e-4f05-94bd-e01d4a41d37f","breakReason":"no_tool_calls"}}
+{"type":"session_end","payload":{"sessionId":"7453ec1e-0cc0-490b-935a-78ea03ab5676"}}
+{"type":"headless_error","payload":{"status":"error","sessionId":"7453ec1e-0cc0-490b-935a-78ea03ab5676","model":"anthropic/claude-sonnet-5","provider":"stepwise-model-anthropic-claude-sonnet-5-03b9facf","error":"Quota exceeded (code 154)","durationMs":1997,"timedOut":false}}
+
+===== TURN 196 RAW EXIT exitCode=1 =====
+
+===== TURN 197 RAW START =====
+{"type":"agent_start","payload":{"turnId":"d9a056b6-5a7e-412b-ac7f-37fef85b21db"}}
+{"type":"turn_start","payload":{"turnId":"d9a056b6-5a7e-412b-ac7f-37fef85b21db"}}
+{"type":"error","payload":{"error":"Quota exceeded (code 154)","recoverable":false,"category":"billing","severity":"user_action","errorCode":"154"}}
+{"type":"turn_end","payload":{"turnId":"d9a056b6-5a7e-412b-ac7f-37fef85b21db","outcome":"discarded"}}
+{"type":"agent_end","payload":{"turnId":"d9a056b6-5a7e-412b-ac7f-37fef85b21db","breakReason":"no_tool_calls"}}
+{"type":"session_end","payload":{"sessionId":"7453ec1e-0cc0-490b-935a-78ea03ab5676"}}
+{"type":"headless_error","payload":{"status":"error","sessionId":"7453ec1e-0cc0-490b-935a-78ea03ab5676","model":"anthropic/claude-sonnet-5","provider":"stepwise-model-anthropic-claude-sonnet-5-03b9facf","error":"Quota exceeded (code 154)","durationMs":1259,"timedOut":false}}
+
+===== TURN 197 RAW EXIT exitCode=1 =====
+
+===== TURN 198 RAW START =====
+{"type":"agent_start","payload":{"turnId":"b5798eb0-e517-427c-b689-ba881962c044"}}
+{"type":"turn_start","payload":{"turnId":"b5798eb0-e517-427c-b689-ba881962c044"}}
+{"type":"error","payload":{"error":"Quota exceeded (code 154)","recoverable":false,"category":"billing","severity":"user_action","errorCode":"154"}}
+{"type":"turn_end","payload":{"turnId":"b5798eb0-e517-427c-b689-ba881962c044","outcome":"discarded"}}
+{"type":"agent_end","payload":{"turnId":"b5798eb0-e517-427c-b689-ba881962c044","breakReason":"no_tool_calls"}}
+{"type":"session_end","payload":{"sessionId":"7453ec1e-0cc0-490b-935a-78ea03ab5676"}}
+{"type":"headless_error","payload":{"status":"error","sessionId":"7453ec1e-0cc0-490b-935a-78ea03ab5676","model":"anthropic/claude-sonnet-5","provider":"stepwise-model-anthropic-claude-sonnet-5-03b9facf","error":"Quota exceeded (code 154)","durationMs":1253,"timedOut":false}}
+
+===== TURN 198 RAW EXIT exitCode=1 =====
+
+===== TURN 199 RAW START =====
+{"type":"agent_start","payload":{"turnId":"50b98cdf-73fa-4216-8bf7-f4a90739eaef"}}
+{"type":"turn_start","payload":{"turnId":"50b98cdf-73fa-4216-8bf7-f4a90739eaef"}}
+{"type":"error","payload":{"error":"Quota exceeded (code 154)","recoverable":false,"category":"billing","severity":"user_action","errorCode":"154"}}
+{"type":"turn_end","payload":{"turnId":"50b98cdf-73fa-4216-8bf7-f4a90739eaef","outcome":"discarded"}}
+{"type":"agent_end","payload":{"turnId":"50b98cdf-73fa-4216-8bf7-f4a90739eaef","breakReason":"no_tool_calls"}}
+{"type":"session_end","payload":{"sessionId":"7453ec1e-0cc0-490b-935a-78ea03ab5676"}}
+{"type":"headless_error","payload":{"status":"error","sessionId":"7453ec1e-0cc0-490b-935a-78ea03ab5676","model":"anthropic/claude-sonnet-5","provider":"stepwise-model-anthropic-claude-sonnet-5-03b9facf","error":"Quota exceeded (code 154)","durationMs":1195,"timedOut":false}}
+
+===== TURN 199 RAW EXIT exitCode=1 =====
+
+===== TURN 200 RAW START =====
+{"type":"agent_start","payload":{"turnId":"2991e073-b5cb-439e-8895-ea6a0df31dbf"}}
+{"type":"turn_start","payload":{"turnId":"2991e073-b5cb-439e-8895-ea6a0df31dbf"}}
+{"type":"error","payload":{"error":"Quota exceeded (code 154)","recoverable":false,"category":"billing","severity":"user_action","errorCode":"154"}}
+{"type":"turn_end","payload":{"turnId":"2991e073-b5cb-439e-8895-ea6a0df31dbf","outcome":"discarded"}}
+{"type":"agent_end","payload":{"turnId":"2991e073-b5cb-439e-8895-ea6a0df31dbf","breakReason":"no_tool_calls"}}
+{"type":"session_end","payload":{"sessionId":"7453ec1e-0cc0-490b-935a-78ea03ab5676"}}
+{"type":"headless_error","payload":{"status":"error","sessionId":"7453ec1e-0cc0-490b-935a-78ea03ab5676","model":"anthropic/claude-sonnet-5","provider":"stepwise-model-anthropic-claude-sonnet-5-03b9facf","error":"Quota exceeded (code 154)","durationMs":1270,"timedOut":false}}
+
+===== TURN 200 RAW EXIT exitCode=1 =====
+
+===== TURN 201 RAW START =====
+{"type":"agent_start","payload":{"turnId":"a4a74471-25ad-4ae2-9b20-047530b6c0d2"}}
+{"type":"turn_start","payload":{"turnId":"a4a74471-25ad-4ae2-9b20-047530b6c0d2"}}
+{"type":"error","payload":{"error":"Quota exceeded (code 154)","recoverable":false,"category":"billing","severity":"user_action","errorCode":"154"}}
+{"type":"turn_end","payload":{"turnId":"a4a74471-25ad-4ae2-9b20-047530b6c0d2","outcome":"discarded"}}
+{"type":"agent_end","payload":{"turnId":"a4a74471-25ad-4ae2-9b20-047530b6c0d2","breakReason":"no_tool_calls"}}
+{"type":"session_end","payload":{"sessionId":"7453ec1e-0cc0-490b-935a-78ea03ab5676"}}
+{"type":"headless_error","payload":{"status":"error","sessionId":"7453ec1e-0cc0-490b-935a-78ea03ab5676","model":"anthropic/claude-sonnet-5","provider":"stepwise-model-anthropic-claude-sonnet-5-03b9facf","error":"Quota exceeded (code 154)","durationMs":1292,"timedOut":false}}
+
+===== TURN 201 RAW EXIT exitCode=1 =====
+
+===== TURN 202 RAW START =====
+{"type":"agent_start","payload":{"turnId":"dfa8ebb3-1279-409a-ad64-d72bd93648cd"}}
+{"type":"turn_start","payload":{"turnId":"dfa8ebb3-1279-409a-ad64-d72bd93648cd"}}
+{"type":"error","payload":{"error":"Quota exceeded (code 154)","recoverable":false,"category":"billing","severity":"user_action","errorCode":"154"}}
+{"type":"turn_end","payload":{"turnId":"dfa8ebb3-1279-409a-ad64-d72bd93648cd","outcome":"discarded"}}
+{"type":"agent_end","payload":{"turnId":"dfa8ebb3-1279-409a-ad64-d72bd93648cd","breakReason":"no_tool_calls"}}
+{"type":"session_end","payload":{"sessionId":"7453ec1e-0cc0-490b-935a-78ea03ab5676"}}
+{"type":"headless_error","payload":{"status":"error","sessionId":"7453ec1e-0cc0-490b-935a-78ea03ab5676","model":"anthropic/claude-sonnet-5","provider":"stepwise-model-anthropic-claude-sonnet-5-03b9facf","error":"Quota exceeded (code 154)","durationMs":1324,"timedOut":false}}
+
+===== TURN 202 RAW EXIT exitCode=1 =====
+
+===== TURN 203 RAW START =====
+{"type":"agent_start","payload":{"turnId":"3188591e-9101-4fe4-b486-8bad9898ab14"}}
+{"type":"turn_start","payload":{"turnId":"3188591e-9101-4fe4-b486-8bad9898ab14"}}
+{"type":"error","payload":{"error":"Quota exceeded (code 154)","recoverable":false,"category":"billing","severity":"user_action","errorCode":"154"}}
+{"type":"turn_end","payload":{"turnId":"3188591e-9101-4fe4-b486-8bad9898ab14","outcome":"discarded"}}
+{"type":"agent_end","payload":{"turnId":"3188591e-9101-4fe4-b486-8bad9898ab14","breakReason":"no_tool_calls"}}
+{"type":"session_end","payload":{"sessionId":"7453ec1e-0cc0-490b-935a-78ea03ab5676"}}
+{"type":"headless_error","payload":{"status":"error","sessionId":"7453ec1e-0cc0-490b-935a-78ea03ab5676","model":"anthropic/claude-sonnet-5","provider":"stepwise-model-anthropic-claude-sonnet-5-03b9facf","error":"Quota exceeded (code 154)","durationMs":1278,"timedOut":false}}
+
+===== TURN 203 RAW EXIT exitCode=1 =====
+
+===== TURN 204 RAW START =====
+{"type":"agent_start","payload":{"turnId":"8b9e13ee-b31c-45e0-8d99-5fe5541f5355"}}
+{"type":"turn_start","payload":{"turnId":"8b9e13ee-b31c-45e0-8d99-5fe5541f5355"}}
+{"type":"error","payload":{"error":"Quota exceeded (code 154)","recoverable":false,"category":"billing","severity":"user_action","errorCode":"154"}}
+{"type":"turn_end","payload":{"turnId":"8b9e13ee-b31c-45e0-8d99-5fe5541f5355","outcome":"discarded"}}
+{"type":"agent_end","payload":{"turnId":"8b9e13ee-b31c-45e0-8d99-5fe5541f5355","breakReason":"no_tool_calls"}}
+{"type":"session_end","payload":{"sessionId":"7453ec1e-0cc0-490b-935a-78ea03ab5676"}}
+{"type":"headless_error","payload":{"status":"error","sessionId":"7453ec1e-0cc0-490b-935a-78ea03ab5676","model":"anthropic/claude-sonnet-5","provider":"stepwise-model-anthropic-claude-sonnet-5-03b9facf","error":"Quota exceeded (code 154)","durationMs":1266,"timedOut":false}}
+
+===== TURN 204 RAW EXIT exitCode=1 =====
+
+===== TURN 205 RAW START =====
+{"type":"agent_start","payload":{"turnId":"19379197-f6f1-469c-90e8-baf3266e81ad"}}
+{"type":"turn_start","payload":{"turnId":"19379197-f6f1-469c-90e8-baf3266e81ad"}}
+{"type":"error","payload":{"error":"Quota exceeded (code 154)","recoverable":false,"category":"billing","severity":"user_action","errorCode":"154"}}
+{"type":"turn_end","payload":{"turnId":"19379197-f6f1-469c-90e8-baf3266e81ad","outcome":"discarded"}}
+{"type":"agent_end","payload":{"turnId":"19379197-f6f1-469c-90e8-baf3266e81ad","breakReason":"no_tool_calls"}}
+{"type":"session_end","payload":{"sessionId":"7453ec1e-0cc0-490b-935a-78ea03ab5676"}}
+{"type":"headless_error","payload":{"status":"error","sessionId":"7453ec1e-0cc0-490b-935a-78ea03ab5676","model":"anthropic/claude-sonnet-5","provider":"stepwise-model-anthropic-claude-sonnet-5-03b9facf","error":"Quota exceeded (code 154)","durationMs":1331,"timedOut":false}}
+
+===== TURN 205 RAW EXIT exitCode=1 =====
