@@ -1,0 +1,231 @@
+[
+  {
+    "execution_id": "c9dbdf98-9b01-406c-9934-6a46fc385645",
+    "step_id": "backlog-story-generation",
+    "version_sequence": 1,
+    "session_name": "proj-01",
+    "capability_name": "product-delivery",
+    "started_at": "2026-12-02T14:25:01.565Z",
+    "completed_at": "2026-12-02T15:05:02.380Z",
+    "duration_seconds": 2401,
+    "status": "Error_Timeout",
+    "request_type": "Generation",
+    "executor": "coda",
+    "run_id": "1796221501565-325f0kes",
+    "model": "globant_dgx/GLM-5.3-Flash",
+    "model_tier": "worker",
+    "session_resume": {
+      "resumed": false,
+      "cold_reason": "first_run"
+    },
+    "parallel_delegation": {
+      "available": true,
+      "used": true,
+      "count": 9,
+      "maxConcurrent": 1
+    },
+    "error_message": "Execution timed out after 2400 seconds",
+    "timed_out": true,
+    "work_ids": [
+      "proj-01-blog"
+    ],
+    "user_id_source": "git",
+    "user_id": "sergioortegadev@gmail.com",
+    "user_id_raw": "sergioortegadev@gmail.com",
+    "archetype": "generate",
+    "billing_state": "pending"
+  },
+  {
+    "execution_id": "c4599733-67ce-4444-9d02-1e6f4368a9df",
+    "step_id": "backlog-story-generation",
+    "version_sequence": 2,
+    "session_name": "proj-01",
+    "capability_name": "product-delivery",
+    "started_at": "2026-12-02T15:39:52.175Z",
+    "completed_at": "2026-12-02T16:14:02.876Z",
+    "duration_seconds": 2051,
+    "status": "Success",
+    "request_type": "Fix",
+    "executor": "coda",
+    "run_id": "1796225992175-khokn2y",
+    "model": "globant_dgx/GLM-5.3-Flash",
+    "model_tier": "worker",
+    "session_resume": {
+      "resumed": true,
+      "provider_session_id": "2d39efe4-ddc9-4fd7-b99b-fbc979361578"
+    },
+    "parallel_delegation": {
+      "available": true,
+      "used": false,
+      "count": 0
+    },
+    "token_usage": {
+      "input_tokens": 13272809,
+      "output_tokens": 142579,
+      "cache_creation_tokens": 0,
+      "cache_read_tokens": 0
+    },
+    "items_spawned": 14,
+    "artifact_group_id": "e4d27f6f-b107-4266-959b-0b4261c098ef",
+    "work_ids": [
+      "proj-01-blog"
+    ],
+    "user_id_source": "git",
+    "user_id": "sergioortegadev@gmail.com",
+    "user_id_raw": "sergioortegadev@gmail.com",
+    "archetype": "generate",
+    "billing_state": "pending"
+  },
+  {
+    "execution_id": "eb0e136a-bee1-44b7-a28c-252a689100aa",
+    "step_id": "compliance-coverage-precheck",
+    "version_sequence": 1,
+    "session_name": "proj-01",
+    "capability_name": "product-delivery",
+    "started_at": "2026-12-02T16:14:11.446Z",
+    "completed_at": "2026-12-02T16:14:11.759Z",
+    "duration_seconds": 0,
+    "status": "Success",
+    "request_type": "Generation",
+    "executor": "app",
+    "run_id": "1796228051446-8l8kc072",
+    "model": "app:compliance-coverage-precheck",
+    "requested_model": "anthropic/claude-sonnet-5",
+    "session_resume": {
+      "resumed": false,
+      "cold_reason": "first_run"
+    },
+    "token_usage": {
+      "input_tokens": 0,
+      "output_tokens": 0,
+      "cache_creation_tokens": 0,
+      "cache_read_tokens": 0
+    },
+    "work_ids": [
+      "proj-01-blog"
+    ],
+    "user_id_source": "git",
+    "user_id": "sergioortegadev@gmail.com",
+    "user_id_raw": "sergioortegadev@gmail.com",
+    "archetype": "review",
+    "billing_state": "pending"
+  },
+  {
+    "execution_id": "b289b8f4-27b1-4fbe-b905-7e3d18840234",
+    "step_id": "validating-architecture-compliance",
+    "version_sequence": 1,
+    "session_name": "proj-01",
+    "capability_name": "product-delivery",
+    "started_at": "2026-12-02T16:14:29.256Z",
+    "completed_at": "2026-12-02T16:51:15.166Z",
+    "duration_seconds": 2206,
+    "status": "Success",
+    "request_type": "Generation",
+    "executor": "coda",
+    "run_id": "1796228069256-14cdonn2",
+    "model": "globant_dgx/GLM-5.3-Flash",
+    "model_tier": "grader",
+    "session_resume": {
+      "resumed": false,
+      "cold_reason": "first_run"
+    },
+    "parallel_delegation": {
+      "available": true,
+      "used": false,
+      "count": 0
+    },
+    "token_usage": {
+      "input_tokens": 10248867,
+      "output_tokens": 41107,
+      "cache_creation_tokens": 0,
+      "cache_read_tokens": 0
+    },
+    "items_spawned": 3,
+    "artifact_group_id": "ac21b3f8-430b-4175-9a98-69953eb03694",
+    "work_ids": [
+      "proj-01-blog"
+    ],
+    "user_id_source": "git",
+    "user_id": "sergioortegadev@gmail.com",
+    "user_id_raw": "sergioortegadev@gmail.com",
+    "archetype": "review",
+    "billing_state": "pending"
+  },
+  {
+    "execution_id": "91b7ad0a-5df9-4fde-aa46-813f0c24968a",
+    "step_id": "compliance-coverage-check",
+    "version_sequence": 1,
+    "session_name": "proj-01",
+    "capability_name": "product-delivery",
+    "started_at": "2026-12-02T16:59:03.326Z",
+    "completed_at": "2026-12-02T16:59:03.548Z",
+    "duration_seconds": 0,
+    "status": "Success",
+    "request_type": "Generation",
+    "executor": "app",
+    "run_id": "1796230743326-73yhem4h",
+    "model": "app:compliance-coverage-check",
+    "requested_model": "anthropic/claude-sonnet-5",
+    "session_resume": {
+      "resumed": false,
+      "cold_reason": "first_run"
+    },
+    "token_usage": {
+      "input_tokens": 0,
+      "output_tokens": 0,
+      "cache_creation_tokens": 0,
+      "cache_read_tokens": 0
+    },
+    "items_spawned": 1,
+    "artifact_group_id": "a65e2188-9e66-467d-8a6a-699136c71cfa",
+    "work_ids": [
+      "proj-01-blog"
+    ],
+    "user_id_source": "git",
+    "user_id": "sergioortegadev@gmail.com",
+    "user_id_raw": "sergioortegadev@gmail.com",
+    "archetype": "review",
+    "billing_state": "pending"
+  },
+  {
+    "execution_id": "764fb429-887b-42c9-bdc6-85b2dc8c797f",
+    "step_id": "platform-export",
+    "version_sequence": 1,
+    "session_name": "proj-01",
+    "capability_name": "product-delivery",
+    "started_at": "2026-12-02T18:12:19.262Z",
+    "completed_at": "2026-12-02T18:17:49.684Z",
+    "duration_seconds": 330,
+    "status": "Success",
+    "request_type": "Generation",
+    "executor": "coda",
+    "run_id": "1796235139262-742z9qdr",
+    "model": "globant_dgx/GLM-5.3-Flash",
+    "model_tier": "worker",
+    "session_resume": {
+      "resumed": false,
+      "cold_reason": "first_run"
+    },
+    "parallel_delegation": {
+      "available": true,
+      "used": false,
+      "count": 0
+    },
+    "token_usage": {
+      "input_tokens": 652334,
+      "output_tokens": 4409,
+      "cache_creation_tokens": 0,
+      "cache_read_tokens": 0
+    },
+    "items_spawned": 2,
+    "artifact_group_id": "91938c8f-aa19-4054-bdea-4fdb7d378efa",
+    "work_ids": [
+      "proj-01-blog"
+    ],
+    "user_id_source": "git",
+    "user_id": "sergioortegadev@gmail.com",
+    "user_id_raw": "sergioortegadev@gmail.com",
+    "archetype": "transform",
+    "billing_state": "pending"
+  }
+]

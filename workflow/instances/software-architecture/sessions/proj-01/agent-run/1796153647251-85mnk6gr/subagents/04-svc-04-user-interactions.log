@@ -1,0 +1,94 @@
+===== SUBAGENT START =====
+executor: coda
+format: coda-agent-events
+parent_step: establishing-architecture-foundation
+parent_run_id: 1796153647251-85mnk6gr
+parent_log: ../../establishing-architecture-foundation__1796153647251-85mnk6gr.log
+worker_index: 4
+worker_id: 30823276-597e-4ab2-a44e-f433ec96afc6
+spawn_call_id: chatcmpl-tool-95002ca5f01746d4
+depth: 1
+title: svc-04-user-interactions
+model: anthropic/claude-haiku-5-5
+status: failed
+started_at: 2026-12-01T19:44:33.673Z
+finished_at: 2026-12-01T19:44:34.613Z
+duration_ms: 940
+input_tokens: 0
+output_tokens: 0
+cache_read_tokens: 0
+cache_write_tokens: 0
+cost_usd: 0
+event_count: 6
+source: coda.db
+captured_at: 2026-12-01T19:58:25.902Z
+===== TASK (prompt) =====
+You are a worker in a parallel fan-out for the skill `establishing-architecture-foundation`. Write ONE per-service file: `artifacts/outputs/software-architecture/target-architecture/services/svc-04-user-interactions.md`.
+
+Project: "Sistema de Gestión de Blog (Headless CMS + SSR)". Language: Spanish (es). Formal third person, zero prose, structured tables. Max ~3000 tokens.
+
+Use EXACTLY this structure (headings verbatim):
+
+# Sistema de Gestión de Blog — SVC-04: User Interactions
+
+## service_card
+| Attribute | Value |
+|---|---|
+| service_id | SVC-04-BE |
+| bounded_context | BC-04: User Interactions |
+| subdomain_type | Supporting |
+| responsibility | Likes (1 por usuario), favoritos con filtrado por estado, comentarios con hilos y notificaciones internas |
+| api_contract | /api/v1/articles/{id}/likes (POST/DELETE), /api/v1/favorites (GET/POST/DELETE), /api/v1/comments (POST con parentComment, GET por artículo), /api/v1/notifications (GET contador, PUT marcar leídas) — REST/HTTP, JSON, DTOs con class-validator |
+| data_ownership | Interaction (Like, Favorite), Comment, Notification (colecciones propias en el store documental compartido, ADR-005; índice único {user, article} para likes, ASM-04 resuelta por ADR-005) |
+| dependencies | SVC-02-BE (Customer-Supplier, solo artículos Published, async), SVC-03-BE (Customer-Supplier downstream, moderación vía contrato, sync), SVC-01-BE (identidad, sync) |
+| technology_stack | NestJS 12.x, MongoDB 9.x + Mongoose 9.x, class-validator, EventEmitter2 (CommentCreated → NotificationCreated in-process), pino 10.x |
+| nfr_targets | p99 < 200ms; 5K TPS; 99.9% disponibilidad (derived-default, OQ-6fe32970); interacciones solo autenticadas (NFR-05); soft delete de comentarios; contador de notificaciones no leídas |
+| team_ownership | Equipo de interacción |
+
+## horizontal_slicing
+- [SVC-04-BE]: Lógica de likes con garantía 1 por usuario (colección intermedia con índice único), favoritos con filtrado automático por estado del artículo, comentarios inmediatos con hilos (parentComment), notificaciones por política in-process
+No hybrid services.
+
+## gherkin_scenarios
+
+### happy_path
+```gherkin
+Scenario: Like único por usuario
+  Given un usuario autenticado y un artículo en estado Published
+  When el usuario da like al artículo
+  Then el like se registra y el contador se incrementa
+  And un segundo intento de like del mismo usuario es rechazado por el índice único
+```
+
+### unhappy_path
+```gherkin
+Scenario: Comentario sobre artículo no publicado
+  Given un usuario autenticado y un artículo en estado Archived
+  When intenta publicar un comentario
+  Then el sistema rechaza la operación porque las interacciones solo aplican a artículos Published
+  And el sistema permanece consistente sin crear el comentario ni notificaciones
+```
+
+## dependency_map
+| depends_on | relationship_type | protocol | data_exchanged |
+|---|---|---|---|
+| SVC-02-BE | Customer-Supplier (downstream) | Evento in-process (ArticlePublished/ArticleArchived) + REST | Estado de artículos para filtrado de favoritos |
+| SVC-03-BE | Customer-Supplier (upstream de moderación) | REST/HTTP (contrato de moderación) | Comentarios a moderar |
+| SVC-01-BE | Customer-Supplier (downstream) | REST/HTTP | Identidad del usuario autenticado |
+
+Traces: FR-11, FR-12, FR-13, FR-15; ASM-04 (resuelta por ADR-005); RSK-01; LIT-24, LIT-25.
+
+Write the file with the write tool. Return only: file path written + confirmation.
+===== OUTPUT =====
+{"type":"created","at":"2026-12-01T19:44:33.673Z","payload":{"task":"You are a worker in a parallel fan-out for the skill `establishing-architecture-foundation`. Write ONE per-service file: `artifacts/outputs/software-architecture/target-architecture/services/svc-04-user-interactions.md`.\n\nProject: \"Sistema de Gestión de Blog (Headless CMS + SSR)\". Language: Spanish (es). Formal third person, zero prose, structured tables. Max ~3000 tokens.\n\nUse EXACTLY this structure (headings verbatim):\n\n# Sistema de Gestión de Blog — SVC-04: User Interactions\n\n## service_card\n| Attribute | Value |\n|---|---|\n| service_id | SVC-04-BE |\n| bounded_context | BC-04: User Interactions |\n| subdomain_type | Supporting |\n| responsibility | Likes (1 por usuario), favoritos con filtrado por estado, comentarios con hilos y notificaciones internas |\n| api_contract | /api/v1/articles/{id}/likes (POST/DELETE), /api/v1/favorites (GET/POST/DELETE), /api/v1/comments (POST con parentComment, GET por artículo), /api/v1/notifications (GET contador, PUT marcar leídas) — REST/HTTP, JSON, DTOs con class-validator |\n| data_ownership | Interaction (Like, Favorite), Comment, Notification (colecciones propias en el store documental compartido, ADR-005; índice único {user, article} para likes, ASM-04 resuelta por ADR-005) |\n| dependencies | SVC-02-BE (Customer-Supplier, solo artículos Published, async), SVC-03-BE (Customer-Supplier downstream, moderación vía contrato, sync), SVC-01-BE (identidad, sync) |\n| technology_stack | NestJS 12.x, MongoDB 9.x + Mongoose 9.x, class-validator, EventEmitter2 (CommentCreated → NotificationCreated in-process), pino 10.x |\n| nfr_targets | p99 < 200ms; 5K TPS; 99.9% disponibilidad (derived-default, OQ-6fe32970); interacciones solo autenticadas (NFR-05); soft delete de comentarios; contador de notificaciones no leídas |\n| team_ownership | Equipo de interacción |\n\n## horizontal_slicing\n- [SVC-04-BE]: Lógica de likes con garantía 1 por usuario (colección intermedia con índice único), favoritos con filtrado automático por estado del artículo, comentarios inmediatos con hilos (parentComment), notificaciones por política in-process\nNo hybrid services.\n\n## gherkin_scenarios\n\n### happy_path\n```gherkin\nScenario: Like único por usuario\n  Given un usuario autenticado y un artículo en estado Published\n  When el usuario da like al artículo\n  Then el like se registra y el contador se incrementa\n  And un segundo intento de like del mismo usuario es rechazado por el índice único\n```\n\n### unhappy_path\n```gherkin\nScenario: Comentario sobre artículo no publicado\n  Given un usuario autenticado y un artículo en estado Archived\n  When intenta publicar un comentario\n  Then el sistema rechaza la operación porque las interacciones solo aplican a artículos Published\n  And el sistema permanece consistente sin crear el comentario ni notificaciones\n```\n\n## dependency_map\n| depends_on | relationship_type | protocol | data_exchanged |\n|---|---|---|---|\n| SVC-02-BE | Customer-Supplier (downstream) | Evento in-process (ArticlePublished/ArticleArchived) + REST | Estado de artículos para filtrado de favoritos |\n| SVC-03-BE | Customer-Supplier (upstream de moderación) | REST/HTTP (contrato de moderación) | Comentarios a moderar |\n| SVC-01-BE | Customer-Supplier (downstream) | REST/HTTP | Identidad del usuario autenticado |\n\nTraces: FR-11, FR-12, FR-13, FR-15; ASM-04 (resuelta por ADR-005); RSK-01; LIT-24, LIT-25.\n\nWrite the file with the write tool. Return only: file path written + confirmation.","title":"svc-04-user-interactions","background":true}}
+{"type":"queued","at":"2026-12-01T19:44:33.673Z","payload":null}
+{"type":"running","at":"2026-12-01T19:44:33.673Z","payload":null}
+{"type":"activity","at":"2026-12-01T19:44:33.677Z","payload":{"activity":"Starting task..."}}
+{"type":"activity","at":"2026-12-01T19:44:34.610Z","payload":{"activity":"Error: Quota exceeded (code 154)"}}
+{"type":"failed","at":"2026-12-01T19:44:34.613Z","payload":{"summary":"Quota exceeded (code 154)","error":"Quota exceeded (code 154)"}}
+===== SUBAGENT END =====
+status: failed
+===== SUMMARY =====
+Quota exceeded (code 154)
+===== ERROR =====
+Quota exceeded (code 154)

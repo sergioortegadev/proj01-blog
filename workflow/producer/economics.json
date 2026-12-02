@@ -1,51 +1,80 @@
 {
-  "generated_at": "2026-12-01T13:40:36.751Z",
+  "generated_at": "2026-12-02T12:54:44.481Z",
   "project_root": "/Users/sergio.ortega/udemy-proy/sw-proj/proj01-blog",
   "totals": {
-    "sessions": 1,
-    "supervised_tokens": 10623134,
-    "billable_supervised_tokens": 6142670.4,
+    "sessions": 2,
+    "supervised_tokens": 33200106,
+    "billable_supervised_tokens": 29403571.4,
     "held_supervised_tokens": 0,
     "cost_usd": 0,
-    "artifact_count": 7,
-    "reported_sessions": 1,
+    "artifact_count": 53,
+    "reported_sessions": 2,
     "supervised_cost_usd": 0,
     "billable_cost_usd": 0,
     "coverage": "full"
   },
   "sessions": [
     {
-      "capability": "product-definition",
+      "capability": "software-architecture",
       "session": "proj-01",
       "status": "in_progress",
       "reported": true,
-      "supervised_tokens": 10623134,
-      "billable_supervised_tokens": 6142670.4,
+      "supervised_tokens": 20747960,
+      "billable_supervised_tokens": 16430862,
       "held_supervised_tokens": 0,
       "cost_usd": 0,
       "supervised_cost_usd": 0,
       "billable_cost_usd": 0,
-      "artifact_count": 7,
+      "artifact_count": 40,
+      "by_archetype": {
+        "synthesize": 12481499,
+        "generate": 4317098,
+        "discover-deliverable": 3949363
+      }
+    },
+    {
+      "capability": "product-definition",
+      "session": "proj-01",
+      "status": "completed",
+      "reported": true,
+      "supervised_tokens": 12452146,
+      "billable_supervised_tokens": 12972709.4,
+      "held_supervised_tokens": 0,
+      "cost_usd": 0,
+      "supervised_cost_usd": 0,
+      "billable_cost_usd": 0,
+      "artifact_count": 13,
       "by_archetype": {
         "synthesize": 5622107,
-        "generate": 5001027
+        "generate": 5001027,
+        "transform": 1829012
       }
     }
   ],
   "by_capability": {
-    "product-definition": {
+    "software-architecture": {
       "sessions": 1,
-      "supervised_tokens": 10623134,
-      "billable_supervised_tokens": 6142670.4,
+      "supervised_tokens": 20747960,
+      "billable_supervised_tokens": 16430862,
       "held_supervised_tokens": 0,
       "cost_usd": 0,
-      "artifact_count": 7
+      "artifact_count": 40
+    },
+    "product-definition": {
+      "sessions": 1,
+      "supervised_tokens": 12452146,
+      "billable_supervised_tokens": 12972709.4,
+      "held_supervised_tokens": 0,
+      "cost_usd": 0,
+      "artifact_count": 13
     }
   },
   "by_instance": {},
   "by_archetype": {
-    "synthesize": 5622107,
-    "generate": 5001027
+    "synthesize": 18103606,
+    "generate": 9318125,
+    "discover-deliverable": 3949363,
+    "transform": 1829012
   },
   "notes": [
     "COST perspective only (what was paid to the LLM provider, from the billing aggregator).",

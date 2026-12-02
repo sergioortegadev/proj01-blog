@@ -1,0 +1,24 @@
+capability: product-delivery
+version: 1.10.0
+parameters:
+  project_name: Project 01 - Blog
+  epics_input_path: ./artifacts/outputs/product-definition/epics
+  delivery_platform: csv-file
+  export_scope: all
+  servicenow_hierarchy_mode: epic_story
+  output_folder: ./artifacts/outputs/product-delivery
+  prd_input_path: ./artifacts/outputs/product-definition/prd
+  target_architecture_input_path: ./artifacts/outputs/software-architecture/target-architecture
+  adr_input_path: ./artifacts/outputs/software-architecture/adrs
+  dtr_input_path: ./artifacts/outputs/software-architecture/dtr
+  transcript_output_path: ./artifacts/inputs/transcripts
+  quality_criteria_path: ./criteria/stories-criteria.md
+  user_stories_output_folder: user-stories
+  user_stories_output_path: user-stories
+  platform_export_output_folder: platform-export
+  platform_export_output_path: platform-export
+  compliance_output_folder: architecture-compliance
+  compliance_output_path: architecture-compliance
+  story_scope: all
+configuration:
+  capability_configured: true

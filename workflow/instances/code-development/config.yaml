@@ -1,0 +1,32 @@
+capability: code-development
+version: 2.1.0
+parameters:
+  source_path: ./source
+  project_name: Project 01 - Blog
+  scope_type: code-development
+  input_folder: ./artifacts/inputs
+  output_folder: ./artifacts/outputs/code-development
+  task_description_path: ./artifacts/inputs/task-description.md
+  prd_path: ./artifacts/outputs/product-definition/prd
+  epics_path: ./artifacts/outputs/product-definition/epics
+  user_stories_path: ./artifacts/outputs/product-delivery/user-stories
+  test_cases_path: ./artifacts/outputs/quality-engineering-design/test-cases
+  target_architecture: ./artifacts/outputs/software-architecture/target-architecture
+  adr_path: ./artifacts/outputs/software-architecture/adrs
+  domain_boundaries_path: ./artifacts/outputs/software-architecture/domain-boundaries
+  research_output_folder: research-output
+  research_output_path: research-output
+  planning_output_folder: code-task-planning
+  planning_output_path: code-task-planning
+  quality_criteria_path: criteria/code-development-criteria.md
+  impl_output_folder: implementation
+  impl_output_path: implementation
+  review_output_folder: code-review-output
+  review_output_path: code-review-output
+  projects_inventory: ./context-pack/project-inventory.md
+  triage_output_folder: triage-report
+  triage_output_path: triage-report
+  repository_cache_path: ./artifacts/outputs/code-development/repositories
+  skip_runtime_validation: false
+configuration:
+  capability_configured: true

@@ -1,0 +1,28 @@
+{
+  "version": "1.0.0",
+  "session_id": "proj-01-20261202",
+  "mode": "BUILD",
+  "completed_units": {
+    "UNIT-01": {"title": "Communication Architecture", "file": "unit-01-communication.md", "services_covered": ["SVC-01-BE","SVC-01-FE","SVC-02-BE","SVC-03-BE","SVC-04-BE","SVC-05-FE","SVC-06-BE","SVC-07-BE"], "adrs_referenced": ["ADR-002","ADR-004","ADR-006","ADR-011","ADR-012"]}
+  },
+  "tech_decisions": {
+    "ADR-001": {"technology": "TypeScript full-stack: Node.js 22.x LTS (Jod), NestJS 12.x, Next.js 16.x App Router SSR, Tailwind CSS 4.x", "layer": "Stack"},
+    "ADR-002": {"technology": "Headless CMS CQRS-lite (monolito modular NestJS write side + Next.js SSR read models)", "layer": "Architecture Style"},
+    "ADR-003": {"technology": "Monolito modular NestJS, 1 módulo por bounded context", "layer": "Decomposition"},
+    "ADR-004": {"technology": "REST/HTTP síncrono + EventEmitter2 in-process, sin broker", "layer": "Communication"},
+    "ADR-005": {"technology": "MongoDB 9.x + Mongoose 9.x, base compartida, colecciones por contexto, soft delete universal", "layer": "Data"},
+    "ADR-006": {"technology": "REST /api/v1, DTOs class-validator, paginación query string, errores tipados en español", "layer": "API Design"},
+    "ADR-007": {"technology": "argon2id 0.45.x (m=19 MiB, t=2, p=1) + @nestjs/jwt + passport-jwt, cookies HTTP-only", "layer": "Security/Auth"},
+    "ADR-008": {"technology": "sanitize-html pipeline, Guards de roles jerárquicos, ValidationPipe global, MIME+2MB, helmet", "layer": "Security"},
+    "ADR-009": {"technology": "pino 10.x logging JSON estructurado por contexto, agregación docker logs", "layer": "Observability"},
+    "ADR-010": {"technology": "Docker Compose 5.x, 4 servicios, volúmenes persistentes, seed idempotente", "layer": "Infrastructure"},
+    "ADR-011": {"technology": "Sin gateway: API NestJS /api/v1 directo, Next.js SSR como BFF de lectura", "layer": "Topology"},
+    "ADR-012": {"technology": "StorageService Adapter/Strategy (local hoy, S3 a futuro), read models in-process", "layer": "Data Integration"}
+  },
+  "services": ["SVC-01-BE","SVC-01-FE","SVC-02-BE","SVC-03-BE","SVC-04-BE","SVC-05-FE","SVC-06-BE","SVC-07-BE"],
+  "fidelity_corrections": [],
+  "arch_risks": ["RSK-01-01","RSK-01-02"],
+  "prd_risks_mapped": [],
+  "assumptions_mapped": ["EA-05","ASM-NEW-01"],
+  "unit_status": {"01":"COMPLETE","02":"PENDING","03":"PENDING","04":"PENDING","05":"PENDING","06":"PENDING","07":"PENDING","08":"PENDING","09":"PENDING","10":"PENDING"}
+}

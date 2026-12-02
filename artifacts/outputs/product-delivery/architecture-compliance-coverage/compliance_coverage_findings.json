@@ -1,0 +1,92 @@
+{
+  "phase": "verify",
+  "verdict": "COVERED",
+  "blocker_count": 0,
+  "warn_count": 0,
+  "coverage": {
+    "expected": 33,
+    "with_verdict": 33,
+    "missing": [],
+    "counts": {
+      "approve": 33,
+      "return_to_product": 0,
+      "adr": 0
+    }
+  },
+  "delta": {
+    "baseline": null,
+    "recommended_story_scope": null
+  },
+  "findings": [
+    {
+      "id": "K01",
+      "weight": "BLOCKER",
+      "status": "PASS",
+      "description": "Manifest parsed",
+      "detail": "33 stories, 9 epic files; no file: []"
+    },
+    {
+      "id": "K03",
+      "weight": "BLOCKER",
+      "status": "PASS",
+      "description": "COMPLIANCE-SPEC exists",
+      "detail": "COMPLIANCE-SPEC-proj-01.md"
+    },
+    {
+      "id": "K04",
+      "weight": "BLOCKER",
+      "status": "PASS",
+      "description": "Every manifest story has a verdict in the COMPLIANCE-SPEC",
+      "detail": "33/33; missing: []"
+    },
+    {
+      "id": "K05",
+      "weight": "BLOCKER",
+      "status": "PASS",
+      "description": "Section and tables agree",
+      "detail": ""
+    },
+    {
+      "id": "K11",
+      "weight": "WARN",
+      "status": "PASS",
+      "description": "No story outside the manifest scope",
+      "detail": "[]"
+    },
+    {
+      "id": "K06",
+      "weight": "BLOCKER",
+      "status": "PASS",
+      "description": "Declared counts equal derived counts",
+      "detail": ""
+    },
+    {
+      "id": "K07",
+      "weight": "BLOCKER",
+      "status": "PASS",
+      "description": "Route and status follow the counts",
+      "detail": ""
+    },
+    {
+      "id": "K12",
+      "weight": "INFO",
+      "status": "PASS",
+      "description": "Hash delta baseline",
+      "detail": "no previous lap recorded: delta unavailable, coverage still checked"
+    },
+    {
+      "id": "K09",
+      "weight": "WARN",
+      "status": "PASS",
+      "description": "AUDIT aggregate matches the SPEC",
+      "detail": ""
+    },
+    {
+      "id": "K10",
+      "weight": "WARN",
+      "status": "PASS",
+      "description": "AUDIT coverage line matches the manifest",
+      "detail": "claims 'Coverage: 9/9 epic files; 33/33 stories'; manifest 9 files, 33 stories"
+    }
+  ]
+}

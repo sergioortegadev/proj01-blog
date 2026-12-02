@@ -1,0 +1,427 @@
+[
+  {
+    "execution_id": "faf4fc94-c92a-4ebc-afcf-bfea43b3482d",
+    "step_id": "discovering-bounded-contexts",
+    "version_sequence": 1,
+    "user_id": "sergioortegadev@gmail.com",
+    "state": "approved",
+    "decided_at": "2026-12-01T17:22:27.896Z",
+    "kept_state": "primary",
+    "iteration_index": 0,
+    "failure_mode": "none",
+    "is_billable": true,
+    "supervised_tokens": 3949363,
+    "billable_tokens": 3949363,
+    "applied_factors": {
+      "iteration_billable_factor": 1
+    }
+  },
+  {
+    "execution_id": "faf4fc94-c92a-4ebc-afcf-bfea43b3482d",
+    "step_id": "discovering-bounded-contexts",
+    "version_sequence": 1,
+    "user_id": "sergioortegadev@gmail.com",
+    "state": "approved",
+    "decided_at": "2026-12-01T18:31:33.607Z",
+    "kept_state": "primary",
+    "iteration_index": 0,
+    "failure_mode": "none",
+    "is_billable": true,
+    "supervised_tokens": 3949363,
+    "billable_tokens": 3949363,
+    "applied_factors": {
+      "iteration_billable_factor": 1
+    }
+  },
+  {
+    "execution_id": "faf4fc94-c92a-4ebc-afcf-bfea43b3482d",
+    "step_id": "discovering-bounded-contexts",
+    "version_sequence": 1,
+    "user_id": "sergioortegadev@gmail.com",
+    "state": "approved",
+    "decided_at": "2026-12-01T19:33:26.791Z",
+    "kept_state": "primary",
+    "iteration_index": 0,
+    "failure_mode": "none",
+    "is_billable": true,
+    "supervised_tokens": 3949363,
+    "billable_tokens": 3949363,
+    "applied_factors": {
+      "iteration_billable_factor": 1
+    }
+  },
+  {
+    "execution_id": "6a7dd574-eae2-47b2-8912-3e094d70365c",
+    "step_id": "generating-adrs",
+    "version_sequence": 1,
+    "user_id": "sergioortegadev@gmail.com",
+    "state": "approved",
+    "decided_at": "2026-12-01T19:33:26.791Z",
+    "kept_state": "primary",
+    "iteration_index": 0,
+    "failure_mode": "none",
+    "is_billable": true,
+    "supervised_tokens": 12481499,
+    "billable_tokens": 12481499,
+    "applied_factors": {
+      "iteration_billable_factor": 1
+    }
+  },
+  {
+    "execution_id": "faf4fc94-c92a-4ebc-afcf-bfea43b3482d",
+    "step_id": "discovering-bounded-contexts",
+    "version_sequence": 1,
+    "user_id": "sergioortegadev@gmail.com",
+    "state": "approved",
+    "decided_at": "2026-12-01T19:58:26.010Z",
+    "kept_state": "primary",
+    "iteration_index": 0,
+    "failure_mode": "none",
+    "is_billable": true,
+    "supervised_tokens": 3949363,
+    "billable_tokens": 3949363,
+    "applied_factors": {
+      "iteration_billable_factor": 1
+    }
+  },
+  {
+    "execution_id": "6a7dd574-eae2-47b2-8912-3e094d70365c",
+    "step_id": "generating-adrs",
+    "version_sequence": 1,
+    "user_id": "sergioortegadev@gmail.com",
+    "state": "approved",
+    "decided_at": "2026-12-01T19:58:26.010Z",
+    "kept_state": "primary",
+    "iteration_index": 0,
+    "failure_mode": "none",
+    "is_billable": true,
+    "supervised_tokens": 12481499,
+    "billable_tokens": 12481499,
+    "applied_factors": {
+      "iteration_billable_factor": 1
+    }
+  },
+  {
+    "execution_id": "faf4fc94-c92a-4ebc-afcf-bfea43b3482d",
+    "step_id": "discovering-bounded-contexts",
+    "version_sequence": 1,
+    "user_id": "sergioortegadev@gmail.com",
+    "state": "approved",
+    "decided_at": "2026-12-02T12:56:10.886Z",
+    "kept_state": "primary",
+    "iteration_index": 0,
+    "failure_mode": "none",
+    "is_billable": true,
+    "supervised_tokens": 3949363,
+    "billable_tokens": 3949363,
+    "applied_factors": {
+      "iteration_billable_factor": 1
+    }
+  },
+  {
+    "execution_id": "6a7dd574-eae2-47b2-8912-3e094d70365c",
+    "step_id": "generating-adrs",
+    "version_sequence": 1,
+    "user_id": "sergioortegadev@gmail.com",
+    "state": "approved",
+    "decided_at": "2026-12-02T12:56:10.886Z",
+    "kept_state": "primary",
+    "iteration_index": 0,
+    "failure_mode": "none",
+    "is_billable": true,
+    "supervised_tokens": 12481499,
+    "billable_tokens": 12481499,
+    "applied_factors": {
+      "iteration_billable_factor": 1
+    }
+  },
+  {
+    "execution_id": "16c514d5-41c4-411c-95a2-2f22649d3641",
+    "step_id": "establishing-architecture-foundation",
+    "version_sequence": 1,
+    "user_id": "sergioortegadev@gmail.com",
+    "state": "approved",
+    "decided_at": "2026-12-02T12:56:10.886Z",
+    "kept_state": "primary",
+    "iteration_index": 0,
+    "failure_mode": "none",
+    "is_billable": true,
+    "supervised_tokens": 4317098,
+    "billable_tokens": 4317098,
+    "applied_factors": {
+      "iteration_billable_factor": 1
+    }
+  },
+  {
+    "execution_id": "faf4fc94-c92a-4ebc-afcf-bfea43b3482d",
+    "step_id": "discovering-bounded-contexts",
+    "version_sequence": 1,
+    "user_id": "sergioortegadev@gmail.com",
+    "state": "approved",
+    "decided_at": "2026-12-02T13:11:18.901Z",
+    "kept_state": "primary",
+    "iteration_index": 0,
+    "failure_mode": "none",
+    "is_billable": true,
+    "supervised_tokens": 3949363,
+    "billable_tokens": 3949363,
+    "applied_factors": {
+      "iteration_billable_factor": 1
+    }
+  },
+  {
+    "execution_id": "6a7dd574-eae2-47b2-8912-3e094d70365c",
+    "step_id": "generating-adrs",
+    "version_sequence": 1,
+    "user_id": "sergioortegadev@gmail.com",
+    "state": "approved",
+    "decided_at": "2026-12-02T13:11:18.901Z",
+    "kept_state": "primary",
+    "iteration_index": 0,
+    "failure_mode": "none",
+    "is_billable": true,
+    "supervised_tokens": 12481499,
+    "billable_tokens": 12481499,
+    "applied_factors": {
+      "iteration_billable_factor": 1
+    }
+  },
+  {
+    "execution_id": "16c514d5-41c4-411c-95a2-2f22649d3641",
+    "step_id": "establishing-architecture-foundation",
+    "version_sequence": 1,
+    "user_id": "sergioortegadev@gmail.com",
+    "state": "approved",
+    "decided_at": "2026-12-02T13:11:18.901Z",
+    "kept_state": "primary",
+    "iteration_index": 0,
+    "failure_mode": "none",
+    "is_billable": true,
+    "supervised_tokens": 4317098,
+    "billable_tokens": 4317098,
+    "applied_factors": {
+      "iteration_billable_factor": 1
+    }
+  },
+  {
+    "execution_id": "faf4fc94-c92a-4ebc-afcf-bfea43b3482d",
+    "step_id": "discovering-bounded-contexts",
+    "version_sequence": 1,
+    "user_id": "sergioortegadev@gmail.com",
+    "state": "approved",
+    "decided_at": "2026-12-02T13:34:38.478Z",
+    "kept_state": "primary",
+    "iteration_index": 0,
+    "failure_mode": "none",
+    "is_billable": true,
+    "supervised_tokens": 3949363,
+    "billable_tokens": 3949363,
+    "applied_factors": {
+      "iteration_billable_factor": 1
+    }
+  },
+  {
+    "execution_id": "6a7dd574-eae2-47b2-8912-3e094d70365c",
+    "step_id": "generating-adrs",
+    "version_sequence": 1,
+    "user_id": "sergioortegadev@gmail.com",
+    "state": "approved",
+    "decided_at": "2026-12-02T13:34:38.478Z",
+    "kept_state": "primary",
+    "iteration_index": 0,
+    "failure_mode": "none",
+    "is_billable": true,
+    "supervised_tokens": 12481499,
+    "billable_tokens": 12481499,
+    "applied_factors": {
+      "iteration_billable_factor": 1
+    }
+  },
+  {
+    "execution_id": "16c514d5-41c4-411c-95a2-2f22649d3641",
+    "step_id": "establishing-architecture-foundation",
+    "version_sequence": 1,
+    "user_id": "sergioortegadev@gmail.com",
+    "state": "approved",
+    "decided_at": "2026-12-02T13:34:38.478Z",
+    "kept_state": "primary",
+    "iteration_index": 0,
+    "failure_mode": "none",
+    "is_billable": true,
+    "supervised_tokens": 4317098,
+    "billable_tokens": 4317098,
+    "applied_factors": {
+      "iteration_billable_factor": 1
+    }
+  },
+  {
+    "execution_id": "44694ed6-f809-44aa-a12b-9d9215a8ebe7",
+    "step_id": "specifying-architecture",
+    "version_sequence": 1,
+    "user_id": "sergioortegadev@gmail.com",
+    "state": "approved",
+    "decided_at": "2026-12-02T13:34:38.478Z",
+    "kept_state": "primary",
+    "iteration_index": 0,
+    "failure_mode": "none",
+    "is_billable": true,
+    "supervised_tokens": 9675276,
+    "billable_tokens": 9675276,
+    "applied_factors": {
+      "iteration_billable_factor": 1
+    }
+  },
+  {
+    "execution_id": "faf4fc94-c92a-4ebc-afcf-bfea43b3482d",
+    "step_id": "discovering-bounded-contexts",
+    "version_sequence": 1,
+    "user_id": "sergioortegadev@gmail.com",
+    "state": "approved",
+    "decided_at": "2026-12-02T13:48:51.679Z",
+    "kept_state": "primary",
+    "iteration_index": 0,
+    "failure_mode": "none",
+    "is_billable": true,
+    "supervised_tokens": 3949363,
+    "billable_tokens": 3949363,
+    "applied_factors": {
+      "iteration_billable_factor": 1
+    }
+  },
+  {
+    "execution_id": "6a7dd574-eae2-47b2-8912-3e094d70365c",
+    "step_id": "generating-adrs",
+    "version_sequence": 1,
+    "user_id": "sergioortegadev@gmail.com",
+    "state": "approved",
+    "decided_at": "2026-12-02T13:48:51.679Z",
+    "kept_state": "primary",
+    "iteration_index": 0,
+    "failure_mode": "none",
+    "is_billable": true,
+    "supervised_tokens": 12481499,
+    "billable_tokens": 12481499,
+    "applied_factors": {
+      "iteration_billable_factor": 1
+    }
+  },
+  {
+    "execution_id": "16c514d5-41c4-411c-95a2-2f22649d3641",
+    "step_id": "establishing-architecture-foundation",
+    "version_sequence": 1,
+    "user_id": "sergioortegadev@gmail.com",
+    "state": "approved",
+    "decided_at": "2026-12-02T13:48:51.679Z",
+    "kept_state": "primary",
+    "iteration_index": 0,
+    "failure_mode": "none",
+    "is_billable": true,
+    "supervised_tokens": 4317098,
+    "billable_tokens": 4317098,
+    "applied_factors": {
+      "iteration_billable_factor": 1
+    }
+  },
+  {
+    "execution_id": "44694ed6-f809-44aa-a12b-9d9215a8ebe7",
+    "step_id": "specifying-architecture",
+    "version_sequence": 1,
+    "user_id": "sergioortegadev@gmail.com",
+    "state": "approved",
+    "decided_at": "2026-12-02T13:48:51.679Z",
+    "kept_state": "primary",
+    "iteration_index": 0,
+    "failure_mode": "none",
+    "is_billable": true,
+    "supervised_tokens": 9675276,
+    "billable_tokens": 9675276,
+    "applied_factors": {
+      "iteration_billable_factor": 1
+    }
+  },
+  {
+    "execution_id": "faf4fc94-c92a-4ebc-afcf-bfea43b3482d",
+    "step_id": "discovering-bounded-contexts",
+    "version_sequence": 1,
+    "user_id": "sergioortegadev@gmail.com",
+    "state": "approved",
+    "decided_at": "2026-12-02T13:59:07.189Z",
+    "kept_state": "primary",
+    "iteration_index": 0,
+    "failure_mode": "none",
+    "is_billable": true,
+    "supervised_tokens": 3949363,
+    "billable_tokens": 3949363,
+    "applied_factors": {
+      "iteration_billable_factor": 1
+    }
+  },
+  {
+    "execution_id": "6a7dd574-eae2-47b2-8912-3e094d70365c",
+    "step_id": "generating-adrs",
+    "version_sequence": 1,
+    "user_id": "sergioortegadev@gmail.com",
+    "state": "approved",
+    "decided_at": "2026-12-02T13:59:07.189Z",
+    "kept_state": "primary",
+    "iteration_index": 0,
+    "failure_mode": "none",
+    "is_billable": true,
+    "supervised_tokens": 12481499,
+    "billable_tokens": 12481499,
+    "applied_factors": {
+      "iteration_billable_factor": 1
+    }
+  },
+  {
+    "execution_id": "16c514d5-41c4-411c-95a2-2f22649d3641",
+    "step_id": "establishing-architecture-foundation",
+    "version_sequence": 1,
+    "user_id": "sergioortegadev@gmail.com",
+    "state": "approved",
+    "decided_at": "2026-12-02T13:59:07.189Z",
+    "kept_state": "primary",
+    "iteration_index": 0,
+    "failure_mode": "none",
+    "is_billable": true,
+    "supervised_tokens": 4317098,
+    "billable_tokens": 4317098,
+    "applied_factors": {
+      "iteration_billable_factor": 1
+    }
+  },
+  {
+    "execution_id": "44694ed6-f809-44aa-a12b-9d9215a8ebe7",
+    "step_id": "specifying-architecture",
+    "version_sequence": 1,
+    "user_id": "sergioortegadev@gmail.com",
+    "state": "approved",
+    "decided_at": "2026-12-02T13:59:07.189Z",
+    "kept_state": "primary",
+    "iteration_index": 0,
+    "failure_mode": "none",
+    "is_billable": true,
+    "supervised_tokens": 9675276,
+    "billable_tokens": 9675276,
+    "applied_factors": {
+      "iteration_billable_factor": 1
+    }
+  },
+  {
+    "execution_id": "d02b3870-53da-42fc-bd55-7256837fa2ad",
+    "step_id": "generating-toolchain-record",
+    "version_sequence": 1,
+    "user_id": "sergioortegadev@gmail.com",
+    "state": "approved",
+    "decided_at": "2026-12-02T13:59:07.189Z",
+    "kept_state": "primary",
+    "iteration_index": 0,
+    "failure_mode": "none",
+    "is_billable": true,
+    "supervised_tokens": 6974134,
+    "billable_tokens": 6974134,
+    "applied_factors": {
+      "iteration_billable_factor": 1
+    }
+  }
+]

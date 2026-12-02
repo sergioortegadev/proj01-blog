@@ -1,0 +1,208 @@
+[
+  {
+    "execution_id": "faf4fc94-c92a-4ebc-afcf-bfea43b3482d",
+    "step_id": "discovering-bounded-contexts",
+    "version_sequence": 1,
+    "session_name": "proj-01",
+    "capability_name": "software-architecture",
+    "started_at": "2026-12-01T16:09:13.138Z",
+    "completed_at": "2026-12-01T16:55:15.490Z",
+    "duration_seconds": 2762,
+    "status": "Success",
+    "request_type": "Generation",
+    "executor": "coda",
+    "run_id": "1796141353138-dnv8zwam",
+    "model": "globant_dgx/GLM-5.3-Flash",
+    "model_tier": "orchestrator",
+    "session_resume": {
+      "resumed": false,
+      "cold_reason": "first_run"
+    },
+    "parallel_delegation": {
+      "available": true,
+      "used": false,
+      "count": 0
+    },
+    "token_usage": {
+      "input_tokens": 3686388,
+      "output_tokens": 52595,
+      "cache_creation_tokens": 0,
+      "cache_read_tokens": 0
+    },
+    "items_spawned": 10,
+    "artifact_group_id": "fb8ac688-7207-43a6-8b1c-8ff6650d6e43",
+    "work_ids": [
+      "proj-01-blog"
+    ],
+    "user_id_source": "git",
+    "user_id": "sergioortegadev@gmail.com",
+    "user_id_raw": "sergioortegadev@gmail.com",
+    "archetype": "discover-deliverable",
+    "billing_state": "pending"
+  },
+  {
+    "execution_id": "6a7dd574-eae2-47b2-8912-3e094d70365c",
+    "step_id": "generating-adrs",
+    "version_sequence": 1,
+    "session_name": "proj-01",
+    "capability_name": "software-architecture",
+    "started_at": "2026-12-01T17:36:58.166Z",
+    "completed_at": "2026-12-01T18:31:33.506Z",
+    "duration_seconds": 3275,
+    "status": "Success",
+    "request_type": "Generation",
+    "executor": "coda",
+    "run_id": "1796146618166-c01riin3",
+    "model": "globant_dgx/GLM-5.3-Flash",
+    "model_tier": "orchestrator",
+    "session_resume": {
+      "resumed": false,
+      "cold_reason": "first_run"
+    },
+    "parallel_delegation": {
+      "available": true,
+      "used": false,
+      "count": 0
+    },
+    "token_usage": {
+      "input_tokens": 12135569,
+      "output_tokens": 69186,
+      "cache_creation_tokens": 0,
+      "cache_read_tokens": 0
+    },
+    "items_spawned": 16,
+    "artifact_group_id": "fd838d18-65c2-4a9f-9497-173ed172fe80",
+    "work_ids": [
+      "proj-01-blog"
+    ],
+    "user_id_source": "git",
+    "user_id": "sergioortegadev@gmail.com",
+    "user_id_raw": "sergioortegadev@gmail.com",
+    "archetype": "synthesize",
+    "billing_state": "pending"
+  },
+  {
+    "execution_id": "16c514d5-41c4-411c-95a2-2f22649d3641",
+    "step_id": "establishing-architecture-foundation",
+    "version_sequence": 1,
+    "session_name": "proj-01",
+    "capability_name": "software-architecture",
+    "started_at": "2026-12-01T19:34:07.251Z",
+    "completed_at": "2026-12-01T19:58:25.939Z",
+    "duration_seconds": 1459,
+    "status": "Success",
+    "request_type": "Generation",
+    "executor": "coda",
+    "run_id": "1796153647251-85mnk6gr",
+    "model": "globant_dgx/GLM-5.3-Flash",
+    "model_tier": "worker",
+    "session_resume": {
+      "resumed": false,
+      "cold_reason": "first_run"
+    },
+    "parallel_delegation": {
+      "available": true,
+      "used": true,
+      "count": 8,
+      "maxConcurrent": 1
+    },
+    "token_usage": {
+      "input_tokens": 4122773,
+      "output_tokens": 38865,
+      "cache_creation_tokens": 0,
+      "cache_read_tokens": 0
+    },
+    "items_spawned": 11,
+    "artifact_group_id": "2264c7dd-eaa1-4653-8ee8-20fea8a75f60",
+    "work_ids": [
+      "proj-01-blog"
+    ],
+    "user_id_source": "git",
+    "user_id": "sergioortegadev@gmail.com",
+    "user_id_raw": "sergioortegadev@gmail.com",
+    "archetype": "generate",
+    "billing_state": "pending"
+  },
+  {
+    "execution_id": "44694ed6-f809-44aa-a12b-9d9215a8ebe7",
+    "step_id": "specifying-architecture",
+    "version_sequence": 1,
+    "session_name": "proj-01",
+    "capability_name": "software-architecture",
+    "started_at": "2026-12-02T12:56:15.822Z",
+    "completed_at": "2026-12-02T13:11:18.763Z",
+    "duration_seconds": 903,
+    "status": "Success",
+    "request_type": "Generation",
+    "executor": "coda",
+    "run_id": "1796216175822-98czffzu",
+    "model": "globant_dgx/GLM-5.3-Flash",
+    "model_tier": "orchestrator",
+    "session_resume": {
+      "resumed": false,
+      "cold_reason": "first_run"
+    },
+    "parallel_delegation": {
+      "available": true,
+      "used": false,
+      "count": 0
+    },
+    "token_usage": {
+      "input_tokens": 9281691,
+      "output_tokens": 78717,
+      "cache_creation_tokens": 0,
+      "cache_read_tokens": 0
+    },
+    "items_spawned": 13,
+    "artifact_group_id": "669d98ac-5c6c-4331-befd-814fb2ed8c77",
+    "work_ids": [
+      "proj-01-blog"
+    ],
+    "user_id_source": "git",
+    "user_id": "sergioortegadev@gmail.com",
+    "user_id_raw": "sergioortegadev@gmail.com",
+    "archetype": "synthesize",
+    "billing_state": "pending"
+  },
+  {
+    "execution_id": "d02b3870-53da-42fc-bd55-7256837fa2ad",
+    "step_id": "generating-toolchain-record",
+    "version_sequence": 1,
+    "session_name": "proj-01",
+    "capability_name": "software-architecture",
+    "started_at": "2026-12-02T13:34:42.713Z",
+    "completed_at": "2026-12-02T13:48:51.607Z",
+    "duration_seconds": 849,
+    "status": "Success",
+    "request_type": "Generation",
+    "executor": "coda",
+    "run_id": "1796218482713-dc7eg04e",
+    "model": "globant_dgx/GLM-5.3-Flash",
+    "model_tier": "orchestrator",
+    "session_resume": {
+      "resumed": false,
+      "cold_reason": "first_run"
+    },
+    "parallel_delegation": {
+      "available": true,
+      "used": false,
+      "count": 0
+    },
+    "token_usage": {
+      "input_tokens": 6839004,
+      "output_tokens": 27026,
+      "cache_creation_tokens": 0,
+      "cache_read_tokens": 0
+    },
+    "items_spawned": 4,
+    "artifact_group_id": "488159f0-437c-40d6-b528-c4c81ca34883",
+    "work_ids": [
+      "proj-01-blog"
+    ],
+    "user_id_source": "git",
+    "user_id": "sergioortegadev@gmail.com",
+    "user_id_raw": "sergioortegadev@gmail.com",
+    "archetype": "synthesize",
+    "billing_state": "pending"
+  }
+]

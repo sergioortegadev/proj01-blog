@@ -1,0 +1,53 @@
+{
+  "observations": [
+    {
+      "seq": 1,
+      "phase": "precheck",
+      "at": "2026-12-02T16:14:11.743380+00:00",
+      "stories": {
+        "US-01-01-BE": "9bc1f4aa0fc460b9b9c9d59ffdafdf0165b8a52ade17dc8e176e61effe6daa52",
+        "US-01-02-BE": "131e723983ba0536747eea8fcc34be05cb5cf26474655f0683408a6eb55271ec",
+        "US-01-03-BE": "73d6ff2268db6c7d54984bc4bf8e8a0cad22ba6ad6e50a99294759c98d0baa8a",
+        "US-01-04-FE": "8da847ebcf1a3aa9888ae18d8424d585893701278a63b1b7238bdf0c99d4625d",
+        "US-01-05-BE": "cf95fdafc23a7da8075101846e65472f2e8ae26b45db6f232744bd6c8c29f86b",
+        "US-01-06-FE": "b546e0953a7b77eca1a84e0c48d2b5558f9a9882c04f082827c7888b6196caf2",
+        "US-02-01-BE": "fa9f9754cc0b289ccf4ff95b6ca921b43ab453064dae799949ed371778fd699f",
+        "US-02-02-FE": "4834bc3ca75bee51fdd2d50366ceef9580a86229e0d2b571f68ee781c81cbcff",
+        "US-03-01-BE": "04972baa544e911d2b2632869fcacf899f65d9a9a69fcb8cd6cfca399b1519cd",
+        "US-03-02-BE": "91be7ec3673154251d810196f5011e4cdaf213855531fb72df86f2b64ff2e171",
+        "US-03-03-FE": "3379c61f2d3ea674be06f7ff6a04d5d3fe4970b6e5e0e98bc707a37cba7f207b",
+        "US-03-04-FE": "b08ed88ac741f98ebc505070eb24c54409f72d89d3f520dbedb05084ef597fc9",
+        "US-04-01-BE": "bde15e356416698f5d75c3cc84d803e6df5f093918281a6b7a5a94abfd549b23",
+        "US-04-02-FE": "27ada2e0bd8d1751ef00743ea841cbdd4fb7a98e7ed857860220dea1409e95a2",
+        "US-04-03-BE": "0eef2138bff3b2edeca1f0bb4e18b3d6804d3ceb65968cc86b0a5e34cd29d6a4",
+        "US-04-04-BE": "d09530a2a91b8be9339d4d0c91003bcad5d97a908a48879d9ff168344e14a7ab",
+        "US-05-01-BE": "90792669295bcf96c70bc43b0353329461759956f7a5239a06d55d636cd61808",
+        "US-05-02-BE": "2732e396df018d099cd76806859d7794af51550489757593e4e0e0a36f7dc701",
+        "US-05-02-FE": "85dd0dd26e680c550248c9ea7a44343eff17a997395e5ceaa67360bb81d7c6d8",
+        "US-05-03-BE": "1fb9feb37373a87f83aef12cf72d760539cbcd040d25a87fd11bba6b02d8ff82",
+        "US-05-04-BE": "33e9ec81e21a838a5fb2d02625b1bec482bf033e04390ce5d45b441560d8d16f",
+        "US-05-04-FE": "5d85428922cf7b18c6733cc0d4b320187895ee5654ee208876e0d58f3e58c6e6",
+        "US-06-01-FE": "18260c21ed1c4bda449d7509a05c22a5fff861b8cb8d820dca1af28ecc7f7ab8",
+        "US-06-02-FE": "e4f784452f3b74f24a1c271bd780a3eb1feef07a40579923769edb8fedcb1da7",
+        "US-06-03-FE": "36285e5b9e587e64f85046469c64078afe08a1787c7adfcba35983a3d47b23b4",
+        "US-06-04-FE": "5ef3763d63d3d697a9409009b7c58feceaebb658048b83e1dd92d823c30877e3",
+        "US-06-05-FE": "5c59bbae25adb0bc0185fccb0fb6ae115490f9210903bed3fc7a6703c6125e19",
+        "US-06-06-FE": "45294e0642e2a242b844c1e149771ae34cba9ff10e827428e6f343b5ab6cbe64",
+        "US-07-01-BE": "317ac0b67aef186f533e63592536745715942e325f987594457147fceaa39dea",
+        "US-08-01-INFRA": "cb3b4bf46e562a2959c74af858f4ad4d47ac6a21516cc99365cba715f32fdc5b",
+        "US-08-02-BE": "d56e1c52a852a5d03ae5c9359ac1340ef33ecf9a0f2bc252a6c2f4932cdba898",
+        "US-08-03-BE": "53c1592128513d6550993690138ddd22158e1c69ae732d05114fd19971b3e588",
+        "US-09-01-FE": "7185da930c9adaea6f747edc2f06c8442817a6511dd0884957a4ac4ab74f1c64"
+      },
+      "spec": {},
+      "rule_version": "k13-k14-shape-v1"
+    },
+    {
+      "seq": 2,
+      "phase": "verify",
+      "at": "2026-12-02T16:59:03.539130+00:00",
+      "verdict": "COVERED",
+      "blockers": 0
+    }
+  ]
+}
