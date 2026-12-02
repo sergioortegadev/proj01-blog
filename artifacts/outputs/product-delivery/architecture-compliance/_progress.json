@@ -1,0 +1,18 @@
+{
+  "skill": "validating-architecture-compliance",
+  "session_id": "proj-01",
+  "status": "COMPLETED",
+  "started_at": "2026-12-02T16:16:00Z",
+  "completed_at": "2026-12-02T16:50:06Z",
+  "skeleton_written": true,
+  "sections": {
+    "header": "complete", "stories_index": "complete",
+    "per_story_evaluations": "complete", "gap_registry": "complete",
+    "summary": "complete"
+  },
+  "stories_total": 33,
+  "stories_evaluated": 33,
+  "compliance_status": "PASSED",
+  "compliance_route": "PROCEED",
+  "verdicts": {"approve": 33, "return_to_product": 0, "initiate_adr": 0}
+}

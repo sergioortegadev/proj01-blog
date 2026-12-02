@@ -1,0 +1,21 @@
+capability: software-architecture
+version: 1.0.1
+parameters:
+  project_name: Project 01 - Blog
+  prd_path: ./artifacts/outputs/product-definition/prd
+  input_folder: ./artifacts/inputs
+  output_folder: ./artifacts/outputs/software-architecture
+  current_architecture: current-architecture.md
+  technical_interview: transcripts/tech-transcript.md
+  meeting_recording: recordings
+  epics_path: ./artifacts/outputs/product-definition/epics
+  domain_boundaries: domain-boundaries
+  adrs: adrs
+  tech_stack: tech-stack
+  target_architecture: target-architecture
+  dtr_mode: greenfield
+  dtr: dtr
+  derive_validation_tools: true
+  validation_tools_output_path: ./context-pack
+configuration:
+  capability_configured: true

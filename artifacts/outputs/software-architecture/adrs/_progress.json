@@ -1,0 +1,24 @@
+{
+  "skill": "researching-adrs",
+  "session_id": "ADR-PROJ-01-ADR-GENERATION-20261201",
+  "status": "COMPLETED",
+  "started_at": "2026-12-01T14:40:00Z",
+  "completed_at": "2026-12-01T15:30:00Z",
+  "total": 13,
+  "completed": 13,
+  "items": [
+    { "id": "ADR-001", "status": "complete", "file": "adrs/adr-001-technology-stack.md" },
+    { "id": "ADR-002", "status": "complete", "file": "adrs/adr-002-architecture-style.md" },
+    { "id": "ADR-003", "status": "complete", "file": "adrs/adr-003-service-decomposition.md" },
+    { "id": "ADR-004", "status": "complete", "file": "adrs/adr-004-communication-patterns.md" },
+    { "id": "ADR-005", "status": "complete", "file": "adrs/adr-005-data-management.md" },
+    { "id": "ADR-006", "status": "complete", "file": "adrs/adr-006-api-design.md" },
+    { "id": "ADR-007", "status": "complete", "file": "adrs/adr-007-authentication-strategy.md" },
+    { "id": "ADR-008", "status": "complete", "file": "adrs/adr-008-security-architecture.md" },
+    { "id": "ADR-009", "status": "complete", "file": "adrs/adr-009-observability.md" },
+    { "id": "ADR-010", "status": "complete", "file": "adrs/adr-010-deployment-infrastructure.md" },
+    { "id": "ADR-011", "status": "complete", "file": "adrs/adr-011-api-gateway-service-mesh.md" },
+    { "id": "ADR-012", "status": "complete", "file": "adrs/adr-012-data-integration.md" },
+    { "id": "ADR-SPEC", "status": "complete", "file": "ADR-SPEC-ADR-PROJ-01-ADR-GENERATION-20261201.md" }
+  ]
+}

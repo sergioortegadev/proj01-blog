@@ -1,0 +1,20 @@
+{
+  "skill": "researching-bounded-contexts",
+  "session_id": "proj-01",
+  "status": "COMPLETED",
+  "started_at": "2026-12-01T16:14:14Z",
+  "completed_at": "2026-12-01T16:45:02Z",
+  "total": 9,
+  "completed": 9,
+  "items": [
+    {"id": "BC-01", "name": "Identity & Access", "status": "complete", "file": "contexts/bc-01-identity-access.md"},
+    {"id": "BC-02", "name": "Content Authoring", "status": "complete", "file": "contexts/bc-02-content-authoring.md"},
+    {"id": "BC-03", "name": "Editorial Curation", "status": "complete", "file": "contexts/bc-03-editorial-curation.md"},
+    {"id": "BC-04", "name": "User Interactions", "status": "complete", "file": "contexts/bc-04-user-interactions.md"},
+    {"id": "BC-05", "name": "Public Discovery", "status": "complete", "file": "contexts/bc-05-public-discovery.md"},
+    {"id": "BC-06", "name": "Media Storage", "status": "complete", "file": "contexts/bc-06-media-storage.md"},
+    {"id": "BC-07", "name": "Platform Infrastructure", "status": "complete", "file": "contexts/bc-07-platform-infrastructure.md"},
+    {"id": "manifest", "status": "complete", "file": "BOUNDARIES-SPEC-proj-01-20261201.md"},
+    {"id": "audit", "status": "complete", "file": "BOUNDARIES-AUDIT-proj-01-20261201.md"}
+  ]
+}

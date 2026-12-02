@@ -1,0 +1,31 @@
+{
+  "skill": "implementing-user-stories",
+  "session_id": "proj-01",
+  "status": "COMPLETED",
+  "started_at": "2026-12-02T14:34:11Z",
+  "completed_at": "2026-12-02T15:40:00Z",
+  "variant": "hybrid (per §10.1: sections{} for STORIES-MANIFEST + items[] for per-epic files)",
+  "skeleton_written": true,
+  "sections": {
+    "story_map": "complete",
+    "dependencies": "complete",
+    "validations": "complete",
+    "surface_classification": "complete",
+    "open_questions": "complete"
+  },
+  "total": 11,
+  "completed": 11,
+  "items": [
+    { "id": "epic-08", "status": "complete", "file": "epics/epic-08.md" },
+    { "id": "epic-01", "status": "complete", "file": "epics/epic-01.md" },
+    { "id": "epic-07", "status": "complete", "file": "epics/epic-07.md" },
+    { "id": "epic-03", "status": "complete", "file": "epics/epic-03.md" },
+    { "id": "epic-02", "status": "complete", "file": "epics/epic-02.md" },
+    { "id": "epic-04", "status": "complete", "file": "epics/epic-04.md" },
+    { "id": "epic-05", "status": "complete", "file": "epics/epic-05.md" },
+    { "id": "epic-06", "status": "complete", "file": "epics/epic-06.md" },
+    { "id": "epic-09", "status": "complete", "file": "epics/epic-09.md" },
+    { "id": "manifest", "status": "complete", "file": "STORIES-MANIFEST-proj-01.md" },
+    { "id": "audit", "status": "complete", "file": "STORIES-AUDIT-proj-01.md" }
+  ]
+}

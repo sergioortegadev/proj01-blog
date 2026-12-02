@@ -2,3 +2,4 @@ backend/
 frontend/
 .env
 .coda/skills/
+producer/

@@ -1,0 +1,10 @@
+{
+  "skill": "specifying-architecture",
+  "session_id": "proj-01-20261202",
+  "status": "COMPLETED",
+  "started_at": "2026-12-02T12:57:23Z",
+  "completed_at": "2026-12-02T13:09:43Z",
+  "total": 12,
+  "completed": 12,
+  "items": [{"id": "UNIT-01", "status": "complete", "file": "units/unit-01-communication.md"}, {"id": "UNIT-02", "status": "complete", "file": "units/unit-02-data.md"}, {"id": "UNIT-03", "status": "complete", "file": "units/unit-03-security.md"}, {"id": "UNIT-04", "status": "complete", "file": "units/unit-04-observability.md"}, {"id": "UNIT-05", "status": "complete", "file": "units/unit-05-infrastructure.md"}, {"id": "UNIT-06", "status": "complete", "file": "units/unit-06-characteristics.md"}, {"id": "UNIT-07", "status": "complete", "file": "units/unit-07-migration.md"}, {"id": "UNIT-08", "status": "complete", "file": "units/unit-08-tech-stack.md"}, {"id": "UNIT-09", "status": "complete", "file": "units/unit-09-risks.md"}, {"id": "UNIT-10", "status": "complete", "file": "units/unit-10-governance-validation.md"}, {"id": "manifest", "status": "complete", "file": "ARCH-SPECS-MANIFEST-proj-01-20261202.md"}, {"id": "audit", "status": "complete", "file": "ARCH-SPECS-AUDIT-proj-01-20261202.md"}]
+}

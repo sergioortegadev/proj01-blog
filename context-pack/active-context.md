@@ -1,23 +1,27 @@
-# Active Context — proj-01 (product-definition)
+# Active Context — proj-01
 
-**Session:** proj-01
-**Capability:** product-definition
-**Last step:** epic-export (formatting-platform-export v2.3.0)
-**Status:** COMPLETED
-**Updated:** 2026-12-01T11:05:00Z
+## session
+- skill: formatting-platform-export
+- session_id: proj-01-20261202
+- mode: BUILD, version 1.0.0
+- status: COMPLETED — backlog-export-proj-01-20261202.csv + EXPORT-INDEX + audit trail
 
-## Session Status
-- EPICS-ONLY platform export generated for the approved epic backlog (9 epics, EPIC-01..09) from `EPICS-SPEC-proj-01-20261130.md`.
-- Platform: `generic-epics` (minimal 5-column CSV, no story rows — product-definition has no user stories yet).
+## export result
+- platform: csv-file (generic portable CSV, epics + stories, 19 columns)
+- export_scope: all
+- epics_exported: 9 (EPIC-01..EPIC-09)
+- stories_exported: 33
+- total_rows: 42 (+1 header)
+- gaps: 0 | skipped: 0 | assumptions: 0
+- encoding: UTF-8 BOM, RFC 4180, CRLF
 
-## Key Decisions
-- Priority mapping follows the bundled helper's documented behavior for `generic-epics` (reuses `jira_priority` 5-value scale): `must_have` → `Highest`, `should_have` → `High`. The legacy `generic-epics-schema.md` reference doc describes a different transform; the script is the source of truth.
-- EPIC-01's composed Description is truncated at the helper's 2000-char cap (deterministic `_description_epic` behavior); surfaced in the audit trail as an assumption, not repaired.
+## key artifacts
+- artifacts/outputs/product-delivery/platform-export/backlog-export-proj-01-20261202.csv
+- artifacts/outputs/product-delivery/platform-export/EXPORT-INDEX-proj-01-20261202.md
+- artifacts/outputs/product-delivery/platform-export/export-audit-trail.md
 
-## Blockers
-- None. Upstream open questions (OQ-7e602052, OQ-a82971d8, OQ-a6f5efd6, OQ-e9c34972, OQ-ea80ea7a, OQ-1cec3fae, OQ-9b249921, OQ-d02f6562, OQ-998ac802) remain tracked upstream; none block the export.
+## decisions applied
+- Ninguna decisión de proyecto condicionó el formato del export; el backlog exportado ya incorpora las decisiones previas (WCAG 2.1 AA, NFR-01, SLA 98%, capacidad 10000) vía las stories validadas en compliance.
 
-## Key Artifacts
-- `artifacts/outputs/product-definition/epics-import-proj-01-20261201.csv` — import file (9 Epic rows)
-- `artifacts/outputs/product-definition/EXPORT-INDEX-proj-01-20261201.md` — master index
-- `artifacts/outputs/product-definition/export-audit-trail.md` — audit trail (BUILD, v1.0.0, 0 gaps)
+## next
+- Import del CSV a la plataforma destino elegida por el operador; el archivo es portable (schema genérico de 19 columnas).

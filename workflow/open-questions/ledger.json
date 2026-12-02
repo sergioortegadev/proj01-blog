@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updated_at": "2026-12-01T13:57:25.209Z",
+  "updated_at": "2026-12-02T16:17:19.788Z",
   "project_id": "path:default",
   "questions": [
     {
@@ -18,7 +18,7 @@
       "answer_shape": "number",
       "audience": "product_owner",
       "audience_declared": true,
-      "status": "open",
+      "status": "waived",
       "occurrences": [
         {
           "capability": "product-definition",
@@ -50,9 +50,21 @@
           "work_item": "session:product-definition/proj-01"
         }
       ],
+      "answer": {
+        "value": "EPIC-06 emite NFR-01 como DoD con búsqueda en tiempo real percibida desde 3 caracteres, sin umbral de latencia comprometido ni SLA de latencia",
+        "answered_by": "operator",
+        "answered_at": "2026-12-02T16:05:29.832Z",
+        "contradicts_assumption": false
+      },
       "kind": "question",
+      "resolved_by": "operator",
+      "impact": {
+        "stale_steps": [],
+        "stale_artifacts": [],
+        "resolved_at": "2026-12-02T16:05:29.832Z"
+      },
       "created_at": "2026-11-30T17:56:14.732Z",
-      "updated_at": "2026-11-30T19:18:39.420Z"
+      "updated_at": "2026-12-02T16:05:29.832Z"
     },
     {
       "key": "a82971d8-25d3-55f8-b7c8-76178c50a76f",
@@ -69,7 +81,7 @@
       "answer_shape": "free_text",
       "audience": "product_owner",
       "audience_declared": true,
-      "status": "open",
+      "status": "answered",
       "occurrences": [
         {
           "capability": "product-definition",
@@ -99,9 +111,49 @@
           "work_item": "session:product-definition/proj-01"
         }
       ],
+      "answer": {
+        "value": "10000",
+        "answered_by": "operator",
+        "answered_at": "2026-12-02T16:08:07.118Z",
+        "contradicts_assumption": true
+      },
       "kind": "question",
+      "resolved_by": "operator",
+      "impact": {
+        "stale_steps": [
+          {
+            "capability": "product-definition",
+            "session": "proj-01",
+            "step_id": "prd-creation"
+          },
+          {
+            "capability": "product-definition",
+            "session": "proj-01",
+            "step_id": "prd-verification"
+          },
+          {
+            "capability": "product-definition",
+            "session": "proj-01",
+            "step_id": "backlog-epic-generation"
+          },
+          {
+            "capability": "product-definition",
+            "session": "proj-01",
+            "step_id": "epics-verification"
+          },
+          {
+            "capability": "product-definition",
+            "session": "proj-01",
+            "step_id": "epic-export"
+          }
+        ],
+        "stale_artifacts": [
+          "./artifacts/outputs/product-definition/prd/PRD-SPEC-proj-01-20261130.md#open-questions",
+          "./artifacts/outputs/product-definition/epics/EPICS-SPEC-proj-01-20261130.md#open-questions"
+        ]
+      },
       "created_at": "2026-11-30T17:56:14.735Z",
-      "updated_at": "2026-11-30T19:18:39.420Z"
+      "updated_at": "2026-12-02T16:08:07.118Z"
     },
     {
       "key": "a6f5efd6-c12d-530b-a139-b38546c7fbed",
@@ -118,7 +170,7 @@
       "answer_shape": "free_text",
       "audience": "product_owner",
       "audience_declared": true,
-      "status": "open",
+      "status": "answered",
       "occurrences": [
         {
           "capability": "product-definition",
@@ -148,22 +200,63 @@
           "work_item": "session:product-definition/proj-01"
         }
       ],
+      "answer": {
+        "value": "98%",
+        "answered_by": "operator",
+        "answered_at": "2026-12-02T16:08:23.984Z",
+        "contradicts_assumption": true
+      },
       "kind": "question",
+      "resolved_by": "operator",
+      "impact": {
+        "stale_steps": [
+          {
+            "capability": "product-definition",
+            "session": "proj-01",
+            "step_id": "prd-creation"
+          },
+          {
+            "capability": "product-definition",
+            "session": "proj-01",
+            "step_id": "prd-verification"
+          },
+          {
+            "capability": "product-definition",
+            "session": "proj-01",
+            "step_id": "backlog-epic-generation"
+          },
+          {
+            "capability": "product-definition",
+            "session": "proj-01",
+            "step_id": "epics-verification"
+          },
+          {
+            "capability": "product-definition",
+            "session": "proj-01",
+            "step_id": "epic-export"
+          }
+        ],
+        "stale_artifacts": [
+          "./artifacts/outputs/product-definition/prd/PRD-SPEC-proj-01-20261130.md#open-questions",
+          "./artifacts/outputs/product-definition/epics/EPICS-SPEC-proj-01-20261130.md#open-questions"
+        ]
+      },
       "created_at": "2026-11-30T17:56:14.735Z",
-      "updated_at": "2026-11-30T19:18:39.420Z"
+      "updated_at": "2026-12-02T16:08:23.984Z"
     },
     {
       "key": "e9c34972-1617-524b-add5-1275ee361420",
       "local_ids": [
         "PI-04",
-        "PI-E04"
+        "PI-E04",
+        "CG-01"
       ],
       "question": "¿Qué estándar de accesibilidad debe cumplir la interfaz (p. ej. nivel WCAG)?",
       "subject": "usability",
-      "why_it_matters": "Sin estándar nombrado, NFR-04 no tiene objetivo verificable y el trabajo de UI de EPIC-01/03/05/06 no puede auditarse contra un nivel de conformidad",
+      "why_it_matters": "NFR-04 se aplica como DoD en todos los contextos con UI (BC-01..BC-05) sin estándar de accesibilidad formal; la cobertura de CG queda sin criterio verificable",
       "blocking": false,
       "blocking_override": null,
-      "assumption_if_unanswered": "Los epics con UI (EPIC-01, EPIC-03, EPIC-05, EPIC-06) aplican Mobile-First y español sin certificación de accesibilidad formal",
+      "assumption_if_unanswered": "Mobile-First y UI en español aplicados sin certificación de accesibilidad formal",
       "answer_shape": "enum",
       "options": [
         {
@@ -181,7 +274,7 @@
       ],
       "audience": "product_owner",
       "audience_declared": true,
-      "status": "open",
+      "status": "answered",
       "occurrences": [
         {
           "capability": "product-definition",
@@ -212,11 +305,95 @@
           "raised_at": "2026-11-30T19:18:39.420Z",
           "source": "sidecar",
           "work_item": "session:product-definition/proj-01"
+        },
+        {
+          "capability": "software-architecture",
+          "session": "proj-01",
+          "step_id": "discovering-bounded-contexts",
+          "run_id": "1796141353138-dnv8zwam",
+          "artifact_ref": "./artifacts/outputs/software-architecture/domain-boundaries/BOUNDARIES-SPEC-proj-01-20261201.md#open-questions",
+          "traces_to": [
+            "BC-01",
+            "BC-02",
+            "BC-03",
+            "BC-04",
+            "BC-05",
+            "NFR-04"
+          ],
+          "raised_at": "2026-12-01T16:55:15.519Z",
+          "source": "sidecar",
+          "work_item": "session:software-architecture/proj-01"
         }
       ],
+      "answer": {
+        "value": "WCAG 2.1 nivel AA (auditable, mayor esfuerzo de UI)",
+        "answered_by": "operator",
+        "answered_at": "2026-12-02T16:05:29.155Z",
+        "contradicts_assumption": true
+      },
       "kind": "question",
+      "resolved_by": "operator",
+      "impact": {
+        "stale_steps": [
+          {
+            "capability": "product-definition",
+            "session": "proj-01",
+            "step_id": "prd-creation"
+          },
+          {
+            "capability": "product-definition",
+            "session": "proj-01",
+            "step_id": "prd-verification"
+          },
+          {
+            "capability": "product-definition",
+            "session": "proj-01",
+            "step_id": "backlog-epic-generation"
+          },
+          {
+            "capability": "product-definition",
+            "session": "proj-01",
+            "step_id": "epics-verification"
+          },
+          {
+            "capability": "product-definition",
+            "session": "proj-01",
+            "step_id": "epic-export"
+          },
+          {
+            "capability": "software-architecture",
+            "session": "proj-01",
+            "step_id": "discovering-bounded-contexts"
+          },
+          {
+            "capability": "software-architecture",
+            "session": "proj-01",
+            "step_id": "generating-adrs"
+          },
+          {
+            "capability": "software-architecture",
+            "session": "proj-01",
+            "step_id": "establishing-architecture-foundation"
+          },
+          {
+            "capability": "software-architecture",
+            "session": "proj-01",
+            "step_id": "specifying-architecture"
+          },
+          {
+            "capability": "software-architecture",
+            "session": "proj-01",
+            "step_id": "generating-toolchain-record"
+          }
+        ],
+        "stale_artifacts": [
+          "./artifacts/outputs/product-definition/prd/PRD-SPEC-proj-01-20261130.md#open-questions",
+          "./artifacts/outputs/product-definition/epics/EPICS-SPEC-proj-01-20261130.md#open-questions",
+          "./artifacts/outputs/software-architecture/domain-boundaries/BOUNDARIES-SPEC-proj-01-20261201.md#open-questions"
+        ]
+      },
       "created_at": "2026-11-30T17:56:14.736Z",
-      "updated_at": "2026-11-30T19:18:39.420Z"
+      "updated_at": "2026-12-02T16:05:29.155Z"
     },
     {
       "key": "9b249921-56e5-5a88-9e2e-a36cf63cd966",
@@ -232,7 +409,7 @@
       "answer_shape": "free_text",
       "audience": "client",
       "audience_declared": true,
-      "status": "open",
+      "status": "waived",
       "occurrences": [
         {
           "capability": "product-definition",
@@ -248,9 +425,21 @@
           "work_item": "session:product-definition/proj-01"
         }
       ],
+      "answer": {
+        "value": "Deferred to Discovery; interim baseline: no budget ceiling assumed — scope treated as uncapped until stated.",
+        "answered_by": "operator",
+        "answered_at": "2026-12-02T16:17:13.339Z",
+        "contradicts_assumption": false
+      },
       "kind": "question",
+      "resolved_by": "operator",
+      "impact": {
+        "stale_steps": [],
+        "stale_artifacts": [],
+        "resolved_at": "2026-12-02T16:17:13.339Z"
+      },
       "created_at": "2026-11-30T17:56:14.736Z",
-      "updated_at": "2026-11-30T18:30:16.326Z"
+      "updated_at": "2026-12-02T16:17:13.339Z"
     },
     {
       "key": "ea80ea7a-4e3f-516e-b9b4-984da9f19e11",
@@ -267,7 +456,7 @@
       "answer_shape": "free_text",
       "audience": "product_owner",
       "audience_declared": true,
-      "status": "open",
+      "status": "waived",
       "occurrences": [
         {
           "capability": "product-definition",
@@ -297,9 +486,21 @@
           "work_item": "session:product-definition/proj-01"
         }
       ],
+      "answer": {
+        "value": "phase_mapping expresa la secuenciación por fases y prioridad MoSCoW sin fechas de calendario",
+        "answered_by": "operator",
+        "answered_at": "2026-12-02T16:14:53.965Z",
+        "contradicts_assumption": false
+      },
       "kind": "question",
+      "resolved_by": "operator",
+      "impact": {
+        "stale_steps": [],
+        "stale_artifacts": [],
+        "resolved_at": "2026-12-02T16:14:53.965Z"
+      },
       "created_at": "2026-11-30T17:56:14.736Z",
-      "updated_at": "2026-11-30T19:18:39.420Z"
+      "updated_at": "2026-12-02T16:14:53.965Z"
     },
     {
       "key": "1cec3fae-5b52-5935-bb75-d2340ef9c688",
@@ -316,7 +517,7 @@
       "answer_shape": "free_text",
       "audience": "product_owner",
       "audience_declared": true,
-      "status": "open",
+      "status": "answered",
       "occurrences": [
         {
           "capability": "product-definition",
@@ -345,9 +546,49 @@
           "work_item": "session:product-definition/proj-01"
         }
       ],
+      "answer": {
+        "value": "Esta es una prueba de concepto desarrollado por un solo desarrollador",
+        "answered_by": "operator",
+        "answered_at": "2026-12-02T16:16:50.218Z",
+        "contradicts_assumption": true
+      },
       "kind": "question",
+      "resolved_by": "operator",
+      "impact": {
+        "stale_steps": [
+          {
+            "capability": "product-definition",
+            "session": "proj-01",
+            "step_id": "prd-creation"
+          },
+          {
+            "capability": "product-definition",
+            "session": "proj-01",
+            "step_id": "prd-verification"
+          },
+          {
+            "capability": "product-definition",
+            "session": "proj-01",
+            "step_id": "backlog-epic-generation"
+          },
+          {
+            "capability": "product-definition",
+            "session": "proj-01",
+            "step_id": "epics-verification"
+          },
+          {
+            "capability": "product-definition",
+            "session": "proj-01",
+            "step_id": "epic-export"
+          }
+        ],
+        "stale_artifacts": [
+          "./artifacts/outputs/product-definition/prd/PRD-SPEC-proj-01-20261130.md#open-questions",
+          "./artifacts/outputs/product-definition/epics/EPICS-SPEC-proj-01-20261130.md#open-questions"
+        ]
+      },
       "created_at": "2026-11-30T17:56:14.736Z",
-      "updated_at": "2026-11-30T19:18:39.420Z"
+      "updated_at": "2026-12-02T16:16:50.218Z"
     },
     {
       "key": "d02f6562-0b2d-584f-9e1b-9b6ccdcd9a7e",
@@ -435,7 +676,6 @@
       "question": "The bundled helper's generic-epics Priority transform maps must_have → Highest / should_have → High (reusing jira_priority's 5-value scale), while the legacy generic-epics-schema.md reference doc describes map_generic_priority (must_have → High / should_have → Medium). Which mapping should the export honor?",
       "subject": "generic-epics Priority value mapping for epic rows",
       "why_it_matters": "The two sources disagree; the emitted CSV uses the script's mapping (Highest/High). If the platform's Priority field validates against a different option set, all 9 Epic rows could be rejected at import — holds up EPIC-01..EPIC-09 import readiness.",
-      "kind": "assumption",
       "blocking": false,
       "blocking_override": null,
       "assumption_if_unanswered": "The bundled script render_csv_rows.py is the source of truth (its inline comment documents the 5-value scale as the closest universally-accepted option set across Jira/Azure/Asana); the legacy reference doc is treated as outdated documentation.",
@@ -459,7 +699,6 @@
           "session": "proj-01",
           "step_id": "epic-export",
           "run_id": "1796133204257-786o1bkj",
-          "work_item": "session:product-definition/proj-01",
           "artifact_ref": "./artifacts/outputs/product-definition/export-audit-trail.md#assumptions",
           "traces_to": [
             "EPIC-01",
@@ -473,9 +712,11 @@
             "EPIC-09"
           ],
           "raised_at": "2026-12-01T13:57:25.207Z",
-          "source": "sidecar"
+          "source": "sidecar",
+          "work_item": "session:product-definition/proj-01"
         }
       ],
+      "kind": "assumption",
       "created_at": "2026-12-01T13:57:25.207Z",
       "updated_at": "2026-12-01T13:57:25.207Z"
     },
@@ -487,7 +728,6 @@
       "question": "EPIC-01's composed Description exceeds the helper's 2000-character cap and is truncated mid-sentence in the third Acceptance Criterion ('el registro público crea '). Should the cap be raised, or is the truncated Description acceptable for import?",
       "subject": "2000-char Description cap truncating EPIC-01's Acceptance Criteria",
       "why_it_matters": "EPIC-01 is the only epic whose composed description exceeds the cap; its AC list loses the tail of AC-03 and all of AC-04/AC-05 in the import file. Holds up EPIC-01's import fidelity; the other 8 epics are unaffected.",
-      "kind": "assumption",
       "blocking": false,
       "blocking_override": null,
       "assumption_if_unanswered": "Deterministic script behavior left as-is — no field invented, truncation documented in the audit trail; the full ACs remain authoritative in EPICS-SPEC-proj-01-20261130.md.",
@@ -501,17 +741,722 @@
           "session": "proj-01",
           "step_id": "epic-export",
           "run_id": "1796133204257-786o1bkj",
-          "work_item": "session:product-definition/proj-01",
           "artifact_ref": "./artifacts/outputs/product-definition/export-audit-trail.md#assumptions",
           "traces_to": [
             "EPIC-01"
           ],
           "raised_at": "2026-12-01T13:57:25.209Z",
-          "source": "sidecar"
+          "source": "sidecar",
+          "work_item": "session:product-definition/proj-01"
         }
       ],
+      "kind": "assumption",
       "created_at": "2026-12-01T13:57:25.209Z",
       "updated_at": "2026-12-01T13:57:25.209Z"
+    },
+    {
+      "key": "be74517a-d7f7-593c-99cb-8eea12df4111",
+      "local_ids": [
+        "PI-BC01"
+      ],
+      "question": "¿Qué latencia máxima debe tener el buscador dinámico (NFR-01) al escribir 3 o más caracteres?",
+      "subject": "performance",
+      "why_it_matters": "BC-05 (Public Discovery) dimensiona el read model y el endpoint de búsqueda sin umbral de latencia comprometido; NFR-01 queda como DoD sin target verificable",
+      "blocking": false,
+      "blocking_override": null,
+      "assumption_if_unanswered": "BC-05 emite NFR-01 como búsqueda en tiempo real percibida con p99 < 100ms derived-default (Core), sin SLA de latencia comprometido",
+      "answer_shape": "free_text",
+      "audience": "product_owner",
+      "audience_declared": true,
+      "status": "waived",
+      "occurrences": [
+        {
+          "capability": "software-architecture",
+          "session": "proj-01",
+          "step_id": "discovering-bounded-contexts",
+          "run_id": "1796141353138-dnv8zwam",
+          "artifact_ref": "./artifacts/outputs/software-architecture/domain-boundaries/BOUNDARIES-SPEC-proj-01-20261201.md#open-questions",
+          "traces_to": [
+            "BC-05",
+            "NFR-01",
+            "FR-20"
+          ],
+          "raised_at": "2026-12-01T16:55:15.518Z",
+          "source": "sidecar",
+          "work_item": "session:software-architecture/proj-01"
+        }
+      ],
+      "answer": {
+        "value": "BC-05 emite NFR-01 como búsqueda en tiempo real percibida con p99 < 100ms derived-default (Core), sin SLA de latencia comprometido",
+        "answered_by": "operator",
+        "answered_at": "2026-12-02T16:17:02.106Z",
+        "contradicts_assumption": false
+      },
+      "kind": "question",
+      "resolved_by": "operator",
+      "impact": {
+        "stale_steps": [],
+        "stale_artifacts": [],
+        "resolved_at": "2026-12-02T16:17:02.106Z"
+      },
+      "created_at": "2026-12-01T16:55:15.518Z",
+      "updated_at": "2026-12-02T16:17:02.106Z"
+    },
+    {
+      "key": "6834c10c-3bc0-5797-9898-4b1a322e1bcd",
+      "local_ids": [
+        "PI-BC02"
+      ],
+      "question": "¿Qué volumen de usuarios concurrentes y artículos debe soportar el sistema (NFR-02)?",
+      "subject": "scalability",
+      "why_it_matters": "Los targets de scalability por contexto (BC-01..BC-07) usan derived-defaults por subdominio; un objetivo real cambiaría el dimensionamiento de SVC-07-BE",
+      "blocking": false,
+      "blocking_override": null,
+      "assumption_if_unanswered": "caso de estudio con carga moderada; defaults por subdominio (Core 10K TPS, Supporting 5K, Generic 1K) marcados derived-default",
+      "answer_shape": "free_text",
+      "audience": "product_owner",
+      "audience_declared": true,
+      "status": "waived",
+      "occurrences": [
+        {
+          "capability": "software-architecture",
+          "session": "proj-01",
+          "step_id": "discovering-bounded-contexts",
+          "run_id": "1796141353138-dnv8zwam",
+          "artifact_ref": "./artifacts/outputs/software-architecture/domain-boundaries/BOUNDARIES-SPEC-proj-01-20261201.md#open-questions",
+          "traces_to": [
+            "BC-07",
+            "NFR-02",
+            "EPIC-08"
+          ],
+          "raised_at": "2026-12-01T16:55:15.518Z",
+          "source": "sidecar",
+          "work_item": "session:software-architecture/proj-01"
+        }
+      ],
+      "answer": {
+        "value": "caso de estudio con carga moderada; defaults por subdominio (Core 10K TPS, Supporting 5K, Generic 1K) marcados derived-default",
+        "answered_by": "operator",
+        "answered_at": "2026-12-02T16:17:19.788Z",
+        "contradicts_assumption": false
+      },
+      "kind": "question",
+      "resolved_by": "operator",
+      "impact": {
+        "stale_steps": [],
+        "stale_artifacts": [],
+        "resolved_at": "2026-12-02T16:17:19.788Z"
+      },
+      "created_at": "2026-12-01T16:55:15.518Z",
+      "updated_at": "2026-12-02T16:17:19.788Z"
+    },
+    {
+      "key": "6fe32970-87cf-56b3-b5a6-87fedb252c35",
+      "local_ids": [
+        "PI-BC03"
+      ],
+      "question": "¿Qué SLA de disponibilidad se compromete para el sitio público y el Backoffice (NFR-03)?",
+      "subject": "availability",
+      "why_it_matters": "La disponibilidad por contexto usa derived-defaults (99.95%/99.9%/99.5%); sin SLA comprometido no hay objetivo de uptime verificable",
+      "blocking": false,
+      "blocking_override": null,
+      "assumption_if_unanswered": "disponibilidad del despliegue local Docker sin objetivo de uptime; defaults por subdominio aplicados",
+      "answer_shape": "free_text",
+      "audience": "product_owner",
+      "audience_declared": true,
+      "status": "propagated",
+      "occurrences": [
+        {
+          "capability": "software-architecture",
+          "session": "proj-01",
+          "step_id": "discovering-bounded-contexts",
+          "run_id": "1796141353138-dnv8zwam",
+          "artifact_ref": "./artifacts/outputs/software-architecture/domain-boundaries/BOUNDARIES-SPEC-proj-01-20261201.md#open-questions",
+          "traces_to": [
+            "BC-07",
+            "NFR-03",
+            "EPIC-08"
+          ],
+          "raised_at": "2026-12-01T16:55:15.519Z",
+          "source": "sidecar",
+          "work_item": "session:software-architecture/proj-01"
+        }
+      ],
+      "answer": {
+        "value": "disponibilidad del despliegue local Docker sin objetivo de uptime; defaults por subdominio aplicados",
+        "answered_by": "operator",
+        "answered_at": "2026-12-02T16:15:27.013Z",
+        "contradicts_assumption": false
+      },
+      "kind": "question",
+      "resolved_by": "operator",
+      "impact": {
+        "stale_steps": [],
+        "stale_artifacts": [],
+        "resolved_at": "2026-12-02T16:15:27.013Z"
+      },
+      "created_at": "2026-12-01T16:55:15.519Z",
+      "updated_at": "2026-12-02T16:15:27.013Z"
+    },
+    {
+      "key": "5fa313b6-2f73-55ba-9216-2a17772ad565",
+      "local_ids": [
+        "AG-01"
+      ],
+      "question": "¿StorageService (BC-06) precede al editor de artículos (BC-02) en el orden de construcción, confirmando la secuencia del roadmap?",
+      "subject": "sequencing",
+      "why_it_matters": "El roadmap secuencia BC-06 antes que BC-02 siguiendo el orden topológico de epics (EPIC-07 → EPIC-03), pero el PRD declara la dependencia inversa (FR-21 depends_on FR-07); el orden de construcción difiere del grafo del PRD",
+      "blocking": false,
+      "blocking_override": null,
+      "assumption_if_unanswered": "el roadmap adopta el topological_order de epics (EPIC-07 en posición 3, EPIC-03 en posición 4); el editor puede construirse sin subida de imágenes y añadirla después",
+      "answer_shape": "boolean",
+      "audience": "architect",
+      "audience_declared": true,
+      "status": "waived",
+      "occurrences": [
+        {
+          "capability": "software-architecture",
+          "session": "proj-01",
+          "step_id": "discovering-bounded-contexts",
+          "run_id": "1796141353138-dnv8zwam",
+          "artifact_ref": "./artifacts/outputs/software-architecture/domain-boundaries/BOUNDARIES-SPEC-proj-01-20261201.md#open-questions",
+          "traces_to": [
+            "BC-02",
+            "BC-06",
+            "EPIC-03",
+            "EPIC-07"
+          ],
+          "raised_at": "2026-12-01T16:55:15.519Z",
+          "source": "sidecar",
+          "work_item": "session:software-architecture/proj-01"
+        }
+      ],
+      "answer": {
+        "value": "el roadmap adopta el topological_order de epics (EPIC-07 en posición 3, EPIC-03 en posición 4); el editor puede construirse sin subida de imágenes y añadirla después",
+        "answered_by": "operator",
+        "answered_at": "2026-12-02T16:16:09.395Z",
+        "contradicts_assumption": false
+      },
+      "kind": "question",
+      "resolved_by": "operator",
+      "impact": {
+        "stale_steps": [],
+        "stale_artifacts": [],
+        "resolved_at": "2026-12-02T16:16:09.395Z"
+      },
+      "created_at": "2026-12-01T16:55:15.519Z",
+      "updated_at": "2026-12-02T16:16:09.395Z"
+    },
+    {
+      "key": "ec8cab4e-8db8-5c8a-85f9-4d490eef04e9",
+      "local_ids": [
+        "ASM-01"
+      ],
+      "question": "El nivel de competencia técnica de los usuarios no está especificado; se asume interfaz con complejidad estándar de backoffice editorial",
+      "subject": "personas",
+      "why_it_matters": "la complejidad de la interfaz del Backoffice podría no ajustarse al perfil real de los autores/editores",
+      "blocking": false,
+      "blocking_override": null,
+      "assumption_if_unanswered": "El nivel de competencia técnica de los usuarios no está especificado; se asume interfaz con complejidad estándar de backoffice editorial",
+      "answer_shape": "free_text",
+      "audience": "product_owner",
+      "audience_declared": true,
+      "status": "open",
+      "occurrences": [
+        {
+          "capability": "software-architecture",
+          "session": "proj-01",
+          "step_id": "discovering-bounded-contexts",
+          "run_id": "1796141353138-dnv8zwam",
+          "artifact_ref": "./artifacts/outputs/software-architecture/domain-boundaries/BOUNDARIES-SPEC-proj-01-20261201.md#open-questions",
+          "traces_to": [
+            "BC-01",
+            "BC-02",
+            "BC-03",
+            "BC-04"
+          ],
+          "raised_at": "2026-12-01T16:55:15.521Z",
+          "source": "sidecar",
+          "work_item": "session:software-architecture/proj-01"
+        }
+      ],
+      "kind": "assumption",
+      "created_at": "2026-12-01T16:55:15.521Z",
+      "updated_at": "2026-12-01T16:55:15.521Z"
+    },
+    {
+      "key": "a48d80bf-3f51-5d2b-aab7-2dc246f25bc0",
+      "local_ids": [
+        "ASM-02"
+      ],
+      "question": "Reader es el rol de mayor volumen y consumidor principal de las vistas públicas",
+      "subject": "prioritization",
+      "why_it_matters": "la priorización de vistas públicas SSR (BC-05) sobre el Backoffice podría invertirse si el caso de estudio prioriza la gestión editorial",
+      "blocking": false,
+      "blocking_override": null,
+      "assumption_if_unanswered": "vistas públicas y backoffice construidos con la misma prioridad must_have",
+      "answer_shape": "boolean",
+      "audience": "product_owner",
+      "audience_declared": true,
+      "status": "open",
+      "occurrences": [
+        {
+          "capability": "software-architecture",
+          "session": "proj-01",
+          "step_id": "discovering-bounded-contexts",
+          "run_id": "1796141353138-dnv8zwam",
+          "artifact_ref": "./artifacts/outputs/software-architecture/domain-boundaries/BOUNDARIES-SPEC-proj-01-20261201.md#open-questions",
+          "traces_to": [
+            "BC-05"
+          ],
+          "raised_at": "2026-12-01T16:55:15.521Z",
+          "source": "sidecar",
+          "work_item": "session:software-architecture/proj-01"
+        }
+      ],
+      "kind": "assumption",
+      "created_at": "2026-12-01T16:55:15.521Z",
+      "updated_at": "2026-12-01T16:55:15.521Z"
+    },
+    {
+      "key": "aa00e354-abbd-5ddf-9a6c-cf4ec13179f4",
+      "local_ids": [
+        "ASM-03"
+      ],
+      "question": "Se usará bcrypt o argon2 para hashing de contraseñas (el brief ofrece ambas opciones)",
+      "subject": "security",
+      "why_it_matters": "la implementación de autenticación en BC-01 difiere en algoritmo y parámetros; el comportamiento observable (hashing robusto) no cambia",
+      "blocking": false,
+      "blocking_override": null,
+      "assumption_if_unanswered": "cualquiera de los dos algoritmos cumple el requisito de hashing robusto; decisión técnica en la fase de arquitectura",
+      "answer_shape": "enum",
+      "options": [
+        {
+          "id": "bcrypt",
+          "label": "bcrypt (más maduro, ampliamente soportado)"
+        },
+        {
+          "id": "argon2",
+          "label": "argon2 (más moderno, ganador PHC)"
+        }
+      ],
+      "audience": "architect",
+      "audience_declared": true,
+      "status": "open",
+      "occurrences": [
+        {
+          "capability": "software-architecture",
+          "session": "proj-01",
+          "step_id": "discovering-bounded-contexts",
+          "run_id": "1796141353138-dnv8zwam",
+          "artifact_ref": "./artifacts/outputs/software-architecture/domain-boundaries/BOUNDARIES-SPEC-proj-01-20261201.md#open-questions",
+          "traces_to": [
+            "BC-01",
+            "FR-01"
+          ],
+          "raised_at": "2026-12-01T16:55:15.522Z",
+          "source": "sidecar",
+          "work_item": "session:software-architecture/proj-01"
+        }
+      ],
+      "kind": "assumption",
+      "created_at": "2026-12-01T16:55:15.522Z",
+      "updated_at": "2026-12-01T16:55:15.522Z"
+    },
+    {
+      "key": "2367b845-89a0-5b13-969f-2f315c53e28f",
+      "local_ids": [
+        "ASM-04"
+      ],
+      "question": "Los likes se modelan como colección intermedia usuario-artículo (el brief ofrece array o colección intermedia)",
+      "subject": "data_modeling",
+      "why_it_matters": "la estructura de datos de BC-04 difiere; la garantía observable de 1 like por usuario no cambia",
+      "blocking": false,
+      "blocking_override": null,
+      "assumption_if_unanswered": "colección intermedia usuario-artículo (ASM-04 del PRD); cualquiera de las dos estructuras garantiza 1 like por usuario",
+      "answer_shape": "free_text",
+      "audience": "architect",
+      "audience_declared": true,
+      "status": "open",
+      "occurrences": [
+        {
+          "capability": "software-architecture",
+          "session": "proj-01",
+          "step_id": "discovering-bounded-contexts",
+          "run_id": "1796141353138-dnv8zwam",
+          "artifact_ref": "./artifacts/outputs/software-architecture/domain-boundaries/BOUNDARIES-SPEC-proj-01-20261201.md#open-questions",
+          "traces_to": [
+            "BC-04",
+            "FR-11"
+          ],
+          "raised_at": "2026-12-01T16:55:15.522Z",
+          "source": "sidecar",
+          "work_item": "session:software-architecture/proj-01"
+        }
+      ],
+      "kind": "assumption",
+      "created_at": "2026-12-01T16:55:15.522Z",
+      "updated_at": "2026-12-01T16:55:15.522Z"
+    },
+    {
+      "key": "cb3636f5-a532-5216-9d00-0b6b179bbf0d",
+      "local_ids": [
+        "EA-01"
+      ],
+      "question": "¿El equipo tiene experiencia previa con NestJS/Next.js (Team Expertise = 5 en el scoring de ADR-001)?",
+      "subject": "Perfil técnico del equipo de desarrollo",
+      "why_it_matters": "El scoring de la evaluación de stack (ADR-001) asume expertise máximo; un equipo sin experiencia cambiaría el costo de entrenamiento y podría reabrir ALT-2 (Fastify/Remix)",
+      "blocking": false,
+      "blocking_override": null,
+      "assumption_if_unanswered": "Se asume equipo con experiencia previa en NestJS/Next.js; el scoring de Team Expertise se marcó [Assumption] en el manifest (EA-01)",
+      "answer_shape": "boolean",
+      "audience": "product_owner",
+      "audience_declared": true,
+      "status": "open",
+      "occurrences": [
+        {
+          "capability": "software-architecture",
+          "session": "proj-01",
+          "step_id": "generating-adrs",
+          "run_id": "1796146618166-c01riin3",
+          "artifact_ref": "./artifacts/outputs/software-architecture/adrs/ADR-SPEC-ADR-PROJ-01-ADR-GENERATION-20261201.md#engineering-assumptions",
+          "traces_to": [
+            "ADR-001"
+          ],
+          "raised_at": "2026-12-01T18:31:33.532Z",
+          "source": "sidecar",
+          "work_item": "session:software-architecture/proj-01"
+        }
+      ],
+      "kind": "assumption",
+      "created_at": "2026-12-01T18:31:33.532Z",
+      "updated_at": "2026-12-01T18:31:33.532Z"
+    },
+    {
+      "key": "f7962195-a993-559a-99a4-79f32883ef90",
+      "local_ids": [
+        "EA-03"
+      ],
+      "question": "¿Se valida argon2id con parámetros OWASP (m=19 MiB, t=2, p=1) como el algoritmo de hashing de contraseñas, resolviendo ASM-03 (OQ-aa00e354)?",
+      "subject": "Algoritmo de hashing de contraseñas (ASM-03)",
+      "why_it_matters": "La implementación de autenticación en BC-01 difiere en algoritmo y parámetros; ADR-007 procedió con argon2id sobre bcrypt por resistencia GPU/ASIC",
+      "blocking": false,
+      "blocking_override": null,
+      "assumption_if_unanswered": "ADR-007 fija argon2id 0.45.x con parámetros OWASP (m=19 MiB, t=2, p=1); cualquiera de los dos algoritmos cumple el hashing robusto exigido por el brief",
+      "answer_shape": "enum",
+      "options": [
+        {
+          "id": "a",
+          "label": "Confirmar argon2id (recomendado por ADR-007)"
+        },
+        {
+          "id": "b",
+          "label": "Usar bcrypt 6.x (alternativa del brief)"
+        }
+      ],
+      "audience": "architect",
+      "audience_declared": true,
+      "status": "open",
+      "occurrences": [
+        {
+          "capability": "software-architecture",
+          "session": "proj-01",
+          "step_id": "generating-adrs",
+          "run_id": "1796146618166-c01riin3",
+          "artifact_ref": "./artifacts/outputs/software-architecture/adrs/adrs/adr-007-authentication-strategy.md#decision",
+          "traces_to": [
+            "EPIC-01"
+          ],
+          "raised_at": "2026-12-01T18:31:33.532Z",
+          "source": "sidecar",
+          "work_item": "session:software-architecture/proj-01"
+        }
+      ],
+      "kind": "assumption",
+      "created_at": "2026-12-01T18:31:33.532Z",
+      "updated_at": "2026-12-01T18:31:33.532Z"
+    },
+    {
+      "key": "52dc6792-808e-5e86-a557-921938229df8",
+      "local_ids": [
+        "EA-04"
+      ],
+      "question": "¿La whitelist de sanitize-html debe mantenerse sincronizada con el editor WYSIWYG elegido (riesgo de degradación de formato legítimo)?",
+      "subject": "Sincronización whitelist de sanitización vs editor enriquecido",
+      "why_it_matters": "Una whitelist desincronizada degrada formato legítimo (EA-04) o deja pasar vectores XSS; KPI-01 exige 100% de cobertura sin degradar FR-07",
+      "blocking": false,
+      "blocking_override": null,
+      "assumption_if_unanswered": "ADR-008 procedió con sanitize-html whitelist estándar y pruebas de regresión de formato; la sincronización con el editor elegido se valida en la fase de implementación",
+      "answer_shape": "free_text",
+      "audience": "architect",
+      "audience_declared": true,
+      "status": "open",
+      "occurrences": [
+        {
+          "capability": "software-architecture",
+          "session": "proj-01",
+          "step_id": "generating-adrs",
+          "run_id": "1796146618166-c01riin3",
+          "artifact_ref": "./artifacts/outputs/software-architecture/adrs/adrs/adr-008-security-architecture.md#negative",
+          "traces_to": [
+            "EPIC-03",
+            "EPIC-08"
+          ],
+          "raised_at": "2026-12-01T18:31:33.533Z",
+          "source": "sidecar",
+          "work_item": "session:software-architecture/proj-01"
+        }
+      ],
+      "kind": "assumption",
+      "created_at": "2026-12-01T18:31:33.533Z",
+      "updated_at": "2026-12-01T18:31:33.533Z"
+    },
+    {
+      "key": "866e2f2e-b3c0-5a7c-82ef-6e38e76f90ad",
+      "local_ids": [
+        "EA-05"
+      ],
+      "question": "Los eventos in-process no persistentes son suficientes (0 sagas identificadas); si el alcance incorpora flujos compensatorios se requeriría persistencia de eventos",
+      "subject": "communication_patterns",
+      "why_it_matters": "Sostiene architecture_principles (sin broker de eventos, ADR-004) y la ausencia de sagas en service_dependency_matrix; una compensación futura requeriría persistencia de eventos o un broker",
+      "blocking": false,
+      "blocking_override": null,
+      "assumption_if_unanswered": "la arquitectura procede con eventos in-process no persistentes (EventEmitter2) y 0 sagas, según el análisis de coordinación de domain-boundaries",
+      "answer_shape": "boolean",
+      "audience": "architect",
+      "audience_declared": true,
+      "status": "open",
+      "occurrences": [
+        {
+          "capability": "software-architecture",
+          "session": "proj-01",
+          "step_id": "establishing-architecture-foundation",
+          "run_id": "1796153647251-85mnk6gr",
+          "artifact_ref": "./artifacts/outputs/software-architecture/target-architecture/ARCH-FOUNDATION-SPEC-proj-01-20261201.md#open-questions",
+          "traces_to": [
+            "ADR-004",
+            "SVC-02-BE",
+            "SVC-04-BE"
+          ],
+          "raised_at": "2026-12-01T19:58:25.974Z",
+          "source": "sidecar",
+          "work_item": "session:software-architecture/proj-01"
+        }
+      ],
+      "kind": "assumption",
+      "created_at": "2026-12-01T19:58:25.974Z",
+      "updated_at": "2026-12-01T19:58:25.974Z"
+    },
+    {
+      "key": "38fc39a1-9e72-5e73-bda5-6ec8d4c44a71",
+      "local_ids": [
+        "ASM-NEW-01"
+      ],
+      "question": "Los 7 bounded contexts son una inferencia del run de domain-boundaries a partir de 26 FRs y 9 epics; los límites podrían reagruparse (p. ej. fusionar BC-03 en BC-02)",
+      "subject": "service_decomposition",
+      "why_it_matters": "El service_catalog_index de 8 servicios y los diagramas C2/C3 se construyen sobre estos 7 contextos; un reagrupamiento cambiaría el catálogo y el phased_implementation",
+      "blocking": false,
+      "blocking_override": null,
+      "assumption_if_unanswered": "el catálogo de 8 servicios mantiene 1:1 los 7 contextos de domain-boundaries sin reagrupación",
+      "answer_shape": "free_text",
+      "audience": "architect",
+      "audience_declared": true,
+      "status": "open",
+      "occurrences": [
+        {
+          "capability": "software-architecture",
+          "session": "proj-01",
+          "step_id": "establishing-architecture-foundation",
+          "run_id": "1796153647251-85mnk6gr",
+          "artifact_ref": "./artifacts/outputs/software-architecture/target-architecture/ARCH-FOUNDATION-SPEC-proj-01-20261201.md#open-questions",
+          "traces_to": [
+            "BC-01",
+            "BC-02",
+            "BC-03",
+            "BC-04",
+            "BC-05",
+            "BC-06",
+            "BC-07"
+          ],
+          "raised_at": "2026-12-01T19:58:25.974Z",
+          "source": "sidecar",
+          "work_item": "session:software-architecture/proj-01"
+        }
+      ],
+      "kind": "assumption",
+      "created_at": "2026-12-01T19:58:25.974Z",
+      "updated_at": "2026-12-01T19:58:25.974Z"
+    },
+    {
+      "key": "a745a28d-178b-5ff9-a67b-66af354781c1",
+      "local_ids": [
+        "EA-05"
+      ],
+      "question": "Los eventos in-process no persistentes son suficientes (0 sagas identificadas)",
+      "subject": "UNIT-01 Communication Architecture — patrón de eventos EventEmitter2 in-process sin broker ni persistencia",
+      "why_it_matters": "Si el alcance incorpora flujos compensatorios o sagas, un evento in-process no persistente puede perderse en un reinicio del proceso y dejar read models o notificaciones inconsistentes; la decisión ADR-004 (sin broker) dependería de reabrirse.",
+      "blocking": false,
+      "blocking_override": null,
+      "assumption_if_unanswered": "Se procedió con eventos in-process no persistentes (EventEmitter2), handlers idempotentes con Retry, y read models reconstruibles por proyección; sin sagas ni compensaciones en el alcance actual.",
+      "answer_shape": "free_text",
+      "audience": "architect",
+      "audience_declared": true,
+      "status": "open",
+      "occurrences": [
+        {
+          "capability": "software-architecture",
+          "session": "proj-01",
+          "step_id": "specifying-architecture",
+          "run_id": "1796216175822-98czffzu",
+          "artifact_ref": "./artifacts/outputs/software-architecture/target-architecture/specs/ARCH-SPECS-MANIFEST-proj-01-20261202.md#open-questions",
+          "traces_to": [
+            "OQ-866e2f2e"
+          ],
+          "raised_at": "2026-12-02T13:11:18.798Z",
+          "source": "sidecar",
+          "work_item": "session:software-architecture/proj-01"
+        }
+      ],
+      "kind": "assumption",
+      "created_at": "2026-12-02T13:11:18.798Z",
+      "updated_at": "2026-12-02T13:11:18.798Z"
+    },
+    {
+      "key": "8cfae686-ad56-591c-9636-42c28ec6ef29",
+      "local_ids": [
+        "ASM-NEW-01"
+      ],
+      "question": "Los 7 bounded contexts son una inferencia del run de domain-boundaries",
+      "subject": "UNIT-02 Data Architecture — partición de colecciones y módulos según los 7 BCs (BC-01..BC-07)",
+      "why_it_matters": "Los límites de contexto determinan módulos NestJS, colecciones MongoDB y contratos de eventos; si los límites se reagrupan (p. ej. fusionar BC-03 en BC-02), la estructura de datos y módulos del spec quedaría desalineada con el dominio real.",
+      "blocking": false,
+      "blocking_override": null,
+      "assumption_if_unanswered": "Se procedió con los 7 bounded contexts tal como los delimitó el run de domain-boundaries (BC-01..BC-07), con 1 módulo NestJS por BC (ADR-003) y colecciones por contexto (ADR-005).",
+      "answer_shape": "free_text",
+      "audience": "architect",
+      "audience_declared": true,
+      "status": "open",
+      "occurrences": [
+        {
+          "capability": "software-architecture",
+          "session": "proj-01",
+          "step_id": "specifying-architecture",
+          "run_id": "1796216175822-98czffzu",
+          "artifact_ref": "./artifacts/outputs/software-architecture/target-architecture/specs/ARCH-SPECS-MANIFEST-proj-01-20261202.md#open-questions",
+          "traces_to": [
+            "OQ-38fc39a1"
+          ],
+          "raised_at": "2026-12-02T13:11:18.802Z",
+          "source": "sidecar",
+          "work_item": "session:software-architecture/proj-01"
+        }
+      ],
+      "kind": "assumption",
+      "created_at": "2026-12-02T13:11:18.802Z",
+      "updated_at": "2026-12-02T13:11:18.802Z"
+    },
+    {
+      "key": "5718523f-bdf5-5115-90c9-62c59f0f82c4",
+      "local_ids": [
+        "EA-01"
+      ],
+      "question": "El equipo tiene experiencia previa con NestJS/Next.js (Team Expertise = 5)",
+      "subject": "UNIT-08 Technology Stack Summary — evaluación de alternativas (ALT-2 Fastify/Remix) condicionada a la experiencia del equipo",
+      "why_it_matters": "Sin experiencia previa en el stack mandatorio, el costo de entrenamiento sube y la alternativa descartada (ALT-2) podría reabrirse; la selección de versiones y patrones asume curva de aprendizaje baja.",
+      "blocking": false,
+      "blocking_override": null,
+      "assumption_if_unanswered": "Se procedió con Team Expertise = 5 (experiencia moderada-alta con NestJS/Next.js/TypeScript), manteniendo el stack de ADR-001 y descartando ALT-2.",
+      "answer_shape": "free_text",
+      "audience": "architect",
+      "audience_declared": true,
+      "status": "open",
+      "occurrences": [
+        {
+          "capability": "software-architecture",
+          "session": "proj-01",
+          "step_id": "specifying-architecture",
+          "run_id": "1796216175822-98czffzu",
+          "artifact_ref": "./artifacts/outputs/software-architecture/target-architecture/specs/ARCH-SPECS-MANIFEST-proj-01-20261202.md#open-questions",
+          "traces_to": [
+            "OQ-cb3636f5"
+          ],
+          "raised_at": "2026-12-02T13:11:18.802Z",
+          "source": "sidecar",
+          "work_item": "session:software-architecture/proj-01"
+        }
+      ],
+      "kind": "assumption",
+      "created_at": "2026-12-02T13:11:18.802Z",
+      "updated_at": "2026-12-02T13:11:18.802Z"
+    },
+    {
+      "key": "b43cc78e-5f35-5aec-8a4a-6b0216cc0ecc",
+      "local_ids": [
+        "EA-02"
+      ],
+      "question": "Carga moderada: NFR-02/NFR-03 tratados como derived-defaults por subdominio",
+      "subject": "UNIT-04 Observability / UNIT-05 Infrastructure / UNIT-06 Characteristics — SLOs y capacidad derivados por defecto ante NFR-02 y NFR-03 sin target",
+      "why_it_matters": "Los SLO de disponibilidad y los límites de capacidad (usuarios, concurrencia, artículos) no son verificables ante el negocio si los derived-defaults no se confirman; el dimensionamiento de Docker Compose y los umbrales de alerta dependen de estos valores.",
+      "blocking": false,
+      "blocking_override": null,
+      "assumption_if_unanswered": "Se procedió con derived-defaults de capacidad y disponibilidad por subdominio (core más estricto que supporting/generic), documentados en UNIT-04/UNIT-06, sin SLA comprometido con el negocio.",
+      "answer_shape": "free_text",
+      "audience": "product_owner",
+      "audience_declared": true,
+      "status": "open",
+      "occurrences": [
+        {
+          "capability": "software-architecture",
+          "session": "proj-01",
+          "step_id": "specifying-architecture",
+          "run_id": "1796216175822-98czffzu",
+          "artifact_ref": "./artifacts/outputs/software-architecture/target-architecture/specs/ARCH-SPECS-MANIFEST-proj-01-20261202.md#open-questions",
+          "traces_to": [
+            "OQ-6834c10c",
+            "OQ-6fe32970"
+          ],
+          "raised_at": "2026-12-02T13:11:18.802Z",
+          "source": "sidecar",
+          "work_item": "session:software-architecture/proj-01"
+        }
+      ],
+      "kind": "assumption",
+      "created_at": "2026-12-02T13:11:18.802Z",
+      "updated_at": "2026-12-02T13:11:18.802Z"
+    },
+    {
+      "key": "289a868f-7c14-50ad-9c17-11650ca665c6",
+      "local_ids": [
+        "EA-04"
+      ],
+      "question": "La whitelist de sanitize-html se mantiene sincronizada con el editor WYSIWYG",
+      "subject": "UNIT-03 Security Architecture — pipeline de sanitización (ADR-008) contra degradación de formato legítimo",
+      "why_it_matters": "Si la whitelist de sanitize-html y el conjunto de formatos que emite el editor WYSIWYG se desincronizan, se degrada formato legítimo de artículos o se filtra contenido malicioso; requiere pruebas de regresión de formato en implementación.",
+      "blocking": false,
+      "blocking_override": null,
+      "assumption_if_unanswered": "Se procedió con sanitize-html como pipeline obligatorio de guardado (KPI-01) y la sincronización whitelist/editor como responsabilidad de la fase de implementación, con pruebas de regresión de formato.",
+      "answer_shape": "free_text",
+      "audience": "internal",
+      "audience_declared": true,
+      "status": "open",
+      "occurrences": [
+        {
+          "capability": "software-architecture",
+          "session": "proj-01",
+          "step_id": "specifying-architecture",
+          "run_id": "1796216175822-98czffzu",
+          "artifact_ref": "./artifacts/outputs/software-architecture/target-architecture/specs/ARCH-SPECS-MANIFEST-proj-01-20261202.md#open-questions",
+          "traces_to": [
+            "OQ-52dc6792"
+          ],
+          "raised_at": "2026-12-02T13:11:18.802Z",
+          "source": "sidecar",
+          "work_item": "session:software-architecture/proj-01"
+        }
+      ],
+      "kind": "assumption",
+      "created_at": "2026-12-02T13:11:18.802Z",
+      "updated_at": "2026-12-02T13:11:18.802Z"
     }
   ],
   "aliases": {}

@@ -1,0 +1,456 @@
+﻿"Item Type","Item ID","Parent ID","Title","Description","Priority","Story Points","Domain","Theme","Persona","Labels","Acceptance Criteria","FR IDs","NFR IDs","KPI IDs","Risk IDs","Assumption IDs","Complexity","Notes"
+"Epic","EPIC-01","","Autenticación y cuentas","Autenticación y cuentas
+
+Entrega el acceso completo a la plataforma: inicio de sesión con JWT en cookies HTTP-only compatibles con SSR, registro público con rol Reader por defecto, usuario administrador semilla idempotente, política de contraseñas validada en Frontend y Backend, y gestión del perfil propio (datos, avatar y cambio de contraseña). Es la puerta de entrada de los 4 roles jerárquicos y el prerrequisito directo de todos los demás epics funcionales; sin ella ninguna vista privada ni interacción puede operar.
+
+Goals: Permitir que cualquier visitante se registre y acceda con sesión segura (JTBD-01, JTBD-02); Garantizar hashing robusto de contraseñas y política de contraseñas en doble capa (KPI-01 adjacente, brief §4.1); Proveer el usuario administrador semilla reproducible para arrancar la plataforma (JTBD-06)
+
+Scope (in): login/logout con JWT en cookies HTTP-only, registro público con rol Reader, seed idempotente del admin, política de contraseñas (8+ caracteres, mayúscula, minúscula, número, símbolo), edición de perfil propio con foto (2 MB) y cambio de contraseña
+
+Scope (out): recuperación de contraseña (fuera de alcance, brief §4.1), administración de otros usuarios (EPIC-02)
+
+Functional Requirements: FR-01 (Autenticación por email y contraseña con sesión JWT en cookies HTTP-only), FR-02 (Validación de política de contraseñas en Frontend y Backend), FR-03 (Registro público de usuarios con rol Reader por defecto), FR-04 (Usuario administrador inicial por seed idempotente), FR-16 (Gestión de perfil propio)
+
+Acceptance Criteria:
+- un usuario Active con credenciales válidas inicia sesión y recibe sesión JWT en cookies HTTP-only; un usuario Inactive recibe denegación con mensaje claro; credenciales inválidas son denegadas (FR-01-AC-01/02/03)
+- una contraseña con menos de 8 caracteres, sin mayúscula, minúscula, número o símbolo permitido es rechazada en Frontend y Backend, y los requisitos se muestran en la interfaz (FR-02-AC-01/02)
+- el registro público crea ","High","","","","","epic","un usuario Active con credenciales válidas inicia sesión y recibe sesión JWT en cookies HTTP-only; un usuario Inactive recibe denegación con mensaje claro; credenciales inválidas son denegadas (FR-01-AC-01/02/03)
+una contraseña con menos de 8 caracteres, sin mayúscula, minúscula, número o símbolo permitido es rechazada en Frontend y Backend, y los requisitos se muestran en la interfaz (FR-02-AC-01/02)
+el registro público crea una cuenta con rol Reader y estado Active (FR-03-AC-01)
+el seed crea admin@correo.com / Pass1234! con rol Admin y re-ejecutarlo no duplica el usuario (FR-04-AC-01/02)
+cualquier usuario autenticado edita nombre, apellido, descripción y foto (2 MB) y cambia su contraseña validada contra la política (FR-16-AC-01/02)","","","KPI-01","RSK-03, RSK-05","","L",""
+"Story","US-01-01-BE","EPIC-01","[BE] Inicio de sesión con JWT en cookies HTTP-only","Scope (in): inicio y cierre de sesión con email y contraseña, emisión de sesión JWT en cookies HTTP-only (access_token/refresh_token) compatibles con SSR, verificación del estado de la cuenta
+
+Scope (out): registro público (US-01-02-BE), seed del administrador (US-01-03-BE), vistas de autenticación (US-01-04-FE), recuperación de contraseña (fuera de alcance, brief §4.1)
+
+Traceability: FR-01","High","","backend","","","backend","given: un usuario registrado con credenciales válidas y estado Active | when: inicia sesión con email y password | then: el sistema emite sesión JWT en cookies HTTP-only y otorga acceso (FR-01-AC-01)
+given: credenciales inválidas | when: se intenta iniciar sesión | then: el acceso es denegado (FR-01-AC-03)
+given: un usuario en estado Inactive con credenciales válidas | when: intenta iniciar sesión | then: el acceso es denegado con un mensaje claro indicando que la cuenta se encuentra inactiva (FR-01-AC-02)
+given: la base de datos no responde | when: se intenta iniciar sesión | then: la petición falla con error controlado sin exponer detalles internos del sistema","FR-01","","","","ASM-03","",""
+"Story","US-01-02-BE","EPIC-01","[BE] Registro público con rol Reader por defecto","Scope (in): endpoint de registro público que crea una cuenta con rol Reader y estado Active, aplicando la política de contraseñas en el backend
+
+Scope (out): asignación de otros roles en el registro (solo Admin cambia roles, EPIC-02), vistas de registro (US-01-04-FE), recuperación de contraseña
+
+Traceability: FR-02, FR-03","High","","backend","","","backend","given: cualquier visitante del sitio | when: se registra libremente con datos válidos | then: se crea una cuenta nueva con rol Reader y estado Active (FR-03-AC-01)
+given: un intento de registro con una contraseña de menos de 8 caracteres, sin mayúscula, sin minúscula, sin número o sin símbolo del conjunto permitido | when: se procesa la petición | then: la validación de política de contraseñas la rechaza en el Backend (FR-02-AC-01)
+given: un intento de registro con un email ya existente | when: se procesa la petición | then: el registro es rechazado con un error claro sin exponer datos de la cuenta existente
+given: la base de datos no responde | when: se intenta registrar un usuario | then: la petición falla con error controlado sin dejar registros parciales","FR-02, FR-03","","","","","",""
+"Story","US-01-03-BE","EPIC-01","[BE] Seed idempotente del usuario administrador","Scope (in): script de seed ejecutado al inicializar la base de datos que crea el usuario administrador por defecto de forma idempotente
+
+Scope (out): gestión de otros usuarios (EPIC-02), cambio de contraseña del admin tras el primer arranque (US-01-05-BE)
+
+Traceability: FR-04, RSK-03, KPI-03","High","","backend","","","backend, risk-flagged","given: la base de datos se inicializa por primera vez | when: se ejecuta el script de seed | then: se crea el usuario administrador por defecto con email admin@correo.com, contraseña Pass1234! y rol Admin (FR-04-AC-01)
+given: la base de datos ya fue inicializada | when: se vuelve a ejecutar el comando de arranque completo | then: el seed no duplica el usuario administrador (FR-04-AC-02)
+given: el arranque del stack ejecuta el seed con credenciales conocidas | when: se revisan los logs y la configuración de arranque | then: las credenciales del administrador semilla no se exponen en los logs (mitigación de RSK-03)
+given: la base de datos no está disponible durante el arranque | when: el seed intenta ejecutarse | then: el fallo se reporta de forma clara y la re-ejecución posterior completa la inicialización sin estado corrupto","FR-04","","KPI-03","RSK-03","","",""
+"Story","US-01-04-FE","EPIC-01","[FE] Vistas de inicio de sesión y registro con guía de política de contraseñas","Scope (in): vistas de inicio de sesión y registro en español, con los requisitos de contraseña mostrados explícitamente y mensajes de error claros para cuenta inactiva o credenciales inválidas
+
+Scope (out): lógica de emisión de sesión (US-01-01-BE), recuperación de contraseña (fuera de alcance, brief §4.1), administración de usuarios (EPIC-02)
+
+Traceability: FR-01, FR-02, FR-03, FR-25, NFR-04, RSK-05","High","","frontend","","","frontend, risk-flagged","given: un visitante | when: completa el formulario de registro o inicia sesión con credenciales válidas | then: la operación se completa y accede a la plataforma (FR-01-AC-01, FR-03-AC-01)
+given: un formulario de registro o inicio de sesión | when: se introduce una contraseña inválida, se usan credenciales inválidas o la cuenta está inactiva | then: la interfaz muestra en español el estado correspondiente (requisitos de contraseña, error de credenciales, cuenta inactiva) (FR-01-AC-02, FR-02-AC-02, FR-25-AC-01)
+given: el backend no responde al enviar el formulario | when: se procesa el envío | then: se muestra un mensaje de error claro en español sin perder los datos introducidos
+given: una contraseña con menos de 8 caracteres, sin mayúscula, sin minúscula, sin número o sin símbolo permitido | when: se valida en el formulario | then: la validación de Frontend la rechaza antes de enviarla al backend (FR-02-AC-01)","FR-01, FR-02, FR-03, FR-25","NFR-04","","RSK-05","ASM-01","",""
+"Story","US-01-05-BE","EPIC-01","[BE] Gestión de perfil propio (datos, avatar y contraseña)","Scope (in): endpoints de perfil propio para editar nombre, apellido, descripción y foto (límite 2 MB, con posibilidad de eliminarla), y cambiar la contraseña validada contra la política con hashing robusto
+
+Scope (out): administración de otros usuarios (EPIC-02), perfil público de creador (EPIC-06), subida de imágenes (US-07-01-BE)
+
+Traceability: FR-02, FR-16, NFR-06, RSK-03","High","","backend","","","backend, risk-flagged","given: un usuario autenticado de cualquier rol | when: edita su perfil | then: puede cambiar nombre, apellido, descripción y foto de perfil (límite 2 MB) y eliminar la foto (FR-16-AC-01)
+given: un usuario autenticado | when: cambia su contraseña a una que no cumple la política (menos de 8 caracteres, sin mayúscula, minúscula, número o símbolo permitido) | then: el backend la rechaza; una contraseña válida se almacena con hashing robusto (FR-16-AC-02, FR-02-AC-01)
+given: una petición de edición de perfil sin sesión válida | when: se procesa | then: es denegada por la capa de Guards
+given: la base de datos no responde | when: se intenta guardar un cambio de perfil | then: la petición falla con error controlado sin dejar el perfil en estado inconsistente","FR-02, FR-16","NFR-06","","RSK-03","ASM-03","",""
+"Story","US-01-06-FE","EPIC-01","[FE] Vista Mi Perfil con edición de datos, avatar y contraseña","Scope (in): vista Mi Perfil con formulario de edición de nombre, apellido, descripción y foto (2 MB), y formulario de cambio de contraseña con guía de la política
+
+Scope (out): perfiles públicos de otros usuarios (EPIC-06), administración de usuarios (EPIC-02), recuperación de contraseña (fuera de alcance, brief §4.1)
+
+Traceability: FR-02, FR-16, FR-21, FR-25, NFR-04, NFR-06, RSK-03","High","","frontend","","","frontend, risk-flagged","given: un usuario autenticado | when: edita nombre, apellido, descripción o foto y guarda | then: los cambios se aplican y se confirman en la interfaz (FR-16-AC-01)
+given: la vista Mi Perfil | when: se introduce una contraseña inválida, una foto mayor de 2 MB o se guarda con éxito | then: la interfaz muestra en español los requisitos de contraseña, el error de tamaño y la confirmación de éxito (FR-02-AC-02, FR-25-AC-01)
+given: el backend no responde al guardar el perfil | when: se procesa el guardado | then: se muestra un error claro en español sin perder los datos del formulario
+given: una foto de perfil de más de 2 MB | when: se intenta subir | then: el frontend informa el límite y valida el peso antes de subir (FR-21-AC-01 lado cliente, NFR-06)","FR-02, FR-16, FR-21, FR-25","NFR-04, NFR-06","","RSK-03","ASM-01","",""
+"Epic","EPIC-02","","Administración de usuarios","Administración de usuarios
+
+Entrega al Admin el gobierno de cuentas de la plataforma: listado con buscador y filtros por rol/estado, cambio de rol entre los 4 niveles jerárquicos y activación/desactivación de cuentas. Una cuenta desactivada no puede iniciar sesión y puede ser reactivada, cerrando el ciclo de gobernanza que el seed y el registro público abren.
+
+Goals: Permitir al Admin gobernar quién accede y con qué rol (JTBD-05); Garantizar que cuentas Inactive no puedan iniciar sesión (LIT-02)
+
+Scope (in): listado de usuarios con búsqueda y filtro, cambio de rol, desactivación/reactivación de cuentas
+
+Scope (out): creación manual de usuarios por el Admin, recuperación de contraseña
+
+Functional Requirements: FR-05 (Gestión de usuarios por Admin (listar, cambiar rol, desactivar/reactivar))
+
+Acceptance Criteria:
+- el Admin visualiza el listado de usuarios con buscador y filtro por rol/estado (FR-05-AC-01)
+- el cambio de rol entre Reader, Author, Editor y Admin se aplica y persiste (FR-05-AC-02)
+- una cuenta desactivada no puede iniciar sesión y puede ser reactivada por el Admin (FR-05-AC-03)","High","","","","","epic","el Admin visualiza el listado de usuarios con buscador y filtro por rol/estado (FR-05-AC-01)
+el cambio de rol entre Reader, Author, Editor y Admin se aplica y persiste (FR-05-AC-02)
+una cuenta desactivada no puede iniciar sesión y puede ser reactivada por el Admin (FR-05-AC-03)","","","","","","S",""
+"Story","US-02-01-BE","EPIC-02","[BE] API de administración de usuarios (listar, cambiar rol, activar/desactivar)","Scope (in): endpoints de administración de usuarios para el Admin: listado con búsqueda y filtro por rol/estado, cambio de rol entre los 4 niveles jerárquicos y desactivación/reactivación de cuentas (soft delete)
+
+Scope (out): creación manual de usuarios por el Admin (fuera de alcance del epic), recuperación de contraseña (fuera de alcance, brief §4.1), vistas de administración (US-02-02-FE)
+
+Traceability: FR-05","High","","backend","","","backend","given: un usuario Admin autenticado | when: accede a la administración de usuarios vía API | then: obtiene el listado de todos los usuarios registrados con búsqueda y filtro por rol/estado (FR-05-AC-01)
+given: un usuario Admin | when: cambia el rol de una cuenta entre Reader, Author, Editor y Admin | then: el nuevo rol se aplica y persiste (FR-05-AC-02)
+given: un usuario autenticado sin rol Admin | when: intenta listar usuarios, cambiar un rol o cambiar el estado de una cuenta | then: la operación es denegada por el Guard de roles
+given: un cambio de rol o estado con un valor fuera del enum permitido o sobre una cuenta inexistente | when: se procesa la petición | then: la validación estricta de DTOs la rechaza con un error claro
+given: la base de datos no responde | when: se intenta listar o modificar un usuario | then: la petición falla con error controlado sin dejar la cuenta en estado inconsistente","FR-05","","","","ASM-01","",""
+"Story","US-02-02-FE","EPIC-02","[FE] Vista de administración de usuarios con buscador y filtros","Scope (in): vista de administración de usuarios con listado, buscador y filtros por rol/estado, y controles para cambiar rol y activar/desactivar cuentas
+
+Scope (out): la lógica de permisos del backend (US-02-01-BE), gestión del propio perfil (US-01-06-FE), creación manual de usuarios (fuera de alcance del epic)
+
+Traceability: FR-05, FR-25, NFR-04","High","","frontend","","","frontend","given: un usuario Admin autenticado | when: accede a la administración de usuarios | then: visualiza el listado de todos los usuarios registrados con buscador y filtro por rol/estado (FR-05-AC-01)
+given: el listado de usuarios | when: se cambia un rol, se desactiva o reactiva una cuenta, o no hay resultados de búsqueda | then: la interfaz refleja en español el nuevo rol/estado, la confirmación de la acción y el estado vacío (FR-05-AC-02, FR-05-AC-03, FR-25-AC-01)
+given: el backend no responde al listar o aplicar una acción | when: se procesa la operación | then: se muestra un error claro en español y el listado mantiene su estado anterior
+given: un usuario sin rol Admin | when: intenta acceder a la vista de administración de usuarios | then: el acceso es denegado con un mensaje claro en español","FR-05, FR-25","NFR-04","","","ASM-01","",""
+"Epic","EPIC-03","","Ciclo de vida y redacción de artículos","Ciclo de vida y redacción de artículos
+
+Entrega el núcleo de creación de contenido: ciclo de vida Draft/Published/Archived con transiciones libres según permisos, redacción con editor WYSIWYG (título, bajada, contenido enriquecido, portada, categoría, tags, slug y estado), y consola de gestión con alcance por rol (Author ve solo lo propio; Editor/Admin ven todo) con acciones rápidas de estado, edición y soft delete. Es el prerrequisito de todas las vistas públicas y de las interacciones.
+
+Goals: Permitir al Author publicar contenido con control de ciclo de vida (JTBD-03); Garantizar contenido sanitizado contra XSS en el pipeline de guardado (KPI-01)
+
+Scope (in): CRUD de artículos con estados, editor enriquecido con sanitización, slug autogenerado/editable, gestión por rol con soft delete
+
+Scope (out): selección de destacados (EPIC-04), subida de imágenes (EPIC-07), moderación de comentarios (EPIC-04)
+
+Functional Requirements: FR-06 (Ciclo de vida de artículos con estados Draft, Published y Archived), FR-07 (Creación y edición de artículos con editor enriquecido), FR-08 (Gestión de artículos propios (Author) y totales (Editor/Admin))
+
+Acceptance Criteria:
+- un Author/Editor/Admin crea y cambia el estado de un artículo entre Draft, Published y Archived en cualquier dirección según permisos (FR-06-AC-01)
+- un artículo Draft, Archived o eliminado devuelve 404 por URL directa (FR-06-AC-02)
+- el formulario con editor WYSIWYG permite definir título, bajada, contenido, portada, categoría, tags, slug y estado (FR-07-AC-01)
+- el HTML/JSON del editor se sanitiza contra XSS antes de persistir (FR-07-AC-02, KPI-01)
+- un Author gestiona solo sus artículos; Editor/Admin gestionan la totalidad, con acciones rápidas de estado, edición y soft delete (FR-08-AC-01/02/03)
+
+KPIs: KPI-01
+
+Risks: RSK-02","High","","","","","epic","un Author/Editor/Admin crea y cambia el estado de un artículo entre Draft, Published y Archived en cualquier dirección según permisos (FR-06-AC-01)
+un artículo Draft, Archived o eliminado devuelve 404 por URL directa (FR-06-AC-02)
+el formulario con editor WYSIWYG permite definir título, bajada, contenido, portada, categoría, tags, slug y estado (FR-07-AC-01)
+el HTML/JSON del editor se sanitiza contra XSS antes de persistir (FR-07-AC-02, KPI-01)
+un Author gestiona solo sus artículos; Editor/Admin gestionan la totalidad, con acciones rápidas de estado, edición y soft delete (FR-08-AC-01/02/03)","","","KPI-01","RSK-02","","L",""
+"Story","US-03-01-BE","EPIC-03","[BE] CRUD de artículos con ciclo de vida Draft/Published/Archived","Scope (in): API CRUD de artículos con estados Draft, Published y Archived con transiciones libres en cualquier dirección según permisos, slug autogenerado y editable, soft delete (isActive) y alcance por rol (Author solo lo propio; Editor/Admin la totalidad)
+
+Scope (out): editor WYSIWYG (US-03-03-FE), sanitización XSS (US-03-02-BE), selección de destacados (EPIC-04), subida de imágenes (EPIC-07)
+
+Traceability: FR-06, FR-08, NFR-05","High","","backend","","","backend","given: un Author, Editor o Admin | when: crea o edita un artículo | then: puede asignar y cambiar su estado entre Draft, Published y Archived en cualquier dirección según permisos (FR-06-AC-01)
+given: un Author | when: intenta gestionar (editar, cambiar estado o eliminar) un artículo ajeno | then: la operación es denegada; un Editor o Admin sí puede gestionar la totalidad (FR-08-AC-01, FR-08-AC-02)
+given: un payload de creación/edición con slug duplicado, campos ausentes o tipos incorrectos | when: se procesa | then: la validación estricta de DTOs lo rechaza con un error claro
+given: la base de datos no responde | when: se intenta crear o actualizar un artículo | then: la petición falla con error controlado sin dejar el artículo en estado inconsistente","FR-06, FR-08","NFR-05","","","ASM-01","",""
+"Story","US-03-02-BE","EPIC-03","[BE] Sanitización XSS del contenido del editor antes de persistir","Scope (in): sanitización obligatoria del HTML/JSON proveniente del editor enriquecido en el pipeline de guardado de artículos, antes de persistir
+
+Scope (out): la interfaz del editor (US-03-03-FE), validación MIME/tamaño de imágenes (US-07-01-BE), Guards de roles (US-08-03-BE)
+
+Traceability: FR-07, FR-23, NFR-05, RSK-02, KPI-01","High","","backend","","","backend, risk-flagged","given: contenido legítimo del editor enriquecido | when: se guarda el artículo | then: el contenido se persiste preservando el formato enriquecido esperado (FR-07-AC-02 lado permitido)
+given: contenido HTML malicioso en el editor enriquecido (scripts, atributos de evento u otros vectores XSS) | when: se guarda un artículo | then: el HTML es sanitizado para prevenir XSS antes de persistir (FR-07-AC-02, FR-23-AC-01, KPI-01)
+given: el servicio de sanitización no está disponible | when: se intenta guardar un artículo | then: el guardado falla de forma controlada sin persistir contenido sin sanitizar","FR-07, FR-23","NFR-05","KPI-01","RSK-02","","",""
+"Story","US-03-03-FE","EPIC-03","[FE] Formulario de redacción con editor WYSIWYG","Scope (in): formulario de redacción/edición con editor WYSIWYG que permite definir título, bajada, contenido enriquecido, imagen de portada, categoría, tags, slug (autogenerado y editable) y estado
+
+Scope (out): lógica de guardado y sanitización del backend (US-03-01-BE, US-03-02-BE), subida de imágenes (US-07-01-BE), consola de gestión (US-03-04-FE)
+
+Traceability: FR-07, FR-21, FR-25, NFR-04, NFR-06, RSK-02","High","","frontend","","","frontend, risk-flagged","given: un Author, Editor o Admin | when: redacta un artículo en el formulario con editor WYSIWYG | then: puede definir título, bajada, contenido enriquecido, imagen de portada, categoría, tags, slug y estado (FR-07-AC-01)
+given: el formulario de redacción | when: se guarda con campos obligatorios vacíos, se supera el límite de imagen o el guardado tiene éxito | then: la interfaz muestra en español los errores de validación, el límite de imagen y la confirmación de éxito (FR-25-AC-01)
+given: el backend no responde al guardar el artículo | when: se procesa el guardado | then: se muestra un error claro en español sin perder el contenido redactado
+given: una imagen de portada de más de 2 MB | when: se intenta subir desde el editor | then: el frontend informa el límite y valida el peso antes de subir (FR-21-AC-01 lado cliente, NFR-06)","FR-07, FR-21, FR-25","NFR-04, NFR-06","","RSK-02","ASM-01","",""
+"Story","US-03-04-FE","EPIC-03","[FE] Consola de gestión de artículos con alcance por rol","Scope (in): consola de gestión de artículos con listado filtrado por alcance de rol (Author ve solo lo propio; Editor/Admin ven todo) y acciones rápidas de cambio de estado, edición y soft delete
+
+Scope (out): el formulario de redacción (US-03-03-FE), la lógica de permisos del backend (US-03-01-BE), selección de destacados (EPIC-04)
+
+Traceability: FR-06, FR-08, FR-25, NFR-04","High","","frontend","","","frontend","given: un Author | when: accede a la gestión de artículos | then: visualiza y gestiona únicamente sus propios artículos; un Editor o Admin visualiza y gestiona la totalidad, con acciones rápidas de estado, edición y soft delete (FR-08-AC-01, FR-08-AC-02, FR-08-AC-03)
+given: el listado de gestión | when: se cambia el estado, se desactiva un artículo o no hay artículos que mostrar | then: la interfaz refleja en español el nuevo estado, la confirmación de la acción y el estado vacío (FR-25-AC-01)
+given: el backend no responde al listar o aplicar una acción | when: se procesa la operación | then: se muestra un error claro en español y el listado mantiene su estado anterior
+given: un Author | when: intenta una acción sobre un artículo ajeno desde la interfaz | then: la acción no está disponible y el backend deniega la operación (FR-08-AC-01)","FR-06, FR-08, FR-25","NFR-04","","","ASM-01","",""
+"Epic","EPIC-04","","Curación editorial y taxonomías","Curación editorial y taxonomías
+
+Entrega las capacidades editoriales de supervisión: gestión CRUD de Categorías y Tags con soft delete, moderación de comentarios en cualquier artículo (responder o eliminar), y selección de los 3 artículos destacados de portada en posiciones 1, 2 y 3 (featuredPosition) sobre artículos publicados. Es el epic que materializa el control editorial del sitio (JTBD-04) y alimenta la portada pública.
+
+Goals: Mantener calidad y coherencia editorial mediante moderación y taxonomías (JTBD-04); Curar los 3 destacados de portada que consume el sitio público (JTBD-04, FR-18)
+
+Scope (in): CRUD de Categorías y Tags con soft delete, moderación de comentarios en cualquier artículo, selector de destacados con featuredPosition
+
+Scope (out): creación de artículos propios (EPIC-03), render de la portada (EPIC-06)
+
+Functional Requirements: FR-09 (Selección de los 3 artículos destacados de portada), FR-10 (Gestión de taxonomías (Categorías y Tags)), FR-14 (Moderación de comentarios)
+
+Acceptance Criteria:
+- un Editor/Admin crea, lee, actualiza y elimina (soft delete) Categorías y Tags con name, slug único y description (FR-10-AC-01)
+- un Editor/Admin asigna exactamente 3 artículos publicados a las posiciones destacadas 1, 2 y 3 (featuredPosition) (FR-09-AC-01)
+- un Author/Editor/Admin responde o elimina (soft delete) comentarios en cualquier artículo (FR-14-AC-01)
+
+Risks: RSK-01","High","","","","","epic","un Editor/Admin crea, lee, actualiza y elimina (soft delete) Categorías y Tags con name, slug único y description (FR-10-AC-01)
+un Editor/Admin asigna exactamente 3 artículos publicados a las posiciones destacadas 1, 2 y 3 (featuredPosition) (FR-09-AC-01)
+un Author/Editor/Admin responde o elimina (soft delete) comentarios en cualquier artículo (FR-14-AC-01)","","","","RSK-01","","M",""
+"Story","US-04-01-BE","EPIC-04","[BE] API de taxonomías (Categorías y Tags) con soft delete","Scope (in): API CRUD de Categorías y Tags con name, slug único y description, y eliminación lógica (soft delete, isActive)
+
+Scope (out): vistas de gestión (US-04-02-FE), asignación de taxonomías a artículos (US-03-01-BE), render de filtros públicos (EPIC-06)
+
+Traceability: FR-10","High","","backend","","","backend","given: un Editor o Admin | when: gestiona Categorías y Tags | then: puede crear, leer, actualizar y eliminar (soft delete) cada taxonomía con name, slug único y description (FR-10-AC-01)
+given: una creación o edición con slug duplicado, campos ausentes o tipos incorrectos | when: se procesa la petición | then: la validación estricta de DTOs la rechaza con un error claro
+given: un usuario sin rol Editor o Admin | when: intenta crear, actualizar o eliminar una taxonomía | then: la operación es denegada por el Guard de roles
+given: la base de datos no responde | when: se intenta crear o actualizar una taxonomía | then: la petición falla con error controlado sin dejar la taxonomía en estado inconsistente","FR-10","","","","","",""
+"Story","US-04-02-FE","EPIC-04","[FE] Vistas de gestión de Categorías y Tags","Scope (in): vistas de gestión CRUD de Categorías y Tags con name, slug y description, y eliminación lógica desde la interfaz
+
+Scope (out): la lógica de validación del backend (US-04-01-BE), asignación de taxonomías en el editor de artículos (US-03-03-FE)
+
+Traceability: FR-10, FR-25, NFR-04","High","","frontend","","","frontend","given: un Editor o Admin | when: crea, edita o elimina (soft delete) una Categoría o Tag desde la interfaz | then: la operación se completa y el listado la refleja (FR-10-AC-01)
+given: las vistas de gestión de taxonomías | when: se intenta guardar un slug duplicado o campo vacío, se elimina una taxonomía o no hay elementos | then: la interfaz muestra en español los errores de validación, la confirmación y el estado vacío (FR-25-AC-01)
+given: el backend no responde al listar o guardar una taxonomía | when: se procesa la operación | then: se muestra un error claro en español sin perder los datos del formulario
+given: un usuario sin rol Editor o Admin | when: intenta acceder a las vistas de gestión de taxonomías | then: el acceso es denegado con un mensaje claro en español","FR-10, FR-25","NFR-04","","","","",""
+"Story","US-04-03-BE","EPIC-04","[BE] Asignación de los 3 artículos destacados (featuredPosition)","Scope (in): API de selección de destacados que asigna exactamente 3 artículos publicados a las posiciones 1, 2 y 3 (featuredPosition) sobre artículos en estado Published
+
+Scope (out): render de la portada pública (EPIC-06), gestión del ciclo de vida de artículos (US-03-01-BE)
+
+Traceability: FR-09","High","","backend","","","backend","given: un Editor o Admin | when: usa el selector de destacados en la gestión de artículos | then: asigna exactamente 3 artículos publicados a las posiciones destacadas 1, 2 y 3 (featuredPosition) (FR-09-AC-01)
+given: un intento de asignar a una posición destacada un artículo que no está Published, o de asignar una posición fuera de 1/2/3 o duplicada | when: se procesa la petición | then: la operación es rechazada con un error claro
+given: un usuario sin rol Editor o Admin | when: intenta asignar destacados | then: la operación es denegada por el Guard de roles
+given: la base de datos no responde | when: se intenta asignar destacados | then: la petición falla con error controlado sin dejar posiciones destacadas inconsistentes","FR-09","","","","","",""
+"Story","US-04-04-BE","EPIC-04","[BE] Moderación de comentarios (responder y eliminar)","Scope (in): endpoints de moderación que permiten a Author, Editor y Admin responder o eliminar (soft delete) comentarios en cualquier artículo
+
+Scope (out): creación de comentarios por usuarios (US-05-03-BE), notificaciones (US-05-04-BE), vistas de moderación (no se define vista dedicada; opera desde la gestión de artículos)
+
+Traceability: FR-14, RSK-01","High","","backend","","","backend, risk-flagged","given: un Author, Editor o Admin | when: modera comentarios (responder o eliminar) en cualquier artículo | then: puede responder o eliminar (soft delete) comentarios en cualquier artículo (FR-14-AC-01)
+given: un usuario Reader o sin sesión válida | when: intenta responder o eliminar un comentario de un artículo ajeno | then: la operación es denegada por el Guard de roles
+given: una respuesta con contenido vacío o sobre un comentario inexistente/inactivo | when: se procesa la petición | then: la validación la rechaza con un error claro
+given: la base de datos no responde | when: se intenta responder o eliminar un comentario | then: la petición falla con error controlado sin dejar el comentario en estado inconsistente","FR-14","","","RSK-01","","",""
+"Epic","EPIC-05","","Interacciones de usuario","Interacciones de usuario
+
+Entrega las interacciones del usuario autenticado sobre artículos publicados: likes con garantía de 1 por usuario, lista de favoritos con filtrado automático por estado, comentarios inmediatos con hilos de respuestas, y notificaciones internas (campanita) con contador de no leídas. Cierra el JTBD-02 de interacción y activa la mitigación de RSK-01 mediante notificación inmediata a autores y editores.
+
+Goals: Permitir expresar preferencia y guardar contenido para volver a él (JTBD-02); Reaccionar rápido ante comentarios inapropiados mediante notificaciones inmediatas (RSK-01)
+
+Scope (in): likes (1 por usuario), favoritos con filtrado por estado, comentarios con parentComment, notificaciones con isRead
+
+Scope (out): aprobación previa de comentarios (fuera de alcance, brief §5.2)
+
+Functional Requirements: FR-11 (Likes en artículos publicados (1 por usuario)), FR-12 (Lista de Favoritos con filtrado automático por estado), FR-13 (Comentarios inmediatos con respuestas (hilos)), FR-15 (Notificaciones internas (campanita))
+
+Acceptance Criteria:
+- un usuario autenticado da 1 like por artículo Published y puede quitarlo; el contador se incrementa y decrementa (FR-11-AC-01/02)
+- un artículo guardado como favorito desaparece de la lista cuando pasa a Archived o es eliminado (FR-12-AC-01/02)
+- los comentarios se publican de forma inmediata sin aprobación previa y admiten respuestas vía parentComment (FR-13-AC-01/02)
+- al crearse un comentario se notifica al autor del artículo y a editores/admins; la campanita muestra el contador de no leídas y permite marcarlas como leídas (FR-15-AC-01/02)
+
+Risks: RSK-01","High","","","","","epic","un usuario autenticado da 1 like por artículo Published y puede quitarlo; el contador se incrementa y decrementa (FR-11-AC-01/02)
+un artículo guardado como favorito desaparece de la lista cuando pasa a Archived o es eliminado (FR-12-AC-01/02)
+los comentarios se publican de forma inmediata sin aprobación previa y admiten respuestas vía parentComment (FR-13-AC-01/02)
+al crearse un comentario se notifica al autor del artículo y a editores/admins; la campanita muestra el contador de no leídas y permite marcarlas como leídas (FR-15-AC-01/02)","","","","RSK-01","","L",""
+"Story","US-05-01-BE","EPIC-05","[BE] Likes con garantía de 1 por usuario","Scope (in): API de likes sobre artículos Published con garantía de 1 like por usuario y artículo, con posibilidad de quitarlo y contador asociado
+
+Scope (out): interacción en artículos no publicados (no admiten likes), favoritos (US-05-02-BE), render del contador en el sitio público (EPIC-06)
+
+Traceability: FR-11","High","","backend","","","backend","given: un usuario autenticado (Reader, Author, Editor o Admin) | when: da like a un artículo Published | then: el like se registra y el contador se incrementa; un mismo usuario no puede dar más de 1 like al mismo artículo (FR-11-AC-01)
+given: un usuario autenticado | when: quita su like de un artículo | then: el like se elimina y el contador se decrementa (FR-11-AC-02)
+given: un visitante sin sesión válida | when: intenta dar o quitar un like | then: la operación es denegada por la capa de Guards
+given: un intento de like sobre un artículo que no está Published o inexistente | when: se procesa la petición | then: la operación es rechazada con un error claro
+given: la base de datos no responde | when: se intenta dar o quitar un like | then: la petición falla con error controlado sin dejar el contador inconsistente","FR-11","","","","ASM-04","",""
+"Story","US-05-02-BE","EPIC-05","[BE] Favoritos con filtrado automático por estado","Scope (in): API de favoritos (guardar/quitar sobre artículos Published) y listado de favoritos del usuario con filtrado automático por estado del artículo
+
+Scope (out): vista de favoritos (US-05-02-FE), ciclo de vida de artículos (US-03-01-BE)
+
+Traceability: FR-12","High","","backend","","","backend","given: un usuario autenticado | when: guarda o quita un artículo Published en su lista de favoritos | then: el artículo aparece o desaparece de su lista (FR-12-AC-01)
+given: un artículo guardado como favorito | when: el autor o editor lo pasa a estado Archived o lo elimina | then: deja de mostrarse en la lista de favoritos del usuario mientras permanezca en ese estado (FR-12-AC-02)
+given: un visitante sin sesión válida | when: intenta guardar, quitar o listar favoritos | then: la operación es denegada por la capa de Guards
+given: la base de datos no responde | when: se intenta guardar, quitar o listar favoritos | then: la petición falla con error controlado sin dejar la lista en estado inconsistente","FR-12","","","","","",""
+"Story","US-05-02-FE","EPIC-05","[FE] Lista de favoritos del usuario","Scope (in): vista de la lista de favoritos del usuario autenticado, que muestra los artículos Published guardados y refleja automáticamente el filtrado por estado
+
+Scope (out): la lógica de filtrado del backend (US-05-02-BE), el botón de favorito en el detalle del artículo (US-06-04-FE)
+
+Traceability: FR-12, FR-25, NFR-04","High","","frontend","","","frontend","given: un usuario autenticado | when: accede a su lista de favoritos | then: visualiza los artículos Published que guardó (FR-12-AC-01)
+given: la lista de favoritos | when: un artículo guardado pasa a Archived o es eliminado, o la lista está vacía | then: el artículo deja de mostrarse y la interfaz muestra en español el estado vacío (FR-12-AC-02, FR-25-AC-01)
+given: el backend no responde al cargar la lista de favoritos | when: se procesa la petición | then: se muestra un error claro en español con opción de reintentar
+given: un visitante sin sesión | when: intenta acceder a la lista de favoritos | then: es redirigido al inicio de sesión con un mensaje claro en español","FR-12, FR-25","NFR-04","","","","",""
+"Story","US-05-03-BE","EPIC-05","[BE] Comentarios inmediatos con hilos de respuestas","Scope (in): API de comentarios publicados de forma inmediata sin aprobación previa sobre artículos Published, con respuestas vinculadas mediante parentComment
+
+Scope (out): moderación de comentarios (US-04-04-BE), notificaciones (US-05-04-BE), aprobación previa de comentarios (fuera de alcance, brief §5.2)
+
+Traceability: FR-13, RSK-01","High","","backend","","","backend, risk-flagged","given: un usuario autenticado | when: publica un comentario en un artículo Published | then: el comentario se publica de forma inmediata sin aprobación previa (FR-13-AC-01)
+given: un comentario existente | when: un usuario con permiso responde | then: se crea una respuesta vinculada mediante parentComment y se visualiza en el hilo (FR-13-AC-02)
+given: un visitante sin sesión válida | when: intenta publicar un comentario | then: la operación es denegada por la capa de Guards
+given: un comentario con contenido vacío o sobre un artículo que no está Published | when: se procesa la petición | then: la validación la rechaza con un error claro
+given: la base de datos no responde | when: se intenta publicar un comentario | then: la petición falla con error controlado sin dejar comentarios parciales","FR-13","","","RSK-01","","",""
+"Story","US-05-04-BE","EPIC-05","[BE] Notificaciones internas con contador de no leídas","Scope (in): generación de notificaciones internas al crearse un comentario (para el autor del artículo y los editores/admins) con mensaje descriptivo en español, y endpoints para consultar el contador de no leídas y marcarlas como leídas (isRead)
+
+Scope (out): la campanita en la barra de navegación (US-05-04-FE), notificaciones por email o canales externos (no declarados en el brief)
+
+Traceability: FR-15, RSK-01","High","","backend","","","backend, risk-flagged","given: un Author, Editor o Admin | when: se crea un comentario en un artículo | then: se genera una notificación interna para el autor del artículo y los editores/admins, con mensaje descriptivo en español (FR-15-AC-01)
+given: un usuario con notificaciones | when: consulta sus notificaciones vía API | then: obtiene el contador de no leídas y puede marcarlas como leídas (isRead) (FR-15-AC-02)
+given: una petición de notificaciones sin sesión válida | when: se procesa | then: es denegada por la capa de Guards; cada usuario solo accede a sus propias notificaciones
+given: la base de datos no responde al crearse un comentario | when: se intenta generar la notificación | then: el comentario se publica y el fallo de notificación se gestiona sin bloquear la creación del comentario","FR-15","","","RSK-01","","",""
+"Story","US-05-04-FE","EPIC-05","[FE] Campanita de notificaciones en la barra de navegación","Scope (in): campanita de notificaciones en la barra de navegación con contador de no leídas y acción de marcarlas como leídas
+
+Scope (out): la generación de notificaciones del backend (US-05-04-BE), el detalle de comentarios (US-06-04-FE)
+
+Traceability: FR-15, FR-25, NFR-04, RSK-01","High","","frontend","","","frontend, risk-flagged","given: un usuario autenticado con notificaciones | when: accede a la campanita | then: visualiza el contador de notificaciones no leídas y puede marcarlas como leídas (FR-15-AC-02)
+given: la campanita | when: hay notificaciones no leídas, se marcan como leídas o no hay notificaciones | then: la interfaz refleja en español el contador actualizado, la confirmación y el estado sin notificaciones (FR-25-AC-01)
+given: el backend no responde al consultar o actualizar notificaciones | when: se procesa la operación | then: se muestra un error claro en español y el contador mantiene su valor anterior
+given: un visitante sin sesión | when: se renderiza la barra de navegación | then: la campanita no se muestra o redirige al inicio de sesión","FR-15, FR-25","NFR-04","","RSK-01","","",""
+"Epic","EPIC-06","","Sitio público SSR","Sitio público SSR
+
+Entrega las vistas públicas SSR de Next.js: portada con los 3 destacados (70%/15%/15% en desktop, columna apilada en móvil) y feed de los últimos 5 artículos, listado paginado con filtros por Categoría y Tags, buscador dinámico en la barra de navegación activado a partir de 3 caracteres, y perfil público de creador con sus artículos publicados. Solo artículos Published con isActive: true son visibles; el acceso directo a no publicados devuelve 404.
+
+Goals: Permitir descubrir y leer artículos publicados con buena experiencia SSR y SEO (JTBD-01); Renderizar la curación editorial (destacados) y el contenido publicado con buena experiencia Mobile-First
+
+Scope (in): portada, listado paginado con filtros, buscador dinámico, perfil público de creador, 404 para contenido no público
+
+Scope (out): vistas privadas del Backoffice (EPIC-01/02/03/04/05), pie de página legal (EPIC-09)
+
+Functional Requirements: FR-17 (Perfil público de creador), FR-18 (Portada con destacados y feed reciente), FR-19 (Listado de todos los artículos con paginación y filtros), FR-20 (Buscador dinámico en la barra de navegación)
+
+Acceptance Criteria:
+- la portada muestra los 3 destacados (70/15/15 desktop, columna en móvil) y el feed de los últimos 5 artículos publicados (FR-18-AC-01/02)
+- el listado ""Todos los artículos"" es paginado, ordenado del más reciente al más antiguo y filtrable por Categoría y Tags (FR-19-AC-01/02)
+- el buscador se activa con 3 caracteres y muestra resultados en tiempo real; con menos de 3 no se activa (FR-20-AC-01/02)
+- el perfil público muestra foto, nombre, biografía y los artículos Published del creador (FR-17-AC-01)
+- el acceso directo a un artículo Draft/Archived/eliminado devuelve 404 (FR-06-AC-02, LIT-17)","High","","","","","epic","la portada muestra los 3 destacados (70/15/15 desktop, columna en móvil) y el feed de los últimos 5 artículos publicados (FR-18-AC-01/02)
+el listado ""Todos los artículos"" es paginado, ordenado del más reciente al más antiguo y filtrable por Categoría y Tags (FR-19-AC-01/02)
+el buscador se activa con 3 caracteres y muestra resultados en tiempo real; con menos de 3 no se activa (FR-20-AC-01/02)
+el perfil público muestra foto, nombre, biografía y los artículos Published del creador (FR-17-AC-01)
+el acceso directo a un artículo Draft/Archived/eliminado devuelve 404 (FR-06-AC-02, LIT-17)","","","","","","L",""
+"Story","US-06-01-FE","EPIC-06","[FE] Portada con destacados 70/15/15 y feed reciente","Scope (in): portada pública SSR con la sección destacada (3 artículos, distribución horizontal 70%/15%/15% en desktop y columna apilada en móvil, con imagen grande, título truncado a 1 línea y bajada a 2 líneas) y el feed de los últimos 5 artículos publicados
+
+Scope (out): la selección de destacados del backend (US-04-03-BE), listado paginado (US-06-02-FE), pie de página legal (EPIC-09)
+
+Traceability: FR-09, FR-18, FR-25, NFR-04","High","","frontend","","","frontend","given: la portada pública | when: se renderiza | then: muestra la sección destacada (3 artículos según FR-09) y debajo el feed con los últimos 5 artículos publicados (FR-18-AC-01)
+given: la portada | when: se visualiza en móvil o no hay destacados curados | then: los destacados se adaptan a columna apilada (Mobile-First) y la sección muestra un estado vacío claro en español (FR-18-AC-02, FR-25-AC-01)
+given: el backend no responde al renderizar la portada | when: se procesa la petición SSR | then: la página muestra un error controlado en español sin romper el render del resto de secciones disponibles
+given: las tarjetas destacadas | when: se renderizan en desktop | then: respetan la distribución 70%/15%/15% con título truncado a 1 línea y bajada a 2 líneas (FR-09-AC-02, LIT-12, LIT-13)","FR-09, FR-18, FR-25","NFR-04","","","ASM-02","",""
+"Story","US-06-02-FE","EPIC-06","[FE] Listado paginado de artículos con filtros por Categoría y Tags","Scope (in): vista ""Todos los artículos"" con listado paginado de artículos Published ordenados del más reciente al más antiguo, y filtros por Categoría y Tags
+
+Scope (out): el buscador dinámico (US-06-03-FE), la lógica de consulta del backend (US-03-01-BE), el detalle del artículo (US-06-04-FE)
+
+Traceability: FR-19, FR-25, NFR-04","High","","frontend","","","frontend","given: un visitante | when: accede a ""Todos los artículos"" | then: visualiza un listado paginado de artículos Published ordenados del más reciente al más antiguo (FR-19-AC-01)
+given: el listado de artículos | when: se aplican controles de filtrado | then: se puede filtrar por Categoría y Tags (FR-19-AC-02)
+given: el listado | when: se aplica un filtro sin resultados, se cambia de página o no hay artículos publicados | then: la interfaz muestra en español el estado vacío, la paginación y los filtros activos (FR-25-AC-01)
+given: el backend no responde al paginar o filtrar | when: se procesa la petición | then: se muestra un error claro en español y el listado mantiene su estado anterior","FR-19, FR-25","NFR-04","","","ASM-02","",""
+"Story","US-06-03-FE","EPIC-06","[FE] Buscador dinámico en la barra de navegación","Scope (in): buscador dinámico en la barra de navegación que se activa a partir de 3 caracteres y muestra sugerencias/resultados en tiempo real
+
+Scope (out): el listado de artículos (US-06-02-FE), la lógica de búsqueda del backend (US-03-01-BE), umbral de latencia comprometido (pendiente OQ-7e602052)
+
+Traceability: FR-20, FR-25, NFR-01, NFR-04","High","","frontend","","","frontend","given: un visitante o usuario autenticado | when: escribe 3 caracteres en el buscador | then: se activa y muestra sugerencias/resultados en tiempo real (FR-20-AC-01)
+given: el buscador | when: se escribe menos de 3 caracteres | then: no se activa la búsqueda dinámica (FR-20-AC-02)
+given: el buscador | when: se escriben 3 o más caracteres sin coincidencias, o la búsqueda devuelve resultados | then: la interfaz muestra en español el estado sin resultados o los resultados en tiempo real (FR-25-AC-01)
+given: el backend no responde durante una búsqueda | when: se procesa la petición | then: se muestra un error claro en español sin bloquear la navegación","FR-20, FR-25","NFR-01, NFR-04","","","ASM-02","",""
+"Story","US-06-04-FE","EPIC-06","[FE] Detalle de artículo público con like, favoritos y comentarios","Scope (in): página de detalle de artículo público (SSR) con el contenido publicado, contador y acción de like, botón de favorito y sección de comentarios con hilos de respuestas
+
+Scope (out): la lógica de likes/favoritos/comentarios del backend (US-05-01-BE, US-05-02-BE, US-05-03-BE), moderación (US-04-04-BE), 404 para no publicados (US-06-06-FE)
+
+Traceability: FR-11, FR-12, FR-13, FR-25, NFR-04, RSK-01","High","","frontend","","","frontend, risk-flagged","given: un visitante o usuario autenticado | when: accede al detalle de un artículo Published | then: visualiza el contenido y puede dar like, guardar en favoritos y comentar (con respuestas) si tiene sesión (FR-11-AC-01, FR-12-AC-01, FR-13-AC-01)
+given: el detalle del artículo | when: se da like, se guarda como favorito, se publica un comentario o se intenta comentar sin sesión | then: la interfaz refleja en español el estado actualizado de cada interacción y las llamadas a la acción correspondientes (FR-25-AC-01)
+given: el backend no responde al cargar el artículo o al enviar una interacción | when: se procesa la petición | then: se muestra un error claro en español sin perder la interacción en curso
+given: un visitante sin sesión | when: intenta dar like, guardar en favoritos o comentar | then: se le solicita iniciar sesión con un mensaje claro en español","FR-11, FR-12, FR-13, FR-25","NFR-04","","RSK-01","ASM-02","",""
+"Story","US-06-05-FE","EPIC-06","[FE] Perfil público de creador","Scope (in): página de perfil público de creador (SSR) con foto, nombre y apellido, biografía y el listado de sus artículos en estado Published
+
+Scope (out): edición del perfil propio (US-01-06-FE), administración de usuarios (EPIC-02)
+
+Traceability: FR-17, FR-25, NFR-04","High","","frontend","","","frontend","given: un visitante o usuario autenticado | when: accede al perfil público de un Author, Editor o Admin | then: visualiza foto de perfil, nombre y apellido, biografía y el listado de sus artículos en estado Published (FR-17-AC-01)
+given: el perfil público | when: el creador no tiene artículos publicados o el perfil no existe | then: la interfaz muestra en español el estado vacío o la página de no encontrado (FR-25-AC-01)
+given: el backend no responde al renderizar el perfil | when: se procesa la petición SSR | then: la página muestra un error controlado en español","FR-17, FR-25","NFR-04","","","ASM-02","",""
+"Story","US-06-06-FE","EPIC-06","[FE] 404 para contenido no publicado","Scope (in): comportamiento de la página 404 Not Found para el acceso directo por URL a artículos Draft, Archived o eliminados (isActive: false)
+
+Scope (out): la lógica de visibilidad del backend (US-03-01-BE), páginas de error genéricas distintas de la de artículo no publicado
+
+Traceability: FR-06, FR-25, NFR-04","High","","frontend","","","frontend","given: un artículo en estado Published con isActive: true | when: se accede por su URL | then: la página de detalle se renderiza correctamente (FR-06-AC-02 lado permitido, LIT-16)
+given: un artículo en estado Draft, Archived o eliminado (isActive: false) | when: se accede por URL directa | then: el frontend devuelve una página 404 Not Found (FR-06-AC-02, LIT-17)
+given: la página 404 | when: se renderiza | then: muestra un mensaje claro en español con navegación de vuelta al sitio (FR-25-AC-01)
+given: el backend no responde al resolver un artículo | when: se procesa la petición SSR | then: se muestra un error controlado en español en lugar de un contenido roto","FR-06, FR-25","NFR-04","","","ASM-02","",""
+"Epic","EPIC-07","","Almacenamiento de imágenes","Almacenamiento de imágenes
+
+Enabler que entrega la infraestructura de subida y almacenamiento de imágenes (portada, contenido enriquecido y avatares) con límite de 2 MB validado en Frontend y Backend, almacenamiento en /images/YYYY/MM/DD/<uuid>.<ext> y la interfaz StorageService (patrón Adapter/Strategy) que deja preparada la migración futura a AWS S3 sin tocar la lógica de negocio. Es prerrequisito directo de la redacción de artículos (EPIC-03) y del perfil (EPIC-01).
+
+Goals: Proveer almacenamiento de imágenes abstraído y validado para el editor y los perfiles (JTBD-03); Alcanzar 100% de cobertura de validación de subidas (KPI-02)
+
+Scope (in): subida de imágenes con validación de tamaño (2 MB) y MIME en Frontend y Backend, ruta física /images/YYYY/MM/DD, interfaz StorageService Adapter/Strategy
+
+Scope (out): migración efectiva a AWS S3 (fuera de alcance, brief §5.2)
+
+Functional Requirements: FR-21 (Gestión de imágenes con límite de 2 MB y almacenamiento abstraído)
+
+Acceptance Criteria:
+- una imagen de más de 2 MB es rechazada con error en Frontend y 400/413 en Backend (FR-21-AC-01, LIT-09)
+- una imagen de hasta 2 MB se almacena en /images/YYYY/MM/DD/<uuid>.<ext> vía StorageService (FR-21-AC-02)
+- un archivo con MIME no permitido es rechazado por validación MIME/tamaño (FR-23-AC-03)
+
+KPIs: KPI-02
+
+Risks: RSK-04","High","","","","","epic","una imagen de más de 2 MB es rechazada con error en Frontend y 400/413 en Backend (FR-21-AC-01, LIT-09)
+una imagen de hasta 2 MB se almacena en /images/YYYY/MM/DD/<uuid>.<ext> vía StorageService (FR-21-AC-02)
+un archivo con MIME no permitido es rechazado por validación MIME/tamaño (FR-23-AC-03)","","","KPI-02","RSK-04","","M",""
+"Story","US-07-01-BE","EPIC-07","[BE] Subida y almacenamiento de imágenes vía StorageService con límite 2 MB","Scope (in): subida de imágenes (portada, contenido enriquecido y avatares) con validación de tamaño (2 MB) y MIME en el backend, almacenamiento en la ruta física /images/YYYY/MM/DD/<uuid>.<ext> y la interfaz StorageService (patrón Adapter/Strategy) preparada para migrar a AWS S3 sin tocar la lógica de negocio
+
+Scope (out): migración efectiva a AWS S3 (fuera de alcance, brief §5.2), validación de cliente en los formularios (US-01-06-FE, US-03-03-FE), CI/CD externo
+
+Traceability: FR-21, FR-23, NFR-05, NFR-06, RSK-04, KPI-02","High","","backend","","","backend, risk-flagged","given: una imagen de hasta 2 MB con MIME permitido | when: se sube | then: se almacena en /images/YYYY/MM/DD/<uuid>.<ext> a través de la interfaz StorageService (FR-21-AC-02)
+given: una imagen de más de 2 MB | when: se intenta subir | then: el backend rechaza la petición con 400 Bad Request / 413 Payload Too Large (FR-21-AC-01, LIT-09)
+given: un archivo con MIME type no permitido | when: se intenta subir | then: la subida es rechazada por validación MIME/tamaño (FR-23-AC-03)
+given: el volumen de almacenamiento no está disponible | when: se intenta subir una imagen | then: la petición falla con error controlado sin dejar archivos parciales ni estado corrupto
+given: una petición de subida sin sesión válida o sin el rol requerido | when: se procesa | then: es denegada por la capa de Guards","FR-21, FR-23","NFR-05, NFR-06","KPI-02","RSK-04","","",""
+"Epic","EPIC-08","","Infraestructura y seguridad transversal","Infraestructura y seguridad transversal
+
+Enabler que entrega la base técnica del proyecto: dockerización completa del stack (MongoDB, seed idempotente, API NestJS, Next.js) con arranque en un solo comando, estructura modular desacoplada del backend (Auth, Users, Articles, Taxonomies, Comments, Notifications, Storage), y la capa transversal de seguridad (sanitización XSS, Guards de roles, validación estricta de DTOs, validación MIME/tamaño). Es el prerrequisito de todos los epics funcionales y materializa el objetivo de construcción incremental y validable del caso de estudio Stepwise.
+
+Goals: Lograr arranque reproducible del stack en un solo comando (KPI-03, JTBD-06); Establecer la estructura modular desacoplada que permite generación incremental y validación paso a paso (JTBD-06); Cubrir 100% de contenido sanitizado y rutas protegidas (KPI-01, NFR-05)
+
+Scope (in): docker-compose con MongoDB/seed/backend/frontend y volúmenes, seed idempotente, Guards de roles, validación DTO, sanitización XSS transversal, estructura de módulos NestJS
+
+Scope (out): migración efectiva a AWS S3, CI/CD externo (no declarado en el brief)
+
+Functional Requirements: FR-22 (Dockerización completa con arranque en un solo comando), FR-23 (Seguridad de contenido y rutas), FR-24 (Estructura modular desacoplada para Stepwise)
+
+Acceptance Criteria:
+- docker-compose up --build levanta MongoDB, seed idempotente, API NestJS y Next.js en entorno limpio (FR-22-AC-01, KPI-03)
+- el HTML malicioso del editor se sanitiza contra XSS antes de persistir (FR-23-AC-01, KPI-01)
+- un Guard de roles deniega el acceso a rutas protegidas sin el rol requerido (FR-23-AC-02)
+- el backend se estructura en los módulos desacoplados Auth, Users, Articles, Taxonomies, Comments, Notifications, Storage (FR-24-AC-01)
+
+KPIs: KPI-01, KPI-03
+
+Risks: RSK-02","High","","","","","epic","docker-compose up --build levanta MongoDB, seed idempotente, API NestJS y Next.js en entorno limpio (FR-22-AC-01, KPI-03)
+el HTML malicioso del editor se sanitiza contra XSS antes de persistir (FR-23-AC-01, KPI-01)
+un Guard de roles deniega el acceso a rutas protegidas sin el rol requerido (FR-23-AC-02)
+el backend se estructura en los módulos desacoplados Auth, Users, Articles, Taxonomies, Comments, Notifications, Storage (FR-24-AC-01)","","","KPI-01, KPI-03","RSK-02","","L",""
+"Story","US-08-01-INFRA","EPIC-08","[INFRA] Arranque dockerizado del stack completo en un solo comando","Scope (in): orquestación del stack completo (base de datos, seed idempotente, API backend, frontend SSR) con volúmenes persistentes, levantable con un único comando en entorno limpio
+
+Scope (out): migración efectiva a AWS S3 (fuera de alcance, brief §5.2), CI/CD externo (no declarado en el brief)
+
+Traceability: FR-04, FR-22, NFR-02, NFR-03, RSK-02, RSK-03, KPI-03","High","","infra","","","infra, risk-flagged","given: el repositorio clonado en un entorno limpio | when: se ejecuta docker-compose up --build | then: MongoDB, el seed idempotente, la API backend y el frontend quedan en ejecución y accesibles (FR-22-AC-01, KPI-03)
+given: el stack ya inicializado | when: se vuelve a ejecutar el comando de arranque completo | then: el seed no duplica datos y ningún servicio falla por datos preexistentes (FR-04-AC-02)
+given: la base de datos no está disponible | when: el backend intenta iniciar o recibir peticiones | then: el fallo se reporta de forma clara y controlada sin dejar el servicio en estado corrupto
+given: el arranque del stack ejecuta el seed con credenciales conocidas | when: se revisan los logs y la configuración de arranque | then: las credenciales del administrador semilla no se exponen en los logs (mitigación de RSK-03)","FR-04, FR-22","NFR-02, NFR-03","KPI-03","RSK-02, RSK-03","","",""
+"Story","US-08-02-BE","EPIC-08","[BE] Estructura modular desacoplada del backend NestJS","Scope (in): esqueleto del backend organizado en los módulos desacoplados Auth, Users, Articles, Taxonomies, Comments, Notifications, Storage, cada uno independiente y validable paso a paso
+
+Scope (out): lógica de negocio de cada módulo (entregada por los epics funcionales), CI/CD externo
+
+Traceability: FR-23, FR-24, NFR-05, RSK-02, KPI-01","High","","backend","","","backend, risk-flagged","given: el backend NestJS implementado | when: se implementa la estructura | then: se estructura en los módulos desacoplados Auth, Users, Articles, Taxonomies, Comments, Notifications, Storage (FR-24-AC-01)
+given: la base de datos no responde | when: la API recibe una petición | then: responde con un error controlado sin exponer detalles internos y sin dejar de servir los módulos no afectados
+given: una petición sin credenciales a un endpoint protegido del esqueleto | when: se procesa | then: es denegada por la capa de Guards (FR-23-AC-02)","FR-23, FR-24","NFR-05","KPI-01","RSK-02","","",""
+"Story","US-08-03-BE","EPIC-08","[BE] Guards de roles y validación estricta de DTOs transversales","Scope (in): capa transversal de protección de rutas por rol (Guards) y validación estricta de DTOs en todos los endpoints, aplicable a los módulos del backend
+
+Scope (out): la lógica de negocio específica de cada módulo (la entregan los epics funcionales), sanitización de contenido del editor (US-03-02-BE)
+
+Traceability: FR-23, NFR-05, RSK-02, KPI-01","High","","backend","","","backend, risk-flagged","given: un usuario autenticado con el rol requerido | when: accede a una ruta protegida | then: el Guard de roles otorga acceso y la operación se ejecuta (FR-23-AC-02 lado permitido)
+given: una petición a una ruta protegida | when: el usuario no tiene el rol requerido o no presenta credenciales válidas | then: un Guard de roles deniega el acceso (FR-23-AC-02)
+given: un payload con campos ausentes, con tipos incorrectos o fuera de rango | when: se envía a cualquier endpoint | then: la validación estricta de DTOs lo rechaza con un mensaje de error claro
+given: la base de datos no responde durante una petición a una ruta protegida | when: se procesa la petición | then: la petición falla con error controlado sin exponer detalles internos del sistema","FR-23","NFR-05","KPI-01","RSK-02","","",""
+"Epic","EPIC-09","","Pie de página legal","Pie de página legal
+
+Entrega el pie de página global del sitio con información de copyright, enlaces legales (Términos y condiciones y Política de privacidad) y mapa/estructura básica del sitio, cumpliendo el requisito regulatorio del brief (§6.1) en todas las páginas.
+
+Goals: Cumplir el requisito regulatorio de enlaces legales en el pie de página (constraint regulatory del PRD)
+
+Scope (in): pie de página con copyright, enlaces legales y mapa del sitio en todas las páginas
+
+Scope (out): contenido legal completo de los documentos enlazados (no definido en el brief)
+
+Functional Requirements: FR-26 (Pie de página con información legal y mapa del sitio)
+
+Acceptance Criteria:
+- cualquier página muestra pie de página con copyright, enlaces a Términos y condiciones y Política de privacidad, y mapa básico del sitio (FR-26-AC-01)
+
+KPIs: KPI-01, KPI-02, KPI-03","Medium","","","","","epic","cualquier página muestra pie de página con copyright, enlaces a Términos y condiciones y Política de privacidad, y mapa básico del sitio (FR-26-AC-01)","","","KPI-01, KPI-02, KPI-03","","","XS",""
+"Story","US-09-01-FE","EPIC-09","[FE] Pie de página global con copyright, enlaces legales y mapa del sitio","Scope (in): pie de página global presente en todas las páginas del sitio con información de copyright, enlaces legales (Términos y condiciones y Política de privacidad) y mapa/estructura básica del sitio
+
+Scope (out): el contenido legal completo de los documentos enlazados (no definido en el brief), vistas privadas del Backoffice
+
+Traceability: FR-25, FR-26, NFR-04","Medium","","frontend","","","frontend","given: cualquier página del sitio | when: se renderiza el pie de página | then: muestra información de copyright, enlaces legales (Términos y condiciones, Política de privacidad) y mapa/estructura básica del sitio (FR-26-AC-01)
+given: el pie de página | when: se renderiza en desktop y en móvil | then: se adapta a cada viewport (Mobile-First) y todos sus textos y enlaces están en español (FR-25-AC-01)
+given: el pie de página es estático y no depende del backend | when: el backend no responde | then: el pie de página se renderiza igualmente en todas las páginas
+given: un enlace legal | when: se activa | then: navega a la sección o documento correspondiente del mapa del sitio","FR-25, FR-26","NFR-04","","","","",""

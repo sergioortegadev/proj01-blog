@@ -1,0 +1,11 @@
+2026-12-02T16:59:03Z phase: verify; stories: 33; spec: /Users/sergio.ortega/udemy-proy/sw-proj/proj01-blog/artifacts/outputs/product-delivery/architecture-compliance/COMPLIANCE-SPEC-proj-01.md
+2026-12-02T16:59:03Z   K01 [BLOCKER] PASS: Manifest parsed | 33 stories, 9 epic files; no file: []
+2026-12-02T16:59:03Z   K03 [BLOCKER] PASS: COMPLIANCE-SPEC exists | COMPLIANCE-SPEC-proj-01.md
+2026-12-02T16:59:03Z   K04 [BLOCKER] PASS: Every manifest story has a verdict in the COMPLIANCE-SPEC | 33/33; missing: []
+2026-12-02T16:59:03Z   K05 [BLOCKER] PASS: Section and tables agree | 
+2026-12-02T16:59:03Z   K11 [WARN] PASS: No story outside the manifest scope | []
+2026-12-02T16:59:03Z   K06 [BLOCKER] PASS: Declared counts equal derived counts | 
+2026-12-02T16:59:03Z   K07 [BLOCKER] PASS: Route and status follow the counts | 
+2026-12-02T16:59:03Z   K12 [INFO] PASS: Hash delta baseline | no previous lap recorded: delta unavailable, coverage still checked
+2026-12-02T16:59:03Z   K09 [WARN] PASS: AUDIT aggregate matches the SPEC | 
+2026-12-02T16:59:03Z   K10 [WARN] PASS: AUDIT coverage line matches the manifest | claims 'Coverage: 9/9 epic files; 33/33 stories'; manifest 9 files, 33 stories

@@ -1,0 +1,2 @@
+[app-executor] product-delivery/compliance-coverage-check app=compliance-coverage-check run=1796230743326-73yhem4h
+$ python3 "/Users/sergio.ortega/.ai_pods_stepwise/registry/apps/compliance-coverage-check/check_compliance_coverage.py" --user-stories "./artifacts/outputs/product-delivery/user-stories" --compliance "./artifacts/outputs/product-delivery/architecture-compliance" --story-scope "all" --phase verify --output "/Users/sergio.ortega/udemy-proy/sw-proj/proj01-blog/artifacts/outputs/product-delivery/architecture-compliance-coverage"

@@ -1,0 +1,19 @@
+{
+  "project_root": "/Users/sergio.ortega/udemy-proy/sw-proj/proj01-blog",
+  "scope": [
+    "artifacts/outputs/software-architecture/target-architecture"
+  ],
+  "files": {
+    "artifacts/outputs/software-architecture/target-architecture/ARCH-FOUNDATION-SPEC-proj-01-20261201.md": "36107010898b18e9d8749bafbdde979a60ed200d21a6ec72501b271d57939823",
+    "artifacts/outputs/software-architecture/target-architecture/ARCH-FOUNDATION-AUDIT-proj-01-20261201.md": "c98584898d5c88fb1f7a8527f5ea59ebef70517a766fc35961ef9c0e52591dd2",
+    "artifacts/outputs/software-architecture/target-architecture/_progress.json": "c2472d5285c16d5c496a5d7cb29e954419f37501bda70d880aa98c9bb6a9db7a",
+    "artifacts/outputs/software-architecture/target-architecture/services/svc-04-user-interactions.md": "9fe1a277f09c85ecf3bacc314de5bf389933ccd60611c63622286f196d7aff57",
+    "artifacts/outputs/software-architecture/target-architecture/services/svc-03-editorial-curation.md": "562d9104da43d88273bc7d1bf0fb70abac571567a117bfd51f14914a2f2adf64",
+    "artifacts/outputs/software-architecture/target-architecture/services/svc-06-media-storage.md": "dc1f6244ea3cbbb03ea11e113b076022800c88ed5c6b663f81b5d87d0e8bab86",
+    "artifacts/outputs/software-architecture/target-architecture/services/svc-01-identity-access-fe.md": "78272dc140788739294236b49d0bde4d0a95fc18084cdaa4a9a1479c55107f8a",
+    "artifacts/outputs/software-architecture/target-architecture/services/svc-02-content-authoring.md": "7215d9dfc449e1d2861bfb6d663b8fc020fc504989102cbf6abed2ab1d41ee64",
+    "artifacts/outputs/software-architecture/target-architecture/services/svc-01-identity-access.md": "696943a456a322de07bab6e701869403ed05eaf6318b0a54b0f8082f691108ee",
+    "artifacts/outputs/software-architecture/target-architecture/services/svc-05-public-discovery.md": "15b5baf08f5ca2fba69734412725304557b641a5fb3a2b8b3ff26a148c5891d9",
+    "artifacts/outputs/software-architecture/target-architecture/services/svc-07-platform-infrastructure.md": "0051c00d52b2b37deb53ca0bf390b9692d1755e6cb424b3a7f0859485c660abc"
+  }
+}

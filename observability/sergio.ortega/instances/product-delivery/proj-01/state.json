@@ -1,0 +1,940 @@
+{
+  "capability": {
+    "name": "product-delivery",
+    "version": "1.10.0",
+    "instance_id": "pro-20261202-708f6h",
+    "sdlc_phase": "development"
+  },
+  "session_name": "proj-01",
+  "status": "completed",
+  "current_step": "platform-export-validation",
+  "current_step_index": 6,
+  "started_at": "2026-12-02T14:23:34.100Z",
+  "steps": {
+    "backlog-story-generation": {
+      "status": "completed",
+      "notes": "",
+      "provider_session_latest": {
+        "executor": "coda",
+        "model": "globant_dgx/GLM-5.3-Flash",
+        "requested_model": "globant_dgx/GLM-5.3-Flash",
+        "assigned": true,
+        "session_id": "2d39efe4-ddc9-4fd7-b99b-fbc979361578",
+        "run_id": "1796225992175-khokn2y",
+        "captured_at": "2026-12-02T16:14:02.876Z"
+      },
+      "started_at": "2026-12-02T15:36:29.910Z",
+      "exec_log_latest_path": "/Users/sergio.ortega/udemy-proy/sw-proj/proj01-blog/workflow/instances/product-delivery/sessions/proj-01/agent-run/backlog-story-generation__1796225992175-khokn2y.log",
+      "exec_log_latest_run_id": "1796225992175-khokn2y",
+      "exec_log_latest_model": "globant_dgx/GLM-5.3-Flash",
+      "exec_log_latest_started_at": "2026-12-02T15:39:52.175Z",
+      "exec_log_latest_executor": "coda",
+      "exec_log_latest_session_resume": {
+        "resumed": true,
+        "provider_session_id": "2d39efe4-ddc9-4fd7-b99b-fbc979361578"
+      },
+      "outputs": {
+        "read_manifest_path": "./workflow/instances/product-delivery/sessions/proj-01/read-manifest-backlog-story-generation.json",
+        "user_stories_output_path": "./artifacts/outputs/product-delivery/user-stories",
+        "prototype_applicability": "APPLICABLE",
+        "story_quality_checklist_path": "./artifacts/outputs/product-delivery/user-stories/STORIES-AUDIT-proj-01.md"
+      },
+      "completed_at": "2026-12-02T16:14:02.902Z",
+      "completed_by_user": true,
+      "archetype": "generate",
+      "artifact_group_id": "e4d27f6f-b107-4266-959b-0b4261c098ef",
+      "open_questions_sidecar_missing": true,
+      "exec_log_latest_completed_at": "2026-12-02T16:14:02.876Z"
+    },
+    "compliance-coverage-precheck": {
+      "status": "completed",
+      "notes": "",
+      "started_at": "2026-12-02T16:14:02.963Z",
+      "exec_log_latest_path": "/Users/sergio.ortega/udemy-proy/sw-proj/proj01-blog/workflow/instances/product-delivery/sessions/proj-01/agent-run/compliance-coverage-precheck__1796228051446-8l8kc072.log",
+      "exec_log_latest_run_id": "1796228051446-8l8kc072",
+      "exec_log_latest_model": "anthropic/claude-sonnet-5",
+      "exec_log_latest_started_at": "2026-12-02T16:14:11.446Z",
+      "exec_log_latest_executor": "app",
+      "app_session": {
+        "app_id": "compliance-coverage-precheck",
+        "interaction": "headless",
+        "status": "completed",
+        "session_key": "1796228051446-8l8kc072",
+        "workspace_path": "/Users/sergio.ortega/udemy-proy/sw-proj/proj01-blog/workflow/instances/product-delivery/sessions/proj-01/app-sessions/compliance-coverage-precheck/round-0",
+        "staged_inputs": {
+          "user_stories_path": "./artifacts/outputs/product-delivery/user-stories",
+          "compliance_path": "./artifacts/outputs/product-delivery/architecture-compliance",
+          "story_scope": "all"
+        },
+        "started_at": "2026-12-02T16:14:11.446Z",
+        "headless_run_id": "1796228051446-8l8kc072",
+        "round": 0
+      },
+      "exec_log_latest_session_resume": {
+        "resumed": false,
+        "cold_reason": "first_run"
+      },
+      "open_questions_delivered_at": "2026-12-02T16:14:11.500Z",
+      "billing_state": "approved",
+      "completed_at": "2026-12-02T16:14:11.761Z",
+      "completed_by_user": true,
+      "outputs": {
+        "stories_precheck_verdict": "READY",
+        "stories_precheck_feedback": ""
+      },
+      "archetype": "review",
+      "exec_log_latest_completed_at": "2026-12-02T16:14:11.759Z"
+    },
+    "validating-architecture-compliance": {
+      "status": "completed",
+      "notes": "",
+      "started_at": "2026-12-02T16:14:11.763Z",
+      "exec_log_latest_path": "/Users/sergio.ortega/udemy-proy/sw-proj/proj01-blog/workflow/instances/product-delivery/sessions/proj-01/agent-run/validating-architecture-compliance__1796228069256-14cdonn2.log",
+      "exec_log_latest_run_id": "1796228069256-14cdonn2",
+      "exec_log_latest_model": "globant_dgx/GLM-5.3-Flash",
+      "exec_log_latest_started_at": "2026-12-02T16:14:29.256Z",
+      "exec_log_latest_executor": "coda",
+      "exec_log_latest_session_resume": {
+        "resumed": false,
+        "cold_reason": "first_run"
+      },
+      "provider_session_latest": {
+        "executor": "coda",
+        "model": "globant_dgx/GLM-5.3-Flash",
+        "requested_model": "globant_dgx/GLM-5.3-Flash",
+        "assigned": true,
+        "session_id": "8e524d3d-4b1a-489c-b8e1-8ca9a4d78a5a",
+        "run_id": "1796228069256-14cdonn2",
+        "captured_at": "2026-12-02T16:51:15.166Z"
+      },
+      "open_questions_delivered_at": "2026-12-02T16:14:29.280Z",
+      "outputs": {
+        "read_manifest_path": "./workflow/instances/product-delivery/sessions/proj-01/read-manifest-validating-architecture-compliance.json",
+        "compliance_output_path": "./artifacts/outputs/product-delivery/architecture-compliance",
+        "compliance_status": "PASSED",
+        "compliance_route": "PROCEED",
+        "approve_count": 33,
+        "return_to_product_count": 0,
+        "initiate_adr_count": 0,
+        "compliance_feedback": ""
+      },
+      "billing_state": "approved",
+      "completed_at": "2026-12-02T16:51:15.172Z",
+      "completed_by_user": true,
+      "archetype": "review",
+      "artifact_group_id": "ac21b3f8-430b-4175-9a98-69953eb03694",
+      "changed_files": [
+        {
+          "path": "artifacts/outputs/product-delivery/architecture-compliance/_progress.json",
+          "change": "added",
+          "after_hash": "530c71e13869fee216e35aea428ad4b02b24c7a3cd4560494b530ecb4c8f9260",
+          "preview": "+ {\n+   \"skill\": \"validating-architecture-compliance\",\n+   \"session_id\": \"proj-01\",\n+   \"status\": \"COMPLETED\",\n+   \"started_at\": \"2026-12-02T16:16:00Z\",\n+   \"completed_at\": \"2026-12-02T16:50:06Z\",\n+   \"skeleton_written\": true,\n+   \"sections\": {\n+     \"header\": \"complete\", \"stories_index\": \"complete\",\n+     \"per_story_evaluations\": \"complete\", \"gap_registry\": \"complete\",\n+     \"summary\": \"complete\"\n+   },\n+   \"stories_total\": 33,\n+   \"stories_evaluated\": 33,\n+   \"compliance_status\": \"PASSED\",\n+   \"compliance_route\": \"PROCEED\",\n+   \"verdicts\": {\"approve\": 33, \"return_to_product\": 0, \"initiate_adr\": 0}\n+ }\n  "
+        },
+        {
+          "path": "artifacts/outputs/product-delivery/architecture-compliance/COMPLIANCE-AUDIT-proj-01.md",
+          "change": "added",
+          "after_hash": "face6e076dbcd791307d0d3a1251a9b717c9a6f9a4de61bed120347be5a8b563",
+          "preview": "+ # COMPLIANCE-AUDIT — validating-architecture-compliance\n  \n+ session_id: proj-01\n+ mode: BUILD\n+ version: 1.0.0\n+ timestamp: 2026-12-02T16:16:00Z\n+ project_name: Project 01 - Blog\n+ \n+ ---\n+ \n+ ## VGT Aggregate\n+ \n+ | field | value |\n+ |---|---|\n+ | compliance_status | PASSED |\n+ | compliance_route | PROCEED |\n+ | approve_count | 33 |\n+ | return_to_product_count | 0 |\n+ | initiate_adr_count | 0 |\n+ \n+ ## Sources Referenced\n+ \n+ 1. **User Stories** — `artifacts/outputs/product-delivery/user-stories/` (STORIES-MANIFEST-proj-01.md + 9 epic files) — LOADED (9/9 files, 33/33 stories)\n+ 2. **Target Architecture** — mode: provided | files: `artifacts/outputs/software-architecture/target-architecture/` (ARCH-FOUNDATION-SPEC-proj-01-20261201.md, specs/units/unit-01..unit-10, services/svc-01..svc-07) — LOADED\n+ 3. **ADRs** — `artifacts/outputs/software-architecture/adrs/` (ADR-001..ADR-012) — LOADED\n+ 4. **PRD** — `artifacts/outputs/product-definition/prd/` (NFR provenance via stories' nfr_dod + UNIT-06) — LOADED (indirect, via stories and UNIT-06)\n+ 5. **Epics** — `artifacts/outputs/product-definition/epics/` (AC provenance via story traceability blocks) — LOADED (indirect)\n+ 6. **DTR** — `artifacts/outputs/software-architecture/dtr/DTR-proj-01.md` — LOADED; no tools in legacy/migrating state; no DTR observations\n+ \n+ ## COMPLIANCE_INDEX Summary\n+ \n+ - stories_total: 33 (from manifest story_map; 9 epic files)\n+ - stories_evaluated: 33 (fresh, BUILD mode; preserved_story_ids: 0)\n+ - verdicts: approve 33, return_to_product 0, initiate_adr 0\n+ - gaps_total: 0\n+ - gap_categories: {} (none)\n+ - arch_units_referenced (unique): UNIT-01..UNIT-06 via SPEC-01-01..06, SPEC-02-01..04, SPEC-03-01..07, SPEC-04-02/04-05, SPEC-05-01/05-02, SPEC-06-03; PAT-01-01..06, PAT-02-01..05, PAT-03-01..04, PAT-05-01/02\n+ - adrs_referenced (unique): ADR-001..ADR-008, ADR-010, ADR-011, ADR-012\n+ \n+ Coverage: 9/9 epic files; 33/33 stories\n+ \n+ ## DTR Observations\n+ \n+ Ninguna — el DTR no registra herramientas en estado legacy ni migrating.\n+ \n+ ## Decisions Made (CHANGE_LOG)\n+ \n+ - BUILD mode; no prior COMPLIANCE-SPEC artifacts existed in the output folder.\n+ - Authority guard: no gap rows were generated (0 gaps); no rewrites needed.\n+ - Decisión de accesibilidad aplicada: los stories FE declaran \"sin estándar de accesibilidad comprometido (OQ-e9c34972)\"; el operador decidió WCAG 2.1 nivel AA (OQ-e9c34972). Registrado como ajuste de DoD en las notas de cada story FE, no como gap: la arquitectura no fija controles de accesibilidad y la decisión no contradice ningún UNIT/ADR.\n+ - Decisión de latencia del buscador aplicada: NFR-01 como DoD con búsqueda en tiempo real percibida desde 3 caracteres, sin umbral de latencia comprometido (OQ-7e602052) — citado en US-06-03-FE.\n+ - Decisiones de capacidad (10000, OQ-a82971d8) y disponibilidad (98%, OQ-a6f5efd6) aplicadas como SLA externo; los derived-defaults internos de la arquitectura no se contradicen.\n+ - Búsqueda de decisiones previa a cada fila de open question: realizada contra context-pack/decisions.md (4 decisiones disponibles); ninguna pregunta nueva fue necesaria.\n+ \n+ ## Validation Results (Step 4)\n+ \n+ | # | Check | Result |\n+ |---|---|---|\n+ | 1 | Story Coverage (no pending) | PASS |\n+ | 2 | Six-Area Coverage (6a + 6b por story) | PASS (33/33 en ambas subáreas) |\n+ | 3 | Gap Citation Coverage | PASS (vacuo: 0 gaps) |\n+ | 4 | Story Trace Coverage | PASS (vacuo: 0 gaps) |\n+ | 5 | Authority Boundary | PASS |\n+ | 6 | Verdict Consistency | PASS (33 sin gaps → APPROVE) |\n+ | 7 | DTR Observations | PASS (sin herramientas legacy/migrating) |\n+ | 8 | Summary Math | PASS (33+0+0 == 33 == stories_total) |\n+ | 9 | ADR Cross-Reference | PASS (vacuo: 0 INITIATE_ADR) |\n+ | 10 | No Phantom References | PASS (verificación programática: 0 phantom; OQ citados existen en decisions.md o provienen de upstream) |\n+ | 11 | Manifest Coverage | PASS (9/9 epic files loaded; 33/33 stories con exactamente un veredicto) |\n+ \n+ ## Open Questions Registry\n+ \n+ (ninguna — esta corrida no levantó preguntas nuevas. Las decisiones OQ-a6f5efd6, OQ-7e602052, OQ-a82971d8 y OQ-e9c34972 se aplicaron citando su id, per §11.6.)\n+ "
+        },
+        {
+          "path": "artifacts/outputs/product-delivery/architecture-compliance/COMPLIANCE-SPEC-proj-01.md",
+          "change": "added",
+          "after_hash": "5c0309970e86dbbd779dd0a4e2da913457ae402b1da5c3a01148167b6facbdd7",
+          "preview": "+ # Sistema de Gestión de Blog (Headless CMS + SSR) — COMPLIANCE-SPEC\n  \n+ version: 1.0.0\n+ session_id: proj-01\n+ project_name: Project 01 - Blog\n+ mode: BUILD\n+ date: 2026-12-02\n+ language: es\n+ arch_source: provided\n+ compliance_status: PASSED\n+ compliance_route: PROCEED\n+ approve_count: 33\n+ return_to_product_count: 0\n+ initiate_adr_count: 0\n+ compliance_feedback: none\n+ \n+ ---\n+ \n+ ## Stories Index\n+ \n+ | story_id | epic | title | verdict |\n+ |---|---|---|---|\n+ | US-08-01-INFRA | EPIC-08 | Arranque dockerizado del stack completo en un solo comando | ✅ Approved |\n+ | US-08-02-BE | EPIC-08 | Estructura modular desacoplada del backend NestJS | ✅ Approved |\n+ | US-08-03-BE | EPIC-08 | Guards de roles y validación estricta de DTOs transversales | ✅ Approved |\n+ | US-01-01-BE | EPIC-01 | Inicio de sesión con JWT en cookies HTTP-only | ✅ Approved |\n+ | US-01-02-BE | EPIC-01 | Registro público con rol Reader por defecto | ✅ Approved |\n+ | US-01-03-BE | EPIC-01 | Seed idempotente del usuario administrador | ✅ Approved |\n+ | US-01-04-FE | EPIC-01 | Vistas de inicio de sesión y registro con guía de política de contraseñas | ✅ Approved |\n+ | US-01-05-BE | EPIC-01 | Gestión de perfil propio (datos, avatar y contraseña) | ✅ Approved |\n+ | US-01-06-FE | EPIC-01 | Vista Mi Perfil con edición de datos, avatar y contraseña | ✅ Approved |\n+ | US-07-01-BE | EPIC-07 | Subida y almacenamiento de imágenes vía StorageService con límite 2 MB | ✅ Approved |\n+ | US-03-01-BE | EPIC-03 | CRUD de artículos con ciclo de vida Draft/Published/Archived | ✅ Approved |\n+ | US-03-02-BE | EPIC-03 | Sanitización XSS del contenido del editor antes de persistir | ✅ Approved |\n+ | US-03-03-FE | EPIC-03 | Formulario de redacción con editor WYSIWYG | ✅ Approved |\n+ | US-03-04-FE | EPIC-03 | Consola de gestión de artículos con alcance por rol | ✅ Approved |\n+ | US-02-01-BE | EPIC-02 | API de administración de usuarios (listar, cambiar rol, activar/desactivar) | ✅ Approved |\n+ | US-02-02-FE | EPIC-02 | Vista de administración de usuarios con buscador y filtros | ✅ Approved |\n+ | US-04-01-BE | EPIC-04 | API de taxonomías (Categorías y Tags) con soft delete | ✅ Approved |\n+ | US-04-02-FE | EPIC-04 | Vistas de gestión de Categorías y Tags | ✅ Approved |\n+ | US-04-03-BE | EPIC-04 | Asignación de los 3 artículos destacados (featuredPosition) | ✅ Approved |\n+ | US-04-04-BE | EPIC-04 | Moderación de comentarios (responder y eliminar) | ✅ Approved |\n+ | US-05-01-BE | EPIC-05 | Likes con garantía de 1 por usuario | ✅ Approved |\n+ | US-05-02-BE | EPIC-05 | Favoritos con filtrado automático por estado | ✅ Approved |\n+ | US-05-02-FE | EPIC-05 | Lista de favoritos del usuario | ✅ Approved |\n+ | US-05-03-BE | EPIC-05 | Comentarios inmediatos con hilos de respuestas | ✅ Approved |\n+ | US-05-04-BE | EPIC-05 | Notificaciones internas con contador de no leídas | ✅ Approved |\n+ | US-05-04-FE | EPIC-05 | Campanita de notificaciones en la barra de navegación | ✅ Approved |\n+ | US-06-01-FE | EPIC-06 | Portada con destacados 70/15/15 y feed reciente | ✅ Approved |\n+ | US-06-02-FE | EPIC-06 | Listado paginado de artículos con filtros por Categoría y Tags | ✅ Approved |\n+ | US-06-03-FE | EPIC-06 | Buscador dinámico en la barra de navegación | ✅ Approved |\n+ | US-06-04-FE | EPIC-06 | Detalle de artículo público con like, favoritos y comentarios | ✅ Approved |\n+ | US-06-05-FE | EPIC-06 | Perfil público de creador | ✅ Approved |\n+ | US-06-06-FE | EPIC-06 | 404 para contenido no publicado | ✅ Approved |\n+ | US-09-01-FE | EPIC-09 | Pie de página global con copyright, enlaces legales y mapa del sitio | ✅ Approved |\n+ \n+ ---\n+ \n+ ## Per-Story Evaluations\n+ \n+ ## US-08-01-INFRA: Arranque dockerizado del stack completo en un solo comando\n+ \n+ **Compliance Status: ✅ Approved — Compliant with ASD**\n+ \n+ - Tecnología: Docker Compose 5.x con 4 servicios (mongodb, seed, backend, frontend) — exactamente la topología de SPEC-05-01 / ADR-010; sin componentes nuevos\n+ - Patrón: arranque en 1 comando `docker-compose up --build` con seed idempotente (KPI-03) — SPEC-05-01, PAT-05-01, PAT-05-02\n+ - Componente/servicio: capacidad transversal propiedad de SVC-07-BE (BC-07 Platform Infrastructure) — service_card SVC-07\n+ - Integraciones: sin integraciones externas nuevas; red interna de Compose (SPEC-01-03, ADR-011)\n+ - Datos: volúmenes persistentes para MongoDB e imágenes — SPEC-05-02, ADR-010, RSK-04\n+ - NFR 6a Performance: dimensionado para carga moderada; sin objetivo de capacidad comprometido (NFR-02, OQ-a82971d8) — SPEC-05-02 Escalado\n+ - NFR 6b Seguridad: credenciales semilla no expuestas en logs (US-08-01-AC-04) — SPEC-04-05, SPEC-03-07, RSK-03\n+ - Nota: disponibilidad 98% decidida por el operador (OQ-a6f5efd6) se aplica como objetivo del despliegue; el story no la contradice\n+ \n+ ## US-08-02-BE: Estructura modular desacoplada del backend NestJS\n+ \n+ **Compliance Status: ✅ Approved — Compliant with ASD**\n+ \n+ - Tecnología: NestJS 12.x con sistema de módulos y DI — ADR-001 technology_assignments (BC-01..BC-07)\n+ - Patrón: monolito modular, 1 módulo NestJS por bounded context (Auth, Users, Articles, Taxonomies, Comments, Notifications, Storage) — ADR-003, SPEC-02-01, PAT-01-03\n+ - Componente/servicio: esqueleto transversal propiedad de SVC-07-BE (Shared Kernel) — service_card SVC-07, PAT-01-03\n+ - Integraciones: sin dependencias circulares; direcciones conforme a SPEC-01-04 (matriz de comunicación)\n+ - Datos: colecciones por contexto propiedad exclusiva de cada módulo — SPEC-02-01, SPEC-02-02, PAT-02-01\n+ - NFR 6a Performance: sin impacto; error controlado ante BD caída (US-08-02-AC-02) — SPEC-01-06\n+ - NFR 6b Seguridad: Guards deniegan peticiones sin credenciales (US-08-02-AC-03) — SPEC-03-02, ADR-008\n+ \n+ ## US-08-03-BE: Guards de roles y validación estricta de DTOs transversales\n+ \n+ **Compliance Status: ✅ Approved — Compliant with ASD**\n+ \n+ - Tecnología: NestJS Guards + class-validator ValidationPipe global — ADR-008 technology_assignments (BC-07)\n+ - Patrón: seguridad transversal en 4 capas; Guards de roles jerárquicos Reader<Author<Editor<Admin — SPEC-03-02, PAT-03-01, PAT-03-03\n+ - Componente/servicio: capa transversal en BC-07 (BD-05) para que ningún módulo la duplique — service_card SVC-07, ADR-008\n+ - Integraciones: aplica a todos los endpoints /api/v1 — SPEC-01-01, ADR-006\n+ - Datos: sin cambio de modelo; validación de entrada antes de persistir — SPEC-02-01\n+ - NFR 6a Performance: validación en pipeline sin objetivo de latencia comprometido — SPEC-01-05\n+ - NFR 6b Seguridad: 100% de rutas protegidas y DTOs estrictos (NFR-05) — SPEC-03-02, SPEC-03-04, KPI-01\n+ \n+ ## US-01-01-BE: Inicio de sesión con JWT en cookies HTTP-only\n+ \n+ **Compliance Status: ✅ Approved — Compliant with ASD**\n+ \n+ - Tecnología: @nestjs/jwt + passport-jwt con cookies HTTP-only — ADR-007 technology_assignments (BC-01)\n+ - Patrón: sesión stateless con cookies HTTP-only access_token/refresh_token compatibles con SSR — SPEC-03-01, PAT-03-02, ADR-007\n+ - Componente/servicio: propiedad de SVC-01-BE (BC-01 Identity & Access) — service_card SVC-01, api_contract /api/v1/auth\n+ - Integraciones: Customer-Supplier upstream hacia SVC-02/03/04-BE y SVC-05-FE — SPEC-01-04\n+ - Datos: colecciones Account/Profile con email único — SPEC-02-02 (BC-01)\n+ - NFR 6a Performance: p99 < 200ms (Supporting) — SPEC-06-03, SPEC-04-02\n+ - NFR 6b Seguridad: hashing argon2id parámetros OWASP (ASM-03 resuelta, OQ-f7962195); denegación de cuenta Inactive — SPEC-03-01, SPEC-03-07\n+ \n+ ## US-01-02-BE: Registro público con rol Reader por defecto\n+ \n+ **Compliance Status: ✅ Approved — Compliant with ASD**\n+ \n+ - Tecnología: NestJS + class-validator para política de contraseñas en backend — ADR-001, ADR-006\n+ - Patrón: REST /api/v1/users registro público; rol Reader por defecto — SPEC-01-01, ADR-006, SPEC-03-01\n+ - Componente/servicio: propiedad de SVC-01-BE (BC-01) — service_card SVC-01, api_contract /api/v1/users\n+ - Integraciones: sin integraciones nuevas; endpoint público dentro del API — SPEC-01-03\n+ - Datos: colección Account con email único; rechazo de duplicados sin exponer datos — SPEC-02-02, PAT-02-05\n+ - NFR 6a Performance: p99 < 200ms (Supporting) — SPEC-06-03\n+ - NFR 6b Seguridad: política de contraseñas doble capa (FR-02); rol Reader por defecto (FR-03) — SPEC-03-01, SPEC-03-02\n+ \n+ ## US-01-03-BE: Seed idempotente del usuario administrador\n+ \n+ **Compliance Status: ✅ Approved — Compliant with ASD**\n+ \n+ - Tecnología: job de seed Node.js en Docker Compose — ADR-010 technology_assignments (contenedor seed)\n+ - Patrón: seed idempotente como job de inicialización — SPEC-05-01, PAT-05-02, ADR-010\n+ - Componente/servicio: SVC-07-BE orquesta; SVC-01-BE provee la lógica de creación del admin — service_card SVC-07, SVC-01\n+ - Integraciones: sin integraciones externas; ejecución en el arranque del stack — SPEC-05-01\n+ - Datos: colección Account; re-ejecución no duplica (idempotente) — SPEC-02-02, SPEC-05-02\n+ - NFR 6a Performance: arranque en 1 comando (KPI-03) — SPEC-05-01, KPI-03\n+ - NFR 6b Seguridad: credenciales semilla admin@correo.com/Pass1234! no expuestas en logs (US-01-03-AC-03) — SPEC-03-07, SPEC-04-05, RSK-03\n+ \n+ ## US-01-04-FE: Vistas de inicio de sesión y registro con guía de política de contraseñas\n+ \n+ **Compliance Status: ✅ Approved — Compliant with ASD**\n+ \n+ - Tecnología: Next.js 16.x App Router + Tailwind CSS 4.x — ADR-001 technology_assignments (BC-01 FE)\n+ - Patrón: vistas de autenticación del backoffice (SVC-01-FE) consumiendo auth con cookies HTTP-only — SPEC-01-03 (backoffice), PAT-01-01\n+ - Componente/servicio: propiedad de SVC-01-FE (BC-01) — service_card SVC-01 (horizontal_slicing FE)\n+ - Integraciones: SVC-01-FE -> SVC-01-BE REST/HTTP + cookies HTTP-only — SPEC-01-04\n+ - Datos: sin cambio de modelo; formularios sobre contratos existentes — SPEC-02-01\n+ - NFR 6a Performance: sin objetivo de latencia comprometido para vistas de backoffice — SPEC-01-05\n+ - NFR 6b Seguridad: validación de política en cliente (doble capa con backend) — SPEC-03-01, FR-02\n+ - Nota: accesibilidad — el story declara Mobile-First y español sin certificación formal (OQ-e9c34972); el operador decidió WCAG 2.1 AA (OQ-e9c34972), que eleva el esfuerzo de UI pero no contradice el diseño de arquitectura; se registra como ajuste de DoD cubierto por la decisión, no como gap\n+ \n+ ## US-01-05-BE: Gestión de perfil propio (datos, avatar y contraseña)\n+ \n+ **Compliance Status: ✅ Approved — Compliant with ASD**\n+ \n+ - Tecnología: NestJS + argon2id para cambio de contraseña — ADR-001, ADR-007\n+ - Patrón: REST /api/v1/profile (GET/PUT propio, cambio de contraseña) — SPEC-01-01, ADR-006\n+ - Componente/servicio: propiedad de SVC-01-BE (BC-01) — service_card SVC-01, api_contract /api/v1/profile\n+ - Integraciones: avatar vía StorageService OHS de SVC-06-BE — SPEC-02-04, PAT-01-02, ADR-012\n+ - Datos: colección Profile (firstName, lastName, bio, avatarUrl); límite 2 MB — SPEC-02-02, SPEC-02-04\n+ - NFR 6a Performance: p99 < 200ms (Supporting) — SPEC-06-03\n+ - NFR 6b Seguridad: hashing argon2id; Guards deniegan peticiones sin sesión (US-01-05-AC-03) — SPEC-03-01, SPEC-03-02; límite 2 MB avatar — SPEC-03-05, NFR-06\n+ \n+ ## US-01-06-FE: Vista Mi Perfil con edición de datos, avatar y contraseña\n+ \n+ **Compliance Status: ✅ Approved — Compliant with ASD**\n+ \n+ - Tecnología: Next.js 16.x App Router + Tailwind CSS 4.x — ADR-001 (BC-01 FE)\n+ - Patrón: vista de perfil propio del backoffice (SVC-01-FE) — SPEC-01-03 (backoffice), PAT-01-01\n+ - Componente/servicio: propiedad de SVC-01-FE (BC-01) — service_card SVC-01 (horizontal_slicing FE)\n+ - Integraciones: SVC-01-FE -> SVC-01-BE REST/HTTP + cookies; subida de avatar vía OHS — SPEC-01-04, SPEC-02-04\n+ - Datos: sin cambio de modelo; validación de 2 MB en cliente antes de subir — SPEC-02-04, SPEC-03-05\n+ - NFR 6a Performance: sin objetivo de latencia comprometido para backoffice — SPEC-01-05\n+ - NFR 6b Seguridad: validación de política de contraseñas en cliente (doble capa) — SPEC-03-01, FR-02\n+ - Nota: accesibilidad WCAG 2.1 AA decidida por el operador (OQ-e9c34972) — ajuste de DoD aplicado, no un gap de arquitectura\n+ \n+ ## US-07-01-BE: Subida y almacenamiento de imágenes vía StorageService con límite 2 MB\n+ \n+ **Compliance Status: ✅ Approved — Compliant with ASD**\n+ \n+ - Tecnología: NestJS + multer fileFilter + validación MIME; almacenamiento local en volumen Docker — ADR-008, ADR-010, ADR-012\n+ - Patrón: StorageService como Open Host Service (Adapter/Strategy) — SPEC-02-04, PAT-01-02, PAT-02-04, ADR-012\n+ - Componente/servicio: propiedad de SVC-06-BE (BC-06 Media Storage) — service_card SVC-06, api_contract /api/v1/images\n+ - Integraciones: OHS hacia SVC-02-BE (editor/portada) y SVC-01-BE (avatar) — SPEC-01-04, ADR-012\n+ - Datos: colección de metadatos de imagen en BC-06; binario en /images/YYYY/MM/DD/<uuid>.<ext> — SPEC-02-02 (BC-06), SPEC-02-04, LIT-10\n+ - NFR 6a Performance: 1K TPS (Generic); límite 2 MB acota el payload — SPEC-06-03, SPEC-04-02\n+ - NFR 6b Seguridad: validación MIME + 2 MB en 100% de subidas (KPI-02); rechazo 400/413 — SPEC-03-05, ADR-008, NFR-06\n+ - Nota: RSK-04 mitigado por volúmenes persistentes + abstracción S3 futura — SPEC-05-02, RSK-04\n+ \n+ ## US-03-01-BE: CRUD de artículos con ciclo de vida Draft/Published/Archived\n+ \n+ **Compliance Status: ✅ Approved — Compliant with ASD**\n+ \n+ - Tecnología: NestJS + MongoDB/Mongoose — ADR-001, ADR-005\n+ - Patrón: REST /api/v1/articles CRUD + transiciones de estado; eventos de dominio in-process (ArticleCreated/Published/Archived) — SPEC-01-01, SPEC-01-02, ADR-004\n+ - Componente/servicio: propiedad de SVC-02-BE (BC-02 Content Authoring, Core) — service_card SVC-02\n+ - Integraciones: SVC-02-BE -> SVC-01-BE (identidad) y SVC-06-BE (imágenes OHS) — SPEC-01-04\n+ - Datos: colección Article con slug único, índice por estado/fecha, soft delete isActive — SPEC-02-02 (BC-02), PAT-02-02, PAT-02-05\n+ - NFR 6a Performance: p99 < 100ms (Core) — SPEC-06-03, SPEC-04-02\n+ - NFR 6b Seguridad: alcance por rol (Author propio; Editor/Admin total) vía Guards — SPEC-03-02, FR-08; slug duplicado rechazado por DTO — SPEC-03-04\n+ \n+ ## US-03-02-BE: Sanitización XSS del contenido del editor antes de persistir\n+ \n+ **Compliance Status: ✅ Approved — Compliant with ASD**\n+ \n+ - Tecnología: sanitize-html 2.x en el pipeline de guardado — ADR-008 technology_assignments (BC-07)\n+ - Patrón: sanitización antes de persistir (SanitizationPipeline) — SPEC-03-03, PAT-03-04, PAT-03-01\n+ - Componente/servicio: control transversal en BC-07 aplicado al pipeline de SVC-02-BE — service_card SVC-02, SVC-07, ADR-008\n+ - Integraciones: sin integraciones nuevas; punto de control interno del pipeline de guardado — SPEC-03-03\n+ - Datos: ningún contenido sin sanitizar toca la colección Article — SPEC-02-01, PAT-03-04\n+ - NFR 6a Performance: sanitización en pipeline de guardado dentro del objetivo Core p99 < 100ms — SPEC-06-03\n+ - NFR 6b Seguridad: cobertura 100% verificada por pruebas automatizadas (KPI-01); whitelist sincronizada con el editor (EA-04, OQ-52dc6792) — SPEC-03-03, RSK-03-01\n+ \n+ ## US-03-03-FE: Formulario de redacción con editor WYSIWYG\n+ \n+ **Compliance Status: ✅ Approved — Compliant with ASD**\n+ \n+ - Tecnología: Next.js 16.x + Tailwind CSS 4.x; editor WYSIWYG como componente de la UI — ADR-001 (BC-02 UI entregada con el frontend)\n+ - Patrón: formulario de redacción del backoffice consumiendo /api/v1/articles — SPEC-01-01, PAT-01-01\n+ - Componente/servicio: la UI de redacción se entrega con el frontend; el slice BE es de SVC-02-BE — service_card SVC-02 (horizontal_slicing nota)\n+ - Integraciones: subida de imágenes desde el editor vía OHS de SVC-06-BE — SPEC-01-04, SPEC-02-04\n+ - Datos: sin cambio de modelo; campos según LIT-23 — SPEC-02-02\n+ - NFR 6a Performance: sin objetivo de latencia comprometido para backoffice — SPEC-01-05\n+ - NFR 6b Seguridad: la sanitización definitiva ocurre en backend (el cliente nunca es la única capa) — SPEC-03-03, ADR-008 (prohibited: confiar en sanitización del cliente); validación 2 MB en cliente — SPEC-03-05\n+ - Nota: accesibilidad WCAG 2.1 AA decidida por el operador (OQ-e9c34972) — ajuste de DoD aplicado, no un gap de arquitectura\n+ \n+ ## US-03-04-FE: Consola de gestión de artículos con alcance por rol\n+ \n+ **Compliance Status: ✅ Approved — Compliant with ASD**\n+ \n+ - Tecnología: Next.js 16.x + Tailwind CSS 4.x — ADR-001\n+ - Patrón: consola de gestión del backoffice con acciones rápidas sobre /api/v1/articles — SPEC-01-01, PAT-01-01\n+ - Componente/servicio: UI entregada con el frontend; permisos aplicados por SVC-02-BE — service_card SVC-02, SPEC-03-02\n+ - Integraciones: SVC-01-FE -> SVC-02-BE REST/HTTP + cookies — SPEC-01-04\n+ - Datos: listado sobre colección Article con filtros por estado — SPEC-02-02 (BC-02)\n+ - NFR 6a Performance: sin objetivo de latencia comprometido para backoffice — SPEC-01-05\n+ - NFR 6b Seguridad: alcance por rol (Author propio; Editor/Admin total) — SPEC-03-02, FR-08; soft delete — PAT-02-02\n+ - Nota: accesibilidad WCAG 2.1 AA decidida por el operador (OQ-e9c34972) — ajuste de DoD aplicado, no un gap de arquitectura\n+ \n+ ## US-02-01-BE: API de administración de usuarios (listar, cambiar rol, activar/desactivar)\n+ \n+ **Compliance Status: ✅ Approved — Compliant with ASD**\n+ \n+ - Tecnología: NestJS + MongoDB/Mongoose — ADR-001, ADR-005\n+ - Patrón: REST /api/v1/admin/users (listar, cambiar rol, activar/desactivar) — SPEC-01-01, ADR-006\n+ - Componente/servicio: propiedad de SVC-01-BE (BC-01) — service_card SVC-01, api_contract /api/v1/admin/users\n+ - Integraciones: sin integraciones nuevas; solo Admin (Guard de roles) — SPEC-01-03, SPEC-03-02\n+ - Datos: colección Account con role/status; soft delete de cuentas — SPEC-02-02 (BC-01), PAT-02-02\n+ - NFR 6a Performance: p99 < 200ms (Supporting) — SPEC-06-03\n+ - NFR 6b Seguridad: solo Admin lista, cambia rol, desactiva/reactiva (FR-05) — SPEC-03-02; validación estricta de enum de rol/estado — SPEC-03-04\n+ \n+ ## US-02-02-FE: Vista de administración de usuarios con buscador y filtros\n+ \n+ **Compliance Status: ✅ Approved — Compliant with ASD**\n+ \n+ - Tecnología: Next.js 16.x + Tailwind CSS 4.x — ADR-001\n+ - Patrón: vista de administración del backoffice (SVC-01-FE) — SPEC-01-03 (backoffice), PAT-01-01\n+ - Componente/servicio: propiedad de SVC-01-FE (BC-01) — service_card SVC-01 (horizontal_slicing FE)\n+ - Integraciones: SVC-01-FE -> SVC-01-BE REST/HTTP + cookies — SPEC-01-04\n+ - Datos: listado/filtros sobre contratos existentes de /api/v1/admin/users — SPEC-02-01\n+ - NFR 6a Performance: sin objetivo de latencia comprometido para backoffice — SPEC-01-05\n+ - NFR 6b Seguridad: acceso denegado sin rol Admin (US-02-02-AC-04) — SPEC-03-02\n+ - Nota: accesibilidad WCAG 2.1 AA decidida por el operador (OQ-e9c34972) — ajuste de DoD aplicado, no un gap de arquitectura\n+ \n+ ## US-04-01-BE: API de taxonomías (Categorías y Tags) con soft delete\n+ \n+ **Compliance Status: ✅ Approved — Compliant with ASD**\n+ \n+ - Tecnología: NestJS + MongoDB/Mongoose — ADR-001, ADR-005\n+ - Patrón: REST /api/v1/categories, /api/v1/tags CRUD con slug único — SPEC-01-01, ADR-006\n+ - Componente/servicio: propiedad de SVC-03-BE (BC-03 Editorial Curation) — service_card SVC-03, api_contract\n+ - Integraciones: sin integraciones nuevas; consumo por Editor/Admin — SPEC-01-04\n+ - Datos: colecciones Taxonomy (Category, Tag) con slug único; soft delete isActive — SPEC-02-02 (BC-03), PAT-02-02, PAT-02-05\n+ - NFR 6a Performance: p99 < 200ms (Supporting) — SPEC-06-03\n+ - NFR 6b Seguridad: solo Editor/Admin gestionan taxonomías (Guard) — SPEC-03-02, FR-10\n+ \n+ ## US-04-02-FE: Vistas de gestión de Categorías y Tags\n+ \n+ **Compliance Status: ✅ Approved — Compliant with ASD**\n+ \n+ - Tecnología: Next.js 16.x + Tailwind CSS 4.x — ADR-001\n+ - Patrón: vistas de gestión del backoffice consumiendo /api/v1/categories y /api/v1/tags — SPEC-01-01, PAT-01-01\n+ - Componente/servicio: UI entregada con el frontend; lógica en SVC-03-BE — service_card SVC-03\n+ - Integraciones: backoffice -> SVC-03-BE REST/HTTP + cookies — SPEC-01-04\n+ - Datos: CRUD sobre colecciones Taxonomy con soft delete — SPEC-02-02 (BC-03), PAT-02-02\n+ - NFR 6a Performance: sin objetivo de latencia comprometido para backoffice — SPEC-01-05\n+ - NFR 6b Seguridad: acceso denegado sin rol Editor/Admin — SPEC-03-02\n+ - Nota: accesibilidad WCAG 2.1 AA decidida por el operador (OQ-e9c34972) — ajuste de DoD aplicado, no un gap de arquitectura\n+ \n+ ## US-04-03-BE: Asignación de los 3 artículos destacados (featuredPosition)\n+ \n+ **Compliance Status: ✅ Approved — Compliant with ASD**\n+ \n+ - Tecnología: NestJS + MongoDB/Mongoose — ADR-001, ADR-005\n+ - Patrón: REST /api/v1/featured (GET/PUT selección de destacados); evento FeaturedSelectionChanged in-process — SPEC-01-01, SPEC-01-02, ADR-004\n+ - Componente/servicio: propiedad de SVC-03-BE (BC-03) — service_card SVC-03, api_contract /api/v1/featured\n+ - Integraciones: SVC-03-BE consume estado de artículos de SVC-02-BE (evento in-process + REST) — SPEC-01-04\n+ - Datos: featuredPosition sobre artículos Published; índice parcial {featuredPosition: 1}; exactly 3 (validación de dominio) — SPEC-02-02 (BC-03), SPEC-02-03, ADR-005\n+ - NFR 6a Performance: p99 < 200ms (Supporting) — SPEC-06-03\n+ - NFR 6b Seguridad: solo Editor/Admin asignan destacados (FR-09) — SPEC-03-02; rechazo de posiciones duplicadas/fuera de 1/2/3 — SPEC-02-03 (garantías)\n+ \n+ ## US-04-04-BE: Moderación de comentarios (responder y eliminar)\n+ \n+ **Compliance Status: ✅ Approved — Compliant with ASD**\n+ \n+ - Tecnología: NestJS + MongoDB/Mongoose — ADR-001, ADR-005\n+ - Patrón: REST /api/v1/moderation (responder/eliminar); contrato de moderación sin duplicar el agregado Comment (BD-03) — SPEC-01-01, service_card SVC-03, ADR-003 (prohibited: duplicar Comment)\n+ - Componente/servicio: propiedad de SVC-03-BE (BC-03) vía contrato con SVC-04-BE — service_card SVC-03, SVC-04\n+ - Integraciones: SVC-03-BE -> SVC-04-BE REST (contrato de moderación, Strong, solo Timeout) — SPEC-01-04, SPEC-01-06\n+ - Datos: moderación opera sobre colección Comment (soft delete) sin duplicar el agregado — SPEC-02-02 (BC-04), BD-03, PAT-02-02\n+ - NFR 6a Performance: p99 < 200ms (Supporting) — SPEC-06-03\n+ - NFR 6b Seguridad: Author/Editor/Admin moderan (FR-14); mitigación de RSK-01 — SPEC-03-02, RSK-01\n+ \n+ ## US-05-01-BE: Likes con garantía de 1 por usuario\n+ \n+ **Compliance Status: ✅ Approved — Compliant with ASD**\n+ \n+ - Tecnología: NestJS + MongoDB/Mongoose — ADR-001, ADR-005\n+ - Patrón: REST /api/v1/articles/{id}/likes (POST/DELETE) — SPEC-01-01, ADR-006\n+ - Componente/servicio: propiedad de SVC-04-BE (BC-04 User Interactions) — service_card SVC-04, api_contract\n+ - Integraciones: SVC-04-BE -> SVC-02-BE (solo Published, evento in-process + REST) y SVC-01-BE (identidad) — SPEC-01-04\n+ - Datos: colección intermedia Like con índice único {user, article} — garantía de 1 like por usuario a nivel de store (ASM-04 resuelta por ADR-005; OQ-2367b845) — SPEC-02-02 (BC-04), PAT-02-05, ADR-005 (prohibited: array embebido)\n+ - NFR 6a Performance: p99 < 200ms (Supporting) — SPEC-06-03\n+ - NFR 6b Seguridad: interacciones solo usuarios autenticados (FR-11) — SPEC-03-02; rechazo de like sobre artículo no Published — SPEC-02-03 (garantías)\n+ \n+ ## US-05-02-BE: Favoritos con filtrado automático por estado\n+ \n+ **Compliance Status: ✅ Approved — Compliant with ASD**\n+ \n+ - Tecnología: NestJS + MongoDB/Mongoose — ADR-001, ADR-005\n+ - Patrón: REST /api/v1/favorites (GET/POST/DELETE) — SPEC-01-01, ADR-006\n+ - Componente/servicio: propiedad de SVC-04-BE (BC-04) — service_card SVC-04, api_contract /api/v1/favorites\n+ - Integraciones: SVC-04-BE -> SVC-02-BE (evento ArticlePublished/Archived para filtrado eventual) — SPEC-01-04, SPEC-01-02\n+ - Datos: colección Favorite ({user, article}); filtrado por estado del artículo (consistencia eventual aceptada, BD-02) — SPEC-02-02 (BC-04), SPEC-02-03\n+ - NFR 6a Performance: p99 < 200ms (Supporting); filtrado eventual p99 < 200ms — SPEC-06-03, SPEC-01-05\n+ - NFR 6b Seguridad: favoritos solo usuarios autenticados (FR-12) — SPEC-03-02\n+ \n+ ## US-05-02-FE: Lista de favoritos del usuario\n+ \n+ **Compliance Status: ✅ Approved — Compliant with ASD**\n+ \n+ - Tecnología: Next.js 16.x + Tailwind CSS 4.x — ADR-001\n+ - Patrón: vista autenticada del backoffice consumiendo /api/v1/favorites — SPEC-01-01, PAT-01-01\n+ - Componente/servicio: UI entregada con el frontend; lógica en SVC-04-BE — service_card SVC-04\n+ - Integraciones: backoffice -> SVC-04-BE REST/HTTP + cookies — SPEC-01-04\n+ - Datos: listado sobre read model de favoritos con filtrado por estado — SPEC-02-03, SPEC-01-05\n+ - NFR 6a Performance: sin objetivo de latencia comprometido para backoffice — SPEC-01-05\n+ - NFR 6b Seguridad: acceso sin sesión redirige a login (US-05-02-AC-04) — SPEC-03-02\n+ - Nota: accesibilidad WCAG 2.1 AA decidida por el operador (OQ-e9c34972) — ajuste de DoD aplicado, no un gap de arquitectura\n+ \n+ ## US-05-03-BE: Comentarios inmediatos con hilos de respuestas\n+ \n+ **Compliance Status: ✅ Approved — Compliant with ASD**\n+ \n+ - Tecnología: NestJS + MongoDB/Mongoose — ADR-001, ADR-005\n+ - Patrón: REST /api/v1/comments (POST con parentComment, GET por artículo) — SPEC-01-01, ADR-006\n+ - Componente/servicio: propiedad de SVC-04-BE (BC-04) — service_card SVC-04, api_contract /api/v1/comments\n+ - Integraciones: evento CommentCreated in-process hacia notificaciones — SPEC-01-02, SPEC-01-04\n+ - Datos: colección Comment con parentComment opcional para hilos; soft delete — SPEC-02-02 (BC-04), PAT-02-02\n+ - NFR 6a Performance: p99 < 200ms (Supporting) — SPEC-06-03\n+ - NFR 6b Seguridad: comentarios solo autenticados y sobre artículos Published (FR-13) — SPEC-03-02, SPEC-02-03; moderación posterior como mitigación de RSK-01 — RSK-01, SPEC-03-02\n+ \n+ ## US-05-04-BE: Notificaciones internas con contador de no leídas\n+ \n+ **Compliance Status: ✅ Approved — Compliant with ASD**\n+ \n+ - Tecnología: NestJS + EventEmitter2 (in-process) — ADR-004 technology_assignments (BC-04)\n+ - Patrón: eventos in-process CommentCreated -> NotificationCreated; sin broker externo ni WebSockets (polling/SSR para la campanita) — SPEC-01-02, PAT-01-05, ADR-004 (prohibited: WebSockets)\n+ - Componente/servicio: propiedad de SVC-04-BE (BC-04) — service_card SVC-04, api_contract /api/v1/notifications\n+ - Integraciones: consumidor del evento CommentCreated de SVC-04-BE; sin canales externos — SPEC-01-02, SPEC-01-04\n+ - Datos: colección Notification (recipient, type, referenceId, message, isRead) — SPEC-02-02 (BC-04), LIT-25\n+ - NFR 6a Performance: p99 < 200ms (Supporting); fallo de notificación no bloquea el comentario (US-05-04-AC-04) — SPEC-06-03, SPEC-01-06\n+ - NFR 6b Seguridad: cada usuario solo accede a sus propias notificaciones (US-05-04-AC-03) — SPEC-03-02; notificación inmediata como mitigación de RSK-01 — RSK-01\n+ \n+ ## US-05-04-FE: Campanita de notificaciones en la barra de navegación\n+ \n+ **Compliance Status: ✅ Approved — Compliant with ASD**\n+ \n+ - Tecnología: Next.js 16.x + Tailwind CSS 4.x — ADR-001\n+ - Patrón: campanita refrescada por polling/SSR, no WebSockets (tiempo real estricto no requerido) — ADR-004 (prohibited: WebSockets), PAT-01-01\n+ - Componente/servicio: UI entregada con el frontend; contador vía /api/v1/notifications — service_card SVC-04\n+ - Integraciones: backoffice -> SVC-04-BE REST/HTTP + cookies — SPEC-01-04\n+ - Datos: contador de no leídas sobre colección Notification — SPEC-02-02 (BC-04)\n+ - NFR 6a Performance: sin objetivo de latencia comprometido; polling compatible con el modelo de consistencia — SPEC-01-05\n+ - NFR 6b Seguridad: campanita oculta o redirige sin sesión (US-05-04-AC-04) — SPEC-03-02\n+ - Nota: accesibilidad WCAG 2.1 AA decidida por el operador (OQ-e9c34972) — ajuste de DoD aplicado, no un gap de arquitectura\n+ \n+ ## US-06-01-FE: Portada con destacados 70/15/15 y feed reciente\n+ \n+ **Compliance Status: ✅ Approved — Compliant with ASD**\n+ \n+ - Tecnología: Next.js 16.x App Router SSR + Tailwind CSS 4.x — ADR-001 (BC-05)\n+ - Patrón: SSR como BFF de lectura consumiendo read models (CQRS-lite) — SPEC-01-03, PAT-01-04, PAT-01-06, ADR-002\n+ - Componente/servicio: propiedad de SVC-05-FE (BC-05 Public Discovery, Core) — service_card SVC-05, ruta SSR /\n+ - Integraciones: SVC-05-FE -> SVC-02/03-BE read models REST (destacados vía evento -> read model) — SPEC-01-04, SPEC-01-02\n+ - Datos: read models de solo lectura; sin duplicar el agregado Article (BD-02) — SPEC-02-01, PAT-02-03\n+ - NFR 6a Performance: p99 < 100ms (Core); destacados eventuales p99 < 200ms — SPEC-06-03, SPEC-01-05\n+ - NFR 6b Seguridad: solo Published visible (LIT-16); estado vacío sin destacados — SPEC-02-03 (garantías), LIT-16\n+ - Nota: accesibilidad WCAG 2.1 AA decidida por el operador (OQ-e9c34972) — ajuste de DoD aplicado, no un gap de arquitectura\n+ \n+ ## US-06-02-FE: Listado paginado de artículos con filtros por Categoría y Tags\n+ \n+ **Compliance Status: ✅ Approved — Compliant with ASD**\n+ \n+ - Tecnología: Next.js 16.x App Router SSR + Tailwind CSS 4.x — ADR-001 (BC-05)\n+ - Patrón: listado SSR /articulos con paginación por query string y filtros por categoría/tag — SPEC-01-01 (paginación por query string), PAT-01-06, ADR-006\n+ - Componente/servicio: propiedad de SVC-05-FE (BC-05, Core) — service_card SVC-05, ruta SSR /articulos\n+ - Integraciones: SVC-05-FE -> SVC-02-BE read models REST con 404 fallback — SPEC-01-04, SPEC-01-06\n+ - Datos: read models de solo lectura; índice por estado y fecha para listado — SPEC-02-02 (BC-02), PAT-02-03\n+ - NFR 6a Performance: p99 < 100ms (Core) — SPEC-06-03\n+ - NFR 6b Seguridad: solo Published visible (LIT-16) — SPEC-02-03 (garantías)\n+ - Nota: accesibilidad WCAG 2.1 AA decidida por el operador (OQ-e9c34972) — ajuste de DoD aplicado, no un gap de arquitectura\n+ \n+ ## US-06-03-FE: Buscador dinámico en la barra de navegación\n+ \n+ **Compliance Status: ✅ Approved — Compliant with ASD**\n+ \n+ - Tecnología: Next.js 16.x App Router SSR + Tailwind CSS 4.x — ADR-001 (BC-05)\n+ - Patrón: buscador dinámico en la barra de navegación; resultados vía read models REST — SPEC-01-03, PAT-01-06, ADR-002\n+ - Componente/servicio: propiedad de SVC-05-FE (BC-05, Core) — service_card SVC-05, ruta SSR /buscar\n+ - Integraciones: SVC-05-FE -> SVC-02-BE read models REST (búsqueda) — SPEC-01-04\n+ - Datos: búsqueda sobre read models de artículos Published; índice por estado/fecha — SPEC-02-02 (BC-02), PAT-02-03\n+ - NFR 6a Performance: búsqueda en tiempo real percibida desde 3 caracteres, sin umbral de latencia comprometido ni SLA de latencia (NFR-01 como DoD, OQ-7e602052) — SPEC-04-02 (SVC-05-FE), RSK-01-01\n+ - NFR 6b Seguridad: solo Published en resultados (LIT-16) — SPEC-02-03 (garantías)\n+ - Nota: accesibilidad WCAG 2.1 AA decidida por el operador (OQ-e9c34972) — ajuste de DoD aplicado, no un gap de arquitectura\n+ \n+ ## US-06-04-FE: Detalle de artículo público con like, favoritos y comentarios\n+ \n+ **Compliance Status: ✅ Approved — Compliant with ASD**\n+ \n+ - Tecnología: Next.js 16.x App Router SSR + Tailwind CSS 4.x — ADR-001 (BC-05)\n+ - Patrón: detalle SSR /articulos/{slug} con interacciones vía REST autenticado — SPEC-01-03, PAT-01-06, ADR-006\n+ - Componente/servicio: propiedad de SVC-05-FE (BC-05, Core); interacciones en SVC-04-BE — service_card SVC-05, SVC-04\n+ - Integraciones: SVC-05-FE -> SVC-02/04-BE read models + interacciones REST — SPEC-01-04\n+ - Datos: read model del artículo; likes/favoritos/comentarios sobre colecciones de BC-04 — SPEC-02-02 (BC-04), PAT-02-03\n+ - NFR 6a Performance: p99 < 100ms (Core) — SPEC-06-03\n+ - NFR 6b Seguridad: interacciones solo con sesión (solicitud de login sin sesión, US-06-04-AC-03) — SPEC-03-02; solo Published visible (LIT-16) — SPEC-02-03\n+ - Nota: accesibilidad WCAG 2.1 AA decidida por el operador (OQ-e9c34972) — ajuste de DoD aplicado, no un gap de arquitectura\n+ \n+ ## US-06-05-FE: Perfil público de creador\n+ \n+ **Compliance Status: ✅ Approved — Compliant with ASD**\n+ \n+ - Tecnología: Next.js 16.x App Router SSR + Tailwind CSS 4.x — ADR-001 (BC-05)\n+ - Patrón: perfil público SSR /autores/{slug} consumiendo read models — SPEC-01-03, PAT-01-06, ADR-002\n+ - Componente/servicio: propiedad de SVC-05-FE (BC-05, Core) — service_card SVC-05, ruta SSR /autores/{slug}\n+ - Integraciones: SVC-05-FE -> SVC-01-BE (perfil) y SVC-02-BE (artículos Published) REST — SPEC-01-04\n+ - Datos: read models de perfil y artículos publicados; sin estado propio — SPEC-02-01, PAT-02-03\n+ - NFR 6a Performance: p99 < 100ms (Core) — SPEC-06-03\n+ - NFR 6b Seguridad: solo datos públicos del perfil (foto, nombre, bio, artículos Published) — SPEC-02-03 (garantías), FR-17\n+ - Nota: accesibilidad WCAG 2.1 AA decidida por el operador (OQ-e9c34972) — ajuste de DoD aplicado, no un gap de arquitectura\n+ \n+ ## US-06-06-FE: 404 para contenido no publicado\n+ \n+ **Compliance Status: ✅ Approved — Compliant with ASD**\n+ \n+ - Tecnología: Next.js 16.x App Router SSR — ADR-001 (BC-05)\n+ - Patrón: 404 fallback en read models de SVC-05-FE para contenido no publicado — SPEC-01-06 (fallback_ssr), PAT-01-06, LIT-17\n+ - Componente/servicio: propiedad de SVC-05-FE (BC-05, Core) — service_card SVC-05\n+ - Integraciones: SVC-05-FE -> SVC-02-BE read models con 404 fallback — SPEC-01-04, SPEC-01-06\n+ - Datos: visibilidad solo Published (isActive: true) garantizada en el modelo — SPEC-02-03 (garantías), LIT-16\n+ - NFR 6a Performance: p99 < 100ms (Core); 404 fallback dentro del path de lectura — SPEC-06-03, SPEC-01-05\n+ - NFR 6b Seguridad: 404 para Draft/Archived/eliminados evita exposición de contenido no publicado (LIT-17) — SPEC-02-03, LIT-17\n+ - Nota: accesibilidad WCAG 2.1 AA decidida por el operador (OQ-e9c34972) — ajuste de DoD aplicado, no un gap de arquitectura\n+ \n+ ## US-09-01-FE: Pie de página global con copyright, enlaces legales y mapa del sitio\n+ \n+ **Compliance Status: ✅ Approved — Compliant with ASD**\n+ \n+ - Tecnología: Next.js 16.x App Router SSR + Tailwind CSS 4.x — ADR-001 (BC-05)\n+ - Patrón: componente estático del sitio público SSR (SVC-05-FE, footer) — SPEC-01-03, PAT-01-06; fase Polish del roadmap — foundation:phased_implementation (EPIC-09)\n+ - Componente/servicio: propiedad de SVC-05-FE (BC-05) — service_card SVC-05 (footer)\n+ - Integraciones: estático, sin dependencia del backend (US-09-01-AC-03) — SPEC-01-03\n+ - Datos: sin acceso a datos; contenido estático — SPEC-02-01\n+ - NFR 6a Performance: render estático sin llamadas al backend — SPEC-01-05\n+ - NFR 6b Seguridad: enlaces legales obligatorios (Términos y condiciones, Política de privacidad) — constraint.regulatory del PRD\n+ - Nota: accesibilidad WCAG 2.1 AA decidida por el operador (OQ-e9c34972) — ajuste de DoD aplicado, no un gap de arquitectura\n+ \n+ ---\n+ \n+ ## Gap Registry\n+ \n+ **Total de gaps: 0** — ningún story generó gaps contra la arquitectura objetivo.\n+ \n+ | gap_id | story_id | area | what | where_in_architecture | severity | resolvable_by |\n+ |---|---|---|---|---|---|---|\n+ | (ninguno) | — | — | — | — | — | — |\n+ \n+ Notas de calibración (no son gaps):\n+ \n+ - Los stories FE declaran en su `fallback_behavior` \"sin estándar de accesibilidad comprometido (OQ-e9c34972)\". El operador decidió WCAG 2.1 nivel AA (OQ-e9c34972). La decisión eleva el esfuerzo de UI (DoD de accesibilidad) pero no contradice ningún principio, UNIT o ADR: la arquitectura no fija controles de accesibilidad y el ajuste es de alcance de implementación. Se aplica la decisión y se cita el id; no se re-raise.\n+ - NFR-01 (buscador): sin umbral de latencia comprometido ni SLA de latencia (OQ-7e602052) — el story US-06-03-FE ya refleja exactamente esa formulación; sin conflicto.\n+ - NFR-02/NFR-03: capacidad 10000 (OQ-a82971d8) y disponibilidad 98% (OQ-a6f5efd6) decididas por el operador; los stories citan los OQ como pendientes pero no comprometen valores contradictorios. Los derived-defaults de la arquitectura (99.95/99.9/99.5 por subdominio) siguen siendo los objetivos técnicos internos; la decisión del operador fija el SLA externo comprometido. Sin conflicto detectable en los ACs.\n+ - DTR: sin herramientas en estado legacy/migrating; sin observaciones DTR.\n+ \n+ ---\n+ \n+ ## Summary\n+ \n+ | ID | Title | Decision |\n+ |----|-------|----------|\n+ | US-08-01-INFRA | Arranque dockerizado del stack completo en un solo comando | ✅ Approved |\n+ | US-08-02-BE | Estructura modular desacoplada del backend NestJS | ✅ Approved |\n+ | US-08-03-BE | Guards de roles y validación estricta de DTOs transversales | ✅ Approved |\n+ | US-01-01-BE | Inicio de sesión con JWT en cookies HTTP-only | ✅ Approved |\n+ | US-01-02-BE | Registro público con rol Reader por defecto | ✅ Approved |\n+ | US-01-03-BE | Seed idempotente del usuario administrador | ✅ Approved |\n+ | US-01-04-FE | Vistas de inicio de sesión y registro con guía de política de contraseñas | ✅ Approved |\n+ | US-01-05-BE | Gestión de perfil propio (datos, avatar y contraseña) | ✅ Approved |\n+ | US-01-06-FE | Vista Mi Perfil con edición de datos, avatar y contraseña | ✅ Approved |\n+ | US-07-01-BE | Subida y almacenamiento de imágenes vía StorageService con límite 2 MB | ✅ Approved |\n+ | US-03-01-BE | CRUD de artículos con ciclo de vida Draft/Published/Archived | ✅ Approved |\n+ | US-03-02-BE | Sanitización XSS del contenido del editor antes de persistir | ✅ Approved |\n+ | US-03-03-FE | Formulario de redacción con editor WYSIWYG | ✅ Approved |\n+ | US-03-04-FE | Consola de gestión de artículos con alcance por rol | ✅ Approved |\n+ | US-02-01-BE | API de administración de usuarios (listar, cambiar rol, activar/desactivar) | ✅ Approved |\n+ | US-02-02-FE | Vista de administración de usuarios con buscador y filtros | ✅ Approved |\n+ | US-04-01-BE | API de taxonomías (Categorías y Tags) con soft delete | ✅ Approved |\n+ | US-04-02-FE | Vistas de gestión de Categorías y Tags | ✅ Approved |\n+ | US-04-03-BE | Asignación de los 3 artículos destacados (featuredPosition) | ✅ Approved |\n+ | US-04-04-BE | Moderación de comentarios (responder y eliminar) | ✅ Approved |\n+ | US-05-01-BE | Likes con garantía de 1 por usuario | ✅ Approved |\n+ | US-05-02-BE | Favoritos con filtrado automático por estado | ✅ Approved |\n+ | US-05-02-FE | Lista de favoritos del usuario | ✅ Approved |\n+ | US-05-03-BE | Comentarios inmediatos con hilos de respuestas | ✅ Approved |\n+ | US-05-04-BE | Notificaciones internas con contador de no leídas | ✅ Approved |\n+ | US-05-04-FE | Campanita de notificaciones en la barra de navegación | ✅ Approved |\n+ | US-06-01-FE | Portada con destacados 70/15/15 y feed reciente | ✅ Approved |\n+ | US-06-02-FE | Listado paginado de artículos con filtros por Categoría y Tags | ✅ Approved |\n+ | US-06-03-FE | Buscador dinámico en la barra de navegación | ✅ Approved |\n+ | US-06-04-FE | Detalle de artículo público con like, favoritos y comentarios | ✅ Approved |\n+ | US-06-05-FE | Perfil público de creador | ✅ Approved |\n+ | US-06-06-FE | 404 para contenido no publicado | ✅ Approved |\n+ | US-09-01-FE | Pie de página global con copyright, enlaces legales y mapa del sitio | ✅ Approved |\n+ \n+ **Total reviewed:** 33 | **Approved:** 33 | **Return to Product:** 0 | **Initiate ADR:** 0\n+ \n+ **compliance_status:** PASSED\n+ **compliance_route:** PROCEED\n+ **compliance_feedback:** none\n+ \n+ ## Open Questions\n+ \n+ (ninguna — esta corrida no levantó preguntas nuevas; las decisiones OQ-a6f5efd6, OQ-7e602052, OQ-a82971d8 y OQ-e9c34972 se aplicaron citando su id)\n+ "
+        }
+      ],
+      "exec_log_latest_completed_at": "2026-12-02T16:51:15.166Z"
+    },
+    "compliance-coverage-check": {
+      "status": "completed",
+      "notes": "",
+      "started_at": "2026-12-02T16:51:15.196Z",
+      "exec_log_latest_path": "/Users/sergio.ortega/udemy-proy/sw-proj/proj01-blog/workflow/instances/product-delivery/sessions/proj-01/agent-run/compliance-coverage-check__1796230743326-73yhem4h.log",
+      "exec_log_latest_run_id": "1796230743326-73yhem4h",
+      "exec_log_latest_model": "anthropic/claude-sonnet-5",
+      "exec_log_latest_started_at": "2026-12-02T16:59:03.326Z",
+      "exec_log_latest_executor": "app",
+      "app_session": {
+        "app_id": "compliance-coverage-check",
+        "interaction": "headless",
+        "status": "completed",
+        "session_key": "1796230743326-73yhem4h",
+        "workspace_path": "/Users/sergio.ortega/udemy-proy/sw-proj/proj01-blog/workflow/instances/product-delivery/sessions/proj-01/app-sessions/compliance-coverage-check/round-0",
+        "staged_inputs": {
+          "user_stories_path": "./artifacts/outputs/product-delivery/user-stories",
+          "compliance_path": "./artifacts/outputs/product-delivery/architecture-compliance",
+          "story_scope": "all"
+        },
+        "started_at": "2026-12-02T16:59:03.326Z",
+        "headless_run_id": "1796230743326-73yhem4h",
+        "round": 0
+      },
+      "exec_log_latest_session_resume": {
+        "resumed": false,
+        "cold_reason": "first_run"
+      },
+      "open_questions_delivered_at": "2026-12-02T16:59:03.379Z",
+      "billing_state": "approved",
+      "completed_at": "2026-12-02T16:59:03.551Z",
+      "completed_by_user": true,
+      "outputs": {
+        "compliance_coverage_verdict": "COVERED",
+        "compliance_coverage_report_path": "./artifacts/outputs/product-delivery/architecture-compliance-coverage/compliance_coverage_findings.json",
+        "compliance_coverage_feedback": ""
+      },
+      "archetype": "review",
+      "artifact_group_id": "a65e2188-9e66-467d-8a6a-699136c71cfa",
+      "exec_log_latest_completed_at": "2026-12-02T16:59:03.548Z"
+    },
+    "backlog-story-validation": {
+      "status": "completed",
+      "notes": "",
+      "started_at": "2026-12-02T16:59:03.554Z",
+      "review": {
+        "document_path": "./artifacts/outputs/product-delivery/user-stories",
+        "review_started_at": "2026-12-02T16:59:13.680Z",
+        "review_id": "a37168b0-c652-43a5-a709-b3ad572c63b8",
+        "active_intervals": [
+          {
+            "opened_at": "2026-12-02T16:59:13.680Z",
+            "closed_at": "2026-12-02T16:59:42.676Z",
+            "source": "close"
+          },
+          {
+            "opened_at": "2026-12-02T16:59:44.583Z",
+            "closed_at": "2026-12-02T17:00:57.146Z",
+            "source": "close"
+          },
+          {
+            "opened_at": "2026-12-02T17:28:31.532Z",
+            "closed_at": "2026-12-02T17:32:19.458Z",
+            "source": "close"
+          },
+          {
+            "opened_at": "2026-12-02T17:58:46.094Z",
+            "closed_at": "2026-12-02T18:11:11.311Z",
+            "source": "close"
+          }
+        ],
+        "operator_id": "sergio.ortega@globant.com",
+        "reviewed_at": "2026-12-02T18:11:36.528Z",
+        "validation_action": "Approved"
+      },
+      "approved_artifacts": [
+        "./artifacts/outputs/product-delivery/user-stories/_briefs/epic-workers.md",
+        "./artifacts/outputs/product-delivery/user-stories/epics/epic-01.md",
+        "./artifacts/outputs/product-delivery/user-stories/epics/epic-02.md",
+        "./artifacts/outputs/product-delivery/user-stories/epics/epic-03.md",
+        "./artifacts/outputs/product-delivery/user-stories/epics/epic-04.md",
+        "./artifacts/outputs/product-delivery/user-stories/epics/epic-05.md",
+        "./artifacts/outputs/product-delivery/user-stories/epics/epic-06.md",
+        "./artifacts/outputs/product-delivery/user-stories/epics/epic-07.md",
+        "./artifacts/outputs/product-delivery/user-stories/epics/epic-08.md",
+        "./artifacts/outputs/product-delivery/user-stories/epics/epic-09.md",
+        "./artifacts/outputs/product-delivery/user-stories/STORIES-AUDIT-proj-01.md",
+        "./artifacts/outputs/product-delivery/user-stories/STORIES-MANIFEST-proj-01.md",
+        "./artifacts/outputs/product-delivery/user-stories/_progress.json"
+      ],
+      "billing_state": "approved",
+      "completed_at": "2026-12-02T18:11:36.531Z",
+      "completed_by_user": true,
+      "outputs": {},
+      "archetype": "gate"
+    },
+    "platform-export": {
+      "status": "completed",
+      "notes": "",
+      "started_at": "2026-12-02T18:11:36.536Z",
+      "exec_log_latest_path": "/Users/sergio.ortega/udemy-proy/sw-proj/proj01-blog/workflow/instances/product-delivery/sessions/proj-01/agent-run/platform-export__1796235139262-742z9qdr.log",
+      "exec_log_latest_run_id": "1796235139262-742z9qdr",
+      "exec_log_latest_model": "globant_dgx/GLM-5.3-Flash",
+      "exec_log_latest_started_at": "2026-12-02T18:12:19.262Z",
+      "exec_log_latest_executor": "coda",
+      "exec_log_latest_session_resume": {
+        "resumed": false,
+        "cold_reason": "first_run"
+      },
+      "provider_session_latest": {
+        "executor": "coda",
+        "model": "globant_dgx/GLM-5.3-Flash",
+        "requested_model": "globant_dgx/GLM-5.3-Flash",
+        "assigned": true,
+        "session_id": "82f907b2-456b-4310-8748-6e212d62e233",
+        "run_id": "1796235139262-742z9qdr",
+        "captured_at": "2026-12-02T18:17:49.684Z"
+      },
+      "open_questions_delivered_at": "2026-12-02T18:12:19.301Z",
+      "outputs": {
+        "read_manifest_path": "./workflow/instances/product-delivery/sessions/proj-01/read-manifest-platform-export.json",
+        "platform_export_output_path": "./artifacts/outputs/product-delivery/platform-export/backlog-export-proj-01-20261202.csv"
+      },
+      "completed_at": "2026-12-02T18:17:49.694Z",
+      "completed_by_user": true,
+      "archetype": "transform",
+      "artifact_group_id": "91938c8f-aa19-4054-bdea-4fdb7d378efa",
+      "changed_files": [
+        {
+          "path": "artifacts/outputs/product-delivery/platform-export/_progress.json",
+          "change": "added",
+          "after_hash": "6da1652aaa3fdee73683993fe7d2e7c709a921cb4da6a48086d1572ea919ea6c",
+          "preview": "+ { \"skill\": \"formatting-platform-export\", \"session_id\": \"proj-01-20261202\",\n+   \"status\": \"COMPLETED\", \"started_at\": \"2026-12-02T15:15:00Z\", \"completed_at\": \"2026-12-02T15:20:00Z\" }\n  "
+        },
+        {
+          "path": "artifacts/outputs/product-delivery/platform-export/backlog-export-proj-01-20261202.csv",
+          "change": "added",
+          "after_hash": "80f34020e7a71d1bc9f83f35345efb7ed73a096a29a01b0cc3cad0adbc0d3f0b",
+          "preview": "+ ﻿\"Item Type\",\"Item ID\",\"Parent ID\",\"Title\",\"Description\",\"Priority\",\"Story Points\",\"Domain\",\"Theme\",\"Persona\",\"Labels\",\"Acceptance Criteria\",\"FR IDs\",\"NFR IDs\",\"KPI IDs\",\"Risk IDs\",\"Assumption IDs\",\"Complexity\",\"Notes\"\r\n+ \"Epic\",\"EPIC-01\",\"\",\"Autenticación y cuentas\",\"Autenticación y cuentas\n  \n+ Entrega el acceso completo a la plataforma: inicio de sesión con JWT en cookies HTTP-only compatibles con SSR, registro público con rol Reader por defecto, usuario administrador semilla idempotente, política de contraseñas validada en Frontend y Backend, y gestión del perfil propio (datos, avatar y cambio de contraseña). Es la puerta de entrada de los 4 roles jerárquicos y el prerrequisito directo de todos los demás epics funcionales; sin ella ninguna vista privada ni interacción puede operar.\n+ \n+ Goals: Permitir que cualquier visitante se registre y acceda con sesión segura (JTBD-01, JTBD-02); Garantizar hashing robusto de contraseñas y política de contraseñas en doble capa (KPI-01 adjacente, brief §4.1); Proveer el usuario administrador semilla reproducible para arrancar la plataforma (JTBD-06)\n+ \n+ Scope (in): login/logout con JWT en cookies HTTP-only, registro público con rol Reader, seed idempotente del admin, política de contraseñas (8+ caracteres, mayúscula, minúscula, número, símbolo), edición de perfil propio con foto (2 MB) y cambio de contraseña\n+ \n+ Scope (out): recuperación de contraseña (fuera de alcance, brief §4.1), administración de otros usuarios (EPIC-02)\n+ \n+ Functional Requirements: FR-01 (Autenticación por email y contraseña con sesión JWT en cookies HTTP-only), FR-02 (Validación de política de contraseñas en Frontend y Backend), FR-03 (Registro público de usuarios con rol Reader por defecto), FR-04 (Usuario administrador inicial por seed idempotente), FR-16 (Gestión de perfil propio)\n+ \n+ Acceptance Criteria:\n+ - un usuario Active con credenciales válidas inicia sesión y recibe sesión JWT en cookies HTTP-only; un usuario Inactive recibe denegación con mensaje claro; credenciales inválidas son denegadas (FR-01-AC-01/02/03)\n+ - una contraseña con menos de 8 caracteres, sin mayúscula, minúscula, número o símbolo permitido es rechazada en Frontend y Backend, y los requisitos se muestran en la interfaz (FR-02-AC-01/02)\n+ - el registro público crea \",\"High\",\"\",\"\",\"\",\"\",\"epic\",\"un usuario Active con credenciales válidas inicia sesión y recibe sesión JWT en cookies HTTP-only; un usuario Inactive recibe denegación con mensaje claro; credenciales inválidas son denegadas (FR-01-AC-01/02/03)\n+ una contraseña con menos de 8 caracteres, sin mayúscula, minúscula, número o símbolo permitido es rechazada en Frontend y Backend, y los requisitos se muestran en la interfaz (FR-02-AC-01/02)\n+ el registro público crea una cuenta con rol Reader y estado Active (FR-03-AC-01)\n+ el seed crea admin@correo.com / Pass1234! con rol Admin y re-ejecutarlo no duplica el usuario (FR-04-AC-01/02)\n+ cualquier usuario autenticado edita nombre, apellido, descripción y foto (2 MB) y cambia su contraseña validada contra la política (FR-16-AC-01/02)\",\"\",\"\",\"KPI-01\",\"RSK-03, RSK-05\",\"\",\"L\",\"\"\r\n+ \"Story\",\"US-01-01-BE\",\"EPIC-01\",\"[BE] Inicio de sesión con JWT en cookies HTTP-only\",\"Scope (in): inicio y cierre de sesión con email y contraseña, emisión de sesión JWT en cookies HTTP-only (access_token/refresh_token) compatibles con SSR, verificación del estado de la cuenta\n+ \n+ Scope (out): registro público (US-01-02-BE), seed del administrador (US-01-03-BE), vistas de autenticación (US-01-04-FE), recuperación de contraseña (fuera de alcance, brief §4.1)\n+ \n+ Traceability: FR-01\",\"High\",\"\",\"backend\",\"\",\"\",\"backend\",\"given: un usuario registrado con credenciales válidas y estado Active | when: inicia sesión con email y password | then: el sistema emite sesión JWT en cookies HTTP-only y otorga acceso (FR-01-AC-01)\n+ given: credenciales inválidas | when: se intenta iniciar sesión | then: el acceso es denegado (FR-01-AC-03)\n+ given: un usuario en estado Inactive con credenciales válidas | when: intenta iniciar sesión | then: el acceso es denegado con un mensaje claro indicando que la cuenta se encuentra inactiva (FR-01-AC-02)\n+ given: la base de datos no responde | when: se intenta iniciar sesión | then: la petición falla con error controlado sin exponer detalles internos del sistema\",\"FR-01\",\"\",\"\",\"\",\"ASM-03\",\"\",\"\"\r\n+ \"Story\",\"US-01-02-BE\",\"EPIC-01\",\"[BE] Registro público con rol Reader por defecto\",\"Scope (in): endpoint de registro público que crea una cuenta con rol Reader y estado Active, aplicando la política de contraseñas en el backend\n+ \n+ Scope (out): asignación de otros roles en el registro (solo Admin cambia roles, EPIC-02), vistas de registro (US-01-04-FE), recuperación de contraseña\n+ \n+ Traceability: FR-02, FR-03\",\"High\",\"\",\"backend\",\"\",\"\",\"backend\",\"given: cualquier visitante del sitio | when: se registra libremente con datos válidos | then: se crea una cuenta nueva con rol Reader y estado Active (FR-03-AC-01)\n+ given: un intento de registro con una contraseña de menos de 8 caracteres, sin mayúscula, sin minúscula, sin número o sin símbolo del conjunto permitido | when: se procesa la petición | then: la validación de política de contraseñas la rechaza en el Backend (FR-02-AC-01)\n+ given: un intento de registro con un email ya existente | when: se procesa la petición | then: el registro es rechazado con un error claro sin exponer datos de la cuenta existente\n+ given: la base de datos no responde | when: se intenta registrar un usuario | then: la petición falla con error controlado sin dejar registros parciales\",\"FR-02, FR-03\",\"\",\"\",\"\",\"\",\"\",\"\"\r\n+ \"Story\",\"US-01-03-BE\",\"EPIC-01\",\"[BE] Seed idempotente del usuario administrador\",\"Scope (in): script de seed ejecutado al inicializar la base de datos que crea el usuario administrador por defecto de forma idempotente\n+ \n+ Scope (out): gestión de otros usuarios (EPIC-02), cambio de contraseña del admin tras el primer arranque (US-01-05-BE)\n+ \n+ Traceability: FR-04, RSK-03, KPI-03\",\"High\",\"\",\"backend\",\"\",\"\",\"backend, risk-flagged\",\"given: la base de datos se inicializa por primera vez | when: se ejecuta el script de seed | then: se crea el usuario administrador por defecto con email admin@correo.com, contraseña Pass1234! y rol Admin (FR-04-AC-01)\n+ given: la base de datos ya fue inicializada | when: se vuelve a ejecutar el comando de arranque completo | then: el seed no duplica el usuario administrador (FR-04-AC-02)\n+ given: el arranque del stack ejecuta el seed con credenciales conocidas | when: se revisan los logs y la configuración de arranque | then: las credenciales del administrador semilla no se exponen en los logs (mitigación de RSK-03)\n+ given: la base de datos no está disponible durante el arranque | when: el seed intenta ejecutarse | then: el fallo se reporta de forma clara y la re-ejecución posterior completa la inicialización sin estado corrupto\",\"FR-04\",\"\",\"KPI-03\",\"RSK-03\",\"\",\"\",\"\"\r\n+ \"Story\",\"US-01-04-FE\",\"EPIC-01\",\"[FE] Vistas de inicio de sesión y registro con guía de política de contraseñas\",\"Scope (in): vistas de inicio de sesión y registro en español, con los requisitos de contraseña mostrados explícitamente y mensajes de error claros para cuenta inactiva o credenciales inválidas\n+ \n+ Scope (out): lógica de emisión de sesión (US-01-01-BE), recuperación de contraseña (fuera de alcance, brief §4.1), administración de usuarios (EPIC-02)\n+ \n+ Traceability: FR-01, FR-02, FR-03, FR-25, NFR-04, RSK-05\",\"High\",\"\",\"frontend\",\"\",\"\",\"frontend, risk-flagged\",\"given: un visitante | when: completa el formulario de registro o inicia sesión con credenciales válidas | then: la operación se completa y accede a la plataforma (FR-01-AC-01, FR-03-AC-01)\n+ given: un formulario de registro o inicio de sesión | when: se introduce una contraseña inválida, se usan credenciales inválidas o la cuenta está inactiva | then: la interfaz muestra en español el estado correspondiente (requisitos de contraseña, error de credenciales, cuenta inactiva) (FR-01-AC-02, FR-02-AC-02, FR-25-AC-01)\n+ given: el backend no responde al enviar el formulario | when: se procesa el envío | then: se muestra un mensaje de error claro en español sin perder los datos introducidos\n+ given: una contraseña con menos de 8 caracteres, sin mayúscula, sin minúscula, sin número o sin símbolo permitido | when: se valida en el formulario | then: la validación de Frontend la rechaza antes de enviarla al backend (FR-02-AC-01)\",\"FR-01, FR-02, FR-03, FR-25\",\"NFR-04\",\"\",\"RSK-05\",\"ASM-01\",\"\",\"\"\r\n+ \"Story\",\"US-01-05-BE\",\"EPIC-01\",\"[BE] Gestión de perfil propio (datos, avatar y contraseña)\",\"Scope (in): endpoints de perfil propio para editar nombre, apellido, descripción y foto (límite 2 MB, con posibilidad de eliminarla), y cambiar la contraseña validada contra la política con hashing robusto\n+ \n+ Scope (out): administración de otros usuarios (EPIC-02), perfil público de creador (EPIC-06), subida de imágenes (US-07-01-BE)\n+ \n+ Traceability: FR-02, FR-16, NFR-06, RSK-03\",\"High\",\"\",\"backend\",\"\",\"\",\"backend, risk-flagged\",\"given: un usuario autenticado de cualquier rol | when: edita su perfil | then: puede cambiar nombre, apellido, descripción y foto de perfil (límite 2 MB) y eliminar la foto (FR-16-AC-01)\n+ given: un usuario autenticado | when: cambia su contraseña a una que no cumple la política (menos de 8 caracteres, sin mayúscula, minúscula, número o símbolo permitido) | then: el backend la rechaza; una contraseña válida se almacena con hashing robusto (FR-16-AC-02, FR-02-AC-01)\n+ given: una petición de edición de perfil sin sesión válida | when: se procesa | then: es denegada por la capa de Guards\n+ given: la base de datos no responde | when: se intenta guardar un cambio de perfil | then: la petición falla con error controlado sin dejar el perfil en estado inconsistente\",\"FR-02, FR-16\",\"NFR-06\",\"\",\"RSK-03\",\"ASM-03\",\"\",\"\"\r\n+ \"Story\",\"US-01-06-FE\",\"EPIC-01\",\"[FE] Vista Mi Perfil con edición de datos, avatar y contraseña\",\"Scope (in): vista Mi Perfil con formulario de edición de nombre, apellido, descripción y foto (2 MB), y formulario de cambio de contraseña con guía de la política\n+ \n+ Scope (out): perfiles públicos de otros usuarios (EPIC-06), administración de usuarios (EPIC-02), recuperación de contraseña (fuera de alcance, brief §4.1)\n+ \n+ Traceability: FR-02, FR-16, FR-21, FR-25, NFR-04, NFR-06, RSK-03\",\"High\",\"\",\"frontend\",\"\",\"\",\"frontend, risk-flagged\",\"given: un usuario autenticado | when: edita nombre, apellido, descripción o foto y guarda | then: los cambios se aplican y se confirman en la interfaz (FR-16-AC-01)\n+ given: la vista Mi Perfil | when: se introduce una contraseña inválida, una foto mayor de 2 MB o se guarda con éxito | then: la interfaz muestra en español los requisitos de contraseña, el error de tamaño y la confirmación de éxito (FR-02-AC-02, FR-25-AC-01)\n+ given: el backend no responde al guardar el perfil | when: se procesa el guardado | then: se muestra un error claro en español sin perder los datos del formulario\n+ given: una foto de perfil de más de 2 MB | when: se intenta subir | then: el frontend informa el límite y valida el peso antes de subir (FR-21-AC-01 lado cliente, NFR-06)\",\"FR-02, FR-16, FR-21, FR-25\",\"NFR-04, NFR-06\",\"\",\"RSK-03\",\"ASM-01\",\"\",\"\"\r\n+ \"Epic\",\"EPIC-02\",\"\",\"Administración de usuarios\",\"Administración de usuarios\n+ \n+ Entrega al Admin el gobierno de cuentas de la plataforma: listado con buscador y filtros por rol/estado, cambio de rol entre los 4 niveles jerárquicos y activación/desactivación de cuentas. Una cuenta desactivada no puede iniciar sesión y puede ser reactivada, cerrando el ciclo de gobernanza que el seed y el registro público abren.\n+ \n+ Goals: Permitir al Admin gobernar quién accede y con qué rol (JTBD-05); Garantizar que cuentas Inactive no puedan iniciar sesión (LIT-02)\n+ \n+ Scope (in): listado de usuarios con búsqueda y filtro, cambio de rol, desactivación/reactivación de cuentas\n+ \n+ Scope (out): creación manual de usuarios por el Admin, recuperación de contraseña\n+ \n+ Functional Requirements: FR-05 (Gestión de usuarios por Admin (listar, cambiar rol, desactivar/reactivar))\n+ \n+ Acceptance Criteria:\n+ - el Admin visualiza el listado de usuarios con buscador y filtro por rol/estado (FR-05-AC-01)\n+ - el cambio de rol entre Reader, Author, Editor y Admin se aplica y persiste (FR-05-AC-02)\n+ - una cuenta desactivada no puede iniciar sesión y puede ser reactivada por el Admin (FR-05-AC-03)\",\"High\",\"\",\"\",\"\",\"\",\"epic\",\"el Admin visualiza el listado de usuarios con buscador y filtro por rol/estado (FR-05-AC-01)\n+ el cambio de rol entre Reader, Author, Editor y Admin se aplica y persiste (FR-05-AC-02)\n+ una cuenta desactivada no puede iniciar sesión y puede ser reactivada por el Admin (FR-05-AC-03)\",\"\",\"\",\"\",\"\",\"\",\"S\",\"\"\r\n+ \"Story\",\"US-02-01-BE\",\"EPIC-02\",\"[BE] API de administración de usuarios (listar, cambiar rol, activar/desactivar)\",\"Scope (in): endpoints de administración de usuarios para el Admin: listado con búsqueda y filtro por rol/estado, cambio de rol entre los 4 niveles jerárquicos y desactivación/reactivación de cuentas (soft delete)\n+ \n+ Scope (out): creación manual de usuarios por el Admin (fuera de alcance del epic), recuperación de contraseña (fuera de alcance, brief §4.1), vistas de administración (US-02-02-FE)\n+ \n+ Traceability: FR-05\",\"High\",\"\",\"backend\",\"\",\"\",\"backend\",\"given: un usuario Admin autenticado | when: accede a la administración de usuarios vía API | then: obtiene el listado de todos los usuarios registrados con búsqueda y filtro por rol/estado (FR-05-AC-01)\n+ given: un usuario Admin | when: cambia el rol de una cuenta entre Reader, Author, Editor y Admin | then: el nuevo rol se aplica y persiste (FR-05-AC-02)\n+ given: un usuario autenticado sin rol Admin | when: intenta listar usuarios, cambiar un rol o cambiar el estado de una cuenta | then: la operación es denegada por el Guard de roles\n+ given: un cambio de rol o estado con un valor fuera del enum permitido o sobre una cuenta inexistente | when: se procesa la petición | then: la validación estricta de DTOs la rechaza con un error claro\n+ given: la base de datos no responde | when: se intenta listar o modificar un usuario | then: la petición falla con error controlado sin dejar la cuenta en estado inconsistente\",\"FR-05\",\"\",\"\",\"\",\"ASM-01\",\"\",\"\"\r\n+ \"Story\",\"US-02-02-FE\",\"EPIC-02\",\"[FE] Vista de administración de usuarios con buscador y filtros\",\"Scope (in): vista de administración de usuarios con listado, buscador y filtros por rol/estado, y controles para cambiar rol y activar/desactivar cuentas\n+ \n+ Scope (out): la lógica de permisos del backend (US-02-01-BE), gestión del propio perfil (US-01-06-FE), creación manual de usuarios (fuera de alcance del epic)\n+ \n+ Traceability: FR-05, FR-25, NFR-04\",\"High\",\"\",\"frontend\",\"\",\"\",\"frontend\",\"given: un usuario Admin autenticado | when: accede a la administración de usuarios | then: visualiza el listado de todos los usuarios registrados con buscador y filtro por rol/estado (FR-05-AC-01)\n+ given: el listado de usuarios | when: se cambia un rol, se desactiva o reactiva una cuenta, o no hay resultados de búsqueda | then: la interfaz refleja en español el nuevo rol/estado, la confirmación de la acción y el estado vacío (FR-05-AC-02, FR-05-AC-03, FR-25-AC-01)\n+ given: el backend no responde al listar o aplicar una acción | when: se procesa la operación | then: se muestra un error claro en español y el listado mantiene su estado anterior\n+ given: un usuario sin rol Admin | when: intenta acceder a la vista de administración de usuarios | then: el acceso es denegado con un mensaje claro en español\",\"FR-05, FR-25\",\"NFR-04\",\"\",\"\",\"ASM-01\",\"\",\"\"\r\n+ \"Epic\",\"EPIC-03\",\"\",\"Ciclo de vida y redacción de artículos\",\"Ciclo de vida y redacción de artículos\n+ \n+ Entrega el núcleo de creación de contenido: ciclo de vida Draft/Published/Archived con transiciones libres según permisos, redacción con editor WYSIWYG (título, bajada, contenido enriquecido, portada, categoría, tags, slug y estado), y consola de gestión con alcance por rol (Author ve solo lo propio; Editor/Admin ven todo) con acciones rápidas de estado, edición y soft delete. Es el prerrequisito de todas las vistas públicas y de las interacciones.\n+ \n+ Goals: Permitir al Author publicar contenido con control de ciclo de vida (JTBD-03); Garantizar contenido sanitizado contra XSS en el pipeline de guardado (KPI-01)\n+ \n+ Scope (in): CRUD de artículos con estados, editor enriquecido con sanitización, slug autogenerado/editable, gestión por rol con soft delete\n+ \n+ Scope (out): selección de destacados (EPIC-04), subida de imágenes (EPIC-07), moderación de comentarios (EPIC-04)\n+ \n+ Functional Requirements: FR-06 (Ciclo de vida de artículos con estados Draft, Published y Archived), FR-07 (Creación y edición de artículos con editor enriquecido), FR-08 (Gestión de artículos propios (Author) y totales (Editor/Admin))\n+ \n+ Acceptance Criteria:\n+ - un Author/Editor/Admin crea y cambia el estado de un artículo entre Draft, Published y Archived en cualquier dirección según permisos (FR-06-AC-01)\n+ - un artículo Draft, Archived o eliminado devuelve 404 por URL directa (FR-06-AC-02)\n+ - el formulario con editor WYSIWYG permite definir título, bajada, contenido, portada, categoría, tags, slug y estado (FR-07-AC-01)\n+ - el HTML/JSON del editor se sanitiza contra XSS antes de persistir (FR-07-AC-02, KPI-01)\n+ - un Author gestiona solo sus artículos; Editor/Admin gestionan la totalidad, con acciones rápidas de estado, edición y soft delete (FR-08-AC-01/02/03)\n+ \n+ KPIs: KPI-01\n+ \n+ Risks: RSK-02\",\"High\",\"\",\"\",\"\",\"\",\"epic\",\"un Author/Editor/Admin crea y cambia el estado de un artículo entre Draft, Published y Archived en cualquier dirección según permisos (FR-06-AC-01)\n+ un artículo Draft, Archived o eliminado devuelve 404 por URL directa (FR-06-AC-02)\n+ el formulario con editor WYSIWYG permite definir título, bajada, contenido, portada, categoría, tags, slug y estado (FR-07-AC-01)\n+ el HTML/JSON del editor se sanitiza contra XSS antes de persistir (FR-07-AC-02, KPI-01)\n+ un Author gestiona solo sus artículos; Editor/Admin gestionan la totalidad, con acciones rápidas de estado, edición y soft delete (FR-08-AC-01/02/03)\",\"\",\"\",\"KPI-01\",\"RSK-02\",\"\",\"L\",\"\"\r\n+ \"Story\",\"US-03-01-BE\",\"EPIC-03\",\"[BE] CRUD de artículos con ciclo de vida Draft/Published/Archived\",\"Scope (in): API CRUD de artículos con estados Draft, Published y Archived con transiciones libres en cualquier dirección según permisos, slug autogenerado y editable, soft delete (isActive) y alcance por rol (Author solo lo propio; Editor/Admin la totalidad)\n+ \n+ Scope (out): editor WYSIWYG (US-03-03-FE), sanitización XSS (US-03-02-BE), selección de destacados (EPIC-04), subida de imágenes (EPIC-07)\n+ \n+ Traceability: FR-06, FR-08, NFR-05\",\"High\",\"\",\"backend\",\"\",\"\",\"backend\",\"given: un Author, Editor o Admin | when: crea o edita un artículo | then: puede asignar y cambiar su estado entre Draft, Published y Archived en cualquier dirección según permisos (FR-06-AC-01)\n+ given: un Author | when: intenta gestionar (editar, cambiar estado o eliminar) un artículo ajeno | then: la operación es denegada; un Editor o Admin sí puede gestionar la totalidad (FR-08-AC-01, FR-08-AC-02)\n+ given: un payload de creación/edición con slug duplicado, campos ausentes o tipos incorrectos | when: se procesa | then: la validación estricta de DTOs lo rechaza con un error claro\n+ given: la base de datos no responde | when: se intenta crear o actualizar un artículo | then: la petición falla con error controlado sin dejar el artículo en estado inconsistente\",\"FR-06, FR-08\",\"NFR-05\",\"\",\"\",\"ASM-01\",\"\",\"\"\r\n+ \"Story\",\"US-03-02-BE\",\"EPIC-03\",\"[BE] Sanitización XSS del contenido del editor antes de persistir\",\"Scope (in): sanitización obligatoria del HTML/JSON proveniente del editor enriquecido en el pipeline de guardado de artículos, antes de persistir\n+ \n+ Scope (out): la interfaz del editor (US-03-03-FE), validación MIME/tamaño de imágenes (US-07-01-BE), Guards de roles (US-08-03-BE)\n+ \n+ Traceability: FR-07, FR-23, NFR-05, RSK-02, KPI-01\",\"High\",\"\",\"backend\",\"\",\"\",\"backend, risk-flagged\",\"given: contenido legítimo del editor enriquecido | when: se guarda el artículo | then: el contenido se persiste preservando el formato enriquecido esperado (FR-07-AC-02 lado permitido)\n+ given: contenido HTML malicioso en el editor enriquecido (scripts, atributos de evento u otros vectores XSS) | when: se guarda un artículo | then: el HTML es sanitizado para prevenir XSS antes de persistir (FR-07-AC-02, FR-23-AC-01, KPI-01)\n+ given: el servicio de sanitización no está disponible | when: se intenta guardar un artículo | then: el guardado falla de forma controlada sin persistir contenido sin sanitizar\",\"FR-07, FR-23\",\"NFR-05\",\"KPI-01\",\"RSK-02\",\"\",\"\",\"\"\r\n+ \"Story\",\"US-03-03-FE\",\"EPIC-03\",\"[FE] Formulario de redacción con editor WYSIWYG\",\"Scope (in): formulario de redacción/edición con editor WYSIWYG que permite definir título, bajada, contenido enriquecido, imagen de portada, categoría, tags, slug (autogenerado y editable) y estado\n+ \n+ Scope (out): lógica de guardado y sanitización del backend (US-03-01-BE, US-03-02-BE), subida de imágenes (US-07-01-BE), consola de gestión (US-03-04-FE)\n+ \n+ Traceability: FR-07, FR-21, FR-25, NFR-04, NFR-06, RSK-02\",\"High\",\"\",\"frontend\",\"\",\"\",\"frontend, risk-flagged\",\"given: un Author, Editor o Admin | when: redacta un artículo en el formulario con editor WYSIWYG | then: puede definir título, bajada, contenido enriquecido, imagen de portada, categoría, tags, slug y estado (FR-07-AC-01)\n+ given: el formulario de redacción | when: se guarda con campos obligatorios vacíos, se supera el límite de imagen o el guardado tiene éxito | then: la interfaz muestra en español los errores de validación, el límite de imagen y la confirmación de éxito (FR-25-AC-01)\n+ given: el backend no responde al guardar el artículo | when: se procesa el guardado | then: se muestra un error claro en español sin perder el contenido redactado\n+ given: una imagen de portada de más de 2 MB | when: se intenta subir desde el editor | then: el frontend informa el límite y valida el peso antes de subir (FR-21-AC-01 lado cliente, NFR-06)\",\"FR-07, FR-21, FR-25\",\"NFR-04, NFR-06\",\"\",\"RSK-02\",\"ASM-01\",\"\",\"\"\r\n+ \"Story\",\"US-03-04-FE\",\"EPIC-03\",\"[FE] Consola de gestión de artículos con alcance por rol\",\"Scope (in): consola de gestión de artículos con listado filtrado por alcance de rol (Author ve solo lo propio; Editor/Admin ven todo) y acciones rápidas de cambio de estado, edición y soft delete\n+ \n+ Scope (out): el formulario de redacción (US-03-03-FE), la lógica de permisos del backend (US-03-01-BE), selección de destacados (EPIC-04)\n+ \n+ Traceability: FR-06, FR-08, FR-25, NFR-04\",\"High\",\"\",\"frontend\",\"\",\"\",\"frontend\",\"given: un Author | when: accede a la gestión de artículos | then: visualiza y gestiona únicamente sus propios artículos; un Editor o Admin visualiza y gestiona la totalidad, con acciones rápidas de estado, edición y soft delete (FR-08-AC-01, FR-08-AC-02, FR-08-AC-03)\n+ given: el listado de gestión | when: se cambia el estado, se desactiva un artículo o no hay artículos que mostrar | then: la interfaz refleja en español el nuevo estado, la confirmación de la acción y el estado vacío (FR-25-AC-01)\n+ given: el backend no responde al listar o aplicar una acción | when: se procesa la operación | then: se muestra un error claro en español y el listado mantiene su estado anterior\n+ given: un Author | when: intenta una acción sobre un artículo ajeno desde la interfaz | then: la acción no está disponible y el backend deniega la operación (FR-08-AC-01)\",\"FR-06, FR-08, FR-25\",\"NFR-04\",\"\",\"\",\"ASM-01\",\"\",\"\"\r\n+ \"Epic\",\"EPIC-04\",\"\",\"Curación editorial y taxonomías\",\"Curación editorial y taxonomías\n+ \n+ Entrega las capacidades editoriales de supervisión: gestión CRUD de Categorías y Tags con soft delete, moderación de comentarios en cualquier artículo (responder o eliminar), y selección de los 3 artículos destacados de portada en posiciones 1, 2 y 3 (featuredPosition) sobre artículos publicados. Es el epic que materializa el control editorial del sitio (JTBD-04) y alimenta la portada pública.\n+ \n+ Goals: Mantener calidad y coherencia editorial mediante moderación y taxonomías (JTBD-04); Curar los 3 destacados de portada que consume el sitio público (JTBD-04, FR-18)\n+ \n+ Scope (in): CRUD de Categorías y Tags con soft delete, moderación de comentarios en cualquier artículo, selector de destacados con featuredPosition\n+ \n+ Scope (out): creación de artículos propios (EPIC-03), render de la portada (EPIC-06)\n+ \n+ Functional Requirements: FR-09 (Selección de los 3 artículos destacados de portada), FR-10 (Gestión de taxonomías (Categorías y Tags)), FR-14 (Moderación de comentarios)\n+ \n+ Acceptance Criteria:\n+ - un Editor/Admin crea, lee, actualiza y elimina (soft delete) Categorías y Tags con name, slug único y description (FR-10-AC-01)\n+ - un Editor/Admin asigna exactamente 3 artículos publicados a las posiciones destacadas 1, 2 y 3 (featuredPosition) (FR-09-AC-01)\n+ - un Author/Editor/Admin responde o elimina (soft delete) comentarios en cualquier artículo (FR-14-AC-01)\n+ \n+ Risks: RSK-01\",\"High\",\"\",\"\",\"\",\"\",\"epic\",\"un Editor/Admin crea, lee, actualiza y elimina (soft delete) Categorías y Tags con name, slug único y description (FR-10-AC-01)\n+ un Editor/Admin asigna exactamente 3 artículos publicados a las posiciones destacadas 1, 2 y 3 (featuredPosition) (FR-09-AC-01)\n+ un Author/Editor/Admin responde o elimina (soft delete) comentarios en cualquier artículo (FR-14-AC-01)\",\"\",\"\",\"\",\"RSK-01\",\"\",\"M\",\"\"\r\n+ \"Story\",\"US-04-01-BE\",\"EPIC-04\",\"[BE] API de taxonomías (Categorías y Tags) con soft delete\",\"Scope (in): API CRUD de Categorías y Tags con name, slug único y description, y eliminación lógica (soft delete, isActive)\n+ \n+ Scope (out): vistas de gestión (US-04-02-FE), asignación de taxonomías a artículos (US-03-01-BE), render de filtros públicos (EPIC-06)\n+ \n+ Traceability: FR-10\",\"High\",\"\",\"backend\",\"\",\"\",\"backend\",\"given: un Editor o Admin | when: gestiona Categorías y Tags | then: puede crear, leer, actualizar y eliminar (soft delete) cada taxonomía con name, slug único y description (FR-10-AC-01)\n+ given: una creación o edición con slug duplicado, campos ausentes o tipos incorrectos | when: se procesa la petición | then: la validación estricta de DTOs la rechaza con un error claro\n+ given: un usuario sin rol Editor o Admin | when: intenta crear, actualizar o eliminar una taxonomía | then: la operación es denegada por el Guard de roles\n+ given: la base de datos no responde | when: se intenta crear o actualizar una taxonomía | then: la petición falla con error controlado sin dejar la taxonomía en estado inconsistente\",\"FR-10\",\"\",\"\",\"\",\"\",\"\",\"\"\r\n+ \"Story\",\"US-04-02-FE\",\"EPIC-04\",\"[FE] Vistas de gestión de Categorías y Tags\",\"Scope (in): vistas de gestión CRUD de Categorías y Tags con name, slug y description, y eliminación lógica desde la interfaz\n+ \n+ Scope (out): la lógica de validación del backend (US-04-01-BE), asignación de taxonomías en el editor de artículos (US-03-03-FE)\n+ \n+ Traceability: FR-10, FR-25, NFR-04\",\"High\",\"\",\"frontend\",\"\",\"\",\"frontend\",\"given: un Editor o Admin | when: crea, edita o elimina (soft delete) una Categoría o Tag desde la interfaz | then: la operación se completa y el listado la refleja (FR-10-AC-01)\n+ given: las vistas de gestión de taxonomías | when: se intenta guardar un slug duplicado o campo vacío, se elimina una taxonomía o no hay elementos | then: la interfaz muestra en español los errores de validación, la confirmación y el estado vacío (FR-25-AC-01)\n+ given: el backend no responde al listar o guardar una taxonomía | when: se procesa la operación | then: se muestra un error claro en español sin perder los datos del formulario\n+ given: un usuario sin rol Editor o Admin | when: intenta acceder a las vistas de gestión de taxonomías | then: el acceso es denegado con un mensaje claro en español\",\"FR-10, FR-25\",\"NFR-04\",\"\",\"\",\"\",\"\",\"\"\r\n+ \"Story\",\"US-04-03-BE\",\"EPIC-04\",\"[BE] Asignación de los 3 artículos destacados (featuredPosition)\",\"Scope (in): API de selección de destacados que asigna exactamente 3 artículos publicados a las posiciones 1, 2 y 3 (featuredPosition) sobre artículos en estado Published\n+ \n+ Scope (out): render de la portada pública (EPIC-06), gestión del ciclo de vida de artículos (US-03-01-BE)\n+ \n+ Traceability: FR-09\",\"High\",\"\",\"backend\",\"\",\"\",\"backend\",\"given: un Editor o Admin | when: usa el selector de destacados en la gestión de artículos | then: asigna exactamente 3 artículos publicados a las posiciones destacadas 1, 2 y 3 (featuredPosition) (FR-09-AC-01)\n+ given: un intento de asignar a una posición destacada un artículo que no está Published, o de asignar una posición fuera de 1/2/3 o duplicada | when: se procesa la petición | then: la operación es rechazada con un error claro\n+ given: un usuario sin rol Editor o Admin | when: intenta asignar destacados | then: la operación es denegada por el Guard de roles\n+ given: la base de datos no responde | when: se intenta asignar destacados | then: la petición falla con error controlado sin dejar posiciones destacadas inconsistentes\",\"FR-09\",\"\",\"\",\"\",\"\",\"\",\"\"\r\n+ \"Story\",\"US-04-04-BE\",\"EPIC-04\",\"[BE] Moderación de comentarios (responder y eliminar)\",\"Scope (in): endpoints de moderación que permiten a Author, Editor y Admin responder o eliminar (soft delete) comentarios en cualquier artículo\n+ \n+ Scope (out): creación de comentarios por usuarios (US-05-03-BE), notificaciones (US-05-04-BE), vistas de moderación (no se define vista dedicada; opera desde la gestión de artículos)\n+ \n+ Traceability: FR-14, RSK-01\",\"High\",\"\",\"backend\",\"\",\"\",\"backend, risk-flagged\",\"given: un Author, Editor o Admin | when: modera comentarios (responder o eliminar) en cualquier artículo | then: puede responder o eliminar (soft delete) comentarios en cualquier artículo (FR-14-AC-01)\n+ given: un usuario Reader o sin sesión válida | when: intenta responder o eliminar un comentario de un artículo ajeno | then: la operación es denegada por el Guard de roles\n+ given: una respuesta con contenido vacío o sobre un comentario inexistente/inactivo | when: se procesa la petición | then: la validación la rechaza con un error claro\n+ given: la base de datos no responde | when: se intenta responder o eliminar un comentario | then: la petición falla con error controlado sin dejar el comentario en estado inconsistente\",\"FR-14\",\"\",\"\",\"RSK-01\",\"\",\"\",\"\"\r\n+ \"Epic\",\"EPIC-05\",\"\",\"Interacciones de usuario\",\"Interacciones de usuario\n+ \n+ Entrega las interacciones del usuario autenticado sobre artículos publicados: likes con garantía de 1 por usuario, lista de favoritos con filtrado automático por estado, comentarios inmediatos con hilos de respuestas, y notificaciones internas (campanita) con contador de no leídas. Cierra el JTBD-02 de interacción y activa la mitigación de RSK-01 mediante notificación inmediata a autores y editores.\n+ \n+ Goals: Permitir expresar preferencia y guardar contenido para volver a él (JTBD-02); Reaccionar rápido ante comentarios inapropiados mediante notificaciones inmediatas (RSK-01)\n+ \n+ Scope (in): likes (1 por usuario), favoritos con filtrado por estado, comentarios con parentComment, notificaciones con isRead\n+ \n+ Scope (out): aprobación previa de comentarios (fuera de alcance, brief §5.2)\n+ \n+ Functional Requirements: FR-11 (Likes en artículos publicados (1 por usuario)), FR-12 (Lista de Favoritos con filtrado automático por estado), FR-13 (Comentarios inmediatos con respuestas (hilos)), FR-15 (Notificaciones internas (campanita))\n+ \n+ Acceptance Criteria:\n+ - un usuario autenticado da 1 like por artículo Published y puede quitarlo; el contador se incrementa y decrementa (FR-11-AC-01/02)\n+ - un artículo guardado como favorito desaparece de la lista cuando pasa a Archived o es eliminado (FR-12-AC-01/02)\n+ - los comentarios se publican de forma inmediata sin aprobación previa y admiten respuestas vía parentComment (FR-13-AC-01/02)\n+ - al crearse un comentario se notifica al autor del artículo y a editores/admins; la campanita muestra el contador de no leídas y permite marcarlas como leídas (FR-15-AC-01/02)\n+ \n+ Risks: RSK-01\",\"High\",\"\",\"\",\"\",\"\",\"epic\",\"un usuario autenticado da 1 like por artículo Published y puede quitarlo; el contador se incrementa y decrementa (FR-11-AC-01/02)\n+ un artículo guardado como favorito desaparece de la lista cuando pasa a Archived o es eliminado (FR-12-AC-01/02)\n+ los comentarios se publican de forma inmediata sin aprobación previa y admiten respuestas vía parentComment (FR-13-AC-01/02)\n+ al crearse un comentario se notifica al autor del artículo y a editores/admins; la campanita muestra el contador de no leídas y permite marcarlas como leídas (FR-15-AC-01/02)\",\"\",\"\",\"\",\"RSK-01\",\"\",\"L\",\"\"\r\n+ \"Story\",\"US-05-01-BE\",\"EPIC-05\",\"[BE] Likes con garantía de 1 por usuario\",\"Scope (in): API de likes sobre artículos Published con garantía de 1 like por usuario y artículo, con posibilidad de quitarlo y contador asociado\n+ \n+ Scope (out): interacción en artículos no publicados (no admiten likes), favoritos (US-05-02-BE), render del contador en el sitio público (EPIC-06)\n+ \n+ Traceability: FR-11\",\"High\",\"\",\"backend\",\"\",\"\",\"backend\",\"given: un usuario autenticado (Reader, Author, Editor o Admin) | when: da like a un artículo Published | then: el like se registra y el contador se incrementa; un mismo usuario no puede dar más de 1 like al mismo artículo (FR-11-AC-01)\n+ given: un usuario autenticado | when: quita su like de un artículo | then: el like se elimina y el contador se decrementa (FR-11-AC-02)\n+ given: un visitante sin sesión válida | when: intenta dar o quitar un like | then: la operación es denegada por la capa de Guards\n+ given: un intento de like sobre un artículo que no está Published o inexistente | when: se procesa la petición | then: la operación es rechazada con un error claro\n+ given: la base de datos no responde | when: se intenta dar o quitar un like | then: la petición falla con error controlado sin dejar el contador inconsistente\",\"FR-11\",\"\",\"\",\"\",\"ASM-04\",\"\",\"\"\r\n+ \"Story\",\"US-05-02-BE\",\"EPIC-05\",\"[BE] Favoritos con filtrado automático por estado\",\"Scope (in): API de favoritos (guardar/quitar sobre artículos Published) y listado de favoritos del usuario con filtrado automático por estado del artículo\n+ \n+ Scope (out): vista de favoritos (US-05-02-FE), ciclo de vida de artículos (US-03-01-BE)\n+ \n+ Traceability: FR-12\",\"High\",\"\",\"backend\",\"\",\"\",\"backend\",\"given: un usuario autenticado | when: guarda o quita un artículo Published en su lista de favoritos | then: el artículo aparece o desaparece de su lista (FR-12-AC-01)\n+ given: un artículo guardado como favorito | when: el autor o editor lo pasa a estado Archived o lo elimina | then: deja de mostrarse en la lista de favoritos del usuario mientras permanezca en ese estado (FR-12-AC-02)\n+ given: un visitante sin sesión válida | when: intenta guardar, quitar o listar favoritos | then: la operación es denegada por la capa de Guards\n+ given: la base de datos no responde | when: se intenta guardar, quitar o listar favoritos | then: la petición falla con error controlado sin dejar la lista en estado inconsistente\",\"FR-12\",\"\",\"\",\"\",\"\",\"\",\"\"\r\n+ \"Story\",\"US-05-02-FE\",\"EPIC-05\",\"[FE] Lista de favoritos del usuario\",\"Scope (in): vista de la lista de favoritos del usuario autenticado, que muestra los artículos Published guardados y refleja automáticamente el filtrado por estado\n+ \n+ Scope (out): la lógica de filtrado del backend (US-05-02-BE), el botón de favorito en el detalle del artículo (US-06-04-FE)\n+ \n+ Traceability: FR-12, FR-25, NFR-04\",\"High\",\"\",\"frontend\",\"\",\"\",\"frontend\",\"given: un usuario autenticado | when: accede a su lista de favoritos | then: visualiza los artículos Published que guardó (FR-12-AC-01)\n+ given: la lista de favoritos | when: un artículo guardado pasa a Archived o es eliminado, o la lista está vacía | then: el artículo deja de mostrarse y la interfaz muestra en español el estado vacío (FR-12-AC-02, FR-25-AC-01)\n+ given: el backend no responde al cargar la lista de favoritos | when: se procesa la petición | then: se muestra un error claro en español con opción de reintentar\n+ given: un visitante sin sesión | when: intenta acceder a la lista de favoritos | then: es redirigido al inicio de sesión con un mensaje claro en español\",\"FR-12, FR-25\",\"NFR-04\",\"\",\"\",\"\",\"\",\"\"\r\n+ \"Story\",\"US-05-03-BE\",\"EPIC-05\",\"[BE] Comentarios inmediatos con hilos de respuestas\",\"Scope (in): API de comentarios publicados de forma inmediata sin aprobación previa sobre artículos Published, con respuestas vinculadas mediante parentComment\n+ \n+ Scope (out): moderación de comentarios (US-04-04-BE), notificaciones (US-05-04-BE), aprobación previa de comentarios (fuera de alcance, brief §5.2)\n+ \n+ Traceability: FR-13, RSK-01\",\"High\",\"\",\"backend\",\"\",\"\",\"backend, risk-flagged\",\"given: un usuario autenticado | when: publica un comentario en un artículo Published | then: el comentario se publica de forma inmediata sin aprobación previa (FR-13-AC-01)\n+ given: un comentario existente | when: un usuario con permiso responde | then: se crea una respuesta vinculada mediante parentComment y se visualiza en el hilo (FR-13-AC-02)\n+ given: un visitante sin sesión válida | when: intenta publicar un comentario | then: la operación es denegada por la capa de Guards\n+ given: un comentario con contenido vacío o sobre un artículo que no está Published | when: se procesa la petición | then: la validación la rechaza con un error claro\n+ given: la base de datos no responde | when: se intenta publicar un comentario | then: la petición falla con error controlado sin dejar comentarios parciales\",\"FR-13\",\"\",\"\",\"RSK-01\",\"\",\"\",\"\"\r\n+ \"Story\",\"US-05-04-BE\",\"EPIC-05\",\"[BE] Notificaciones internas con contador de no leídas\",\"Scope (in): generación de notificaciones internas al crearse un comentario (para el autor del artículo y los editores/admins) con mensaje descriptivo en español, y endpoints para consultar el contador de no leídas y marcarlas como leídas (isRead)\n+ \n+ Scope (out): la campanita en la barra de navegación (US-05-04-FE), notificaciones por email o canales externos (no declarados en el brief)\n+ \n+ Traceability: FR-15, RSK-01\",\"High\",\"\",\"backend\",\"\",\"\",\"backend, risk-flagged\",\"given: un Author, Editor o Admin | when: se crea un comentario en un artículo | then: se genera una notificación interna para el autor del artículo y los editores/admins, con mensaje descriptivo en español (FR-15-AC-01)\n+ given: un usuario con notificaciones | when: consulta sus notificaciones vía API | then: obtiene el contador de no leídas y puede marcarlas como leídas (isRead) (FR-15-AC-02)\n+ given: una petición de notificaciones sin sesión válida | when: se procesa | then: es denegada por la capa de Guards; cada usuario solo accede a sus propias notificaciones\n+ given: la base de datos no responde al crearse un comentario | when: se intenta generar la notificación | then: el comentario se publica y el fallo de notificación se gestiona sin bloquear la creación del comentario\",\"FR-15\",\"\",\"\",\"RSK-01\",\"\",\"\",\"\"\r\n+ \"Story\",\"US-05-04-FE\",\"EPIC-05\",\"[FE] Campanita de notificaciones en la barra de navegación\",\"Scope (in): campanita de notificaciones en la barra de navegación con contador de no leídas y acción de marcarlas como leídas\n+ \n+ Scope (out): la generación de notificaciones del backend (US-05-04-BE), el detalle de comentarios (US-06-04-FE)\n+ \n+ Traceability: FR-15, FR-25, NFR-04, RSK-01\",\"High\",\"\",\"frontend\",\"\",\"\",\"frontend, risk-flagged\",\"given: un usuario autenticado con notificaciones | when: accede a la campanita | then: visualiza el contador de notificaciones no leídas y puede marcarlas como leídas (FR-15-AC-02)\n+ given: la campanita | when: hay notificaciones no leídas, se marcan como leídas o no hay notificaciones | then: la interfaz refleja en español el contador actualizado, la confirmación y el estado sin notificaciones (FR-25-AC-01)\n+ given: el backend no responde al consultar o actualizar notificaciones | when: se procesa la operación | then: se muestra un error claro en español y el contador mantiene su valor anterior\n+ given: un visitante sin sesión | when: se renderiza la barra de navegación | then: la campanita no se muestra o redirige al inicio de sesión\",\"FR-15, FR-25\",\"NFR-04\",\"\",\"RSK-01\",\"\",\"\",\"\"\r\n+ \"Epic\",\"EPIC-06\",\"\",\"Sitio público SSR\",\"Sitio público SSR\n+ \n+ Entrega las vistas públicas SSR de Next.js: portada con los 3 destacados (70%/15%/15% en desktop, columna apilada en móvil) y feed de los últimos 5 artículos, listado paginado con filtros por Categoría y Tags, buscador dinámico en la barra de navegación activado a partir de 3 caracteres, y perfil público de creador con sus artículos publicados. Solo artículos Published con isActive: true son visibles; el acceso directo a no publicados devuelve 404.\n+ \n+ Goals: Permitir descubrir y leer artículos publicados con buena experiencia SSR y SEO (JTBD-01); Renderizar la curación editorial (destacados) y el contenido publicado con buena experiencia Mobile-First\n+ \n+ Scope (in): portada, listado paginado con filtros, buscador dinámico, perfil público de creador, 404 para contenido no público\n+ \n+ Scope (out): vistas privadas del Backoffice (EPIC-01/02/03/04/05), pie de página legal (EPIC-09)\n+ \n+ Functional Requirements: FR-17 (Perfil público de creador), FR-18 (Portada con destacados y feed reciente), FR-19 (Listado de todos los artículos con paginación y filtros), FR-20 (Buscador dinámico en la barra de navegación)\n+ \n+ Acceptance Criteria:\n+ - la portada muestra los 3 destacados (70/15/15 desktop, columna en móvil) y el feed de los últimos 5 artículos publicados (FR-18-AC-01/02)\n+ - el listado \"\"Todos los artículos\"\" es paginado, ordenado del más reciente al más antiguo y filtrable por Categoría y Tags (FR-19-AC-01/02)\n+ - el buscador se activa con 3 caracteres y muestra resultados en tiempo real; con menos de 3 no se activa (FR-20-AC-01/02)\n+ - el perfil público muestra foto, nombre, biografía y los artículos Published del creador (FR-17-AC-01)\n+ - el acceso directo a un artículo Draft/Archived/eliminado devuelve 404 (FR-06-AC-02, LIT-17)\",\"High\",\"\",\"\",\"\",\"\",\"epic\",\"la portada muestra los 3 destacados (70/15/15 desktop, columna en móvil) y el feed de los últimos 5 artículos publicados (FR-18-AC-01/02)\n+ el listado \"\"Todos los artículos\"\" es paginado, ordenado del más reciente al más antiguo y filtrable por Categoría y Tags (FR-19-AC-01/02)\n+ el buscador se activa con 3 caracteres y muestra resultados en tiempo real; con menos de 3 no se activa (FR-20-AC-01/02)\n+ el perfil público muestra foto, nombre, biografía y los artículos Published del creador (FR-17-AC-01)\n+ el acceso directo a un artículo Draft/Archived/eliminado devuelve 404 (FR-06-AC-02, LIT-17)\",\"\",\"\",\"\",\"\",\"\",\"L\",\"\"\r\n+ \"Story\",\"US-06-01-FE\",\"EPIC-06\",\"[FE] Portada con destacados 70/15/15 y feed reciente\",\"Scope (in): portada pública SSR con la sección destacada (3 artículos, distribución horizontal 70%/15%/15% en desktop y columna apilada en móvil, con imagen grande, título truncado a 1 línea y bajada a 2 líneas) y el feed de los últimos 5 artículos publicados\n+ \n+ Scope (out): la selección de destacados del backend (US-04-03-BE), listado paginado (US-06-02-FE), pie de página legal (EPIC-09)\n+ \n+ Traceability: FR-09, FR-18, FR-25, NFR-04\",\"High\",\"\",\"frontend\",\"\",\"\",\"frontend\",\"given: la portada pública | when: se renderiza | then: muestra la sección destacada (3 artículos según FR-09) y debajo el feed con los últimos 5 artículos publicados (FR-18-AC-01)\n+ given: la portada | when: se visualiza en móvil o no hay destacados curados | then: los destacados se adaptan a columna apilada (Mobile-First) y la sección muestra un estado vacío claro en español (FR-18-AC-02, FR-25-AC-01)\n+ given: el backend no responde al renderizar la portada | when: se procesa la petición SSR | then: la página muestra un error controlado en español sin romper el render del resto de secciones disponibles\n+ given: las tarjetas destacadas | when: se renderizan en desktop | then: respetan la distribución 70%/15%/15% con título truncado a 1 línea y bajada a 2 líneas (FR-09-AC-02, LIT-12, LIT-13)\",\"FR-09, FR-18, FR-25\",\"NFR-04\",\"\",\"\",\"ASM-02\",\"\",\"\"\r\n+ \"Story\",\"US-06-02-FE\",\"EPIC-06\",\"[FE] Listado paginado de artículos con filtros por Categoría y Tags\",\"Scope (in): vista \"\"Todos los artículos\"\" con listado paginado de artículos Published ordenados del más reciente al más antiguo, y filtros por Categoría y Tags\n+ \n+ Scope (out): el buscador dinámico (US-06-03-FE), la lógica de consulta del backend (US-03-01-BE), el detalle del artículo (US-06-04-FE)\n+ \n+ Traceability: FR-19, FR-25, NFR-04\",\"High\",\"\",\"frontend\",\"\",\"\",\"frontend\",\"given: un visitante | when: accede a \"\"Todos los artículos\"\" | then: visualiza un listado paginado de artículos Published ordenados del más reciente al más antiguo (FR-19-AC-01)\n+ given: el listado de artículos | when: se aplican controles de filtrado | then: se puede filtrar por Categoría y Tags (FR-19-AC-02)\n+ given: el listado | when: se aplica un filtro sin resultados, se cambia de página o no hay artículos publicados | then: la interfaz muestra en español el estado vacío, la paginación y los filtros activos (FR-25-AC-01)\n+ given: el backend no responde al paginar o filtrar | when: se procesa la petición | then: se muestra un error claro en español y el listado mantiene su estado anterior\",\"FR-19, FR-25\",\"NFR-04\",\"\",\"\",\"ASM-02\",\"\",\"\"\r\n+ \"Story\",\"US-06-03-FE\",\"EPIC-06\",\"[FE] Buscador dinámico en la barra de navegación\",\"Scope (in): buscador dinámico en la barra de navegación que se activa a partir de 3 caracteres y muestra sugerencias/resultados en tiempo real\n+ \n+ Scope (out): el listado de artículos (US-06-02-FE), la lógica de búsqueda del backend (US-03-01-BE), umbral de latencia comprometido (pendiente OQ-7e602052)\n+ \n+ Traceability: FR-20, FR-25, NFR-01, NFR-04\",\"High\",\"\",\"frontend\",\"\",\"\",\"frontend\",\"given: un visitante o usuario autenticado | when: escribe 3 caracteres en el buscador | then: se activa y muestra sugerencias/resultados en tiempo real (FR-20-AC-01)\n+ given: el buscador | when: se escribe menos de 3 caracteres | then: no se activa la búsqueda dinámica (FR-20-AC-02)\n+ given: el buscador | when: se escriben 3 o más caracteres sin coincidencias, o la búsqueda devuelve resultados | then: la interfaz muestra en español el estado sin resultados o los resultados en tiempo real (FR-25-AC-01)\n+ given: el backend no responde durante una búsqueda | when: se procesa la petición | then: se muestra un error claro en español sin bloquear la navegación\",\"FR-20, FR-25\",\"NFR-01, NFR-04\",\"\",\"\",\"ASM-02\",\"\",\"\"\r\n+ \"Story\",\"US-06-04-FE\",\"EPIC-06\",\"[FE] Detalle de artículo público con like, favoritos y comentarios\",\"Scope (in): página de detalle de artículo público (SSR) con el contenido publicado, contador y acción de like, botón de favorito y sección de comentarios con hilos de respuestas\n+ \n+ Scope (out): la lógica de likes/favoritos/comentarios del backend (US-05-01-BE, US-05-02-BE, US-05-03-BE), moderación (US-04-04-BE), 404 para no publicados (US-06-06-FE)\n+ \n+ Traceability: FR-11, FR-12, FR-13, FR-25, NFR-04, RSK-01\",\"High\",\"\",\"frontend\",\"\",\"\",\"frontend, risk-flagged\",\"given: un visitante o usuario autenticado | when: accede al detalle de un artículo Published | then: visualiza el contenido y puede dar like, guardar en favoritos y comentar (con respuestas) si tiene sesión (FR-11-AC-01, FR-12-AC-01, FR-13-AC-01)\n+ given: el detalle del artículo | when: se da like, se guarda como favorito, se publica un comentario o se intenta comentar sin sesión | then: la interfaz refleja en español el estado actualizado de cada interacción y las llamadas a la acción correspondientes (FR-25-AC-01)\n+ given: el backend no responde al cargar el artículo o al enviar una interacción | when: se procesa la petición | then: se muestra un error claro en español sin perder la interacción en curso\n+ given: un visitante sin sesión | when: intenta dar like, guardar en favoritos o comentar | then: se le solicita iniciar sesión con un mensaje claro en español\",\"FR-11, FR-12, FR-13, FR-25\",\"NFR-04\",\"\",\"RSK-01\",\"ASM-02\",\"\",\"\"\r\n+ \"Story\",\"US-06-05-FE\",\"EPIC-06\",\"[FE] Perfil público de creador\",\"Scope (in): página de perfil público de creador (SSR) con foto, nombre y apellido, biografía y el listado de sus artículos en estado Published\n+ \n+ Scope (out): edición del perfil propio (US-01-06-FE), administración de usuarios (EPIC-02)\n+ \n+ Traceability: FR-17, FR-25, NFR-04\",\"High\",\"\",\"frontend\",\"\",\"\",\"frontend\",\"given: un visitante o usuario autenticado | when: accede al perfil público de un Author, Editor o Admin | then: visualiza foto de perfil, nombre y apellido, biografía y el listado de sus artículos en estado Published (FR-17-AC-01)\n+ given: el perfil público | when: el creador no tiene artículos publicados o el perfil no existe | then: la interfaz muestra en español el estado vacío o la página de no encontrado (FR-25-AC-01)\n+ given: el backend no responde al renderizar el perfil | when: se procesa la petición SSR | then: la página muestra un error controlado en español\",\"FR-17, FR-25\",\"NFR-04\",\"\",\"\",\"ASM-02\",\"\",\"\"\r\n+ \"Story\",\"US-06-06-FE\",\"EPIC-06\",\"[FE] 404 para contenido no publicado\",\"Scope (in): comportamiento de la página 404 Not Found para el acceso directo por URL a artículos Draft, Archived o eliminados (isActive: false)\n+ \n+ Scope (out): la lógica de visibilidad del backend (US-03-01-BE), páginas de error genéricas distintas de la de artículo no publicado\n+ \n+ Traceability: FR-06, FR-25, NFR-04\",\"High\",\"\",\"frontend\",\"\",\"\",\"frontend\",\"given: un artículo en estado Published con isActive: true | when: se accede por su URL | then: la página de detalle se renderiza correctamente (FR-06-AC-02 lado permitido, LIT-16)\n+ given: un artículo en estado Draft, Archiv"
+        },
+        {
+          "path": "artifacts/outputs/product-delivery/platform-export/export-audit-trail.md",
+          "change": "added",
+          "after_hash": "b769734651b2baeaa2c27b4b42d75f409b753b6263b2b999d49cf3c20c0ab842",
+          "preview": "+ # Project 01 - Blog — Export Audit Trail\n  \n+ **Session ID:** proj-01-20261202\n+ **Mode:** BUILD\n+ **Version:** 1.0.0\n+ **Timestamp:** 2026-12-02T15:15:00Z\n+ **Platform:** csv-file (generic portable CSV, epics + stories)\n+ **Export Scope:** all\n+ \n+ ---\n+ \n+ ## Source Artifacts Referenced\n+ \n+ - `epics-spec` → `artifacts/outputs/product-definition/epics/EPICS-SPEC-proj-01-20261130.md`\n+ - `stories-manifest` → `artifacts/outputs/product-delivery/user-stories/STORIES-MANIFEST-proj-01.md`\n+ - `stories-per-epic` → `artifacts/outputs/product-delivery/user-stories/epics/epic-01.md` … `epic-09.md`\n+ \n+ ---\n+ \n+ ## Export Summary\n+ \n+ | Metric | Value |\n+ |--------|-------|\n+ | Epics Exported | 9 |\n+ | Stories Exported | 33 |\n+ | Total CSV Rows (excl. header) | 42 |\n+ | Epics Skipped (out of scope) | 0 |\n+ | Stories Skipped (out of scope) | 0 |\n+ | Rows with [Assumption] | 0 |\n+ | Rows with Risk flags | 0 |\n+ | Gaps Detected | 0 |\n+ \n+ ---\n+ \n+ ## Epics Exported\n+ \n+ - EPIC-01 — Autenticación y cuentas (High) — 6 stories\n+ - EPIC-02 — Administración de usuarios y roles (High) — 2 stories\n+ - EPIC-03 — Gestión de artículos (editor Backoffice) (High) — 4 stories\n+ - EPIC-04 — Categorías y etiquetas (Medium) — 4 stories\n+ - EPIC-05 — Gestión de imágenes (StorageService) (High) — 5 stories\n+ - EPIC-06 — Buscador dinámico (High) — 6 stories\n+ - EPIC-07 — Infraestructura y despliegue (High) — 1 story\n+ - EPIC-08 — Infraestructura y despliegue (Medium) — 3 stories\n+ - EPIC-09 — Accesibilidad y experiencia (Medium) — 1 story\n+ \n+ ---\n+ \n+ ## Skipped Items\n+ \n+ None — all items in scope were exported successfully.\n+ \n+ ---\n+ \n+ ## Assumptions\n+ \n+ No assumptions required.\n+ \n+ ---\n+ \n+ ## Gaps Detected\n+ \n+ No gaps detected. The post-generation field-quality check passed for both\n+ story rows (Summary, Story Points, Priority, Acceptance Criteria) and epic\n+ rows (Description composition, Priority distribution).\n+ \n+ ---\n+ \n+ ## Import Readiness Checklist\n+ \n+ - [x] CSV file is UTF-8 with BOM\n+ - [x] All Epic rows precede their child Story rows\n+ - [x] Epic Link values in Story rows match Epic Summary values exactly\n+ - [x] No blank Issue Type values\n+ - [x] Story Points are numeric or blank (no text)\n+ - [x] Acceptance Criteria are plain text (no markdown)\n+ - [x] File reviewed for any detected gaps above\n+ \n+ ---\n+ \n+ *Generated by formatting-platform-export v2.3.0 — AI Pods SDLC Pipeline*\n+ "
+        },
+        {
+          "path": "artifacts/outputs/product-delivery/platform-export/EXPORT-INDEX-proj-01-20261202.md",
+          "change": "added",
+          "after_hash": "a9b0bf891c4d79bbda236b3572af75454f43b292a0931951ffd6fd687b740473",
+          "preview": "+ # EXPORT-INDEX — Project 01 - Blog\n  \n+ **Project:** Project 01 - Blog\n+ **Platform:** csv-file (generic portable CSV, epics + stories)\n+ **Version:** 1.0.0\n+ **Session ID:** proj-01-20261202\n+ **Mode:** BUILD\n+ **Date:** 2026-12-02\n+ **Export Scope:** all\n+ \n+ ---\n+ \n+ ## Quick Navigation\n+ \n+ | File | Description | Status |\n+ |------|-------------|--------|\n+ | backlog-export-proj-01-20261202.csv | Platform import file (19 columns, epics + stories) | ✅ |\n+ | export-audit-trail.md | Audit Trail | ✅ |\n+ \n+ ---\n+ \n+ ## Export Summary\n+ \n+ - Platform: csv-file\n+ - Epics Exported: 9\n+ - Stories Exported: 33\n+ - Total CSV Rows (excl. header): 42\n+ - Skipped Items: 0\n+ - Assumptions: 0\n+ - Gaps: 0\n+ \n+ ---\n+ \n+ ## Import Instructions\n+ \n+ The `csv-file` platform emits a portable generic CSV (UTF-8 with BOM, RFC 4180\n+ quoting, CRLF line endings) with 19 columns:\n+ `Item Type, Item ID, Parent ID, Title, Description, Priority, Story Points,\n+ Domain, Theme, Persona, Labels, Acceptance Criteria, FR IDs, NFR IDs, KPI IDs,\n+ Risk IDs, Assumption IDs, Complexity, Notes`.\n+ \n+ - Each Epic is one row with `Item Type = Epic`; its child stories follow with\n+   `Item Type = Story` and `Parent ID` pointing at the epic's `Item ID`.\n+ - Import into any tool that accepts generic CSV: map the columns above to the\n+   target tool's fields. `Priority` carries the epic/story priority tier\n+   (High/Medium/Low); `Story Points` is numeric or blank.\n+ - The file is ready to import as-is; no post-processing is required.\n+ "
+        }
+      ],
+      "exec_log_latest_completed_at": "2026-12-02T18:17:49.684Z"
+    },
+    "platform-export-validation": {
+      "status": "completed",
+      "notes": "",
+      "started_at": "2026-12-02T18:17:49.713Z",
+      "review": {
+        "document_path": "./artifacts/outputs/product-delivery/platform-export/backlog-export-proj-01-20261202.csv",
+        "review_started_at": "2026-12-02T18:21:28.264Z",
+        "review_id": "b689e9bf-31f7-4c5d-a8ec-9e27062ad2c5",
+        "active_intervals": [
+          {
+            "opened_at": "2026-12-02T18:21:28.264Z",
+            "closed_at": "2026-12-02T18:22:34.148Z",
+            "source": "close"
+          }
+        ],
+        "operator_id": "sergio.ortega@globant.com",
+        "reviewed_at": "2026-12-02T18:22:54.942Z",
+        "validation_action": "Approved"
+      },
+      "approved_artifacts": [
+        "./artifacts/outputs/product-delivery/platform-export/_progress.json",
+        "./artifacts/outputs/product-delivery/platform-export/backlog-export-proj-01-20261202.csv",
+        "./artifacts/outputs/product-delivery/platform-export/export-audit-trail.md",
+        "./artifacts/outputs/product-delivery/platform-export/EXPORT-INDEX-proj-01-20261202.md"
+      ],
+      "billing_state": "approved",
+      "completed_at": "2026-12-02T18:22:54.943Z",
+      "completed_by_user": true,
+      "outputs": {},
+      "archetype": "gate"
+    }
+  },
+  "navigation_history": [
+    {
+      "timestamp": "2026-12-02T14:23:34.101Z",
+      "action": "started_capability",
+      "step": "backlog-story-generation"
+    },
+    {
+      "timestamp": "2026-12-02T15:05:02.406Z",
+      "action": "executed_step",
+      "step": "backlog-story-generation",
+      "reason": "Execution timed out after 2400 seconds",
+      "metrics": {
+        "duration_seconds": 2401,
+        "model": "globant_dgx/GLM-5.3-Flash",
+        "executor": "coda",
+        "model_tier": "worker",
+        "started_at": "2026-12-02T14:25:01.565Z",
+        "succeeded": false,
+        "session_resume": {
+          "resumed": false,
+          "cold_reason": "first_run"
+        },
+        "parallel_delegation": {
+          "available": true,
+          "used": true,
+          "count": 9,
+          "maxConcurrent": 1
+        }
+      }
+    },
+    {
+      "timestamp": "2026-12-02T15:36:29.910Z",
+      "action": "reset_to_pending",
+      "step": "backlog-story-generation"
+    },
+    {
+      "timestamp": "2026-12-02T16:14:02.901Z",
+      "action": "executed_step",
+      "step": "backlog-story-generation",
+      "metrics": {
+        "duration_seconds": 2051,
+        "model": "globant_dgx/GLM-5.3-Flash",
+        "executor": "coda",
+        "model_tier": "worker",
+        "token_usage": {
+          "input_tokens": 13272809,
+          "output_tokens": 142579,
+          "cache_creation_tokens": 0,
+          "cache_read_tokens": 0
+        },
+        "started_at": "2026-12-02T15:39:52.175Z",
+        "succeeded": true,
+        "session_resume": {
+          "resumed": true,
+          "provider_session_id": "2d39efe4-ddc9-4fd7-b99b-fbc979361578"
+        },
+        "parallel_delegation": {
+          "available": true,
+          "used": false,
+          "count": 0
+        },
+        "items_spawned": 14
+      }
+    },
+    {
+      "timestamp": "2026-12-02T16:14:02.902Z",
+      "action": "completed_step",
+      "step": "backlog-story-generation"
+    },
+    {
+      "timestamp": "2026-12-02T16:14:02.963Z",
+      "action": "navigated_forward",
+      "to_step": "compliance-coverage-precheck",
+      "from_step": "backlog-story-generation"
+    },
+    {
+      "timestamp": "2026-12-02T16:14:11.761Z",
+      "action": "executed_step",
+      "step": "compliance-coverage-precheck",
+      "metrics": {
+        "model": "app:compliance-coverage-precheck",
+        "executor": "app",
+        "token_usage": {
+          "input_tokens": 0,
+          "output_tokens": 0,
+          "cache_creation_tokens": 0,
+          "cache_read_tokens": 0,
+          "cost_usd": 0
+        },
+        "started_at": "2026-12-02T16:14:11.446Z",
+        "succeeded": true,
+        "session_resume": {
+          "resumed": false,
+          "cold_reason": "first_run"
+        }
+      }
+    },
+    {
+      "timestamp": "2026-12-02T16:14:11.762Z",
+      "action": "completed_step",
+      "step": "compliance-coverage-precheck"
+    },
+    {
+      "timestamp": "2026-12-02T16:14:11.763Z",
+      "action": "navigated_forward",
+      "to_step": "validating-architecture-compliance",
+      "from_step": "compliance-coverage-precheck"
+    },
+    {
+      "timestamp": "2026-12-02T16:51:15.171Z",
+      "action": "executed_step",
+      "step": "validating-architecture-compliance",
+      "metrics": {
+        "duration_seconds": 2206,
+        "model": "globant_dgx/GLM-5.3-Flash",
+        "executor": "coda",
+        "model_tier": "grader",
+        "token_usage": {
+          "input_tokens": 10248867,
+          "output_tokens": 41107,
+          "cache_creation_tokens": 0,
+          "cache_read_tokens": 0
+        },
+        "started_at": "2026-12-02T16:14:29.256Z",
+        "succeeded": true,
+        "session_resume": {
+          "resumed": false,
+          "cold_reason": "first_run"
+        },
+        "parallel_delegation": {
+          "available": true,
+          "used": false,
+          "count": 0
+        },
+        "items_spawned": 3
+      }
+    },
+    {
+      "timestamp": "2026-12-02T16:51:15.172Z",
+      "action": "completed_step",
+      "step": "validating-architecture-compliance"
+    },
+    {
+      "timestamp": "2026-12-02T16:51:15.196Z",
+      "action": "navigated_forward",
+      "to_step": "compliance-coverage-check",
+      "from_step": "validating-architecture-compliance"
+    },
+    {
+      "timestamp": "2026-12-02T16:59:03.551Z",
+      "action": "executed_step",
+      "step": "compliance-coverage-check",
+      "metrics": {
+        "model": "app:compliance-coverage-check",
+        "executor": "app",
+        "token_usage": {
+          "input_tokens": 0,
+          "output_tokens": 0,
+          "cache_creation_tokens": 0,
+          "cache_read_tokens": 0,
+          "cost_usd": 0
+        },
+        "started_at": "2026-12-02T16:59:03.326Z",
+        "succeeded": true,
+        "session_resume": {
+          "resumed": false,
+          "cold_reason": "first_run"
+        },
+        "items_spawned": 1
+      }
+    },
+    {
+      "timestamp": "2026-12-02T16:59:03.551Z",
+      "action": "completed_step",
+      "step": "compliance-coverage-check"
+    },
+    {
+      "timestamp": "2026-12-02T16:59:03.554Z",
+      "action": "navigated_forward",
+      "to_step": "backlog-story-validation",
+      "from_step": "compliance-coverage-check"
+    },
+    {
+      "timestamp": "2026-12-02T18:11:36.531Z",
+      "action": "reviewed_step",
+      "step": "backlog-story-validation",
+      "review": {
+        "document_path": "./artifacts/outputs/product-delivery/user-stories",
+        "review_started_at": "2026-12-02T16:59:13.680Z",
+        "review_id": "a37168b0-c652-43a5-a709-b3ad572c63b8",
+        "active_intervals": [
+          {
+            "opened_at": "2026-12-02T16:59:13.680Z",
+            "closed_at": "2026-12-02T16:59:42.676Z",
+            "source": "close"
+          },
+          {
+            "opened_at": "2026-12-02T16:59:44.583Z",
+            "closed_at": "2026-12-02T17:00:57.146Z",
+            "source": "close"
+          },
+          {
+            "opened_at": "2026-12-02T17:28:31.532Z",
+            "closed_at": "2026-12-02T17:32:19.458Z",
+            "source": "close"
+          },
+          {
+            "opened_at": "2026-12-02T17:58:46.094Z",
+            "closed_at": "2026-12-02T18:11:11.311Z",
+            "source": "close"
+          }
+        ],
+        "operator_id": "sergio.ortega@globant.com",
+        "reviewed_at": "2026-12-02T18:11:36.528Z",
+        "validation_action": "Approved"
+      },
+      "review_action": "approve",
+      "review_operator_id": "sergio.ortega@globant.com",
+      "reason": "approve (validation_action=Approved, billing_state=approved)"
+    },
+    {
+      "timestamp": "2026-12-02T18:11:36.531Z",
+      "action": "completed_step",
+      "step": "backlog-story-validation",
+      "review": {
+        "document_path": "./artifacts/outputs/product-delivery/user-stories",
+        "review_started_at": "2026-12-02T16:59:13.680Z",
+        "review_id": "a37168b0-c652-43a5-a709-b3ad572c63b8",
+        "active_intervals": [
+          {
+            "opened_at": "2026-12-02T16:59:13.680Z",
+            "closed_at": "2026-12-02T16:59:42.676Z",
+            "source": "close"
+          },
+          {
+            "opened_at": "2026-12-02T16:59:44.583Z",
+            "closed_at": "2026-12-02T17:00:57.146Z",
+            "source": "close"
+          },
+          {
+            "opened_at": "2026-12-02T17:28:31.532Z",
+            "closed_at": "2026-12-02T17:32:19.458Z",
+            "source": "close"
+          },
+          {
+            "opened_at": "2026-12-02T17:58:46.094Z",
+            "closed_at": "2026-12-02T18:11:11.311Z",
+            "source": "close"
+          }
+        ],
+        "operator_id": "sergio.ortega@globant.com",
+        "reviewed_at": "2026-12-02T18:11:36.528Z",
+        "validation_action": "Approved"
+      }
+    },
+    {
+      "timestamp": "2026-12-02T18:17:49.694Z",
+      "action": "executed_step",
+      "step": "platform-export",
+      "metrics": {
+        "duration_seconds": 330,
+        "model": "globant_dgx/GLM-5.3-Flash",
+        "executor": "coda",
+        "model_tier": "worker",
+        "token_usage": {
+          "input_tokens": 652334,
+          "output_tokens": 4409,
+          "cache_creation_tokens": 0,
+          "cache_read_tokens": 0
+        },
+        "started_at": "2026-12-02T18:12:19.262Z",
+        "succeeded": true,
+        "session_resume": {
+          "resumed": false,
+          "cold_reason": "first_run"
+        },
+        "parallel_delegation": {
+          "available": true,
+          "used": false,
+          "count": 0
+        },
+        "items_spawned": 2
+      }
+    },
+    {
+      "timestamp": "2026-12-02T18:17:49.695Z",
+      "action": "completed_step",
+      "step": "platform-export"
+    },
+    {
+      "timestamp": "2026-12-02T18:17:49.713Z",
+      "action": "navigated_forward",
+      "to_step": "platform-export-validation",
+      "from_step": "platform-export"
+    },
+    {
+      "timestamp": "2026-12-02T18:22:54.942Z",
+      "action": "reviewed_step",
+      "step": "platform-export-validation",
+      "review": {
+        "document_path": "./artifacts/outputs/product-delivery/platform-export/backlog-export-proj-01-20261202.csv",
+        "review_started_at": "2026-12-02T18:21:28.264Z",
+        "review_id": "b689e9bf-31f7-4c5d-a8ec-9e27062ad2c5",
+        "active_intervals": [
+          {
+            "opened_at": "2026-12-02T18:21:28.264Z",
+            "closed_at": "2026-12-02T18:22:34.148Z",
+            "source": "close"
+          }
+        ],
+        "operator_id": "sergio.ortega@globant.com",
+        "reviewed_at": "2026-12-02T18:22:54.942Z",
+        "validation_action": "Approved"
+      },
+      "review_action": "approve",
+      "review_operator_id": "sergio.ortega@globant.com",
+      "reason": "approve (validation_action=Approved, billing_state=approved)"
+    },
+    {
+      "timestamp": "2026-12-02T18:22:54.943Z",
+      "action": "completed_step",
+      "step": "platform-export-validation",
+      "review": {
+        "document_path": "./artifacts/outputs/product-delivery/platform-export/backlog-export-proj-01-20261202.csv",
+        "review_started_at": "2026-12-02T18:21:28.264Z",
+        "review_id": "b689e9bf-31f7-4c5d-a8ec-9e27062ad2c5",
+        "active_intervals": [
+          {
+            "opened_at": "2026-12-02T18:21:28.264Z",
+            "closed_at": "2026-12-02T18:22:34.148Z",
+            "source": "close"
+          }
+        ],
+        "operator_id": "sergio.ortega@globant.com",
+        "reviewed_at": "2026-12-02T18:22:54.942Z",
+        "validation_action": "Approved"
+      }
+    }
+  ],
+  "configuration": {
+    "capability_configured": true
+  },
+  "parameters": {
+    "project_name": "Project 01 - Blog",
+    "epics_input_path": "./artifacts/outputs/product-definition/epics",
+    "delivery_platform": "csv-file",
+    "export_scope": "all",
+    "servicenow_hierarchy_mode": "epic_story",
+    "output_folder": "./artifacts/outputs/product-delivery",
+    "prd_input_path": "./artifacts/outputs/product-definition/prd",
+    "target_architecture_input_path": "./artifacts/outputs/software-architecture/target-architecture",
+    "adr_input_path": "./artifacts/outputs/software-architecture/adrs",
+    "dtr_input_path": "./artifacts/outputs/software-architecture/dtr",
+    "transcript_output_path": "./artifacts/inputs/transcripts",
+    "quality_criteria_path": "./criteria/stories-criteria.md",
+    "user_stories_output_folder": "user-stories",
+    "user_stories_output_path": "./artifacts/outputs/product-delivery/user-stories",
+    "platform_export_output_folder": "platform-export",
+    "platform_export_output_path": "./artifacts/outputs/product-delivery/platform-export/backlog-export-proj-01-20261202.csv",
+    "compliance_output_folder": "architecture-compliance",
+    "compliance_output_path": "./artifacts/outputs/product-delivery/architecture-compliance",
+    "story_scope": "all"
+  },
+  "tags": {
+    "work_ids": [
+      "proj-01-blog"
+    ]
+  },
+  "updated_at": "2026-12-02T18:22:54.966Z",
+  "stepwise_version": "2.6.1",
+  "seq": 55,
+  "devin_session_id": "82f907b2-456b-4310-8748-6e212d62e233",
+  "archetype_summary": {
+    "by_archetype": {
+      "gate": {
+        "step_count": 2,
+        "billable_step_count": 0,
+        "raw": {
+          "input_tokens": 0,
+          "output_tokens": 0,
+          "cache_creation_tokens": 0,
+          "cache_read_tokens": 0,
+          "cost_usd": 0
+        },
+        "supervised_tokens": 0,
+        "billable_supervised_tokens": 0,
+        "held_supervised_tokens": 0,
+        "mode1_overhead": 0,
+        "mode1_overhead_cost_usd": 0,
+        "mode2_discarded": 0,
+        "mode2_discarded_cost_usd": 0,
+        "iteration_overhead": 0,
+        "iteration_overhead_cost_usd": 0,
+        "iteration_supervised_tokens": 0,
+        "iteration_billable_supervised_tokens": 0,
+        "iteration_billable_cost_usd": 0
+      },
+      "synthesize": {
+        "step_count": 0,
+        "billable_step_count": 0,
+        "raw": {
+          "input_tokens": 0,
+          "output_tokens": 0,
+          "cache_creation_tokens": 0,
+          "cache_read_tokens": 0,
+          "cost_usd": 0
+        },
+        "supervised_tokens": 0,
+        "billable_supervised_tokens": 0,
+        "held_supervised_tokens": 0,
+        "mode1_overhead": 0,
+        "mode1_overhead_cost_usd": 0,
+        "mode2_discarded": 0,
+        "mode2_discarded_cost_usd": 0,
+        "iteration_overhead": 0,
+        "iteration_overhead_cost_usd": 0,
+        "iteration_supervised_tokens": 0,
+        "iteration_billable_supervised_tokens": 0,
+        "iteration_billable_cost_usd": 0
+      },
+      "generate": {
+        "step_count": 1,
+        "billable_step_count": 1,
+        "raw": {
+          "input_tokens": 13272809,
+          "output_tokens": 142579,
+          "cache_creation_tokens": 0,
+          "cache_read_tokens": 0,
+          "cost_usd": 0
+        },
+        "supervised_tokens": 13985704,
+        "billable_supervised_tokens": 13985704,
+        "held_supervised_tokens": 0,
+        "mode1_overhead": 0,
+        "mode1_overhead_cost_usd": 0,
+        "mode2_discarded": 0,
+        "mode2_discarded_cost_usd": 0,
+        "iteration_overhead": 0,
+        "iteration_overhead_cost_usd": 0,
+        "iteration_supervised_tokens": 0,
+        "iteration_billable_supervised_tokens": 0,
+        "iteration_billable_cost_usd": 0
+      },
+      "discover-internal": {
+        "step_count": 0,
+        "billable_step_count": 0,
+        "raw": {
+          "input_tokens": 0,
+          "output_tokens": 0,
+          "cache_creation_tokens": 0,
+          "cache_read_tokens": 0,
+          "cost_usd": 0
+        },
+        "supervised_tokens": 0,
+        "billable_supervised_tokens": 0,
+        "held_supervised_tokens": 0,
+        "mode1_overhead": 0,
+        "mode1_overhead_cost_usd": 0,
+        "mode2_discarded": 0,
+        "mode2_discarded_cost_usd": 0,
+        "iteration_overhead": 0,
+        "iteration_overhead_cost_usd": 0,
+        "iteration_supervised_tokens": 0,
+        "iteration_billable_supervised_tokens": 0,
+        "iteration_billable_cost_usd": 0
+      },
+      "discover-deliverable": {
+        "step_count": 0,
+        "billable_step_count": 0,
+        "raw": {
+          "input_tokens": 0,
+          "output_tokens": 0,
+          "cache_creation_tokens": 0,
+          "cache_read_tokens": 0,
+          "cost_usd": 0
+        },
+        "supervised_tokens": 0,
+        "billable_supervised_tokens": 0,
+        "held_supervised_tokens": 0,
+        "mode1_overhead": 0,
+        "mode1_overhead_cost_usd": 0,
+        "mode2_discarded": 0,
+        "mode2_discarded_cost_usd": 0,
+        "iteration_overhead": 0,
+        "iteration_overhead_cost_usd": 0,
+        "iteration_supervised_tokens": 0,
+        "iteration_billable_supervised_tokens": 0,
+        "iteration_billable_cost_usd": 0
+      },
+      "review": {
+        "step_count": 3,
+        "billable_step_count": 3,
+        "raw": {
+          "input_tokens": 10248867,
+          "output_tokens": 41107,
+          "cache_creation_tokens": 0,
+          "cache_read_tokens": 0,
+          "cost_usd": 0
+        },
+        "supervised_tokens": 10454402,
+        "billable_supervised_tokens": 10454402,
+        "held_supervised_tokens": 0,
+        "mode1_overhead": 0,
+        "mode1_overhead_cost_usd": 0,
+        "mode2_discarded": 0,
+        "mode2_discarded_cost_usd": 0,
+        "iteration_overhead": 0,
+        "iteration_overhead_cost_usd": 0,
+        "iteration_supervised_tokens": 0,
+        "iteration_billable_supervised_tokens": 0,
+        "iteration_billable_cost_usd": 0
+      },
+      "transform": {
+        "step_count": 1,
+        "billable_step_count": 1,
+        "raw": {
+          "input_tokens": 652334,
+          "output_tokens": 4409,
+          "cache_creation_tokens": 0,
+          "cache_read_tokens": 0,
+          "cost_usd": 0
+        },
+        "supervised_tokens": 674379,
+        "billable_supervised_tokens": 674379,
+        "held_supervised_tokens": 0,
+        "mode1_overhead": 0,
+        "mode1_overhead_cost_usd": 0,
+        "mode2_discarded": 0,
+        "mode2_discarded_cost_usd": 0,
+        "iteration_overhead": 0,
+        "iteration_overhead_cost_usd": 0,
+        "iteration_supervised_tokens": 0,
+        "iteration_billable_supervised_tokens": 0,
+        "iteration_billable_cost_usd": 0
+      },
+      "excursion": {
+        "step_count": 0,
+        "billable_step_count": 0,
+        "raw": {
+          "input_tokens": 0,
+          "output_tokens": 0,
+          "cache_creation_tokens": 0,
+          "cache_read_tokens": 0,
+          "cost_usd": 0
+        },
+        "supervised_tokens": 0,
+        "billable_supervised_tokens": 0,
+        "held_supervised_tokens": 0,
+        "mode1_overhead": 0,
+        "mode1_overhead_cost_usd": 0,
+        "mode2_discarded": 0,
+        "mode2_discarded_cost_usd": 0,
+        "iteration_overhead": 0,
+        "iteration_overhead_cost_usd": 0,
+        "iteration_supervised_tokens": 0,
+        "iteration_billable_supervised_tokens": 0,
+        "iteration_billable_cost_usd": 0
+      },
+      "refinement": {
+        "step_count": 0,
+        "billable_step_count": 0,
+        "raw": {
+          "input_tokens": 0,
+          "output_tokens": 0,
+          "cache_creation_tokens": 0,
+          "cache_read_tokens": 0,
+          "cost_usd": 0
+        },
+        "supervised_tokens": 0,
+        "billable_supervised_tokens": 0,
+        "held_supervised_tokens": 0,
+        "mode1_overhead": 0,
+        "mode1_overhead_cost_usd": 0,
+        "mode2_discarded": 0,
+        "mode2_discarded_cost_usd": 0,
+        "iteration_overhead": 0,
+        "iteration_overhead_cost_usd": 0,
+        "iteration_supervised_tokens": 0,
+        "iteration_billable_supervised_tokens": 0,
+        "iteration_billable_cost_usd": 0
+      }
+    },
+    "totals": {
+      "supervised_tokens": 25114485,
+      "billable_supervised_tokens": 25114485,
+      "held_supervised_tokens": 0,
+      "cost_usd": 0,
+      "supervised_cost_usd": 0,
+      "billable_cost_usd": 0,
+      "mode1_overhead_supervised_tokens": 0,
+      "mode1_overhead_cost_usd": 0,
+      "mode2_discarded_supervised_tokens": 0,
+      "mode2_discarded_cost_usd": 0,
+      "iteration_overhead_supervised_tokens": 0,
+      "iteration_overhead_cost_usd": 0,
+      "iteration_supervised_tokens": 0,
+      "iteration_billable_supervised_tokens": 0,
+      "iteration_billable_cost_usd": 0,
+      "management_supervised_tokens": 0,
+      "management_cost_usd": 0
+    },
+    "audit_flags": [],
+    "last_computed_at": "2026-12-02T18:22:54.946Z"
+  },
+  "completed_at": "2026-12-02T18:22:54.945Z"
+}
