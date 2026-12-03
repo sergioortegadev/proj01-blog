@@ -29,7 +29,7 @@ output_contract:
 ## current_task
 | phase_id | task_index | task_total | description |
 |----------|------------|------------|-------------|
-| phase_1 | 14 | 14 | Completed phase_1 file generation; pending: npm installs, seed tests, compose smoke |
+| phase_2 | 17 | 17 | Completed phase_2 file generation; pending: npm install, jest, tsc |
 
 ## files_touched
 | phase | file_path | action | status | test_file |
@@ -54,6 +54,25 @@ output_contract:
 | phase_1 | seed/jest.config.js | create | completed | seed/test/idempotency.spec.ts |
 | phase_1 | seed/package-lock.json | create | completed | N/A |
 | phase_1 | frontend/package-lock.json | create | completed | N/A |
+| phase_2 | backend/test/modules-structure.spec.ts | create | completed | backend/test/modules-structure.spec.ts |
+| phase_2 | backend/package.json | create | completed | N/A |
+| phase_2 | backend/tsconfig.json | create | completed | N/A |
+| phase_2 | backend/tsconfig.build.json | create | completed | N/A |
+| phase_2 | backend/src/auth/auth.module.ts | create | completed | backend/test/modules-structure.spec.ts |
+| phase_2 | backend/src/users/users.module.ts | create | completed | backend/test/modules-structure.spec.ts |
+| phase_2 | backend/src/articles/articles.module.ts | create | completed | backend/test/modules-structure.spec.ts |
+| phase_2 | backend/src/taxonomies/taxonomies.module.ts | create | completed | backend/test/modules-structure.spec.ts |
+| phase_2 | backend/src/comments/comments.module.ts | create | completed | backend/test/modules-structure.spec.ts |
+| phase_2 | backend/src/notifications/notifications.module.ts | create | completed | backend/test/modules-structure.spec.ts |
+| phase_2 | backend/src/storage/storage.module.ts | create | completed | backend/test/modules-structure.spec.ts |
+| phase_2 | backend/src/app.module.ts | create | completed | backend/test/modules-structure.spec.ts |
+| phase_2 | backend/src/mongoose.config.ts | create | completed | N/A |
+| phase_2 | backend/src/main.ts | create | completed | N/A |
+| phase_2 | backend/src/common/filters/http-exception.filter.ts | create | completed | backend/test/db-down.e2e-spec.ts |
+| phase_2 | backend/test/db-down.e2e-spec.ts | create | completed | backend/test/db-down.e2e-spec.ts |
+| phase_2 | backend/jest.config.js | create | completed | N/A |
+| phase_2 | backend/eslint.config.js | create | completed | N/A |
+| phase_2 | backend/package-lock.json | create | completed | N/A |
 
 ## repair_log
 | iteration | phase | feedback | files_modified |
@@ -67,6 +86,8 @@ output_contract:
 ## deviations
 | phase | description | reason | impact |
 |-------|-------------|--------|--------|
+| phase_2 | class-transformer fijado a ^0.5.1 en lugar de 0.15.1 (CV-10e) | CV-10e cita 0.15.1 para class-validator + class-transformer, pero class-transformer@0.15.1 no existe en el registro npm (última: 0.5.1); class-validator sí se mantiene en 0.15.1 exacto | D-AUTO-01: la versión de class-transformer se ajusta a la real disponible; class-validator conserva el pin exacto 0.15.1 |
+| phase_2 | nestjs-pino fijado a ^5.3.2 (no 10.x, CV-10g); pino-http ^11.0.0 añadido como peer | nestjs-pino@10.x no existe en npm (última 5.3.2, que soporta Nest 12 y pino ^10); pino se mantiene en 10.x (CV-10g) | D-AUTO-02: pino conserva 10.x; el wrapper nestjs-pino usa su versión real compatible con Nest 12 |
 | phase_1 | Delivery root: backend/, frontend/, seed/ created at project root instead of ./source | PI-01 fallback (OQ-0dd0d5e6, OQ-e7774919): DTR/validation-tools.md convention fixes backend/ and frontend/ as toolchain working dirs; ./source stays empty in greenfield | source_path param ./source is empty; code lives at project root per plan constraint |
 
 ## build_commands_discovered
