@@ -280,6 +280,22 @@ not a runtime: recompose it under the skills root you were loaded from. If the
 composed path truly fails to read, record `data_unavailable` and stop; a wider
 search cannot fix a missing file and has hung sessions for the full timeout.
 
+## §17 Portable filenames
+
+Every filename or directory segment you compose (not read) matches
+`[A-Za-z0-9._-]+`: no space, no `< > : " / \ | ? *`, no control character, no
+non-ASCII character, never a trailing dot/space, never a reserved Windows device
+name (`CON`, `PRN`, `AUX`, `NUL`, `COM1`–`9`, `LPT1`–`9`), and never case-collides
+with another path you write in the same folder. Derive a path segment from an id,
+a fixed prefix, or the SESSION_ID (§1's `SLUG` rule already collapses non-
+alphanumerics, so it already complies) — **never from a free-text title**; put the
+title inside the file, not the path. `feature_id` and every `*_output_folder` are
+built from exactly this kind of title, so a colon/slash/em-dash in a sub-goal or
+story title becomes a directory boundary or an illegal character one hop
+downstream — the same failure `decomposing-sub-goals`' AP-005 already guards
+narrowly for `/` and `\`; this rule is the general form. Full rule, the canonical
+slugify pattern, and the bundled checker: execution-protocol §17.
+
 ---
 
 ## Ordering of a run, in one line

@@ -156,6 +156,7 @@ This verification is **NON-NEGOTIABLE**.
 | `planning-code-change` | plan-specs | `1 plan-spec (3 phases)` |
 | `implementing-code-change` | source-files + tests | `6 files, 4 tests` |
 | `reviewing-code-change` | review-findings | `3 review-findings` |
+| `reviewing-code-web-fidelity` | review-findings-web | `2 review-findings-web` |
 | `reviewing-code-plan` | plan-review-findings | `2 plan-review-findings` |
 | `adversarial-platform-review` | conformance-findings | `4 conformance-findings (B1-B4 BLOCKER)` |
 | `generating-test-cases` | test-cases | `35 test-cases` |
@@ -258,7 +259,6 @@ This verification is **NON-NEGOTIABLE**.
 | `quick-mobile-automation-plan` | PLAN-SPECs | `1 PLAN-SPEC (3 test cases planned)` |
 | `quick-mobile-automation-implement` | EXECUTION-JOURNALs | `1 EXECUTION-JOURNAL (1 retries, result: pass, 0 blocked)` |
 | `android-tc-agentic-execution` | EXECUTION-JOURNALs | `1 EXECUTION-JOURNAL (1 Maestro flow, result: pass, 0 corrections)` |
-
 | `g-sf-ml-prd-research` | requirements | `24 requirements` |
 | `g-sf-ml-epic-planning` | epics | `12 epics` |
 | `g-sf-ml-story-implementation` | user-stories | `35 user-stories` |
@@ -299,6 +299,14 @@ This verification is **NON-NEGOTIABLE**.
 | `optimizing-ported-component` | optimization experiments | `8 experiments, 3 kept` |
 | `planning-port-rollout` | rollout plan and rollback procedure | `rollout plan, rollback procedure, assessment PROCEED` |
 | `handing-over-language-port` | handover documents | `4 handover documents` |
+| `ingesting-cve-feed` | merged-cve-advisories | `1 merged-cve-advisories (142 records, 8 potential zero-day signals)` |
+| `filtering-vendor-watchlist` | cve-watchlist-findings | `1 cve-watchlist-findings (37 matched, 12 discarded)` |
+| `scoring-cve-composite-risk` | composite-scored-cves | `1 cve-composite-scores (24 CVE-keyed, 3 pending-CVE)` |
+| `prioritizing-impact-blast-radius` | prioritized-findings-register | `1 prioritized-findings-register (18 Critical/High findings sized)` |
+| `generating-remediation-alternatives` | remediation-alternatives | `1 remediation-alternatives (15 findings, 3 alternatives each)` |
+| `validating-remediation-findings` | validated-remediation-decisions | `1 validated-remediation-decisions (15 FINDING-{NNN}.md, 11 TP / 4 FP)` |
+| `consolidating-remediation-report` | remediation-report | `1 remediation-report.md + 1 remediation-report.json (11 findings, 4 false positives)` |
+| `exporting-remediation-report-pdf` | remediation-report-pdfs | `1 remediation-report.pdf (TOC + bookmarks, WeasyPrint)` |
 
 If your skill is not listed: count the PRIMARY deliverable artifacts and use a descriptive plural type.
 

@@ -31,7 +31,7 @@ then layer on the role-based sections. Read in the listed order.
 - **§12 (Delegated Exploration)** — insert right after §2 for skills that do broad read-only input sweeps: every `researching-*` skill, plus `reviewing-code`, `planning-code-tasks`, `fixing-bugs`, `producing-abap-archaeology` (phases 1/2/4 sweep ABAP source exports), and `mapping-jde-fusion-data` (Phase B sweeps the JDE business-data KB and Oracle Fusion Documentation KB per in-scope table). Capability-gated and optional (see §12).
 - **§13 (Code-Location Discipline)** — apply at the orientation / input-loading step for skills that locate code: every `researching-*` skill, plus `planning-code-tasks`, `implementing-code`, `reviewing-code`, `fixing-bugs`, `conducting-excursion`, and the quick-lane `defining-quick-story` + `implementing-quick-change`. Read `codebase-map.md` before any repository-wide discovery scan (consult-before-scan, not never-scan; see §13). Composes with §12 — map first, then delegate the residual sweep.
 - **§14 (Parallel Fan-Out)** — insert at the step that owns a same-shape independent-unit loop, for skills that declare an independent unit set. **Two axes decide the dispatch shape: unit independence (§14.1) and input shape (§14.1.1).** Routed skills, grouped by input shape:
-  - **Disjoint inputs → one unit per worker.** `reviewing-code` (per changed file / diff-hunk group — own file + its direct imports/tests), `analyze-context-pack-inputs` (per input file — read-only extraction, coordinator synthesizes), `adversarial-platform-review` (per decision — each worker's own live lookup is the dominant cost), `db-source-profiling` (per source table — profile one table each; coordinator concats into the catalog), `db-parity-execution` (per table source↔target diff — the pass/fail verdict stays coordinator-serial; cap connection concurrency), `mapping-agent-tools` (per `TOOL-{NNN}` candidate), `planning-agent-backlog` (per agent candidate), `implementing-user-stories` + `generating-test-cases` + `generating-e2e-test-cases` (per epic — each suite/definition file derives only from that epic's own stories/journeys + ACs, so scope each worker's payload to its **epic slice**; handing a worker the whole PRD/architecture would convert this into a shared-corpus case), `researching-code-design` (per epic, Per-Epic Selective Loading Pattern ONLY — `implementation_sequencing` / `acceptance_criteria` sections, each worker reads one `epics/epic-{NN}.md` file (~60-130 lines) plus its own Tier-1 slice already resident in the coordinator's context; the OTHER 9 sections of that skill's spec are Tier-1-only rollups over a corpus every section shares and stay inline — routing those to §14 would reproduce the `validating-architecture-compliance` shared-corpus counter-example above), `secreview-static-scanning` (per (scanner, repo) pair — each pair writes its own finding files keyed by `finding_hash`; no pair reads another pair's output), `secreview-context-correlation` (per repo — each extraction reads only that repo's own source files and writes to its own `_extractions/repo-{name}.md`; no cross-repo reads occur during extraction), and the quick-lane `defining-quick-story` (per raw request in a batch intake — zero cross-request carry-forward; coordinator merges progress shards and emits the `stories[]` sidecar list serially), `retrieving-fusion-target-structures` (per data object — each worker invokes TOOL-001 for its own object and writes its own `<object>-columns.md`; coordinator collects results and writes `target-structures/manifest.json`), `mapping-source-to-fusion-fields` (per data object — each worker maps its own object's source columns to target fields and writes its own `field-mapping.md`; coordinator collects per-object coverage metrics and writes `source-to-target-mapping/manifest.json`).
+  - **Disjoint inputs → one unit per worker.** `reviewing-code` (per changed file / diff-hunk group — own file + its direct imports/tests), `analyze-context-pack-inputs` (per input file — read-only extraction, coordinator synthesizes), `adversarial-platform-review` (per decision — each worker's own live lookup is the dominant cost), `db-source-profiling` (per source table — profile one table each; coordinator concats into the catalog), `db-parity-execution` (per table source↔target diff — the pass/fail verdict stays coordinator-serial; cap connection concurrency), `mapping-agent-tools` (per `TOOL-{NNN}` candidate), `planning-agent-backlog` (per agent candidate), `implementing-user-stories` + `generating-test-cases` + `generating-e2e-test-cases` (per epic — each suite/definition file derives only from that epic's own stories/journeys + ACs, so scope each worker's payload to its **epic slice**; handing a worker the whole PRD/architecture would convert this into a shared-corpus case), `researching-code-design` (per epic, Per-Epic Selective Loading Pattern ONLY — `implementation_sequencing` / `acceptance_criteria` sections, each worker reads one `epics/epic-{NN}.md` file (~60-130 lines) plus its own Tier-1 slice already resident in the coordinator's context; the OTHER 9 sections of that skill's spec are Tier-1-only rollups over a corpus every section shares and stay inline — routing those to §14 would reproduce the `validating-architecture-compliance` shared-corpus counter-example above), `secreview-static-scanning` (per (scanner, repo) pair — each pair writes its own finding files keyed by `finding_hash`; no pair reads another pair's output), `secreview-context-correlation` (per repo — each extraction reads only that repo's own source files and writes to its own `_extractions/repo-{name}.md`; no cross-repo reads occur during extraction), and the quick-lane `defining-quick-story` (per raw request in a batch intake — zero cross-request carry-forward; coordinator merges progress shards and emits the `stories[]` sidecar list serially), `retrieving-fusion-target-structures` (per data object — each worker invokes TOOL-001 for its own object and writes its own `<object>-columns.md`; coordinator collects results and writes `target-structures/manifest.json`), `mapping-source-to-fusion-fields` (per data object — each worker maps its own object's source columns to target fields and writes its own `field-mapping.md`; coordinator collects per-object coverage metrics and writes `source-to-target-mapping/manifest.json`), `di-figma-screen-spec` (per screen — each screen's spec derives only from that screen's own frame, with no cross-screen carry-forward; gated at `count(ingest: true frames) ≥ 6`, below which the step runs inline; the skill itself detects a harness-serialized batch and falls back to finishing serially per §14.7), `generating-remediation-alternatives` (per Critical/High finding — each finding is a self-contained CVE record with its own composite score, blast-radius data, and product/version/asset context, so generating alternatives for one finding requires no output from any other; each worker writes its own `FINDING-{NNN}.md`, the coordinator writes `remediation-alternatives/manifest.json` after all workers complete), `validating-remediation-findings` (per finding — each FINDING-{NNN}.md is fully self-contained, reading only its own CVE record, severity, and proposed alternatives, with no verdict read across findings; coordinator serial aggregation collects each worker's `{finding_id, verdict, justification, selected_alternative, validated_at}`, writes each FINDING-{NNN}.md sequentially, then computes tp_count/fp_count/pending_count and finalizes manifest.json).
   - **Shared corpus → batch-shard or run inline (§14.1.1).** `validating-architecture-compliance` (per story, but every story is judged against the same architecture + ADR + DTR corpus — the measured counter-example in §14.1.1: 8 workers 22 min vs inline 2 min 57 s; inline is now its default, batch-shard only at >= 12 stories), `generate-context-pack` (per normative context-pack file — all files derive from one upstream analysis digest; pass each worker its slice, batch-shard if no slice can be isolated).
   - **Mixed — the decorrelation exception covers only part of the unit set (§14.1.1).** `verifying-artifacts`: the whole checklist reads one shared `ARTIFACT_TEXT`, so **PROGRAM items (deterministic verifier runs) stay inline**, while **a JUDGE item's `judge_samples` draws DO fan out** — those samples must not see one another or `MEAN(samples)` stops being a variance-reduced score. Never one worker per checklist item: two different questions do not correlate, and bias-DOWN / anti-gaming are coordinator aggregation rules, not per-item isolation requirements. An all-PROGRAM checklist correctly fans out nothing.
 
@@ -73,7 +73,7 @@ jumping straight to the ones its own route names by number will land on §2,
 this paragraph unless it is scanning headers, because until this heading was
 added, this list had none: a header-jumping skill never learned these rules
 existed at all, headers or not, since nothing pointed here. Observed
-2026-09-04: an `opening-pull-request` run's own header-only section scan
+2026-09-04: a skill run's own header-only section scan
 (`grep -n "^## §2\|^## §10.5\|^## §11\|..."`) skipped straight past this
 paragraph and never discovered §16 — the very rule that would have stopped it
 searching the filesystem for its own reference file. Read this list
@@ -88,6 +88,7 @@ unconditionally, not only when your route's header-scan happens to surface it.
 - §7 REPAIR bookkeeping — when running in REPAIR mode (a `## ⚠️ Repair feedback` block is present), editing the artifact in place is NOT enough: you MUST also **bump the spec `version`** (semver patch, e.g. `1.0.0` → `1.0.1`) AND **record what changed in the AUDIT file** (set `mode: REPAIR` and append a `## Repair History` entry). Skipping this leaves the version and audit trail stale even though the content was fixed — the documented "iteration applied but version/audit not updated" defect. See §7.2 steps 7–8 for the exact fields and the mandatory self-check.
 - §16 skill reference file resolution — whenever your own SKILL.md tells you to read a `references/*.md` file, resolve it relative to your own skill directory. Never `glob`/`find` the repo or filesystem to locate it. See §16 for why this hangs and how to recover.
 - §12.6 / §13 both already forbid unscoped search **of source code under analysis**; §16 is the narrower, distinct rule for a skill's own bundled files and applies even to skills whose route omits §12/§13 entirely (e.g. `defining-quick-story`, list-shape/catch-all skills).
+- §17 portable filenames — every filename or directory segment you compose (not read) matches `[A-Za-z0-9._-]+`, never a trailing dot/space, never a reserved Windows device name, and never case-collides with another path in the same folder; derive it from an id or SESSION_ID, never from a free-text title. Applies to every skill that writes a file whose name it chooses, same reach as §2/§10.5/§11. Run the bundled checker (`.github/scripts/check_portable_filenames.py`) before the §11 sidecar — see §17.2.
 
 **REPAIR mode override:** if the prompt contains a `## ⚠️ Repair feedback` block, read §7 (REPAIR Mode) before any other section — even when §7 is not listed in your route. §7 carries the version-bump + audit-delta bookkeeping that is mandatory for every REPAIR (see the universal rule above); the routing rule above intentionally omits it to stay short, so this override is the authoritative trigger.
 
@@ -150,6 +151,11 @@ unconditionally, not only when your route's header-scan happens to surface it.
   - §16.1 The rule — resolve relative to the skill's own directory, never search for it
   - §16.2 Why unscoped search fails here (`.coda/skills/` is gitignored; a gitignore-respecting `glob` returns zero hits even though the file exists)
   - §16.3 If a bundled reference truly appears missing
+- §17 — Portable filenames (universal — every filename or directory segment a skill composes)
+  - §17.1 The rule — conservative charset, derived from ids, never from titles
+    - §17.1.1 The canonical slugify pattern
+  - §17.2 Self-check — run the bundled checker before the §11 sidecar
+  - §17.3 Where this most often goes wrong
 
 ---
 
@@ -178,11 +184,13 @@ section). A skill that never raises one still writes `_open_questions: []` as §
 | §10.5 Tool discipline | `execution-protocol/10-5-tool-discipline.md` |
 | §11 Output sidecar (§11.1–§11.5) | `execution-protocol/11-harness-sidecar.md` |
 | §11.6 Open Questions in the sidecar | `execution-protocol/11-6-open-questions-sidecar.md` |
+| §11.7 Run notes (only when `_run_notes` is an output row) | `execution-protocol/11-7-run-notes.md` |
 | §12 Delegated exploration | `execution-protocol/12-delegated-exploration.md` |
 | §13 Code-location | `execution-protocol/13-code-location.md` |
 | §14 Parallel fan-out | `execution-protocol/14-parallel-fanout.md` |
 | §15 Deliverable upload safety | `execution-protocol/15-deliverable-upload-safety.md` |
 | §16 Skill reference file resolution | `execution-protocol/16-reference-resolution.md` |
+| §17 Portable filenames | `execution-protocol/17-portable-filenames.md` |
 
 A skill's route (e.g. `§2 → §10 → §10.5 → §11`) resolves each §N via this table:
 every section is one file-read away. Existing "see execution-protocol.md §N"
@@ -243,5 +251,18 @@ Contains: §16.1 the rule (resolve relative to your skill directory, never searc
 §16.2 why unscoped search fails (gitignore blind spot + filesystem-scan hang), §16.3
 if a bundled reference truly appears missing, §16.4 cross-skill paths pinned by the
 caller (`output_spec_source` and friends).
+
+---
+
+
+## §17 — Portable Filenames
+
+→ **Read [`execution-protocol/17-portable-filenames.md`](execution-protocol/17-portable-filenames.md)**
+
+Contains: §17.1 the rule (conservative charset, no trailing dot/space, no reserved
+device names, case-insensitive uniqueness, derive from ids never titles), §17.1.1 the
+canonical slugify pattern, §17.2 the bundled self-check script to run before the §11
+sidecar, §17.3 where this most often goes wrong (titles routed into path-forming
+parameters).
 
 ---

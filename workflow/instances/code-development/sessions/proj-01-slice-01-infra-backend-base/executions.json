@@ -1,0 +1,78 @@
+[
+  {
+    "execution_id": "c61c80d3-3422-4a55-81da-42d257e3e0dc",
+    "step_id": "researching-code-design",
+    "version_sequence": 1,
+    "session_name": "proj-01-slice-01-infra-backend-base",
+    "capability_name": "code-development",
+    "started_at": "2026-12-03T12:43:10.306Z",
+    "completed_at": "2026-12-03T12:55:06.363Z",
+    "duration_seconds": 716,
+    "status": "Success",
+    "request_type": "Generation",
+    "executor": "coda",
+    "run_id": "1796301790306-anwfnu3t",
+    "model": "globant_dgx/GLM-5.3-Flash",
+    "model_tier": "orchestrator",
+    "session_resume": {
+      "resumed": false,
+      "cold_reason": "first_run"
+    },
+    "parallel_delegation": {
+      "available": true,
+      "used": false,
+      "count": 0
+    },
+    "token_usage": {
+      "input_tokens": 4234078,
+      "output_tokens": 30626,
+      "cache_creation_tokens": 0,
+      "cache_read_tokens": 0
+    },
+    "items_spawned": 3,
+    "artifact_group_id": "d14525c3-2526-4a3f-a364-d5218431dd1f",
+    "user_id_source": "git",
+    "user_id": "sergioortegadev@gmail.com",
+    "user_id_raw": "sergioortegadev@gmail.com",
+    "archetype": "discover-internal",
+    "billing_state": "pending"
+  },
+  {
+    "execution_id": "9e0b6f0f-6ecb-427e-b994-61e9d8d6d2fc",
+    "step_id": "planning",
+    "version_sequence": 1,
+    "session_name": "proj-01-slice-01-infra-backend-base",
+    "capability_name": "code-development",
+    "started_at": "2026-12-03T13:14:49.210Z",
+    "completed_at": "2026-12-03T13:30:14.380Z",
+    "duration_seconds": 925,
+    "status": "Success",
+    "request_type": "Generation",
+    "executor": "coda",
+    "run_id": "1796303689210-3ywp7z56",
+    "model": "globant_dgx/GLM-5.3-Flash",
+    "model_tier": "orchestrator",
+    "session_resume": {
+      "resumed": false,
+      "cold_reason": "first_run"
+    },
+    "parallel_delegation": {
+      "available": true,
+      "used": false,
+      "count": 0
+    },
+    "token_usage": {
+      "input_tokens": 2970243,
+      "output_tokens": 28664,
+      "cache_creation_tokens": 0,
+      "cache_read_tokens": 0
+    },
+    "items_spawned": 3,
+    "artifact_group_id": "a7022e65-dae4-45fc-a224-a1f96afce788",
+    "user_id_source": "git",
+    "user_id": "sergioortegadev@gmail.com",
+    "user_id_raw": "sergioortegadev@gmail.com",
+    "archetype": "synthesize",
+    "billing_state": "pending"
+  }
+]

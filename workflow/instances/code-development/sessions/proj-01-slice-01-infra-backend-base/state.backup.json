@@ -1,0 +1,1081 @@
+{
+  "capability": {
+    "name": "code-development",
+    "version": "2.1.0",
+    "instance_id": "cod-20261203-xg74j3",
+    "sdlc_phase": "development"
+  },
+  "session_name": "proj-01-slice-01-infra-backend-base",
+  "status": "in_progress",
+  "current_step": "planning-validation",
+  "current_step_index": 3,
+  "started_at": "2026-12-03T12:43:10.031Z",
+  "steps": {
+    "researching-code-design": {
+      "status": "completed",
+      "notes": "",
+      "started_at": "2026-12-03T12:43:10.031Z",
+      "exec_log_latest_path": "/Users/sergio.ortega/udemy-proy/sw-proj/proj01-blog/workflow/instances/code-development/sessions/proj-01-slice-01-infra-backend-base/agent-run/researching-code-design__1796301790306-anwfnu3t.log",
+      "exec_log_latest_run_id": "1796301790306-anwfnu3t",
+      "exec_log_latest_model": "globant_dgx/GLM-5.3-Flash",
+      "exec_log_latest_started_at": "2026-12-03T12:43:10.306Z",
+      "exec_log_latest_executor": "coda",
+      "exec_log_latest_session_resume": {
+        "resumed": false,
+        "cold_reason": "first_run"
+      },
+      "provider_session_latest": {
+        "executor": "coda",
+        "model": "globant_dgx/GLM-5.3-Flash",
+        "requested_model": "globant_dgx/GLM-5.3-Flash",
+        "assigned": true,
+        "session_id": "6ad7c8ff-a0e3-497e-9689-e0a4e3826997",
+        "run_id": "1796301790306-anwfnu3t",
+        "captured_at": "2026-12-03T12:55:06.363Z"
+      },
+      "open_questions_delivered_at": "2026-12-03T12:43:10.358Z",
+      "outputs": {
+        "read_manifest_path": "./workflow/instances/code-development/sessions/proj-01-slice-01-infra-backend-base/read-manifest-researching-code-design.json",
+        "research_output_path": "./artifacts/outputs/code-development/slice-01-infra-backend-base/research-output"
+      },
+      "completed_at": "2026-12-03T12:55:06.403Z",
+      "completed_by_user": true,
+      "archetype": "discover-internal",
+      "artifact_group_id": "d14525c3-2526-4a3f-a364-d5218431dd1f",
+      "changed_files": [
+        {
+          "path": ".coda/mcp.json.stepwise-managed.json",
+          "change": "modified"
+        },
+        {
+          "path": "artifacts/outputs/code-development/code-task-planning/_progress.json",
+          "change": "added"
+        },
+        {
+          "path": "artifacts/outputs/code-development/code-task-planning/GAP-REPORT-PLANNING-PROJ-01-20261202.md",
+          "change": "added"
+        },
+        {
+          "path": "artifacts/outputs/code-development/research-output/_progress.json",
+          "change": "added"
+        },
+        {
+          "path": "artifacts/outputs/code-development/research-output/RESEARCH-AUDIT-RESEARCH-PROJ-01-20261202.md",
+          "change": "added"
+        },
+        {
+          "path": "artifacts/outputs/code-development/research-output/RESEARCH-SPEC-RESEARCH-PROJ-01-20261202.md",
+          "change": "added"
+        },
+        {
+          "path": "artifacts/outputs/code-development/slice-01-infra-backend-base/research-output/_progress.json",
+          "change": "added"
+        },
+        {
+          "path": "artifacts/outputs/code-development/slice-01-infra-backend-base/research-output/RESEARCH-AUDIT-RESEARCH-PROJECT-01-BLOG-SLICE-01-INFRA-BACKEND-BASE-20261203.md",
+          "change": "added"
+        },
+        {
+          "path": "artifacts/outputs/code-development/slice-01-infra-backend-base/research-output/RESEARCH-SPEC-RESEARCH-PROJECT-01-BLOG-SLICE-01-INFRA-BACKEND-BASE-20261203.md",
+          "change": "added"
+        },
+        {
+          "path": "context-pack/active-context.md",
+          "change": "modified"
+        },
+        {
+          "path": "context-pack/progress.md",
+          "change": "modified"
+        },
+        {
+          "path": "observability/sergio.ortega/instances/code-development/proj-01-slice-01-infra-backend-base/mirror_meta.json",
+          "change": "added"
+        },
+        {
+          "path": "observability/sergio.ortega/instances/code-development/proj-01-slice-01-infra-backend-base/state.json",
+          "change": "added"
+        },
+        {
+          "path": "observability/sergio.ortega/instances/code-development/proj-01/artifacts.json",
+          "change": "added"
+        },
+        {
+          "path": "observability/sergio.ortega/instances/code-development/proj-01/billing_verdicts.json",
+          "change": "added"
+        },
+        {
+          "path": "observability/sergio.ortega/instances/code-development/proj-01/executions.json",
+          "change": "added"
+        },
+        {
+          "path": "observability/sergio.ortega/instances/code-development/proj-01/mirror_meta.json",
+          "change": "modified"
+        },
+        {
+          "path": "observability/sergio.ortega/instances/code-development/proj-01/read-manifest-planning.json",
+          "change": "added"
+        },
+        {
+          "path": "observability/sergio.ortega/instances/code-development/proj-01/read-manifest-researching-code-design.json",
+          "change": "added"
+        },
+        {
+          "path": "observability/sergio.ortega/instances/code-development/proj-01/state.json",
+          "change": "modified"
+        },
+        {
+          "path": "workflow/instances/code-development/sessions/proj-01-slice-01-infra-backend-base/agent-run/researching-code-design__1796301790306-anwfnu3t.log",
+          "change": "added"
+        },
+        {
+          "path": "workflow/instances/code-development/sessions/proj-01-slice-01-infra-backend-base/agent-run/researching-code-design__1796301790306-anwfnu3t.tslog",
+          "change": "added"
+        },
+        {
+          "path": "workflow/instances/code-development/sessions/proj-01-slice-01-infra-backend-base/artifacts.json",
+          "change": "added"
+        },
+        {
+          "path": "workflow/instances/code-development/sessions/proj-01-slice-01-infra-backend-base/operations.log",
+          "change": "added"
+        },
+        {
+          "path": "workflow/instances/code-development/sessions/proj-01-slice-01-infra-backend-base/read-manifest-researching-code-design.json",
+          "change": "added"
+        },
+        {
+          "path": "workflow/instances/code-development/sessions/proj-01-slice-01-infra-backend-base/state.backup.json",
+          "change": "added"
+        },
+        {
+          "path": "workflow/instances/code-development/sessions/proj-01-slice-01-infra-backend-base/state.json",
+          "change": "added"
+        },
+        {
+          "path": "workflow/instances/code-development/sessions/proj-01/agent-run/planning__1796238988674-552f97gd.log",
+          "change": "added"
+        },
+        {
+          "path": "workflow/instances/code-development/sessions/proj-01/agent-run/planning__1796238988674-552f97gd.tslog",
+          "change": "added"
+        },
+        {
+          "path": "workflow/instances/code-development/sessions/proj-01/agent-run/researching-code-design__1796236582644-4eoumzy5.log",
+          "change": "added"
+        },
+        {
+          "path": "workflow/instances/code-development/sessions/proj-01/agent-run/researching-code-design__1796236582644-4eoumzy5.tslog",
+          "change": "added"
+        },
+        {
+          "path": "workflow/instances/code-development/sessions/proj-01/artifacts.json",
+          "change": "added"
+        },
+        {
+          "path": "workflow/instances/code-development/sessions/proj-01/billing_verdicts.json",
+          "change": "added"
+        },
+        {
+          "path": "workflow/instances/code-development/sessions/proj-01/executions.json",
+          "change": "added"
+        },
+        {
+          "path": "workflow/instances/code-development/sessions/proj-01/operations.log",
+          "change": "modified"
+        },
+        {
+          "path": "workflow/instances/code-development/sessions/proj-01/output-snapshots/planning/direct-manifest.json",
+          "change": "added"
+        },
+        {
+          "path": "workflow/instances/code-development/sessions/proj-01/read-manifest-planning.json",
+          "change": "added"
+        },
+        {
+          "path": "workflow/instances/code-development/sessions/proj-01/read-manifest-researching-code-design.json",
+          "change": "added"
+        },
+        {
+          "path": "workflow/instances/code-development/sessions/proj-01/state.backup.json",
+          "change": "added"
+        },
+        {
+          "path": "workflow/instances/code-development/sessions/proj-01/state.json",
+          "change": "modified"
+        },
+        {
+          "path": "workflow/open-questions/ledger.json",
+          "change": "modified"
+        },
+        {
+          "path": "workflow/open-questions/questions/7761cc6a-5f2d-5dd1-a188-ee6b5f147c5f.md",
+          "change": "added"
+        },
+        {
+          "path": "workflow/open-questions/questions/93452b0f-fa03-5912-b920-bd1c0c35eca2.md",
+          "change": "added"
+        },
+        {
+          "path": "workflow/open-questions/questions/e268060f-f7b2-52bd-934c-1b39494be044.md",
+          "change": "added"
+        },
+        {
+          "path": "workflow/open-questions/questions/e7774919-df03-50cf-b06d-cacac0554432.md",
+          "change": "added"
+        },
+        {
+          "path": "workflow/producer/economics.json",
+          "change": "modified"
+        },
+        {
+          "path": "workflow/producer/memory/MEMORY.md",
+          "change": "modified"
+        },
+        {
+          "path": "workflow/producer/producer-state.json",
+          "change": "modified"
+        },
+        {
+          "path": "workflow/producer/producer.log",
+          "change": "modified"
+        }
+      ],
+      "exec_log_latest_completed_at": "2026-12-03T12:55:06.363Z"
+    },
+    "validating-code-design": {
+      "status": "completed",
+      "notes": "",
+      "started_at": "2026-12-03T12:55:06.428Z",
+      "review": {
+        "document_path": "./artifacts/outputs/code-development/slice-01-infra-backend-base/research-output",
+        "review_started_at": "2026-12-03T12:55:43.459Z",
+        "review_id": "af2e53c3-ed8d-4af0-9bff-60012ed950ae",
+        "reviewed_at": "2026-12-03T13:14:43.500Z",
+        "active_intervals": [],
+        "validation_action": "Approved",
+        "operator_id": "sergio.ortega@globant.com"
+      },
+      "billing_state": "approved",
+      "completed_at": "2026-12-03T13:14:43.501Z",
+      "completed_by_user": true,
+      "outputs": {},
+      "archetype": "gate"
+    },
+    "planning": {
+      "status": "completed",
+      "notes": "",
+      "started_at": "2026-12-03T13:14:43.507Z",
+      "exec_log_latest_path": "/Users/sergio.ortega/udemy-proy/sw-proj/proj01-blog/workflow/instances/code-development/sessions/proj-01-slice-01-infra-backend-base/agent-run/planning__1796303689210-3ywp7z56.log",
+      "exec_log_latest_run_id": "1796303689210-3ywp7z56",
+      "exec_log_latest_model": "globant_dgx/GLM-5.3-Flash",
+      "exec_log_latest_started_at": "2026-12-03T13:14:49.210Z",
+      "exec_log_latest_executor": "coda",
+      "exec_log_latest_session_resume": {
+        "resumed": false,
+        "cold_reason": "first_run"
+      },
+      "provider_session_latest": {
+        "executor": "coda",
+        "model": "globant_dgx/GLM-5.3-Flash",
+        "requested_model": "globant_dgx/GLM-5.3-Flash",
+        "assigned": true,
+        "session_id": "eaa908d5-14d3-4351-b202-d0902da099dd",
+        "run_id": "1796303689210-3ywp7z56",
+        "captured_at": "2026-12-03T13:30:14.380Z"
+      },
+      "open_questions_delivered_at": "2026-12-03T13:14:49.236Z",
+      "outputs": {
+        "read_manifest_path": "./workflow/instances/code-development/sessions/proj-01-slice-01-infra-backend-base/read-manifest-planning.json",
+        "planning_output_path": "./artifacts/outputs/code-development/slice-01-infra-backend-base/code-task-planning"
+      },
+      "completed_at": "2026-12-03T13:30:14.450Z",
+      "completed_by_user": true,
+      "archetype": "synthesize",
+      "artifact_group_id": "a7022e65-dae4-45fc-a224-a1f96afce788",
+      "changed_files": [
+        {
+          "path": ".coda/mcp.json.stepwise-managed.json",
+          "change": "modified"
+        },
+        {
+          "path": "artifacts/outputs/code-development/code-task-planning/_progress.json",
+          "change": "added"
+        },
+        {
+          "path": "artifacts/outputs/code-development/code-task-planning/GAP-REPORT-PLANNING-PROJ-01-20261202.md",
+          "change": "added"
+        },
+        {
+          "path": "artifacts/outputs/code-development/research-output/_progress.json",
+          "change": "added"
+        },
+        {
+          "path": "artifacts/outputs/code-development/research-output/RESEARCH-AUDIT-RESEARCH-PROJ-01-20261202.md",
+          "change": "added"
+        },
+        {
+          "path": "artifacts/outputs/code-development/research-output/RESEARCH-SPEC-RESEARCH-PROJ-01-20261202.md",
+          "change": "added"
+        },
+        {
+          "path": "artifacts/outputs/code-development/slice-01-infra-backend-base/code-task-planning/_progress.json",
+          "change": "added"
+        },
+        {
+          "path": "artifacts/outputs/code-development/slice-01-infra-backend-base/code-task-planning/PLAN-AUDIT-PLAN-PROJECT-01-BLOG-SLICE-01-INFRA-BACKEND-BASE-20261203.md",
+          "change": "added"
+        },
+        {
+          "path": "artifacts/outputs/code-development/slice-01-infra-backend-base/code-task-planning/PLAN-SPEC-PLAN-PROJECT-01-BLOG-SLICE-01-INFRA-BACKEND-BASE-20261203.md",
+          "change": "added"
+        },
+        {
+          "path": "artifacts/outputs/code-development/slice-01-infra-backend-base/research-output/_progress.json",
+          "change": "added"
+        },
+        {
+          "path": "artifacts/outputs/code-development/slice-01-infra-backend-base/research-output/RESEARCH-AUDIT-RESEARCH-PROJECT-01-BLOG-SLICE-01-INFRA-BACKEND-BASE-20261203.md",
+          "change": "added"
+        },
+        {
+          "path": "artifacts/outputs/code-development/slice-01-infra-backend-base/research-output/RESEARCH-SPEC-RESEARCH-PROJECT-01-BLOG-SLICE-01-INFRA-BACKEND-BASE-20261203.md",
+          "change": "added"
+        },
+        {
+          "path": "context-pack/active-context.md",
+          "change": "modified"
+        },
+        {
+          "path": "context-pack/progress.md",
+          "change": "modified"
+        },
+        {
+          "path": "observability/sergio.ortega/instances/code-development/proj-01-slice-01-infra-backend-base/artifacts.json",
+          "change": "added"
+        },
+        {
+          "path": "observability/sergio.ortega/instances/code-development/proj-01-slice-01-infra-backend-base/billing_verdicts.json",
+          "change": "added"
+        },
+        {
+          "path": "observability/sergio.ortega/instances/code-development/proj-01-slice-01-infra-backend-base/executions.json",
+          "change": "added"
+        },
+        {
+          "path": "observability/sergio.ortega/instances/code-development/proj-01-slice-01-infra-backend-base/mirror_meta.json",
+          "change": "added"
+        },
+        {
+          "path": "observability/sergio.ortega/instances/code-development/proj-01-slice-01-infra-backend-base/read-manifest-researching-code-design.json",
+          "change": "added"
+        },
+        {
+          "path": "observability/sergio.ortega/instances/code-development/proj-01-slice-01-infra-backend-base/state.json",
+          "change": "added"
+        },
+        {
+          "path": "observability/sergio.ortega/instances/code-development/proj-01/artifacts.json",
+          "change": "added"
+        },
+        {
+          "path": "observability/sergio.ortega/instances/code-development/proj-01/billing_verdicts.json",
+          "change": "added"
+        },
+        {
+          "path": "observability/sergio.ortega/instances/code-development/proj-01/executions.json",
+          "change": "added"
+        },
+        {
+          "path": "observability/sergio.ortega/instances/code-development/proj-01/mirror_meta.json",
+          "change": "modified"
+        },
+        {
+          "path": "observability/sergio.ortega/instances/code-development/proj-01/read-manifest-planning.json",
+          "change": "added"
+        },
+        {
+          "path": "observability/sergio.ortega/instances/code-development/proj-01/read-manifest-researching-code-design.json",
+          "change": "added"
+        },
+        {
+          "path": "observability/sergio.ortega/instances/code-development/proj-01/state.json",
+          "change": "modified"
+        },
+        {
+          "path": "workflow/instances/code-development/sessions/proj-01-slice-01-infra-backend-base/agent-run/planning__1796303689210-3ywp7z56.log",
+          "change": "added"
+        },
+        {
+          "path": "workflow/instances/code-development/sessions/proj-01-slice-01-infra-backend-base/agent-run/planning__1796303689210-3ywp7z56.tslog",
+          "change": "added"
+        },
+        {
+          "path": "workflow/instances/code-development/sessions/proj-01-slice-01-infra-backend-base/agent-run/researching-code-design__1796301790306-anwfnu3t.log",
+          "change": "added"
+        },
+        {
+          "path": "workflow/instances/code-development/sessions/proj-01-slice-01-infra-backend-base/agent-run/researching-code-design__1796301790306-anwfnu3t.tslog",
+          "change": "added"
+        },
+        {
+          "path": "workflow/instances/code-development/sessions/proj-01-slice-01-infra-backend-base/artifacts.json",
+          "change": "added"
+        },
+        {
+          "path": "workflow/instances/code-development/sessions/proj-01-slice-01-infra-backend-base/billing_verdicts.json",
+          "change": "added"
+        },
+        {
+          "path": "workflow/instances/code-development/sessions/proj-01-slice-01-infra-backend-base/executions.json",
+          "change": "added"
+        },
+        {
+          "path": "workflow/instances/code-development/sessions/proj-01-slice-01-infra-backend-base/operations.log",
+          "change": "added"
+        },
+        {
+          "path": "workflow/instances/code-development/sessions/proj-01-slice-01-infra-backend-base/output-snapshots/planning/direct-manifest.json",
+          "change": "added"
+        },
+        {
+          "path": "workflow/instances/code-development/sessions/proj-01-slice-01-infra-backend-base/read-manifest-planning.json",
+          "change": "added"
+        },
+        {
+          "path": "workflow/instances/code-development/sessions/proj-01-slice-01-infra-backend-base/read-manifest-researching-code-design.json",
+          "change": "added"
+        },
+        {
+          "path": "workflow/instances/code-development/sessions/proj-01-slice-01-infra-backend-base/state.backup.json",
+          "change": "added"
+        },
+        {
+          "path": "workflow/instances/code-development/sessions/proj-01-slice-01-infra-backend-base/state.json",
+          "change": "added"
+        },
+        {
+          "path": "workflow/instances/code-development/sessions/proj-01/agent-run/planning__1796238988674-552f97gd.log",
+          "change": "added"
+        },
+        {
+          "path": "workflow/instances/code-development/sessions/proj-01/agent-run/planning__1796238988674-552f97gd.tslog",
+          "change": "added"
+        },
+        {
+          "path": "workflow/instances/code-development/sessions/proj-01/agent-run/researching-code-design__1796236582644-4eoumzy5.log",
+          "change": "added"
+        },
+        {
+          "path": "workflow/instances/code-development/sessions/proj-01/agent-run/researching-code-design__1796236582644-4eoumzy5.tslog",
+          "change": "added"
+        },
+        {
+          "path": "workflow/instances/code-development/sessions/proj-01/artifacts.json",
+          "change": "added"
+        },
+        {
+          "path": "workflow/instances/code-development/sessions/proj-01/billing_verdicts.json",
+          "change": "added"
+        },
+        {
+          "path": "workflow/instances/code-development/sessions/proj-01/executions.json",
+          "change": "added"
+        },
+        {
+          "path": "workflow/instances/code-development/sessions/proj-01/operations.log",
+          "change": "modified"
+        },
+        {
+          "path": "workflow/instances/code-development/sessions/proj-01/output-snapshots/planning/direct-manifest.json",
+          "change": "added"
+        },
+        {
+          "path": "workflow/instances/code-development/sessions/proj-01/read-manifest-planning.json",
+          "change": "added"
+        },
+        {
+          "path": "workflow/instances/code-development/sessions/proj-01/read-manifest-researching-code-design.json",
+          "change": "added"
+        },
+        {
+          "path": "workflow/instances/code-development/sessions/proj-01/state.backup.json",
+          "change": "added"
+        },
+        {
+          "path": "workflow/instances/code-development/sessions/proj-01/state.json",
+          "change": "modified"
+        },
+        {
+          "path": "workflow/open-questions/ledger.json",
+          "change": "modified"
+        },
+        {
+          "path": "workflow/open-questions/questions/0dd0d5e6-22b9-522a-872f-2840ebdd5ff5.md",
+          "change": "added"
+        },
+        {
+          "path": "workflow/open-questions/questions/70a5a740-52b9-5203-bc80-808de628ebc1.md",
+          "change": "added"
+        },
+        {
+          "path": "workflow/open-questions/questions/70b54099-32f2-57bf-b8a8-599d5fff5ffb.md",
+          "change": "added"
+        },
+        {
+          "path": "workflow/open-questions/questions/7761cc6a-5f2d-5dd1-a188-ee6b5f147c5f.md",
+          "change": "added"
+        },
+        {
+          "path": "workflow/open-questions/questions/832db930-470f-5e45-bc16-3ce81641c857.md",
+          "change": "added"
+        },
+        {
+          "path": "workflow/open-questions/questions/93452b0f-fa03-5912-b920-bd1c0c35eca2.md",
+          "change": "added"
+        },
+        {
+          "path": "workflow/open-questions/questions/b7395229-cc00-51d0-8a09-3551942c7bae.md",
+          "change": "added"
+        },
+        {
+          "path": "workflow/open-questions/questions/e1c12ddb-42cd-591b-8e21-386341575f03.md",
+          "change": "added"
+        },
+        {
+          "path": "workflow/open-questions/questions/e268060f-f7b2-52bd-934c-1b39494be044.md",
+          "change": "added"
+        },
+        {
+          "path": "workflow/open-questions/questions/e7774919-df03-50cf-b06d-cacac0554432.md",
+          "change": "added"
+        },
+        {
+          "path": "workflow/open-questions/questions/fb8cb84f-f4a2-5a1d-afd0-801602ace02f.md",
+          "change": "added"
+        },
+        {
+          "path": "workflow/producer/economics.json",
+          "change": "modified"
+        },
+        {
+          "path": "workflow/producer/memory/MEMORY.md",
+          "change": "modified"
+        },
+        {
+          "path": "workflow/producer/producer-state.json",
+          "change": "modified"
+        },
+        {
+          "path": "workflow/producer/producer.log",
+          "change": "modified"
+        },
+        {
+          "path": "artifacts/outputs/code-development/slice-01-infra-backend-base/code-task-planning/_progress.json",
+          "change": "added",
+          "after_hash": "e15794eb45260561827a620c6a8dd0fe3071d52c75770ce28be99c6dae7848ff",
+          "preview": "+ { \"skill\": \"planning-code-tasks\", \"session_id\": \"PLAN-PROJECT-01-BLOG-SLICE-01-INFRA-BACKEND-BASE-20261203\", \"status\": \"COMPLETED\", \"started_at\": \"2026-12-03T00:00:00Z\", \"completed_at\": \"2026-12-03T10:45:00Z\", \"audit_written\": true, \"sections\": { \"phase_1\": {\"status\": \"complete\"}, \"phase_2\": {\"status\": \"complete\"}, \"phase_3\": {\"status\": \"complete\"}, \"open_questions\": {\"status\": \"complete\"} } }\n  "
+        },
+        {
+          "path": "artifacts/outputs/code-development/slice-01-infra-backend-base/code-task-planning/PLAN-AUDIT-PLAN-PROJECT-01-BLOG-SLICE-01-INFRA-BACKEND-BASE-20261203.md",
+          "change": "added",
+          "after_hash": "e6e8d0e894d9492ab0fa4bd7fe3d78accf8b4874a5c4ab9b14c5163a6d157a83",
+          "preview": "+ # PLAN-AUDIT-PLAN-PROJECT-01-BLOG-SLICE-01-INFRA-BACKEND-BASE-20261203\n  \n+ ## session_metadata\n+ | field | value |\n+ |-------|-------|\n+ | session_id | PLAN-PROJECT-01-BLOG-SLICE-01-INFRA-BACKEND-BASE-20261203 |\n+ | skill | planning-code-tasks |\n+ | mode | BUILD |\n+ | scope | FULL_SDLC |\n+ | date | 2026-12-03 (grounded via `date -u +%Y-%m-%d`) |\n+ | project_name | Project 01 - Blog |\n+ | feature_id | slice-01-infra-backend-base |\n+ | research_input | artifacts/outputs/code-development/slice-01-infra-backend-base/research-output/RESEARCH-SPEC-RESEARCH-PROJECT-01-BLOG-SLICE-01-INFRA-BACKEND-BASE-20261203.md |\n+ | research_format | agent-native RESEARCH-SPEC (single file, 499 lines) |\n+ | research_fingerprint | sha256:e1c3127eea22a472ba18fb18b4ed07ab517749485bbd62162bb3df176c13dc75 (computed via `shasum -a 256` over the RESEARCH-SPEC bytes) |\n+ | output_folder | artifacts/outputs/code-development/slice-01-infra-backend-base/code-task-planning |\n+ \n+ ## sources_referenced\n+ | # | source | usage |\n+ |---|--------|-------|\n+ | 1 | RESEARCH-SPEC-RESEARCH-PROJECT-01-BLOG-SLICE-01-INFRA-BACKEND-BASE-20261203.md (499 lines, read in full) | primary input: sequencing, ACs, file specs, test strategy, open questions |\n+ | 2 | context-pack/decisions.md | settled decisions applied: OQ-a82971d8, OQ-a6f5efd6, OQ-6fe32970, OQ-6834c10c, OQ-1cec3fae, OQ-5fa313b6, OQ-9b249921, OQ-7e602052, OQ-be74517a, OQ-ea80ea7a, OQ-e9c34972 |\n+ | 3 | context-pack/validation-tools.md | tool registry (Jest/ESLint/tsc commands), compose smoke commands, working dirs |\n+ | 4 | context-pack/system/execution-protocol.md (+ §1, §11.6 section files) | session identity, sidecar contract |\n+ | 5 | prompt ## PROJECT DECISIONS / ## OPEN QUESTIONS blocks | OQ-e268060f, OQ-7761cc6a, OQ-93452b0f, OQ-e7774919 (assumptions in force, cited not re-raised) |\n+ \n+ ## decisions_made\n+ | decision | rationale |\n+ |----------|-----------|\n+ | SCOPE = FULL_SDLC | research carries user_stories_path + multi-story structure (3 stories EPIC-08) |\n+ | 3 phases, 1:1 with stories | research implementation_sequencing defines 3 dependency-ordered stories; each ≤ 17 files, M complexity, single BC (BC-07) — no split triggers |\n+ | tdad_mode: true | plan emits explicit RED-GREEN-REFACTOR sequencing per test-covered file (phase-decomposition-rules 4a) |\n+ | PI-01 fallback applied: backend/, frontend/, seed/ en la raíz del proyecto | convención DTR/validation-tools.md ya fijada; ./source queda vacío en greenfield (OQ-e7774919 assumption in force) |\n+ | PI-02 fallback: cabecera de prueba x-simulated-roles | mecanismo temporal concreto elegido (ASM-02, OQ-e268060f assumption in force); retirable en US-01-01-BE; fail-closed |\n+ | plan_status: CONDITIONAL | 2 pending inputs MEDIUM con fallback determinista; ninguno implementability-gating (Step 4A override aplicado) |\n+ | seed/ como tercer directorio de entrega | research file_specifications define seed/Dockerfile + seed/package.json + seed/src/index como archivos propios; custom_message nombra \"servicio seed\" como esqueleto arrancable |\n+ | decisions searched before raising: context-pack/decisions.md leído en pre-flight | ninguna decisión asentada cubre los 2 pending inputs levantados (PI-01/PI-02 ya venían del research como OQ-e7774919/OQ-e268060f) |\n+ \n+ ## custom_message_applied\n+ - Alcance restringido a US-08-01-INFRA, US-08-02-BE, US-08-03-BE (EPIC-08); ninguna otra US investigada/planificada.\n+ - Orden vinculante US-08-01-INFRA -> US-08-02-BE -> US-08-03-BE respetado en phase_1 → phase_2 → phase_3.\n+ - backend/ y frontend/ como directorios independientes (SLICE-AC-02b); seed y frontend como esqueletos mínimos arrancables (SLICE-AC-01).\n+ - Guards verificados con autenticación simulada (SLICE-AC-02) — mecanismo concreto fijado en CV-14/14b/14c.\n+ \n+ ## structural_validation\n+ \n+ | id | check | status | evidence |\n+ |----|-------|--------|----------|\n+ | SV-01 | File Existence (MODIFY) | PASS | files_to_modify solo en phase_3 (backend/src/main.ts, backend/src/auth/auth.module.ts) — ambos creados en phase_2 del mismo plan; greenfield sin archivos previos que modificar |\n+ | SV-01b | Path Prefix Plausibility (CREATE) | PASS | greenfield: backend/, frontend/, seed/ se crean en phase_1/2 como raíces de proyecto; docker-compose.yml y .env.example en la raíz del proyecto (excepción documentada CV-18); parents creados por el propio plan |\n+ | SV-01c | Convention Alignment | PASS | convención de entrega fijada por validation-tools.md (working dirs backend/ y frontend/) y research greenfield_self_containment; docker-compose.yml en raíz = excepción documentada ADR-010/UNIT-05 |\n+ | SV-02 | Circular Dependency Detection | PASS | grafo phase_1 → phase_2 → phase_3 lineal (cross_phase.dependencies); sin ciclos ni auto-dependencias |\n+ | SV-03 | AC Traceability | PASS | los 11 US-08-xx-AC + 3 SLICE-AC mapean a FAC-01..FAC-14, cada uno con fila files_to_create y testing_strategy en su fase (verificado: grep US-08-…-AC devuelve 11/11 ids; SLICE-AC-01/02/02b en FAC-12/13/14) |\n+ | SV-04 | Test-Source Pairing | PASS | cada test file tiene su source: idempotency.spec→seed/src/index.ts; modules-structure.spec→app.module.ts+7 módulos; db-down.e2e→main.ts/filtro; roles.guard.spec→roles.guard.ts; guards.e2e→verification.controller.ts; dto-validation.e2e→ValidationPipe en main.ts |\n+ | SV-05 | TDAD Consistency | PASS | tdad_mode: true; cada fase lista [RED] antes de [GREEN] antes de [REFACTOR]/[VERIFY] en implementation_steps (phase_1 pasos 1-3, 10-11; phase_2 pasos 1-2, 11-12; phase_3 pasos 1-3, 6-7, 9-10) |\n+ | SV-06 | Forward-Traceability | PASS | artefactos de phase_1 (compose, .env.example, Dockerfiles) consumidos por phase_2 (MONGODB_URI, build backend); módulos LIT-19 de phase_2 consumidos por phase_3 (RolesGuard global, VerificationController en AuthModule) |\n+ | SV-07 | Call-Site Completeness | PASS | RolesGuard registrado como APP_GUARD global en main.ts (phase_3 files_to_modify); @Roles consumido por rutas protegidas; connectAndExit() llamado por seed main; VerificationController registrado en AuthModule |\n+ | SV-08 | No Research Dereference | PASS | grep \"see research|per research|per Parameter Schema|as researched\" → 0 matches (ejecutado 2026-12-03) |\n+ | SV-09 | FTC Coverage | n/a | test_cases_path no supplied con FTC-MANIFEST (carpeta test-cases inexistente — EG-01/OQ-93452b0f); todos los test_case_id son [derived] |\n+ | SV-10 | Security-Decisions Presence | PASS | security_decisions poblado (SEC-01..SEC-06); todo fallback de acceso es deny/fail-closed (SEC-01, SEC-04); sin filas N/A de relleno |\n+ | SV-11 | Phase Symbol-Dependency Closure | PASS | phase_2 consume solo símbolos de phase_1 (Dockerfile, .env.example) o externos (NestJS, mongoose); phase_3 consume símbolos de phase_2 (módulos LIT-19, main.ts) o introducidos en phase_3 (RolesGuard, @Roles, filtro); sin redefiniciones conflictivas; sin consumo indefinido |\n+ | SV-12 | Module-Initialization Temporal Safety | PASS | sin initializadores de módulo que lean su propio binding: main.ts bootstrap no referencia la app antes de crearla; mongoose.config.ts solo lee MONGODB_URI (env), no el módulo que produce |\n+ | SV-13 | Upstream Schema Superset | PASS | campos upstream preservados: LIT-18/19/10/01 literales, jerarquía de roles, /api/v1, whitelist+forbidNonWhitelisted, 4 servicios compose, volúmenes mongo-data y /images, JWT ≥ 32 chars; sin estructura inventada presentada como sourced |\n+ | SV-14 | Intra-Document Consistency | PASS | plan_status CONDITIONAL satisface su propia definición (pending inputs existen, ninguno implementability-gating, todos con fallback determinista); blocker_resolution.blockers_from_open_questions vacío coherente con CONDITIONAL; desired_end_state consistente con goals de fase |\n+ | SV-15 | Test Seam Realizability | PASS | sin tests con constraint de ordering antes de import; guards.e2e usa supertest contra la app ya construida; roles.guard.spec instancia el Guard directamente (unit) — sin seams no realizables |\n+ | SV-16 | Canonical Value Propagation | PASS | sweep grep CV-[0-9]+[a-z]? citado vs definido: 37 ids citados = 37 ids definidos, sin valores divergentes (comando grep ejecutado, salida registrada arriba) |\n+ | SV-17 | Self-Report Integrity | PASS | vocabulario cerrado SV-01..SV-20 + V01..V22; cada PASS de esta tabla ejecutado esta vuelta con grep/wc real (salidas en el transcript); counts verificados contra enumeraciones |\n+ | SV-18 | Cited-Identifier Resolution | PASS | OQ-e268060f, OQ-e7774919, OQ-93452b0f, OQ-a82971d8, OQ-6834c10c, OQ-6fe32970, OQ-a6f5efd6, OQ-1cec3fae, OQ-5fa313b6 resuelven contra el bloque ## OPEN QUESTIONS / ## PROJECT DECISIONS del prompt y context-pack/decisions.md (registros independientes de esta corrida); sin claims de autoridad externa inventados |\n+ | SV-19 | Collateral Assertion Coverage | n/a | greenfield: ningún archivo existente se modifica; no hay sitios colaterales que romper (files_to_modify solo toca archivos creados por este mismo plan) |\n+ | SV-20 | Pattern Fidelity | PASS | pattern_ref citan ADRs/specs (no archivos de código existentes — greenfield); las propiedades de seguridad de los patrones citados (fail-closed Guards, idempotencia seed, sin secretos) están replicadas explícitamente en constraints/steps de cada fase |\n+ | SV-FORBIDDEN-FIELDS | Forbidden fields scan | PASS | grep -nEi \"estimated_days\\|effort_hours\\|effort_days\\|sprints?\\|weeks?\\|schedule\\|start_date\\|end_date\\|delivery_date\\|team_size\\|velocity\" → NONE (ejecutado esta vuelta) |\n+ \n+ ## spec_validation_results\n+ \n+ | id | check | status | evidence |\n+ |----|-------|--------|----------|\n+ | V01 | Audit Source Fidelity | PASS | cada fase lleva evidence_refs; fuentes listadas arriba |\n+ | V02 | Zero Invention | PASS | todos los archivos/valores trazan a RESEARCH-SPEC, ADRs, validation-tools.md o custom_message; x-simulated-roles registrado como ASM-02/PI-02 con fallback |\n+ | V03 | Phase Integrity | PASS | 3 fases = 3 stories del research implementation_sequencing (FULL_SDLC) |\n+ | V04 | File Coverage | PASS | todos los core_files/supporting_files/test_files del research aparecen en alguna fase (compose, Dockerfiles, .env.example, main.ts, app.module.ts, 7 módulos, guards/decorator/filter, 5 test files, smoke script) |\n+ | V05 | AC Traceability | PASS | FAC-01..14 + NFR-05/02/03/KPI-03/KPI-01 mapean a files_to_create/modify por fase; sin ACs huérfanos |\n+ | V06 | Test Coverage | PASS | las 3 fases llevan testing_strategy con filas |\n+ | V07 | Dependency Consistency | PASS | grafo lineal phase_1→phase_2→phase_3, sin ciclos |\n+ | V08 | Rollback Coverage | PASS | rollback en phase_1 (compose down -v) y phase_3 (revertir main.ts); phase_2 greenfield sin rollback no trivial |\n+ | V09 | Source Coverage | PASS | evidence_refs por fase + este audit |\n+ | V10 | open_questions Completeness | PASS | 2 PI + 1 IG + 6 ASM registrados; heredados (OQ-e268060f, OQ-7761cc6a, OQ-93452b0f, OQ-e7774919) citados, no re-publicados |\n+ | V11 | ID Uniqueness | PASS | FAC-01..14 únicos (uniq -d vacío); CV-01..20 únicos; sin duplicados PI/IG/ASM |\n+ | V12 | Technology Fidelity | PASS | NestJS 12.6.3, Next.js 16.4.6, mongoose 9.x, class-validator 0.15.1, helmet 8.3.0, pino 10.x, Node 22.23.5 LTS, Tailwind 4.x — exactos del research/ADRs |\n+ | V13 | Anti-Fade | PASS | open_questions (última sección) con 3 tablas + summary, profundidad igual a phases |\n+ | V14 | Scope Isolation | PASS | sin secciones TASK en spec FULL_SDLC |\n+ | V15 | Summary Counts | PASS | pending_inputs 2 = 2 filas PI; implementation_gaps 1 = 1 fila IG; assumptions 6 = 6 filas ASM (grep ejecutado) |\n+ | V16 | plan_status Derivation | PASS | CONDITIONAL: 2 pending MEDIUM con fallback_behavior determinista; cero HIGH |\n+ | V17 | Placeholder Resolution | PASS | grep TBD/unknown/to be identified → NONE |\n+ | V18 | CONTRADICTORY_PLAN_STATUS | PASS | ningún item implementability-gating sin resolver; blockers_from_open_questions vacío |\n+ | V19 | EXECUTION_SELF_CONTAINMENT | PASS | todos los literales ejecutables en PLAN-SPEC (CV-01..CV-20) o en required_artifacts; sin \"see research\" |\n+ | V20 | RESEARCH_FINGERPRINT_SHA256 | PASS | sha256:e1c3127e…dc75 (64 hex lowercase, prefijo sha256:, computado con shasum -a 256) |\n+ | V21 | BOOKKEEPING_FIRST_PASS | PASS | (a) las 3 fases listan canonical_values_used; (b) cada cita CV-XX corresponde al CV cuyo id/nombre porta (tabla verificada 37/37); (c) required_artifacts son inputs existentes en disco (validation-tools.md, ADR-SPEC, ARCH-SPECS-MANIFEST) — ningún archivo CREATE listado como input |\n+ | V22 | OPERATOR_CLOSED_VOCABULARY | n/a | sin downstream_gate_status ni filas de revisión downstream en este plan |\n+ \n+ ## spec_validation_results\n+ - quality_score: 100 (22/22 V01..V22 PASS; V22 n/a no entra en el denominador — 21 PASS ejecutados + 1 n/a justificado; score calculado sobre PASS/(22) con V22 n/a excluido del numerador y denominador: 21/21 = 100)\n+ - Nota de transparencia: V22 es n/a (sin filas de gate downstream que validar); los 21 checks restantes pasaron con evidencia ejecutada esta vuelta.\n+ \n+ ## forbidden_fields_removed\n+ - Ninguno: el scan inicial no encontró campos prohibidos; no se eliminó ninguno.\n+ \n+ ## summary_counts\n+ | metric | value |\n+ |--------|-------|\n+ | phases | 3 |\n+ | stories | 3 (US-08-01-INFRA, US-08-02-BE, US-08-03-BE) |\n+ | files_to_create | 40 |\n+ | files_to_modify | 2 |\n+ | canonical_values | 37 |\n+ | acceptance_criteria (functional) | 14 |\n+ | nfr_criteria | 5 |\n+ | pending_inputs | 2 |\n+ | implementation_gaps | 1 |\n+ | assumptions_to_validate | 6 |\n+ | plan_status | CONDITIONAL |\n+ | quality_score | 100 |\n+ "
+        },
+        {
+          "path": "artifacts/outputs/code-development/slice-01-infra-backend-base/code-task-planning/PLAN-SPEC-PLAN-PROJECT-01-BLOG-SLICE-01-INFRA-BACKEND-BASE-20261203.md",
+          "change": "added",
+          "after_hash": "1a45f0614554dae7bbc80e282b624b456c9f79ddc3b6fc7fc20a7b9e80f377bd",
+          "preview": "+ # Project 01 - Blog - Code Task Planning Spec\n+ version: 1.0.0\n+ session: PLAN-PROJECT-01-BLOG-SLICE-01-INFRA-BACKEND-BASE-20261203\n+ scope: FULL_SDLC\n+ task_id: N/A\n+ task_type: N/A\n+ mode: BUILD\n+ date: 2026-12-03\n+ language: es\n+ tdad_mode: true\n+ research_session: RESEARCH-PROJECT-01-BLOG-SLICE-01-INFRA-BACKEND-BASE-20261203\n+ research_source: artifacts/outputs/code-development/slice-01-infra-backend-base/research-output\n+ research_fingerprint: sha256:e1c3127eea22a472ba18fb18b4ed07ab517749485bbd62162bb3df176c13dc75\n+ plan_status: CONDITIONAL\n+ validation_status: PASS\n+ quality_score: 100\n+ status: draft\n  \n+ ## required_artifacts\n+ | path | purpose | phases_using |\n+ |------|---------|--------------|\n+ | context-pack/validation-tools.md | registro de herramientas de validación (comandos Jest/ESLint/tsc, smoke compose, working dirs backend/ y frontend/) | all |\n+ | artifacts/outputs/software-architecture/adrs/ADR-SPEC-ADR-PROJ-01-ADR-GENERATION-20261201.md | ADRs citados (ADR-001/005/006/007/008/010) — decisiones de stack, datos, API, auth, seguridad, despliegue | all |\n+ | artifacts/outputs/software-architecture/target-architecture/specs/ARCH-SPECS-MANIFEST-proj-01-20261202.md | manifiesto de specs de arquitectura (unit-03 security, unit-05 infrastructure) | phase_1, phase_2, phase_3 |\n+ \n+ ## canonical_values\n+ | id | name | value | type | phases_using | notes |\n+ |----|------|-------|------|--------------|-------|\n+ | CV-01 | api_prefix | /api/v1 | route | phase_2, phase_3 | única ruta API (ADR-006); no inventar otras |\n+ | CV-02 | role_hierarchy | Reader<Author<Editor<Admin | enum | phase_3 | LIT-01; jerarquía inclusiva: rol superior hereda permisos de inferiores |\n+ | CV-03 | compose_services | mongodb, seed, backend, frontend | enum | phase_1, phase_2, phase_3 | 4 servicios ADR-010; nombres exactos de servicio |\n+ | CV-04 | startup_command | docker-compose up --build | command | phase_1, phase_2, phase_3 | LIT-18 literal |\n+ | CV-05 | images_volume_path | /images | route | phase_1 | volumen persistente; ruta física LIT-10 /images/YYYY/MM/DD/<uuid>.<ext> (US-07-01-BE) |\n+ | CV-06 | mongo_volume_name | mongo-data | config | phase_1 | volumen persistente MongoDB (DEP-01, RSK-04) |\n+ | CV-07 | jwt_secret_min_length | 32 | validation_range | phase_1 | JWT secret ≥ 32 chars aleatorio (UNIT-05 SPEC-05-03); .env.example sin secretos reales |\n+ | CV-08 | dto_validation_options | whitelist: true, forbidNonWhitelisted: true, transform: true | config | phase_3 | ValidationPipe global class-validator 0.15.1 (ADR-008) |\n+ | CV-08b | dto_error_status | 400 | error_code | phase_3 | rechazo de DTO inválido con errores tipados en español (ADR-006) |\n+ | CV-09 | error_format | RFC 7807-style en español | contract | phase_2, phase_3 | errores tipificados 400/401/403/404/413, sin detalles internos (ADR-006) |\n+ | CV-09b | error_status_set | 400, 401, 403, 404, 413 | enum | phase_3 | estados de error tipificados ADR-006 |\n+ | CV-10 | node_version | 22.23.5 LTS (Jod) | runtime_constant | phase_1, phase_2 | runtime backend/seed/frontend (ADR-001) |\n+ | CV-10b | nestjs_version | 12.6.3 | runtime_constant | phase_2, phase_3 | @nestjs/core, @nestjs/common, @nestjs/platform-express (ADR-001) |\n+ | CV-10c | nextjs_version | 16.4.6 (App Router) | runtime_constant | phase_1 | esqueleto frontend (ADR-001) |\n+ | CV-10d | mongoose_version | 9.x | runtime_constant | phase_1, phase_2 | ODM MongoDB (ADR-005) |\n+ | CV-10e | class_validator_version | 0.15.1 | runtime_constant | phase_3 | class-validator + class-transformer (ADR-008) |\n+ | CV-10f | helmet_version | 8.3.0 | runtime_constant | phase_3 | cabeceras de seguridad (ADR-008) |\n+ | CV-10g | pino_version | 10.x | runtime_constant | phase_2 | pino + nestjs-pino logging estructurado (svc-07) |\n+ | CV-11 | lit19_modules | Auth, Users, Articles, Taxonomies, Comments, Notifications, Storage | enum | phase_2, phase_3 | 7 módulos NestJS desacoplados (LIT-19) |\n+ | CV-12 | compose_up_verify_command | docker compose up -d --build && docker compose ps --format json | command | phase_1 | smoke compose (validation-tools.md; timeout 120s) |\n+ | CV-12b | compose_down_command | docker compose down -v | command | phase_1 | teardown (validation-tools.md) |\n+ | CV-13 | typecheck_command | npx tsc --noEmit | command | phase_1, phase_2, phase_3 | obligatorio en backend/ y frontend/ (validation-tools.md) |\n+ | CV-13b | jest_command | npx jest --ci --passWithNoTests | command | phase_1, phase_2, phase_3 | obligatorio (validation-tools.md) |\n+ | CV-13c | lint_command | npx eslint . | command | phase_1, phase_2, phase_3 | opcional (required=false) (validation-tools.md) |\n+ | CV-14 | simulated_auth_mechanism | cabecera de prueba x-simulated-roles | config | phase_3 | autenticación simulada temporal para Guards (SLICE-AC-02, ASM-02, OQ-e268060f); se retira en US-01-01-BE |\n+ | CV-14b | simulated_auth_header | x-simulated-roles | config | phase_3 | nombre exacto de la cabecera de prueba; valores: lista de roles separados por coma |\n+ | CV-14c | simulated_auth_roles | Reader, Author, Editor, Admin | enum | phase_3 | valores válidos de la cabecera de prueba (LIT-01) |\n+ | CV-15 | seed_idempotency_rule | re-ejecutar el arranque no duplica datos y ningún servicio falla | predicate | phase_1 | BR-02 / FR-04-AC-02 (US-08-01-AC-02) |\n+ | CV-16 | seed_log_rule | credenciales del admin semilla nunca en logs | constraint | phase_1 | RSK-03 / US-08-01-AC-04 |\n+ | CV-17 | backend_dir | backend/ | path | phase_1, phase_2, phase_3 | directorio de entrega independiente en la raíz del proyecto (PI-01 fallback; validation-tools.md) |\n+ | CV-17b | frontend_dir | frontend/ | path | phase_1 | directorio de entrega independiente en la raíz del proyecto (PI-01 fallback) |\n+ | CV-17c | seed_dir | seed/ | path | phase_1 | job seed idempotente mínimo; el seed real del admin es US-01-03-BE |\n+ | CV-18 | compose_file_location | raíz del proyecto | path | phase_1 | docker-compose.yml y .env.example en la raíz (excepción documentada ADR-010/UNIT-05) |\n+ | CV-18b | env_file | .env.example | path | phase_1 | plantilla sin secretos reales en la raíz del proyecto |\n+ | CV-19 | db_down_error_rule | error controlado sin exponer detalles internos | constraint | phase_2, phase_3 | US-08-02-AC-02, US-08-03-AC-04; ADR-006 |\n+ | CV-19b | modules_no_cycles | sin dependencias circulares entre los 7 módulos | constraint | phase_2, phase_3 | FR-24-AC-01; BOUNDARIES-SPEC circular scan CLEAR |\n+ | CV-20 | healthcheck_timeout | 120s | runtime_constant | phase_1 | timeout de verificación compose (validation-tools.md) |\n+ \n+ ## plan_status_semantics\n+ | status | execution_meaning |\n+ |--------|-------------------|\n+ | PROCEED | Implement all planned phases normally. |\n+ | CONDITIONAL | Implement using populated fallback_behavior for every non-blocking pending input. |\n+ | BLOCKED | Do not implement; at least one implementability-gating input has no deterministic fallback. |\n+ | VERIFY_ONLY | Do not implement; verify every file row's `pre_applied` evidence and run the cheapest relevant validation. |\n+ | PARTIAL_APPLIED | Verify file rows with populated `pre_applied` evidence, skip those changes, and implement only rows where `pre_applied` is `none`. |\n+ \n+ ## security_decisions\n+ | id | concern | decision | fallback_when_config_absent | evidence_ref |\n+ |----|---------|----------|-----------------------------|--------------|\n+ | SEC-01 | auth failure mode | fail-closed: petición sin credenciales válidas a ruta protegida → 401/403 por RolesGuard; sin credenciales simuladas válidas no hay acceso | deny | ADR-008; US-08-03-AC-02 |\n+ | SEC-02 | secret storage & lifecycle | sin secretos en el repositorio: .env.example sin valores reales; JWT secret ≥ 32 chars aleatorio (CV-07); credenciales semilla solo en entorno, nunca en logs (CV-16) | n/a | UNIT-05 SPEC-05-03; RSK-03 |\n+ | SEC-03 | session/cookie flags | fuera de alcance en este slice (JWT real es US-01-01-BE, ADR-007); la autenticación simulada usa cabecera de prueba, no cookies | n/a | ADR-007; SLICE-AC-02 |\n+ | SEC-04 | privileged endpoint protection | RolesGuard global + @Roles en 100% de rutas protegidas (NFR-05); denegación antes de la lógica de negocio (BR-01); endpoints de verificación temporales marcados para retirar en US-01-01-BE | deny | ADR-008; NFR-05; SLICE-AC-02 |\n+ | SEC-05 | audit/security log durability | logging estructurado pino 10.x a stdout (Docker logs); sin credenciales ni secretos en logs (RSK-03) | n/a | svc-07; ADR-009 |\n+ | SEC-06 | error responses | filtro global RFC 7807-style en español sin detalles internos (stack, queries) | n/a | ADR-006; US-08-02-AC-02 |\n+ \n+ ## plan_overview\n+ - plan_status: CONDITIONAL\n+ - fr_count: 3 (FR-22, FR-23, FR-24)\n+ - story_count: 3\n+ - phase_count: 3\n+ - complexity: MEDIUM\n+ - risk_level: LOW\n+ - evidence_refs: [RESEARCH-SPEC-RESEARCH-PROJECT-01-BLOG-SLICE-01-INFRA-BACKEND-BASE-20261203.md#implementation_sequencing, #acceptance_criteria, #file_specifications, #test_strategy]\n+ \n+ ## blocker_resolution\n+ - blockers_from_open_questions: []\n+ - critical_assumptions: [ASM-01, ASM-02, ASM-03, ASM-04, ASM-05, ASM-06]\n+ - plan_status_impact: CONDITIONAL — los 2 pending inputs (PI-01, PI-02) tienen fallback_behavior determinista y no bloquean la implementación; los 3 stories son M complexity con decisiones upstream ya tomadas (ASSEMBLY)\n+ \n+ ## current_state\n+ - build_context: GREENFIELD\n+ - summary: repositorio sin código de entrega; backend/ y frontend/ vacíos; primer slice sin dependencias previas (custom_message)\n+ \n+ ## desired_end_state\n+ - summary: stack dockerizado arrancable con 1 comando (LIT-18), backend NestJS 12.6.3 modular con 7 módulos LIT-19 sin ciclos, capa transversal de seguridad (RolesGuard + ValidationPipe + helmet + filtro RFC 7807) verificada con autenticación simulada\n+ \n+ ## implementation_strategy\n+ - phasing_approach: sequential\n+ - total_phases: 3\n+ \n+ ### phase_summary\n+ | phase_id | name | stories | files_touched | complexity |\n+ |----------|------|---------|---------------|------------|\n+ | phase_1 | Infraestructura dockerizada + esqueletos arrancables | US-08-01-INFRA | 14 | MEDIUM |\n+ | phase_2 | Esqueleto backend NestJS modular | US-08-02-BE | 17 | MEDIUM |\n+ | phase_3 | Seguridad transversal (Guards + DTO + helmet + errores) | US-08-03-BE | 9 | MEDIUM |\n+ \n+ ## phases\n+ \n+ ### phase_1: Infraestructura dockerizada + esqueletos arrancables\n+ - goal: stack dockerizado arrancable con 1 comando (LIT-18): 4 servicios compose, volúmenes persistentes, esqueletos seed y frontend mínimos\n+ - story_ids: [US-08-01-INFRA]\n+ - prerequisites: [ninguna — primer slice, greenfield]\n+ - canonical_values_used: [CV-03, CV-04, CV-05, CV-06, CV-07, CV-10, CV-10c, CV-10d, CV-12, CV-12b, CV-13, CV-13b, CV-15, CV-16, CV-17, CV-17b, CV-17c, CV-18, CV-18b, CV-20]\n+ - evidence_refs: [RESEARCH-SPEC#implementation_sequencing order 1, #file_specifications core_files, #acceptance_criteria US-08-01-INFRA, ADR-010, UNIT-05 SPEC-05-01/02/03]\n+ \n+ #### files_to_create\n+ | file_path | purpose | pattern_ref |\n+ |-----------|---------|-------------|\n+ | docker-compose.yml | orquestación de los 4 servicios CV-03 (mongodb, seed, backend, frontend) con volúmenes mongo-data (CV-06) y /images (CV-05), healthchecks y depends_on | ADR-010; UNIT-05 SPEC-05-01 |\n+ | .env.example | plantilla de variables: MONGODB_URI, JWT_SECRET (≥ 32 chars, CV-07), LOG_LEVEL; sin secretos reales | UNIT-05 SPEC-05-03 |\n+ | backend/Dockerfile | imagen del API NestJS sobre Node.js 22 LTS (CV-10); multi-stage, build determinista | UNIT-05 SPEC-05-02 |\n+ | seed/Dockerfile | imagen del job seed idempotente mínimo | ADR-010; custom_message |\n+ | frontend/Dockerfile | imagen del esqueleto Next.js 16.4.6 App Router (CV-10c) | ADR-001; custom_message |\n+ | seed/package.json | manifiesto del job seed (mongoose 9.x, CV-10d) | ADR-005 |\n+ | seed/src/index.ts | script idempotente mínimo: conecta al store vía MONGODB_URI y termina limpio (CV-15); sin credenciales en logs (CV-16) | custom_message; ADR-010 |\n+ | seed/test/idempotency.spec.ts | test de idempotencia: re-ejecución no duplica datos | US-08-01-AC-02 |\n+ | frontend/package.json | manifiesto esqueleto Next.js 16.4.6 + Tailwind 4.x | ADR-001 |\n+ | frontend/tsconfig.json | TypeScript estricto frontend | ADR-001 |\n+ | frontend/src/app/layout.tsx | layout raíz App Router mínimo | custom_message (SLICE-AC-01) |\n+ | frontend/src/app/page.tsx | página mínima arrancable | custom_message (SLICE-AC-01) |\n+ | scripts/compose-smoke.sh | smoke test: docker compose up -d --build + docker compose ps --format json, timeout 120s (CV-20) | validation-tools.md; ADR-010 |\n+ | .gitignore (raíz) | excluye node_modules, dist, .env, volúmenes locales | convención de entrega |\n+ \n+ #### files_to_modify\n+ | file_path | changes | pattern_ref |\n+ |-----------|---------|-------------|\n+ | (ninguno — greenfield; todos los archivos son CREATE) | — | — |\n+ \n+ #### interface_contracts\n+ | symbol | inputs | outputs | error_handling |\n+ |--------|--------|---------|----------------|\n+ | seed/src/index.ts (main) | MONGODB_URI (env) | proceso termina con exit 0 tras conectar; re-ejecución no duplica datos (CV-15) | fallo de conexión → exit 1 con mensaje claro, sin credenciales en logs (CV-16) |\n+ | docker-compose.yml (servicios) | .env (MONGODB_URI, JWT_SECRET, LOG_LEVEL) | 4 servicios: mongodb, seed, backend, frontend con healthchecks | depends_on con condition service_healthy para seed/backend/frontend |\n+ | frontend/src/app/page.tsx | — | página SSR mínima que responde en el puerto expuesto por compose | — |\n+ \n+ #### implementation_steps\n+ 1. [RED] Crear seed/test/idempotency.spec.ts: test que ejecuta el script seed dos veces y verifica que la segunda ejecución no duplica datos y termina con exit 0 (CV-15). Expected: FAIL (el script no existe aún).\n+ 2. [GREEN] Crear seed/package.json (mongoose 9.x) y seed/src/index.ts: script mínimo que conecta a MONGODB_URI, verifica conectividad y termina con exit 0; sin escritura de datos en este slice (ASM-04); nunca imprime credenciales (CV-16).\n+ 3. [REFACTOR] Extraer la lógica de conexión a una función `connectAndExit()` reutilizable por el seed real de US-01-03-BE.\n+ 4. Crear backend/Dockerfile multi-stage sobre node:22 (CV-10): stage build (npm ci + build) y stage runtime (solo dist + node_modules de producción).\n+ 5. Crear frontend/package.json (next 16.4.6, react, react-dom, tailwindcss 4.x) y esqueleto App Router mínimo: frontend/src/app/layout.tsx + page.tsx (ASM-03).\n+ 6. Crear frontend/Dockerfile sobre node:22 con build Next.js.\n+ 7. Crear seed/Dockerfile sobre node:22.\n+ 8. Crear .env.example en la raíz (CV-18b): MONGODB_URI=mongodb://mongodb:27017/blog (valor estándar no secreto), JWT_SECRET= (vacío, con comentario ≥ 32 chars aleatorio, CV-07), LOG_LEVEL=info.\n+ 9. Crear docker-compose.yml en la raíz (CV-18): servicios CV-03 con volúmenes mongo-data (CV-06) y /images (CV-05), healthchecks (mongosh ping para mongodb; curl al health endpoint para backend; wget para frontend), depends_on con service_healthy.\n+ 10. [RED] Crear scripts/compose-smoke.sh: docker compose up -d --build + docker compose ps --format json, verificar 4 servicios running, timeout 120s (CV-20). Ejecutarlo: expected FAIL hasta que compose esté completo.\n+ 11. [GREEN] Completar docker-compose.yml hasta que el smoke test pase: los 4 servicios running (US-08-01-AC-01, KPI-03).\n+ 12. [VERIFY] Re-ejecutar el arranque completo: seed no duplica datos, ningún servicio falla (US-08-01-AC-02, CV-15). Revisar logs del seed: sin credenciales (US-08-01-AC-04, CV-16).\n+ 13. Ejecutar npx tsc --noEmit en frontend/ (CV-13) y npx jest --ci --passWithNoTests en seed/ (CV-13b).\n+ \n+ #### constraints\n+ - docker-compose.yml y .env.example viven en la raíz del proyecto (CV-18); backend/, frontend/ y seed/ son directorios independientes con package.json/tsconfig propios (CV-17/17b/17c) — PI-01 fallback.\n+ - LIT-18 literal: docker-compose up --build (CV-04).\n+ - Volumen /images se crea aunque la subida de imágenes sea US-07-01-BE (ASM-06; LIT-10: /images/YYYY/MM/DD/<uuid>.<ext>).\n+ - Sin secretos reales en .env.example (CV-07); credenciales semilla nunca en logs (CV-16).\n+ - El seed de este slice es esqueleto mínimo idempotente; la creación del admin es US-01-03-BE (SLICE-AC-01, ASM-04).\n+ - El frontend es esqueleto Next.js 16.4.6 App Router mínimo arrancable; funcionalidad en slices posteriores (SLICE-AC-01, ASM-03).\n+ \n+ #### edge_cases\n+ - BD no disponible al arrancar: backend reporta fallo claro y controlado sin estado corrupto (US-08-01-AC-03); seed termina con exit 1 y mensaje claro.\n+ - Re-ejecución del arranque con stack ya inicializado: idempotencia (CV-15), ningún servicio falla por datos preexistentes.\n+ - Primera build: doble build (NestJS + Next.js) puede exceder el timeout del smoke; reintentar tras completar builds (PRISK-03).\n+ \n+ #### success_criteria\n+ - automated:\n+   - scripts/compose-smoke.sh pasa: 4 servicios running en entorno limpio (US-08-01-AC-01, KPI-03)\n+   - seed/test/idempotency.spec.ts pasa (US-08-01-AC-02)\n+   - npx tsc --noEmit pasa en frontend/ (CV-13)\n+ - manual:\n+   - revisión de logs del seed: sin credenciales del admin semilla (US-08-01-AC-04)\n+ - performance:\n+   - smoke compose completa en ≤ 120s tras builds en caché (CV-20)\n+ \n+ #### rollback\n+ 1. docker compose down -v (CV-12b) — elimina contenedores y volúmenes creados por up.\n+ \n+ #### testing_strategy\n+ | test_file | test_cases | type | test_case_id |\n+ |-----------|------------|------|--------------|\n+ | seed/test/idempotency.spec.ts | re-ejecución del seed no duplica datos y termina limpio | unit | [derived] |\n+ | scripts/compose-smoke.sh | 4 servicios running en entorno limpio (KPI-03) | e2e | [derived] |\n+ | (revisión de logs del seed) | credenciales del admin semilla ausentes en logs | manual | [derived] |\n+ \n+ #### out_of_scope\n+ - Seed real del administrador (US-01-03-BE).\n+ - Subida de imágenes / StorageService + validación MIME (US-07-01-BE); aquí solo el volumen /images.\n+ - Funcionalidad del frontend (slices posteriores).\n+ \n+ ### phase_2: Esqueleto backend NestJS modular\n+ - goal: esqueleto NestJS 12.6.3 en backend/ con los 7 módulos LIT-19 desacoplados, API /api/v1 arrancable y conexión Mongoose\n+ - story_ids: [US-08-02-BE]\n+ - prerequisites: [phase_1 — backend/Dockerfile, docker-compose.yml y .env.example existen]\n+ - canonical_values_used: [CV-01, CV-03, CV-06, CV-08, CV-09, CV-10, CV-10b, CV-10d, CV-10e, CV-10f, CV-10g, CV-11, CV-13, CV-13b, CV-13c, CV-17, CV-19, CV-19b]\n+ - evidence_refs: [RESEARCH-SPEC#implementation_sequencing order 2, #file_specifications core_files/supporting_files, #acceptance_criteria US-08-02-BE, ADR-001/002/003/005/006, LIT-19]\n+ \n+ #### files_to_create\n+ | file_path | purpose | pattern_ref |\n+ |-----------|---------|-------------|\n+ | backend/package.json | manifiesto: @nestjs/core+common+platform-express 12.6.3 (CV-10b), mongoose 9.x, @nestjs/config 12.x, class-validator+class-transformer 0.15.1 (CV-10e), helmet 8.3.0 (CV-10f), pino+nestjs-pino 10.x (CV-10g), reflect-metadata, rxjs, typescript 5.x, jest, supertest, eslint | ADR-001/005/008; validation-tools.md |\n+ | backend/tsconfig.json | TypeScript estricto | ADR-001 |\n+ | backend/tsconfig.build.json | configuración de build NestJS determinista | UNIT-05 SPEC-05-02 |\n+ | backend/.eslintrc (o eslint.config.js) | lint | validation-tools.md |\n+ | backend/jest.config.js | configuración Jest (unit + e2e con supertest) | validation-tools.md |\n+ | backend/src/main.ts | bootstrap NestJS: prefijo global /api/v1 (CV-01), ValidationPipe global (CV-08), helmet (CV-10f), filtro de errores global | ADR-006/008 |\n+ | backend/src/app.module.ts | módulo raíz que importa los 7 módulos LIT-19 (CV-11) | LIT-19; FR-24-AC-01 |\n+ | backend/src/mongoose.config.ts | conexión Mongoose vía MONGODB_URI (env) | ADR-005; DEP-01 |\n+ | backend/src/auth/auth.module.ts | módulo Auth esqueleto desacoplado | LIT-19 |\n+ | backend/src/users/users.module.ts | módulo Users esqueleto | LIT-19 |\n+ | backend/src/articles/articles.module.ts | módulo Articles esqueleto | LIT-19 |\n+ | backend/src/taxonomies/taxonomies.module.ts | módulo Taxonomies esqueleto | LIT-19 |\n+ | backend/src/comments/comments.module.ts | módulo Comments esqueleto | LIT-19 |\n+ | backend/src/notifications/notifications.module.ts | módulo Notifications esqueleto | LIT-19 |\n+ | backend/src/storage/storage.module.ts | módulo Storage esqueleto | LIT-19 |\n+ | backend/test/modules-structure.spec.ts | verificación de los 7 módulos y ausencia de dependencias circulares | US-08-02-AC-01 |\n+ | backend/test/db-down.e2e-spec.ts | error controlado con BD caída, sin detalles internos | US-08-02-AC-02 |\n+ \n+ #### files_to_modify\n+ | file_path | changes | pattern_ref |\n+ |-----------|---------|-------------|\n+ | (ninguno — todos los archivos son CREATE) | — | — |\n+ \n+ #### interface_contracts\n+ | symbol | inputs | outputs | error_handling |\n+ |--------|--------|---------|----------------|\n+ | backend/src/main.ts (bootstrap) | MONGODB_URI, LOG_LEVEL (env) | API NestJS escuchando bajo /api/v1 (CV-01) | BD no disponible → fallo claro y controlado sin estado corrupto (US-08-01-AC-03) |\n+ | AppModule | importa AuthModule, UsersModule, ArticlesModule, TaxonomiesModule, CommentsModule, NotificationsModule, StorageModule | aplicación NestJS modular sin ciclos (CV-19b) | — |\n+ | cada módulo LIT-19 (esqueleto) | — | módulo NestJS vacío registrable, sin lógica de negocio (ASM-01) | — |\n+ | MongooseModule (config) | MONGODB_URI | conexión al store compartido | error de conexión controlado, sin exponer detalles internos (CV-19) |\n+ \n+ #### implementation_steps\n+ 1. [RED] Crear backend/test/modules-structure.spec.ts: verifica que existen los 7 módulos LIT-19 (CV-11) y que no hay dependencias circulares entre ellos (CV-19b). Expected: FAIL (no existen aún).\n+ 2. [GREEN] Crear backend/package.json con dependencias exactas (CV-10b, mongoose 9.x, @nestjs/config 12.x, class-validator 0.15.1, helmet 8.3.0, pino+nestjs-pino 10.x) y scripts compatibles con npx (validation-tools.md). Ejecutar npm install.\n+ 3. [GREEN] Crear backend/tsconfig.json (estricto) y backend/tsconfig.build.json.\n+ 4. [GREEN] Crear los 7 módulos esqueleto LIT-19 (CV-11): backend/src/auth/auth.module.ts, users/, articles/, taxonomies/, comments/, notifications/, storage/ — cada uno con su @Module() vacío, sin lógica de negocio (ASM-01).\n+ 5. [GREEN] Crear backend/src/app.module.ts que importa los 7 módulos; sin dependencias circulares (CV-19b).\n+ 6. [GREEN] Crear backend/src/mongoose.config.ts: MongooseModule.forRootAsync leyendo MONGODB_URI de @nestjs/config.\n+ 7. [GREEN] Crear backend/src/main.ts: prefijo global /api/v1 (CV-01), ValidationPipe global (CV-08), helmet (CV-10f), filtro de excepciones global registrado.\n+ 8. [REFACTOR] Verificar que cada módulo es registrable de forma independiente (sin imports cruzados entre módulos de negocio).\n+ 9. [VERIFY] Ejecutar backend/test/modules-structure.spec.ts: expected PASS (7 módulos, sin ciclos — US-08-02-AC-01).\n+ 10. Ejecutar npx tsc --noEmit (CV-13) y npx eslint . (CV-13c) en backend/.\n+ 11. [RED] Crear backend/test/db-down.e2e-spec.ts: petición a /api/v1 con MongoDB no disponible → error controlado sin exponer detalles internos (stack, queries) (CV-19). Expected: FAIL.\n+ 12. [GREEN] Implementar el manejo de error de BD en el filtro/módulo hasta que db-down.e2e-spec pase (US-08-02-AC-02).\n+ 13. Ejecutar npx jest --ci --passWithNoTests en backend/ (CV-13b): todos los tests en verde.\n+ \n+ #### constraints\n+ - Un módulo NestJS por bounded context; sin dependencias circulares entre los 7 módulos (CV-19b; ADR-002/003; LIT-19).\n+ - Prefijo global único /api/v1 (CV-01; ADR-006).\n+ - TypeScript estricto; npx tsc --noEmit obligatorio (CV-13).\n+ - Sin dependencias diferidas en este slice: @nestjs/jwt, @nestjs/passport, passport-jwt, argon2, sanitize-html, multer NO se instalan (deferred_dependencies del research).\n+ - Los módulos son esqueletos sin lógica de negocio (ASM-01); controladores/DTOs mínimos por módulo.\n+ - backend/ es un proyecto independiente con package.json/tsconfig propios (CV-17) — PI-01 fallback.\n+ \n+ #### edge_cases\n+ - BD no responde durante petición: error controlado sin exponer detalles internos; módulos no afectados siguen sirviendo (US-08-02-AC-02, CV-19).\n+ - Petición sin credenciales a endpoint protegido del esqueleto: denegada por la capa de Guards (US-08-02-AC-03) — la protección completa llega en phase_3.\n+ \n+ #### testing_strategy\n+ | test_file | test_cases | type | test_case_id |\n+ |-----------|------------|------|--------------|\n+ | backend/test/modules-structure.spec.ts | 7 módulos LIT-19 existen; sin dependencias circulares | unit | [derived] |\n+ | backend/test/db-down.e2e-spec.ts | petición con BD caída → error controlado sin detalles internos | e2e | [derived] |\n+ \n+ #### success_criteria\n+ - automated:\n+   - backend/test/modules-structure.spec.ts pasa: 7 módulos, sin ciclos (US-08-02-AC-01)\n+   - backend/test/db-down.e2e-spec.ts pasa: error controlado sin detalles internos (US-08-02-AC-02)\n+   - npx tsc --noEmit y npx jest --ci --passWithNoTests pasan en backend/ (CV-13, CV-13b)\n+ - manual:\n+   - inspección de app.module.ts: los 7 módulos LIT-19 importados, sin imports cruzados de negocio\n+ \n+ #### out_of_scope\n+ - Lógica de negocio en los módulos (slices posteriores).\n+ - Guards/DTO/helmet (phase_3) — main.ts se crea aquí con la configuración global, el endurecimiento completo llega en phase_3.\n+ - JWT real, argon2, sanitize-html, multer (US-01-01-BE, US-01-03-BE, US-03-02-BE, US-07-01-BE).\n+ \n+ ### phase_3: Seguridad transversal con autenticación simulada\n+ - goal: RolesGuard global + @Roles (jerarquía LIT-01), ValidationPipe global estricto, helmet y filtro de errores RFC 7807 en español, verificados con autenticación simulada temporal\n+ - story_ids: [US-08-03-BE]\n+ - prerequisites: [phase_2 — esqueleto NestJS con 7 módulos LIT-19 y /api/v1 arrancable]\n+ - canonical_values_used: [CV-01, CV-02, CV-08, CV-08b, CV-09, CV-09b, CV-10e, CV-10f, CV-11, CV-13, CV-13b, CV-13c, CV-14, CV-14b, CV-14c, CV-17, CV-19]\n+ - evidence_refs: [RESEARCH-SPEC#implementation_sequencing order 3, #file_specifications core_files, #acceptance_criteria US-08-03-BE + slice_level_acs, ADR-006/008, LIT-01, NFR-05]\n+ \n+ #### files_to_create\n+ | file_path | purpose | pattern_ref |\n+ |-----------|---------|-------------|\n+ | backend/src/common/guards/roles.guard.ts | RolesGuard global con jerarquía Reader<Author<Editor<Admin (CV-02); denegación antes de la lógica de negocio (BR-01) | ADR-008; NFR-05 |\n+ | backend/src/common/decorators/roles.decorator.ts | decorador @Roles por ruta | ADR-008 |\n+ | backend/src/common/filters/http-exception.filter.ts | filtro de excepciones global: errores RFC 7807-style en español (CV-09), sin detalles internos | ADR-006; US-08-02-AC-02 |\n+ | backend/src/auth/verification.controller.ts | endpoint temporal de verificación de Guards con autenticación simulada (cabecera x-simulated-roles, CV-14b); marcado para retirar en US-01-01-BE | SLICE-AC-02; custom_message |\n+ | backend/test/roles.guard.spec.ts | tests unitarios del RolesGuard: jerarquía LIT-01, allow/deny, con auth simulada | US-08-03-AC-01/02 |\n+ | backend/test/dto-validation.e2e-spec.ts | validación DTO estricta: 400 con errores tipados en español | US-08-03-AC-03 |\n+ | backend/test/guards.e2e-spec.ts | e2e de Guards con autenticación simulada (401/403 sin credenciales, acceso con rol) | US-08-02-AC-03, US-08-03-AC-01/02 |\n+ \n+ #### files_to_modify\n+ | file_path | changes | pattern_ref |\n+ |-----------|---------|-------------|\n+ | backend/src/main.ts | registrar RolesGuard como guard global (APP_GUARD), confirmar ValidationPipe global con CV-08, helmet 8.3.0 (CV-10f) y filtro de errores global | ADR-008 |\n+ | backend/src/auth/auth.module.ts | registrar VerificationController temporal (se retira en US-01-01-BE) | SLICE-AC-02 |\n+ \n+ #### interface_contracts\n+ | symbol | inputs | outputs | error_handling |\n+ |--------|--------|---------|----------------|\n+ | RolesGuard (canActivate) | ExecutionContext; roles requeridos vía metadata @Roles | acceso concedido si el rol del usuario satisface la jerarquía CV-02; si no, 403 | sin credenciales válidas → 401; rol insuficiente → 403 (CV-09b) |\n+ | @Roles(...roles) | roles de CV-14c | metadata de roles requeridos en la ruta | — |\n+ | ValidationPipe global | payload HTTP | DTO validado (whitelist, forbidNonWhitelisted, transform — CV-08) | rechazo 400 con errores tipados en español (CV-08b, CV-09) |\n+ | HttpExceptionFilter | excepción lanzada | respuesta RFC 7807-style en español (CV-09), estados CV-09b, sin stack/queries | — |\n+ | GET /api/v1/auth/verify (temporal) | cabecera x-simulated-roles (CV-14b) con roles de CV-14c | 200 con rol efectivo si el Guard concede; 401/403 si deniega | sin cabecera → 401; rol insuficiente → 403 |\n+ \n+ #### implementation_steps\n+ 1. [RED] Crear backend/test/roles.guard.spec.ts: tests unitarios del RolesGuard — jerarquía CV-02 (Reader<Author<Editor<Admin), allow para rol suficiente, deny para rol insuficiente y para ausencia de credenciales (US-08-03-AC-01/02). Expected: FAIL (el Guard no existe).\n+ 2. [GREEN] Crear backend/src/common/decorators/roles.decorator.ts: decorador @Roles que fija metadata de roles requeridos (SetMetadata).\n+ 3. [GREEN] Crear backend/src/common/guards/roles.guard.ts: RolesGuard global que lee la metadata @Roles y la cabecera x-simulated-roles (CV-14b); jerarquía CV-02 inclusiva (rol superior hereda permisos de inferiores); sin roles requeridos en la ruta → denegación por defecto (fail-closed, SEC-01/SEC-04).\n+ 4. [REFACTOR] Extraer la jerarquía de roles a una constante compartida en backend/src/common/ (fuente única de CV-02/CV-14c).\n+ 5. [VERIFY] backend/test/roles.guard.spec.ts: expected PASS (US-08-03-AC-01/02).\n+ 6. [RED] Crear backend/test/guards.e2e-spec.ts: peticiones al endpoint temporal GET /api/v1/auth/verify con/sin cabecera x-simulated-roles y con distintos roles de CV-14c → 200/401/403 según jerarquía (US-08-02-AC-03, US-08-03-AC-01/02). Expected: FAIL.\n+ 7. [GREEN] Crear backend/src/auth/verification.controller.ts (endpoint temporal GET /api/v1/auth/verify) y registrarlo en AuthModule; documentar en el código que es temporal y se retira en US-01-01-BE (SLICE-AC-02).\n+ 8. [VERIFY] backend/test/guards.e2e-spec.ts: expected PASS.\n+ 9. [RED] Crear backend/test/dto-validation.e2e-spec.ts: payload con campos ausentes, tipos incorrectos o fuera de rango a cualquier endpoint → 400 con errores tipados en español (CV-08b, CV-09). Expected: FAIL.\n+ 10. [GREEN] Configurar ValidationPipe global con CV-08 (whitelist, forbidNonWhitelisted, transform) hasta que dto-validation.e2e-spec pase (US-08-03-AC-03).\n+ 11. [RED/GREEN] Verificar helmet 8.3.0 (CV-10f) activo en main.ts: cabeceras de seguridad presentes en la respuesta (revisión en guards.e2e-spec o test dedicado).\n+ 12. [RED/GREEN] Extender backend/test/db-down.e2e-spec.ts: BD no responde durante petición a ruta protegida → error controlado sin detalles internos (US-08-03-AC-04, CV-19).\n+ 13. Ejecutar npx tsc --noEmit (CV-13), npx eslint . (CV-13c) y npx jest --ci --passWithNoTests (CV-13b) en backend/: todo en verde.\n+ \n+ #### constraints\n+ - RolesGuard global + @Roles: 100% de rutas protegidas (NFR-05); denegación antes de la lógica de negocio (BR-01 de US-08-03-BE).\n+ - Jerarquía de roles LIT-01 literal: Reader<Author<Editor<Admin (CV-02); inclusiva.\n+ - ValidationPipe global class-validator 0.15.1 con whitelist: true, forbidNonWhitelisted: true (CV-08); rechazo 400 con errores tipados en español (CV-08b, CV-09).\n+ - helmet 8.3.0 en el API (CV-10f).\n+ - Errores RFC 7807-style en español, sin detalles internos (CV-09, CV-19; ADR-006).\n+ - Autenticación simulada: cabecera de prueba x-simulated-roles (CV-14b) con valores de CV-14c; mecanismo temporal, retirable en US-01-01-BE (SLICE-AC-02, ASM-02, OQ-e268060f). NO instalar @nestjs/jwt, @nestjs/passport, passport-jwt ni argon2 en este slice.\n+ - Los endpoints de verificación temporales no dejan rutas sin proteger en el esqueleto final (security_assessment del research).\n+ - Fail-closed: sin credenciales válidas → 401; rol insuficiente → 403 (SEC-01).\n+ \n+ #### edge_cases\n+ - Ruta sin metadata @Roles: denegación por defecto (fail-closed) — ninguna ruta del esqueleto queda abierta sin decisión explícita.\n+ - Payload con campos ausentes, tipos incorrectos o fuera de rango: rechazo 400 con errores tipados en español (US-08-03-AC-03).\n+ - BD no responde durante petición a ruta protegida: fallo con error controlado sin exponer detalles internos (US-08-03-AC-04, CV-19).\n+ - Cabecera x-simulated-roles con rol desconocido: tratar como sin credenciales válidas → 401 (fail-closed).\n+ \n+ #### testing_strategy\n+ | test_file | test_cases | type | test_case_id |\n+ |-----------|------------|------|--------------|\n+ | backend/test/roles.guard.spec.ts | jerarquía LIT-01 (CV-02): allow rol suficiente, deny rol insuficiente, deny sin credenciales | unit | [derived] |\n+ | backend/test/guards.e2e-spec.ts | 401/403 sin credenciales; 200 con rol requerido; cabeceras helmet presentes | e2e | [derived] |\n+ | backend/test/dto-validation.e2e-spec.ts | payload inválido → 400 con errores tipados en español | e2e | [derived] |\n+ | backend/test/db-down.e2e-spec.ts (extensión) | BD caída en ruta protegida → error controlado sin detalles internos | e2e | [derived] |\n+ \n+ #### success_criteria\n+ - automated:\n+   - backend/test/roles.guard.spec.ts pasa: jerarquía LIT-01, allow/deny (US-08-03-AC-01/02)\n+   - backend/test/guards.e2e-spec.ts pasa: 401/403 sin credenciales, acceso con rol requerido (US-08-02-AC-03, US-08-03-AC-01/02)\n+   - backend/test/dto-validation.e2e-spec.ts pasa: 400 tipado en español (US-08-03-AC-03)\n+   - npx tsc --noEmit y npx jest --ci --passWithNoTests pasan en backend/ (CV-13, CV-13b)\n+ - manual:\n+   - revisión de logs: sin credenciales ni secretos (RSK-03, CV-16)\n+ \n+ #### rollback\n+ 1. Revertir los cambios en backend/src/main.ts (registrar RolesGuard/helmet) — el esqueleto de phase_2 sigue arrancable sin la capa transversal.\n+ \n+ #### out_of_scope\n+ - JWT real, cookies HTTP-only, argon2 (US-01-01-BE) — la autenticación simulada se retira entonces.\n+ - Sanitización XSS con sanitize-html (US-03-02-BE).\n+ - Validación MIME / límite 2 MB (US-07-01-BE).\n+ \n+ ## cross_phase\n+ \n+ ### dependencies\n+ | source_phase | target_phase | dependency | type |\n+ |--------------|--------------|------------|------|\n+ | phase_1 | phase_2 | backend/ esqueleto arrancable + docker-compose.yml + .env.example existen | blocking |\n+ | phase_2 | phase_3 | esqueleto NestJS con 7 módulos LIT-19 y /api/v1 arrancable | blocking |\n+ \n+ ### sequence_constraints\n+ 1. Orden vinculante del custom_message: US-08-01-INFRA -> US-08-02-BE -> US-08-03-BE; no investigar, planificar ni implementar ninguna otra US.\n+ 2. Sin dependencias previas: primer slice, greenfield (custom_message).\n+ 3. backend/ y frontend/ se crean en la raíz del proyecto (fallback PI-01, convención DTR/validation-tools.md); ./source queda vacío en greenfield.\n+ 4. Un solo desarrollador (OQ-1cec3fae) — fases secuenciales, sin paralelización.\n+ \n+ ### cross_cutting_concerns\n+ | concern | affected_phases | mitigation |\n+ |---------|-----------------|------------|\n+ | TypeScript estricto + typecheck obligatorio | phase_1, phase_2, phase_3 | npx tsc --noEmit en backend/ y frontend/ (CV-13) |\n+ | Sin secretos en el repositorio | phase_1, phase_2, phase_3 | .env.example sin valores reales; JWT secret ≥ 32 chars (CV-07); credenciales nunca en logs (CV-16) |\n+ | Logging estructurado pino | phase_2, phase_3 | pino 10.x + nestjs-pino a stdout (Docker logs) |\n+ | Idempotencia del seed | phase_1 | script mínimo idempotente (CV-15); el seed real del admin es US-01-03-BE |\n+ \n+ ## risks\n+ \n+ ### prd_risks\n+ | risk_id | description | likelihood | impact | mitigation | phase_mapping |\n+ |---------|-------------|------------|--------|------------|---------------|\n+ | RSK-02 | Contenido malicioso (XSS) vía editor enriquecido | M | H | En este slice: validación DTO estricta + Guards (capas 2-3 ADR-008); sanitización completa en US-03-02-BE | phase_3 |\n+ | RSK-03 | Credenciales de administrador semilla conocidas por defecto | M | M | seed idempotente; credenciales solo en entorno, nunca en logs (US-08-01-AC-04) | phase_1 |\n+ | RSK-04 | Pérdida de imágenes por dependencia de volumen local | L | M | volúmenes Docker persistentes mongo-data y /images (ADR-010) | phase_1 |\n+ | RSK-NEW-01 | Next.js 16.x es línea current (no LTS); breaking changes entre majors | medium | low | fijar versión exacta 16.4.6 en package.json | phase_1 |\n+ | RSK-NEW-03 | Doble build (NestJS + Next.js) alarga el arranque del stack | low | low | docker-compose paraleliza builds; aceptado por ADR-001 | phase_1 |\n+ \n+ ### planning_risks\n+ | risk_id | description | likelihood | impact | mitigation |\n+ |---------|-------------|------------|--------|------------|\n+ | PRISK-01 | Los tests de Guards con autenticación simulada se reescriben en US-01-01-BE si el mecanismo difiere (OQ-e268060f) | M | M | mecanismo temporal documentado (CV-14), endpoints marcados para retirar |\n+ | PRISK-02 | Next.js 16.x current: breaking changes pueden romper el esqueleto frontend | medium | low | versión exacta fijada; esqueleto mínimo sin features |\n+ | PRISK-03 | Doble build alarga el smoke compose; timeout 120s puede quedarse corto en primera build | medium | low | compose paraleliza builds; reintentar smoke tras completar builds |\n+ \n+ ## deployment\n+ \n+ ### migrations\n+ | migration | phase | type | rollback |\n+ |-----------|-------|------|----------|\n+ | none: no schema migration tool in scope — Mongoose schemas create collections on first use; seed job idempotente (FR-04) | phase_1 | config | docker compose down -v (CV-12b) |\n+ \n+ ### env_vars\n+ | var | purpose | phase |\n+ |-----|---------|-------|\n+ | MONGODB_URI | URI de conexión MongoDB (mongodb:// estándar) | phase_1, phase_2 |\n+ | JWT_SECRET | secreto JWT ≥ 32 chars aleatorio (CV-07); sin valor real en .env.example | phase_1 |\n+ | LOG_LEVEL | nivel de logging pino | phase_1, phase_2 |\n+ \n+ ### deployment_sequence\n+ 1. docker compose up -d --build desde la raíz del proyecto (CV-12)\n+ 2. docker compose ps --format json — 4 servicios running, timeout 120s (CV-20)\n+ 3. Re-ejecutar arranque para verificar idempotencia (US-08-01-AC-02)\n+ 4. docker compose down -v para teardown (CV-12b)\n+ \n+ ## acceptance_criteria\n+ \n+ ### functional_criteria\n+ | id | criterion | verification | phase |\n+ |----|-----------|--------------|-------|\n+ | FAC-01 | docker-compose up --build levanta MongoDB, seed idempotente, API backend y frontend en entorno limpio (US-08-01-AC-01; FR-22-AC-01; KPI-03; LIT-18) | compose smoke test (CV-12): 4 servicios running | phase_1 |\n+ | FAC-02 | re-ejecutar el arranque no duplica datos y ningún servicio falla (US-08-01-AC-02; FR-04-AC-02) | seed/test/idempotency.spec.ts + re-ejecución del arranque | phase_1 |\n+ | FAC-03 | BD no disponible → fallo claro y controlado sin estado corrupto (US-08-01-AC-03) | backend/test/db-down.e2e-spec.ts | phase_1, phase_2 |\n+ | FAC-04 | credenciales del admin semilla no expuestas en logs (US-08-01-AC-04; RSK-03) | revisión de logs del seed | phase_1 |\n+ | FAC-05 | 7 módulos desacoplados LIT-19 sin dependencias circulares (US-08-02-AC-01; FR-24-AC-01) | backend/test/modules-structure.spec.ts | phase_2 |\n+ | FAC-06 | BD no responde → error controlado sin detalles internos, módulos no afectados siguen sirviendo (US-08-02-AC-02) | backend/test/db-down.e2e-spec.ts | phase_2 |\n+ | FAC-07 | petición sin credenciales a endpoint protegido → denegada por Guards (US-08-02-AC-03; FR-23-AC-02) | backend/test/guards.e2e-spec.ts | phase_2, phase_3 |\n+ | FAC-08 | rol requerido → Guard otorga acceso y la operación se ejecuta (US-08-03-AC-01) | backend/test/roles.guard.spec.ts + guards.e2e-spec | phase_3 |\n+ | FAC-09 | sin rol requerido o sin credenciales → Guard deniega (US-08-03-AC-02) | roles.guard.spec + guards.e2e-spec (jerarquía LIT-01) | phase_3 |\n+ | FAC-10 | payload inválido → rechazo 400 con errores tipados en español (US-08-03-AC-03) | backend/test/dto-validation.e2e-spec.ts | phase_3 |\n+ | FAC-11 | BD no responde en ruta protegida → error controlado sin detalles internos (US-08-03-AC-04) | db-down.e2e-spec | phase_3 |\n+ | FAC-12 | seed y frontend Next.js son esqueletos mínimos arrancables (SLICE-AC-01) | compose smoke test + arranque del esqueleto | phase_1 |\n+ | FAC-13 | Guards verificados con autenticación simulada; endpoints de verificación temporales retirados en US-01-01-BE (SLICE-AC-02) | guards.e2e-spec con cabecera x-simulated-roles (CV-14b) | phase_3 |\n+ | FAC-14 | backend/ y frontend/ como directorios independientes con package.json/tsconfig propios (SLICE-AC-02b; PI-01 fallback) | ls backend/package.json frontend/package.json | phase_1 |\n+ \n+ ### nfr_criteria\n+ | id | criterion | target | verification |\n+ |----|-----------|--------|--------------|\n+ | NFR-05 | 100% rutas protegidas por Guards de roles; validación estricta de DTOs | 100% rutas protegidas; whitelist + forbidNonWhitelisted (CV-08) | roles.guard.spec + dto-validation.e2e-spec |\n+ | NFR-02 | capacidad: caso de estudio, carga moderada; 10000 usuarios concurrentes (OQ-a82971d8); Generic 1K TPS default (OQ-6834c10c) | dimensionado documental del stack local Docker; sin tuning en este slice | revisión de docker-compose.yml |\n+ | NFR-03 | disponibilidad: despliegue local Docker sin objetivo de uptime (OQ-6fe32970); SLA 98% a nivel proyecto (OQ-a6f5efd6) | healthchecks de compose | docker compose ps --format json |\n+ | KPI-03 | arranque reproducible en 1 comando | docker-compose up --build (LIT-18) | compose smoke test (CV-12) |\n+ | KPI-01 | cobertura de seguridad de contenido (parcial: DTO + Guards; sanitización XSS en US-03-02-BE) | validación DTO estricta + Guards | roles.guard.spec + dto-validation.e2e-spec |\n+ \n+ ### go_no_go_gate\n+ - preconditions:\n+   - phase_1: stack levanta con 1 comando en entorno limpio\n+   - phase_2: esqueleto NestJS con 7 módulos sin ciclos y /api/v1 arrancable\n+   - phase_3: Guards + ValidationPipe + helmet + filtro de errores activos\n+ - success_criteria:\n+   - los 4 servicios compose running (KPI-03)\n+   - npx tsc --noEmit y npx jest --ci --passWithNoTests pasan en backend/ y frontend/\n+   - tests de Guards/DTO/estructura/db-down en verde\n+ - gherkin:\n+   - given: repositorio clonado en entorno limpio\n+     when: docker-compose up --build\n+     then: MongoDB, seed idempotente, API backend y frontend en ejecución y accesibles\n+ \n+ ## validation_summary\n+ - validation_status: PASS\n+ - quality_score: 100\n+ - blocking_validation_failures: []\n+ - audit_ref: PLAN-AUDIT-PLAN-PROJECT-01-BLOG-SLICE-01-INFRA-BACKEND-BASE-20261203.md#spec_validation_results\n+ \n+ ## open_questions\n+ \n+ ### pending_inputs\n+ | id | phase_ref | type | section | item_id | field | impact | question | fallback_behavior | source_ref |\n+ |----|-----------|------|---------|---------|-------|--------|----------|-------------------|------------|\n+ | PI-01 | phase_1, phase_2 | ambiguity | scope | — | delivery_root | MEDIUM | ¿backend/ y frontend/ en la raíz del proyecto o bajo ./source? | backend/ y frontend/ en la raíz del proyecto (convención DTR/validation-tools.md ya fijada); ./source queda vacío en greenfield | PRD constraints.organizational; validation-tools.md; custom_message |\n+ | PI-02 | phase_3 | ambiguity | security | ASM-02 | simulated_auth_mechanism | MEDIUM | ¿Qué mecanismo concreto de autenticación simulada para verificar los Guards (cabecera de prueba, stub de Passport, otro)? | stub temporal documentado en el esqueleto: cabecera de prueba x-simulated-roles (CV-14b), marcado para retirar en US-01-01-BE | custom_message (ASM-02) |\n+ \n+ ### implementation_gaps\n+ | id | phase_ref | type | item_id | description | source_ref |\n+ |----|-----------|------|---------|-------------|------------|\n+ | IG-01 | phase_1, phase_2, phase_3 | missing_detail | EG-01 | sin FTCs upstream (carpeta test-cases inexistente, paso quality-engineering-design no ejecutado); este slice define su propia cobertura en test_strategy con test_case_id [derived] | RESEARCH-SPEC#open_questions EG-01 |\n+ \n+ ### assumptions_to_validate\n+ | id | phase_ref | assumption | item_id | impact_if_wrong | validation_method | source_ref |\n+ |----|-----------|------------|---------|-----------------|-------------------|------------|\n+ | ASM-01 | phase_2 | el esqueleto backend NestJS arranca sin módulos de negocio implementados (controladores/DTOs mínimos por módulo, sin lógica) | US-08-02-BE | el stack no levanta o los Guards no son verificables | verificación de arranque del esqueleto en phase_2 | custom_message |\n+ | ASM-02 | phase_3 | la autenticación simulada usa cabecera de prueba x-simulated-roles (CV-14b), retirable en US-01-01-BE | US-08-03-BE | los tests de Guards se reescriben en US-01-01-BE | confirmación del mecanismo al integrar JWT real en US-01-01-BE | custom_message (inferred); OQ-e268060f |\n+ | ASM-03 | phase_1 | el esqueleto frontend Next.js es una app App Router mínima que responde en el puerto expuesto por compose | US-08-01-INFRA | KPI-03 falla si el frontend no arranca | US-08-01-AC-01 compose smoke test | custom_message |\n+ | ASM-04 | phase_1 | el contenedor seed ejecuta un script idempotente mínimo (conexión al store y salida limpia); la creación del admin es US-01-03-BE | US-08-01-INFRA | el AC-02 de idempotencia se verifica con el esqueleto, no con datos reales | seed/test/idempotency.spec.ts | custom_message |\n+ | ASM-05 | phase_1 | los healthchecks de compose son suficientes para NFR-03 en despliegue local (sin réplicas ni orquestador) | NFR-03 | disponibilidad limitada al entorno local | aceptado por OQ-6fe32970 | OQ-6fe32970 |\n+ | ASM-06 | phase_1 | el volumen /images se crea en este slice aunque la subida de imágenes sea US-07-01-BE (LIT-10 define la ruta) | US-08-01-INFRA | el volumen queda sin uso hasta US-07-01-BE | revisión de docker-compose.yml | ADR-010 C-VOL |\n+ \n+ ### summary\n+ - total_phases: 3\n+ - pending_inputs: 2\n+ - implementation_gaps: 1\n+ - assumptions: 6\n+ - status: CONDITIONAL\n+ \n+ <!-- WFF-SECTION:open_questions:complete -->\n+ "
+        }
+      ],
+      "exec_log_latest_completed_at": "2026-12-03T13:30:14.380Z"
+    },
+    "planning-validation": {
+      "status": "completed",
+      "notes": "",
+      "started_at": "2026-12-03T13:30:14.472Z",
+      "review": {
+        "document_path": "./artifacts/outputs/code-development/slice-01-infra-backend-base/code-task-planning",
+        "review_started_at": "2026-12-03T13:41:48.557Z",
+        "review_id": "b6668136-337a-4dc5-b1e8-bd2d706a37ef",
+        "active_intervals": [
+          {
+            "opened_at": "2026-12-03T13:41:48.557Z",
+            "closed_at": "2026-12-03T13:43:16.225Z",
+            "source": "close"
+          }
+        ],
+        "operator_id": "sergio.ortega@globant.com",
+        "reviewed_at": "2026-12-03T13:43:39.823Z",
+        "validation_action": "Approved"
+      },
+      "approved_artifacts": [
+        "./artifacts/outputs/code-development/slice-01-infra-backend-base/code-task-planning/_progress.json",
+        "./artifacts/outputs/code-development/slice-01-infra-backend-base/code-task-planning/PLAN-AUDIT-PLAN-PROJECT-01-BLOG-SLICE-01-INFRA-BACKEND-BASE-20261203.md",
+        "./artifacts/outputs/code-development/slice-01-infra-backend-base/code-task-planning/PLAN-SPEC-PLAN-PROJECT-01-BLOG-SLICE-01-INFRA-BACKEND-BASE-20261203.md",
+        "./artifacts/outputs/code-development/slice-01-infra-backend-base/research-output/_progress.json",
+        "./artifacts/outputs/code-development/slice-01-infra-backend-base/research-output/RESEARCH-AUDIT-RESEARCH-PROJECT-01-BLOG-SLICE-01-INFRA-BACKEND-BASE-20261203.md",
+        "./artifacts/outputs/code-development/slice-01-infra-backend-base/research-output/RESEARCH-SPEC-RESEARCH-PROJECT-01-BLOG-SLICE-01-INFRA-BACKEND-BASE-20261203.md"
+      ],
+      "billing_state": "approved",
+      "completed_at": "2026-12-03T13:43:39.826Z",
+      "completed_by_user": true,
+      "outputs": {},
+      "archetype": "gate"
+    },
+    "implementation": {
+      "status": "in_progress",
+      "notes": "",
+      "started_at": "2026-12-03T13:43:39.829Z",
+      "exec_log_latest_path": "/Users/sergio.ortega/udemy-proy/sw-proj/proj01-blog/workflow/instances/code-development/sessions/proj-01-slice-01-infra-backend-base/agent-run/implementation__1796305430983-8f8utwme.log",
+      "exec_log_latest_run_id": "1796305430983-8f8utwme",
+      "exec_log_latest_model": "globant_dgx/GLM-5.3-Flash",
+      "exec_log_latest_started_at": "2026-12-03T13:43:50.983Z",
+      "exec_log_latest_executor": "coda"
+    },
+    "implementation-validation": {
+      "status": "pending",
+      "notes": ""
+    },
+    "code-review": {
+      "status": "pending",
+      "notes": ""
+    },
+    "code-review-validation": {
+      "status": "pending",
+      "notes": ""
+    },
+    "generate-run-report": {
+      "status": "pending",
+      "notes": ""
+    }
+  },
+  "navigation_history": [
+    {
+      "timestamp": "2026-12-03T12:43:10.031Z",
+      "action": "started_capability",
+      "step": "researching-code-design"
+    },
+    {
+      "timestamp": "2026-12-03T12:55:06.401Z",
+      "action": "executed_step",
+      "step": "researching-code-design",
+      "metrics": {
+        "duration_seconds": 716,
+        "model": "globant_dgx/GLM-5.3-Flash",
+        "executor": "coda",
+        "model_tier": "orchestrator",
+        "token_usage": {
+          "input_tokens": 4234078,
+          "output_tokens": 30626,
+          "cache_creation_tokens": 0,
+          "cache_read_tokens": 0
+        },
+        "started_at": "2026-12-03T12:43:10.306Z",
+        "succeeded": true,
+        "session_resume": {
+          "resumed": false,
+          "cold_reason": "first_run"
+        },
+        "parallel_delegation": {
+          "available": true,
+          "used": false,
+          "count": 0
+        },
+        "items_spawned": 3
+      }
+    },
+    {
+      "timestamp": "2026-12-03T12:55:06.403Z",
+      "action": "completed_step",
+      "step": "researching-code-design"
+    },
+    {
+      "timestamp": "2026-12-03T12:55:06.428Z",
+      "action": "navigated_forward",
+      "to_step": "validating-code-design",
+      "from_step": "researching-code-design"
+    },
+    {
+      "timestamp": "2026-12-03T13:14:43.501Z",
+      "action": "reviewed_step",
+      "step": "validating-code-design",
+      "review": {
+        "document_path": "./artifacts/outputs/code-development/slice-01-infra-backend-base/research-output",
+        "review_started_at": "2026-12-03T12:55:43.459Z",
+        "review_id": "af2e53c3-ed8d-4af0-9bff-60012ed950ae",
+        "reviewed_at": "2026-12-03T13:14:43.500Z",
+        "active_intervals": [],
+        "validation_action": "Approved",
+        "operator_id": "sergio.ortega@globant.com"
+      },
+      "review_action": "approve",
+      "review_operator_id": "sergio.ortega@globant.com",
+      "reason": "approve (validation_action=Approved, billing_state=approved)"
+    },
+    {
+      "timestamp": "2026-12-03T13:14:43.501Z",
+      "action": "completed_step",
+      "step": "validating-code-design",
+      "review": {
+        "document_path": "./artifacts/outputs/code-development/slice-01-infra-backend-base/research-output",
+        "review_started_at": "2026-12-03T12:55:43.459Z",
+        "review_id": "af2e53c3-ed8d-4af0-9bff-60012ed950ae",
+        "reviewed_at": "2026-12-03T13:14:43.500Z",
+        "active_intervals": [],
+        "validation_action": "Approved",
+        "operator_id": "sergio.ortega@globant.com"
+      }
+    },
+    {
+      "timestamp": "2026-12-03T13:30:14.450Z",
+      "action": "executed_step",
+      "step": "planning",
+      "metrics": {
+        "duration_seconds": 925,
+        "model": "globant_dgx/GLM-5.3-Flash",
+        "executor": "coda",
+        "model_tier": "orchestrator",
+        "token_usage": {
+          "input_tokens": 2970243,
+          "output_tokens": 28664,
+          "cache_creation_tokens": 0,
+          "cache_read_tokens": 0
+        },
+        "started_at": "2026-12-03T13:14:49.210Z",
+        "succeeded": true,
+        "session_resume": {
+          "resumed": false,
+          "cold_reason": "first_run"
+        },
+        "parallel_delegation": {
+          "available": true,
+          "used": false,
+          "count": 0
+        },
+        "items_spawned": 3
+      }
+    },
+    {
+      "timestamp": "2026-12-03T13:30:14.450Z",
+      "action": "completed_step",
+      "step": "planning"
+    },
+    {
+      "timestamp": "2026-12-03T13:30:14.473Z",
+      "action": "navigated_forward",
+      "to_step": "planning-validation",
+      "from_step": "planning"
+    },
+    {
+      "timestamp": "2026-12-03T13:43:39.824Z",
+      "action": "reviewed_step",
+      "step": "planning-validation",
+      "review": {
+        "document_path": "./artifacts/outputs/code-development/slice-01-infra-backend-base/code-task-planning",
+        "review_started_at": "2026-12-03T13:41:48.557Z",
+        "review_id": "b6668136-337a-4dc5-b1e8-bd2d706a37ef",
+        "active_intervals": [
+          {
+            "opened_at": "2026-12-03T13:41:48.557Z",
+            "closed_at": "2026-12-03T13:43:16.225Z",
+            "source": "close"
+          }
+        ],
+        "operator_id": "sergio.ortega@globant.com",
+        "reviewed_at": "2026-12-03T13:43:39.823Z",
+        "validation_action": "Approved"
+      },
+      "review_action": "approve",
+      "review_operator_id": "sergio.ortega@globant.com",
+      "reason": "approve (validation_action=Approved, billing_state=approved)"
+    },
+    {
+      "timestamp": "2026-12-03T13:43:39.826Z",
+      "action": "completed_step",
+      "step": "planning-validation",
+      "review": {
+        "document_path": "./artifacts/outputs/code-development/slice-01-infra-backend-base/code-task-planning",
+        "review_started_at": "2026-12-03T13:41:48.557Z",
+        "review_id": "b6668136-337a-4dc5-b1e8-bd2d706a37ef",
+        "active_intervals": [
+          {
+            "opened_at": "2026-12-03T13:41:48.557Z",
+            "closed_at": "2026-12-03T13:43:16.225Z",
+            "source": "close"
+          }
+        ],
+        "operator_id": "sergio.ortega@globant.com",
+        "reviewed_at": "2026-12-03T13:43:39.823Z",
+        "validation_action": "Approved"
+      }
+    }
+  ],
+  "parameters": {
+    "source_path": "./source",
+    "project_name": "Project 01 - Blog",
+    "scope_type": "code-development",
+    "feature_id": "slice-01-infra-backend-base",
+    "custom_message": "Alcance de esta ejecución: SOLO US-08-01-INFRA, US-08-02-BE y US-08-03-BE (EPIC-08). No investigar, planificar ni implementar ninguna otra US. Implementar en este orden: US-08-01-INFRA -> US-08-02-BE -> US-08-03-BE. Dependencias previas: ninguna (primer slice, greenfield). Crear backend/ y frontend/ como directorios independientes dentro de source_path. En este slice el servicio seed y el frontend Next.js son esqueletos mínimos arrancables (el seed real es US-01-03-BE y el frontend funcional llega en slices posteriores); los Guards de roles se verifican con autenticación simulada porque el JWT real es US-01-01-BE.",
+    "input_folder": "./artifacts/inputs",
+    "output_folder": "./artifacts/outputs/code-development",
+    "task_description_path": "./artifacts/inputs/task-description.md",
+    "prd_path": "./artifacts/outputs/product-definition/prd",
+    "epics_path": "./artifacts/outputs/product-definition/epics",
+    "user_stories_path": "./artifacts/outputs/product-delivery/user-stories",
+    "test_cases_path": "./artifacts/outputs/quality-engineering-design/test-cases",
+    "target_architecture": "./artifacts/outputs/software-architecture/target-architecture",
+    "adr_path": "./artifacts/outputs/software-architecture/adrs",
+    "domain_boundaries_path": "./artifacts/outputs/software-architecture/domain-boundaries",
+    "research_output_folder": "research-output",
+    "research_output_path": "./artifacts/outputs/code-development/slice-01-infra-backend-base/research-output",
+    "planning_output_folder": "code-task-planning",
+    "planning_output_path": "./artifacts/outputs/code-development/slice-01-infra-backend-base/code-task-planning",
+    "quality_criteria_path": "criteria/code-development-criteria.md",
+    "impl_output_folder": "implementation",
+    "impl_output_path": "implementation",
+    "review_output_folder": "code-review-output",
+    "review_output_path": "code-review-output",
+    "projects_inventory": "./context-pack/project-inventory.md",
+    "triage_output_folder": "triage-report",
+    "triage_output_path": "triage-report",
+    "repository_cache_path": "./artifacts/outputs/code-development/repositories",
+    "skip_runtime_validation": "False"
+  },
+  "updated_at": "2026-12-03T13:43:50.997Z",
+  "stepwise_version": "3.2.0",
+  "seq": 20,
+  "devin_session_id": "eaa908d5-14d3-4351-b202-d0902da099dd",
+  "archetype_summary": {
+    "by_archetype": {
+      "gate": {
+        "step_count": 4,
+        "billable_step_count": 0,
+        "raw": {
+          "input_tokens": 0,
+          "output_tokens": 0,
+          "cache_creation_tokens": 0,
+          "cache_read_tokens": 0,
+          "cost_usd": 0
+        },
+        "supervised_tokens": 0,
+        "billable_supervised_tokens": 0,
+        "held_supervised_tokens": 0,
+        "mode1_overhead": 0,
+        "mode1_overhead_cost_usd": 0,
+        "mode2_discarded": 0,
+        "mode2_discarded_cost_usd": 0,
+        "iteration_overhead": 0,
+        "iteration_overhead_cost_usd": 0,
+        "iteration_supervised_tokens": 0,
+        "iteration_billable_supervised_tokens": 0,
+        "iteration_billable_cost_usd": 0
+      },
+      "synthesize": {
+        "step_count": 2,
+        "billable_step_count": 1,
+        "raw": {
+          "input_tokens": 2970243,
+          "output_tokens": 28664,
+          "cache_creation_tokens": 0,
+          "cache_read_tokens": 0,
+          "cost_usd": 0
+        },
+        "supervised_tokens": 3113563,
+        "billable_supervised_tokens": 3113563,
+        "held_supervised_tokens": 0,
+        "mode1_overhead": 0,
+        "mode1_overhead_cost_usd": 0,
+        "mode2_discarded": 0,
+        "mode2_discarded_cost_usd": 0,
+        "iteration_overhead": 0,
+        "iteration_overhead_cost_usd": 0,
+        "iteration_supervised_tokens": 0,
+        "iteration_billable_supervised_tokens": 0,
+        "iteration_billable_cost_usd": 0
+      },
+      "generate": {
+        "step_count": 1,
+        "billable_step_count": 0,
+        "raw": {
+          "input_tokens": 0,
+          "output_tokens": 0,
+          "cache_creation_tokens": 0,
+          "cache_read_tokens": 0,
+          "cost_usd": 0
+        },
+        "supervised_tokens": 0,
+        "billable_supervised_tokens": 0,
+        "held_supervised_tokens": 0,
+        "mode1_overhead": 0,
+        "mode1_overhead_cost_usd": 0,
+        "mode2_discarded": 0,
+        "mode2_discarded_cost_usd": 0,
+        "iteration_overhead": 0,
+        "iteration_overhead_cost_usd": 0,
+        "iteration_supervised_tokens": 0,
+        "iteration_billable_supervised_tokens": 0,
+        "iteration_billable_cost_usd": 0
+      },
+      "discover-internal": {
+        "step_count": 1,
+        "billable_step_count": 1,
+        "raw": {
+          "input_tokens": 4234078,
+          "output_tokens": 30626,
+          "cache_creation_tokens": 0,
+          "cache_read_tokens": 0,
+          "cost_usd": 0
+        },
+        "supervised_tokens": 4387208,
+        "billable_supervised_tokens": 4387208,
+        "held_supervised_tokens": 0,
+        "mode1_overhead": 0,
+        "mode1_overhead_cost_usd": 0,
+        "mode2_discarded": 0,
+        "mode2_discarded_cost_usd": 0,
+        "iteration_overhead": 0,
+        "iteration_overhead_cost_usd": 0,
+        "iteration_supervised_tokens": 0,
+        "iteration_billable_supervised_tokens": 0,
+        "iteration_billable_cost_usd": 0
+      },
+      "discover-deliverable": {
+        "step_count": 0,
+        "billable_step_count": 0,
+        "raw": {
+          "input_tokens": 0,
+          "output_tokens": 0,
+          "cache_creation_tokens": 0,
+          "cache_read_tokens": 0,
+          "cost_usd": 0
+        },
+        "supervised_tokens": 0,
+        "billable_supervised_tokens": 0,
+        "held_supervised_tokens": 0,
+        "mode1_overhead": 0,
+        "mode1_overhead_cost_usd": 0,
+        "mode2_discarded": 0,
+        "mode2_discarded_cost_usd": 0,
+        "iteration_overhead": 0,
+        "iteration_overhead_cost_usd": 0,
+        "iteration_supervised_tokens": 0,
+        "iteration_billable_supervised_tokens": 0,
+        "iteration_billable_cost_usd": 0
+      },
+      "review": {
+        "step_count": 1,
+        "billable_step_count": 0,
+        "raw": {
+          "input_tokens": 0,
+          "output_tokens": 0,
+          "cache_creation_tokens": 0,
+          "cache_read_tokens": 0,
+          "cost_usd": 0
+        },
+        "supervised_tokens": 0,
+        "billable_supervised_tokens": 0,
+        "held_supervised_tokens": 0,
+        "mode1_overhead": 0,
+        "mode1_overhead_cost_usd": 0,
+        "mode2_discarded": 0,
+        "mode2_discarded_cost_usd": 0,
+        "iteration_overhead": 0,
+        "iteration_overhead_cost_usd": 0,
+        "iteration_supervised_tokens": 0,
+        "iteration_billable_supervised_tokens": 0,
+        "iteration_billable_cost_usd": 0
+      },
+      "transform": {
+        "step_count": 0,
+        "billable_step_count": 0,
+        "raw": {
+          "input_tokens": 0,
+          "output_tokens": 0,
+          "cache_creation_tokens": 0,
+          "cache_read_tokens": 0,
+          "cost_usd": 0
+        },
+        "supervised_tokens": 0,
+        "billable_supervised_tokens": 0,
+        "held_supervised_tokens": 0,
+        "mode1_overhead": 0,
+        "mode1_overhead_cost_usd": 0,
+        "mode2_discarded": 0,
+        "mode2_discarded_cost_usd": 0,
+        "iteration_overhead": 0,
+        "iteration_overhead_cost_usd": 0,
+        "iteration_supervised_tokens": 0,
+        "iteration_billable_supervised_tokens": 0,
+        "iteration_billable_cost_usd": 0
+      },
+      "excursion": {
+        "step_count": 0,
+        "billable_step_count": 0,
+        "raw": {
+          "input_tokens": 0,
+          "output_tokens": 0,
+          "cache_creation_tokens": 0,
+          "cache_read_tokens": 0,
+          "cost_usd": 0
+        },
+        "supervised_tokens": 0,
+        "billable_supervised_tokens": 0,
+        "held_supervised_tokens": 0,
+        "mode1_overhead": 0,
+        "mode1_overhead_cost_usd": 0,
+        "mode2_discarded": 0,
+        "mode2_discarded_cost_usd": 0,
+        "iteration_overhead": 0,
+        "iteration_overhead_cost_usd": 0,
+        "iteration_supervised_tokens": 0,
+        "iteration_billable_supervised_tokens": 0,
+        "iteration_billable_cost_usd": 0
+      },
+      "refinement": {
+        "step_count": 0,
+        "billable_step_count": 0,
+        "raw": {
+          "input_tokens": 0,
+          "output_tokens": 0,
+          "cache_creation_tokens": 0,
+          "cache_read_tokens": 0,
+          "cost_usd": 0
+        },
+        "supervised_tokens": 0,
+        "billable_supervised_tokens": 0,
+        "held_supervised_tokens": 0,
+        "mode1_overhead": 0,
+        "mode1_overhead_cost_usd": 0,
+        "mode2_discarded": 0,
+        "mode2_discarded_cost_usd": 0,
+        "iteration_overhead": 0,
+        "iteration_overhead_cost_usd": 0,
+        "iteration_supervised_tokens": 0,
+        "iteration_billable_supervised_tokens": 0,
+        "iteration_billable_cost_usd": 0
+      }
+    },
+    "totals": {
+      "supervised_tokens": 7500771,
+      "billable_supervised_tokens": 7500771,
+      "held_supervised_tokens": 0,
+      "cost_usd": 0,
+      "supervised_cost_usd": 0,
+      "billable_cost_usd": 0,
+      "mode1_overhead_supervised_tokens": 0,
+      "mode1_overhead_cost_usd": 0,
+      "mode2_discarded_supervised_tokens": 0,
+      "mode2_discarded_cost_usd": 0,
+      "iteration_overhead_supervised_tokens": 0,
+      "iteration_overhead_cost_usd": 0,
+      "iteration_supervised_tokens": 0,
+      "iteration_billable_supervised_tokens": 0,
+      "iteration_billable_cost_usd": 0,
+      "management_supervised_tokens": 0,
+      "management_cost_usd": 0
+    },
+    "audit_flags": [],
+    "last_computed_at": "2026-12-03T13:43:39.840Z"
+  }
+}

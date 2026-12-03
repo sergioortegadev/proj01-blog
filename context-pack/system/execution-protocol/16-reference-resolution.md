@@ -18,7 +18,7 @@ directory; do not rediscover it.
   first "to check it exists."** §16.2's gitignore failure hits a narrowly-scoped
   existence check exactly as hard as a broad search: `.coda/skills/` is gitignored,
   so `glob(".coda/skills/<skill>/**/*")` reports zero results even when the
-  directory is right there. Observed 2026-09-04: an `opening-pull-request` run
+  directory is right there. Observed 2026-09-04: a skill run
   correctly derived the composed path, citing §16 by number, then ran that exact
   glob "to check" before reading — got the gitignore false-negative — and only
   then fell back to the broader searches this section forbids. The pre-check was

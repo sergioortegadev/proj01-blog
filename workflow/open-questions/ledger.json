@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updated_at": "2026-12-02T16:17:19.788Z",
+  "updated_at": "2026-12-03T13:30:14.408Z",
   "project_id": "path:default",
   "questions": [
     {
@@ -1457,6 +1457,451 @@
       "kind": "assumption",
       "created_at": "2026-12-02T13:11:18.802Z",
       "updated_at": "2026-12-02T13:11:18.802Z"
+    },
+    {
+      "key": "e7774919-df03-50cf-b06d-cacac0554432",
+      "local_ids": [
+        "PI-01"
+      ],
+      "question": "¿Los directorios de entrega backend/ y frontend/ se crean en la raíz del proyecto (convención DTR/validation-tools.md) o bajo ./source como indica el parámetro source_path de esta ejecución?",
+      "subject": "scope",
+      "why_it_matters": "El planning y la implementación necesitan una única raíz de entrega; validation-tools.md ya fija backend/ y frontend/ como working dirs del toolchain, pero el parámetro source_path de esta ejecución apunta a ./source",
+      "blocking": false,
+      "blocking_override": null,
+      "assumption_if_unanswered": "backend/ y frontend/ se crean en la raíz del proyecto (convención DTR ya fijada); ./source queda vacío en greenfield",
+      "answer_shape": "enum",
+      "options": [
+        {
+          "id": "project_root",
+          "label": "backend/ y frontend/ en la raíz del proyecto (convención DTR/validation-tools.md)"
+        },
+        {
+          "id": "under_source",
+          "label": "backend/ y frontend/ bajo ./source (parámetro source_path literal)"
+        }
+      ],
+      "audience": "internal",
+      "audience_declared": true,
+      "status": "open",
+      "occurrences": [
+        {
+          "capability": "code-development",
+          "session": "proj-01-slice-01-infra-backend-base",
+          "step_id": "researching-code-design",
+          "run_id": "1796301790306-anwfnu3t",
+          "artifact_ref": "./artifacts/outputs/code-development/slice-01-infra-backend-base/research-output/RESEARCH-SPEC-RESEARCH-PROJECT-01-BLOG-SLICE-01-INFRA-BACKEND-BASE-20261203.md#open-questions",
+          "traces_to": [
+            "US-08-01-INFRA",
+            "US-08-02-BE"
+          ],
+          "raised_at": "2026-12-03T12:55:06.380Z",
+          "source": "sidecar",
+          "work_item": "session:code-development/proj-01-slice-01-infra-backend-base"
+        }
+      ],
+      "kind": "question",
+      "created_at": "2026-12-03T12:55:06.380Z",
+      "updated_at": "2026-12-03T12:55:06.380Z"
+    },
+    {
+      "key": "e268060f-f7b2-52bd-934c-1b39494be044",
+      "local_ids": [
+        "PI-02"
+      ],
+      "question": "¿Qué mecanismo concreto de autenticación simulada se usa para verificar los Guards en este slice (cabecera de prueba, stub de Passport, otro)?",
+      "subject": "security",
+      "why_it_matters": "Los tests de Guards (US-08-03-AC-01/02) y el endpoint temporal dependen del mecanismo; debe ser retirable cuando US-01-01-BE entregue el JWT real (OQ-e268060f)",
+      "blocking": false,
+      "blocking_override": null,
+      "assumption_if_unanswered": "cabecera de prueba x-simulated-roles (CV-14b) con valores de roles LIT-01, fail-closed, documentada como temporal y retirable en US-01-01-BE",
+      "answer_shape": "enum",
+      "options": [
+        {
+          "id": "test_header",
+          "label": "Cabecera de prueba x-simulated-roles (fallback aplicado)"
+        },
+        {
+          "id": "passport_stub",
+          "label": "Stub temporal de Passport"
+        },
+        {
+          "id": "other",
+          "label": "Otro mecanismo"
+        }
+      ],
+      "audience": "architect",
+      "audience_declared": true,
+      "status": "open",
+      "occurrences": [
+        {
+          "capability": "code-development",
+          "session": "proj-01-slice-01-infra-backend-base",
+          "step_id": "researching-code-design",
+          "run_id": "1796301790306-anwfnu3t",
+          "artifact_ref": "./artifacts/outputs/code-development/slice-01-infra-backend-base/research-output/RESEARCH-SPEC-RESEARCH-PROJECT-01-BLOG-SLICE-01-INFRA-BACKEND-BASE-20261203.md#open-questions",
+          "traces_to": [
+            "US-08-03-BE",
+            "US-01-01-BE"
+          ],
+          "raised_at": "2026-12-03T12:55:06.384Z",
+          "source": "sidecar",
+          "work_item": "session:code-development/proj-01-slice-01-infra-backend-base"
+        },
+        {
+          "capability": "code-development",
+          "session": "proj-01-slice-01-infra-backend-base",
+          "step_id": "planning",
+          "run_id": "1796303689210-3ywp7z56",
+          "work_item": "session:code-development/proj-01-slice-01-infra-backend-base",
+          "artifact_ref": "./artifacts/outputs/code-development/slice-01-infra-backend-base/code-task-planning/PLAN-SPEC-PLAN-PROJECT-01-BLOG-SLICE-01-INFRA-BACKEND-BASE-20261203.md#open-questions",
+          "traces_to": [
+            "US-08-03-BE",
+            "SLICE-AC-02"
+          ],
+          "raised_at": "2026-12-03T13:30:14.406Z",
+          "source": "sidecar"
+        }
+      ],
+      "kind": "question",
+      "created_at": "2026-12-03T12:55:06.384Z",
+      "updated_at": "2026-12-03T13:30:14.406Z"
+    },
+    {
+      "key": "7761cc6a-5f2d-5dd1-a188-ee6b5f147c5f",
+      "local_ids": [
+        "ASM-02"
+      ],
+      "question": "La autenticación simulada para Guards usa un mecanismo temporal (cabecera de prueba o stub) que se retira con US-01-01-BE",
+      "subject": "security",
+      "why_it_matters": "los tests de Guards se reescriben en US-01-01-BE si el mecanismo difiere",
+      "blocking": false,
+      "blocking_override": null,
+      "assumption_if_unanswered": "La autenticación simulada para Guards usa un mecanismo temporal (cabecera de prueba o stub) que se retira con US-01-01-BE",
+      "answer_shape": "boolean",
+      "audience": "architect",
+      "audience_declared": true,
+      "status": "open",
+      "occurrences": [
+        {
+          "capability": "code-development",
+          "session": "proj-01-slice-01-infra-backend-base",
+          "step_id": "researching-code-design",
+          "run_id": "1796301790306-anwfnu3t",
+          "artifact_ref": "./artifacts/outputs/code-development/slice-01-infra-backend-base/research-output/RESEARCH-SPEC-RESEARCH-PROJECT-01-BLOG-SLICE-01-INFRA-BACKEND-BASE-20261203.md#open-questions",
+          "traces_to": [
+            "US-08-03-BE",
+            "US-01-01-BE"
+          ],
+          "raised_at": "2026-12-03T12:55:06.384Z",
+          "source": "sidecar",
+          "work_item": "session:code-development/proj-01-slice-01-infra-backend-base"
+        }
+      ],
+      "kind": "assumption",
+      "created_at": "2026-12-03T12:55:06.384Z",
+      "updated_at": "2026-12-03T12:55:06.384Z"
+    },
+    {
+      "key": "93452b0f-fa03-5912-b920-bd1c0c35eca2",
+      "local_ids": [
+        "EG-01",
+        "IG-01"
+      ],
+      "question": "La carpeta artifacts/outputs/quality-engineering-design/test-cases no existe (paso upstream de quality-engineering-design no ejecutado); no hay FTCs que poblar el inventario de Test Cases",
+      "subject": "test_strategy",
+      "why_it_matters": "El inventario de Test Cases y la cobertura test_case_coverage quedan sin FTCs; la cobertura de este slice se definió localmente en test_strategy (OQ-93452b0f)",
+      "blocking": false,
+      "blocking_override": null,
+      "assumption_if_unanswered": "este slice define su propia cobertura de tests en test_strategy con test_case_id [derived]; los FTCs llegarán cuando se ejecute el paso upstream de quality-engineering-design",
+      "answer_shape": "free_text",
+      "audience": "product_owner",
+      "audience_declared": true,
+      "status": "open",
+      "occurrences": [
+        {
+          "capability": "code-development",
+          "session": "proj-01-slice-01-infra-backend-base",
+          "step_id": "researching-code-design",
+          "run_id": "1796301790306-anwfnu3t",
+          "artifact_ref": "./artifacts/outputs/code-development/slice-01-infra-backend-base/research-output/RESEARCH-SPEC-RESEARCH-PROJECT-01-BLOG-SLICE-01-INFRA-BACKEND-BASE-20261203.md#open-questions",
+          "traces_to": [
+            "US-08-01-INFRA",
+            "US-08-02-BE",
+            "US-08-03-BE"
+          ],
+          "raised_at": "2026-12-03T12:55:06.384Z",
+          "source": "sidecar",
+          "work_item": "session:code-development/proj-01-slice-01-infra-backend-base"
+        },
+        {
+          "capability": "code-development",
+          "session": "proj-01-slice-01-infra-backend-base",
+          "step_id": "planning",
+          "run_id": "1796303689210-3ywp7z56",
+          "work_item": "session:code-development/proj-01-slice-01-infra-backend-base",
+          "artifact_ref": "./artifacts/outputs/code-development/slice-01-infra-backend-base/code-task-planning/PLAN-SPEC-PLAN-PROJECT-01-BLOG-SLICE-01-INFRA-BACKEND-BASE-20261203.md#open-questions",
+          "traces_to": [
+            "US-08-01-INFRA",
+            "US-08-02-BE",
+            "US-08-03-BE"
+          ],
+          "raised_at": "2026-12-03T13:30:14.407Z",
+          "source": "sidecar"
+        }
+      ],
+      "kind": "question",
+      "created_at": "2026-12-03T12:55:06.384Z",
+      "updated_at": "2026-12-03T13:30:14.407Z"
+    },
+    {
+      "key": "0dd0d5e6-22b9-522a-872f-2840ebdd5ff5",
+      "local_ids": [
+        "PI-01"
+      ],
+      "question": "¿backend/ y frontend/ en la raíz del proyecto o bajo ./source?",
+      "subject": "scope",
+      "why_it_matters": "El planning y la implementación necesitan una única raíz de entrega; validation-tools.md ya fija backend/ y frontend/ como working dirs del toolchain (OQ-e7774919)",
+      "kind": "question",
+      "blocking": false,
+      "blocking_override": null,
+      "assumption_if_unanswered": "backend/, frontend/ y seed/ se crean en la raíz del proyecto (convención DTR/validation-tools.md ya fijada); ./source queda vacío en greenfield",
+      "answer_shape": "enum",
+      "options": [
+        {
+          "id": "project_root",
+          "label": "En la raíz del proyecto (convención DTR/validation-tools.md)"
+        },
+        {
+          "id": "source_dir",
+          "label": "Bajo ./source como indica el parámetro source_path"
+        }
+      ],
+      "audience": "architect",
+      "audience_declared": true,
+      "status": "open",
+      "occurrences": [
+        {
+          "capability": "code-development",
+          "session": "proj-01-slice-01-infra-backend-base",
+          "step_id": "planning",
+          "run_id": "1796303689210-3ywp7z56",
+          "work_item": "session:code-development/proj-01-slice-01-infra-backend-base",
+          "artifact_ref": "./artifacts/outputs/code-development/slice-01-infra-backend-base/code-task-planning/PLAN-SPEC-PLAN-PROJECT-01-BLOG-SLICE-01-INFRA-BACKEND-BASE-20261203.md#open-questions",
+          "traces_to": [
+            "US-08-01-INFRA",
+            "US-08-02-BE"
+          ],
+          "raised_at": "2026-12-03T13:30:14.399Z",
+          "source": "sidecar"
+        }
+      ],
+      "created_at": "2026-12-03T13:30:14.399Z",
+      "updated_at": "2026-12-03T13:30:14.399Z"
+    },
+    {
+      "key": "b7395229-cc00-51d0-8a09-3551942c7bae",
+      "local_ids": [
+        "ASM-01"
+      ],
+      "question": "El esqueleto backend NestJS arranca sin módulos de negocio implementados (controladores/DTOs mínimos por módulo, sin lógica)",
+      "subject": "scope",
+      "why_it_matters": "Si el esqueleto requiere lógica de negocio, el stack no levanta o los Guards no son verificables (US-08-02-BE)",
+      "kind": "assumption",
+      "blocking": false,
+      "blocking_override": null,
+      "assumption_if_unanswered": "El esqueleto backend NestJS arranca sin módulos de negocio implementados (controladores/DTOs mínimos por módulo, sin lógica)",
+      "answer_shape": "free_text",
+      "audience": "internal",
+      "audience_declared": true,
+      "status": "open",
+      "occurrences": [
+        {
+          "capability": "code-development",
+          "session": "proj-01-slice-01-infra-backend-base",
+          "step_id": "planning",
+          "run_id": "1796303689210-3ywp7z56",
+          "work_item": "session:code-development/proj-01-slice-01-infra-backend-base",
+          "artifact_ref": "./artifacts/outputs/code-development/slice-01-infra-backend-base/code-task-planning/PLAN-SPEC-PLAN-PROJECT-01-BLOG-SLICE-01-INFRA-BACKEND-BASE-20261203.md#open-questions",
+          "traces_to": [
+            "US-08-02-BE"
+          ],
+          "raised_at": "2026-12-03T13:30:14.407Z",
+          "source": "sidecar"
+        }
+      ],
+      "created_at": "2026-12-03T13:30:14.407Z",
+      "updated_at": "2026-12-03T13:30:14.407Z"
+    },
+    {
+      "key": "70a5a740-52b9-5203-bc80-808de628ebc1",
+      "local_ids": [
+        "ASM-02"
+      ],
+      "question": "La autenticación simulada para Guards usa la cabecera de prueba x-simulated-roles (CV-14b), retirable en US-01-01-BE",
+      "subject": "security",
+      "why_it_matters": "Los tests de Guards se reescriben en US-01-01-BE si el mecanismo difiere (US-08-03-BE, SLICE-AC-02)",
+      "kind": "assumption",
+      "blocking": false,
+      "blocking_override": null,
+      "assumption_if_unanswered": "La autenticación simulada para Guards usa la cabecera de prueba x-simulated-roles (CV-14b), retirable en US-01-01-BE",
+      "answer_shape": "free_text",
+      "audience": "architect",
+      "audience_declared": true,
+      "status": "open",
+      "occurrences": [
+        {
+          "capability": "code-development",
+          "session": "proj-01-slice-01-infra-backend-base",
+          "step_id": "planning",
+          "run_id": "1796303689210-3ywp7z56",
+          "work_item": "session:code-development/proj-01-slice-01-infra-backend-base",
+          "artifact_ref": "./artifacts/outputs/code-development/slice-01-infra-backend-base/code-task-planning/PLAN-SPEC-PLAN-PROJECT-01-BLOG-SLICE-01-INFRA-BACKEND-BASE-20261203.md#open-questions",
+          "traces_to": [
+            "US-08-03-BE"
+          ],
+          "raised_at": "2026-12-03T13:30:14.407Z",
+          "source": "sidecar"
+        }
+      ],
+      "created_at": "2026-12-03T13:30:14.407Z",
+      "updated_at": "2026-12-03T13:30:14.407Z"
+    },
+    {
+      "key": "e1c12ddb-42cd-591b-8e21-386341575f03",
+      "local_ids": [
+        "ASM-03"
+      ],
+      "question": "El esqueleto frontend Next.js es una app App Router mínima que responde en el puerto expuesto por compose",
+      "subject": "scope",
+      "why_it_matters": "KPI-03 falla si el frontend no arranca (US-08-01-INFRA)",
+      "kind": "assumption",
+      "blocking": false,
+      "blocking_override": null,
+      "assumption_if_unanswered": "El esqueleto frontend Next.js es una app App Router mínima que responde en el puerto expuesto por compose",
+      "answer_shape": "free_text",
+      "audience": "internal",
+      "audience_declared": true,
+      "status": "open",
+      "occurrences": [
+        {
+          "capability": "code-development",
+          "session": "proj-01-slice-01-infra-backend-base",
+          "step_id": "planning",
+          "run_id": "1796303689210-3ywp7z56",
+          "work_item": "session:code-development/proj-01-slice-01-infra-backend-base",
+          "artifact_ref": "./artifacts/outputs/code-development/slice-01-infra-backend-base/code-task-planning/PLAN-SPEC-PLAN-PROJECT-01-BLOG-SLICE-01-INFRA-BACKEND-BASE-20261203.md#open-questions",
+          "traces_to": [
+            "US-08-01-INFRA"
+          ],
+          "raised_at": "2026-12-03T13:30:14.407Z",
+          "source": "sidecar"
+        }
+      ],
+      "created_at": "2026-12-03T13:30:14.407Z",
+      "updated_at": "2026-12-03T13:30:14.407Z"
+    },
+    {
+      "key": "70b54099-32f2-57bf-b8a8-599d5fff5ffb",
+      "local_ids": [
+        "ASM-04"
+      ],
+      "question": "El contenedor seed ejecuta un script idempotente mínimo (conexión al store y salida limpia); la creación del admin es US-01-03-BE",
+      "subject": "scope",
+      "why_it_matters": "El AC-02 de idempotencia se verifica con el esqueleto, no con datos reales (US-08-01-INFRA)",
+      "kind": "assumption",
+      "blocking": false,
+      "blocking_override": null,
+      "assumption_if_unanswered": "El contenedor seed ejecuta un script idempotente mínimo (conexión al store y salida limpia); la creación del admin es US-01-03-BE",
+      "answer_shape": "free_text",
+      "audience": "internal",
+      "audience_declared": true,
+      "status": "open",
+      "occurrences": [
+        {
+          "capability": "code-development",
+          "session": "proj-01-slice-01-infra-backend-base",
+          "step_id": "planning",
+          "run_id": "1796303689210-3ywp7z56",
+          "work_item": "session:code-development/proj-01-slice-01-infra-backend-base",
+          "artifact_ref": "./artifacts/outputs/code-development/slice-01-infra-backend-base/code-task-planning/PLAN-SPEC-PLAN-PROJECT-01-BLOG-SLICE-01-INFRA-BACKEND-BASE-20261203.md#open-questions",
+          "traces_to": [
+            "US-08-01-INFRA"
+          ],
+          "raised_at": "2026-12-03T13:30:14.407Z",
+          "source": "sidecar"
+        }
+      ],
+      "created_at": "2026-12-03T13:30:14.407Z",
+      "updated_at": "2026-12-03T13:30:14.407Z"
+    },
+    {
+      "key": "fb8cb84f-f4a2-5a1d-afd0-801602ace02f",
+      "local_ids": [
+        "ASM-05"
+      ],
+      "question": "Los healthchecks de compose son suficientes para NFR-03 en despliegue local (sin réplicas ni orquestador)",
+      "subject": "availability",
+      "why_it_matters": "Disponibilidad limitada al entorno local; aceptado por OQ-6fe32970 (NFR-03)",
+      "kind": "assumption",
+      "blocking": false,
+      "blocking_override": null,
+      "assumption_if_unanswered": "Los healthchecks de compose son suficientes para NFR-03 en despliegue local (sin réplicas ni orquestador)",
+      "answer_shape": "free_text",
+      "audience": "architect",
+      "audience_declared": true,
+      "status": "open",
+      "possible_restatement_of": "6fe32970-87cf-56b3-b5a6-87fedb252c35",
+      "occurrences": [
+        {
+          "capability": "code-development",
+          "session": "proj-01-slice-01-infra-backend-base",
+          "step_id": "planning",
+          "run_id": "1796303689210-3ywp7z56",
+          "work_item": "session:code-development/proj-01-slice-01-infra-backend-base",
+          "artifact_ref": "./artifacts/outputs/code-development/slice-01-infra-backend-base/code-task-planning/PLAN-SPEC-PLAN-PROJECT-01-BLOG-SLICE-01-INFRA-BACKEND-BASE-20261203.md#open-questions",
+          "traces_to": [
+            "NFR-03"
+          ],
+          "raised_at": "2026-12-03T13:30:14.407Z",
+          "source": "sidecar"
+        }
+      ],
+      "created_at": "2026-12-03T13:30:14.407Z",
+      "updated_at": "2026-12-03T13:30:14.407Z"
+    },
+    {
+      "key": "832db930-470f-5e45-bc16-3ce81641c857",
+      "local_ids": [
+        "ASM-06"
+      ],
+      "question": "El volumen /images se crea en este slice aunque la subida de imágenes sea US-07-01-BE (LIT-10 define la ruta)",
+      "subject": "infrastructure",
+      "why_it_matters": "El volumen queda sin uso hasta US-07-01-BE; requisito de ADR-010 (C-VOL) para US-08-01-INFRA",
+      "kind": "assumption",
+      "blocking": false,
+      "blocking_override": null,
+      "assumption_if_unanswered": "El volumen /images se crea en este slice aunque la subida de imágenes sea US-07-01-BE (LIT-10 define la ruta)",
+      "answer_shape": "free_text",
+      "audience": "architect",
+      "audience_declared": true,
+      "status": "open",
+      "occurrences": [
+        {
+          "capability": "code-development",
+          "session": "proj-01-slice-01-infra-backend-base",
+          "step_id": "planning",
+          "run_id": "1796303689210-3ywp7z56",
+          "work_item": "session:code-development/proj-01-slice-01-infra-backend-base",
+          "artifact_ref": "./artifacts/outputs/code-development/slice-01-infra-backend-base/code-task-planning/PLAN-SPEC-PLAN-PROJECT-01-BLOG-SLICE-01-INFRA-BACKEND-BASE-20261203.md#open-questions",
+          "traces_to": [
+            "US-08-01-INFRA"
+          ],
+          "raised_at": "2026-12-03T13:30:14.408Z",
+          "source": "sidecar"
+        }
+      ],
+      "created_at": "2026-12-03T13:30:14.408Z",
+      "updated_at": "2026-12-03T13:30:14.408Z"
     }
   ],
   "aliases": {}

@@ -11,3 +11,5 @@
 | 2026-12-02 | software-architecture | generating-toolchain-record | 1 dtr-record + 1 validation-tools | BUILD v1.0.0 greenfield; 33 filas (30 stable, 1 planned, 2 TBD); quality gate 10/10 PASS; versiones grounded live 2026-12-02 |
 | 2026-12-02T16:16:00Z | proj-01 | product-delivery | validating-architecture-compliance | PASSED | **33 stories: 33 approve, 0 return, 0 ADR** | 0 gaps; compliance_route PROCEED; decisiones OQ-a6f5efd6/7e602052/a82971d8/e9c34972 aplicadas |
 | proj-01 | platform_export | csv-file | BUILD | 1.0.0 | 9 | 33 | 42 | 2026-12-02T15:15:00Z | 42 work-items |
+| 2026-12-03T12:45:25Z | proj-01 | code-development (researching-code-design) | BUILD 1.0.0 | 2 research-docs | slice-01-infra-backend-base: RESEARCH-SPEC + RESEARCH-AUDIT; ASSEMBLY mode; EPIC-08 (3 US); 23/23 checks PASS |
+| 2026-12-03 | proj-01 | code-development (planning-code-tasks) | BUILD 1.0.0 | 2 planning-docs | slice-01-infra-backend-base: PLAN-SPEC + PLAN-AUDIT; 3 fases (EPIC-08, 3 US); 40 CREATE + 2 MODIFY; 37 CVs; plan_status CONDITIONAL; quality_score 100 (V01-V21 PASS, V22 n/a) |

@@ -1,0 +1,11 @@
+{
+  "skill": "planning-code-tasks",
+  "session_id": "initializing",
+  "status": "FAILED",
+  "started_at": "2026-12-02T16:17:00Z",
+  "completed_at": "2026-12-02T16:45:00Z",
+  "verdict": "BLOCKED",
+  "reason": "RESEARCH-SPEC is a SCOPE_REFUSED stub (score 101 > threshold 30, 33 user stories). No authored research content exists to transform into a PLAN-SPEC. Zero-Invention forbids synthesizing a 33-story plan from raw epics. See GAP-REPORT-PLANNING-PROJ-01-20261202.md for unblock options.",
+  "gap_report": "GAP-REPORT-PLANNING-PROJ-01-20261202.md",
+  "audit_written": false
+}
