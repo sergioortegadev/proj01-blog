@@ -1,0 +1,25 @@
+{
+  "skill": "reviewing-code",
+  "session_id": "proj-01-slice-01-infra-backend-base",
+  "status": "COMPLETED",
+  "started_at": "2026-12-03T15:30:00.000Z",
+  "completed_at": "2026-12-03T16:05:00.000Z",
+  "resume_of": "1796312051553-cykmrbwn",
+  "skeleton_written": true,
+  "sections": {
+    "Summary":             { "status": "completed", "iterations_used": 1 },
+    "Findings":            { "status": "completed", "iterations_used": 1 },
+    "Traceability":        { "status": "completed", "iterations_used": 1 },
+    "Tool Results":        { "status": "completed", "iterations_used": 1 },
+    "AC Status":           { "status": "completed", "iterations_used": 1 },
+    "Repair Delta":        { "status": "completed", "iterations_used": 1 },
+    "Research Compliance": { "status": "completed", "iterations_used": 1 },
+    "Deviation Analysis":  { "status": "completed", "iterations_used": 1 }
+  },
+  "verdict": {
+    "overall_status": "PARTIAL",
+    "blocking_count": 3,
+    "high_count": 1,
+    "artifact": "REVIEW-SPEC-proj-01-slice-01-infra-backend-base.md"
+  }
+}

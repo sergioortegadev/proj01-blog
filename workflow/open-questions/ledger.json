@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updated_at": "2026-12-03T13:30:14.408Z",
+  "updated_at": "2026-12-03T16:57:56.029Z",
   "project_id": "path:default",
   "questions": [
     {
@@ -604,7 +604,7 @@
       "answer_shape": "free_text",
       "audience": "product_owner",
       "audience_declared": true,
-      "status": "open",
+      "status": "waived",
       "occurrences": [
         {
           "capability": "product-definition",
@@ -628,9 +628,21 @@
           "work_item": "session:product-definition/proj-01"
         }
       ],
+      "answer": {
+        "value": "La agrupación de FRs en 6 temas y 9 epics es una inferencia de este run (el PRD no define temas ni epics)",
+        "answered_by": "operator",
+        "answered_at": "2026-12-03T15:21:09.178Z",
+        "contradicts_assumption": false
+      },
       "kind": "assumption",
+      "resolved_by": "operator",
+      "impact": {
+        "stale_steps": [],
+        "stale_artifacts": [],
+        "resolved_at": "2026-12-03T15:21:09.178Z"
+      },
       "created_at": "2026-11-30T19:18:39.422Z",
-      "updated_at": "2026-11-30T19:18:39.422Z"
+      "updated_at": "2026-12-03T15:21:09.178Z"
     },
     {
       "key": "998ac802-9c25-5e2f-b19d-b2ef8068db77",
@@ -646,7 +658,7 @@
       "answer_shape": "free_text",
       "audience": "architect",
       "audience_declared": true,
-      "status": "open",
+      "status": "waived",
       "occurrences": [
         {
           "capability": "product-definition",
@@ -664,9 +676,21 @@
           "work_item": "session:product-definition/proj-01"
         }
       ],
+      "answer": {
+        "value": "EPIC-07 (Almacenamiento de imágenes) se secuenció antes que EPIC-03 porque el editor enriquecido necesita subida de imágenes; el PRD declara la dependencia inversa (FR-21 depends_on FR-07)",
+        "answered_by": "operator",
+        "answered_at": "2026-12-03T15:21:14.341Z",
+        "contradicts_assumption": false
+      },
       "kind": "assumption",
+      "resolved_by": "operator",
+      "impact": {
+        "stale_steps": [],
+        "stale_artifacts": [],
+        "resolved_at": "2026-12-03T15:21:14.341Z"
+      },
       "created_at": "2026-11-30T19:18:39.422Z",
-      "updated_at": "2026-11-30T19:18:39.422Z"
+      "updated_at": "2026-12-03T15:21:14.341Z"
     },
     {
       "key": "b08fb49f-bbb1-50a4-971d-ba0fe4d0f865",
@@ -692,7 +716,7 @@
       ],
       "audience": "internal",
       "audience_declared": true,
-      "status": "open",
+      "status": "waived",
       "occurrences": [
         {
           "capability": "product-definition",
@@ -716,9 +740,21 @@
           "work_item": "session:product-definition/proj-01"
         }
       ],
+      "answer": {
+        "value": "The bundled script render_csv_rows.py is the source of truth (its inline comment documents the 5-value scale as the closest universally-accepted option set across Jira/Azure/Asana); the legacy reference doc is treated as outdated documentation.",
+        "answered_by": "operator",
+        "answered_at": "2026-12-03T15:21:16.354Z",
+        "contradicts_assumption": false
+      },
       "kind": "assumption",
+      "resolved_by": "operator",
+      "impact": {
+        "stale_steps": [],
+        "stale_artifacts": [],
+        "resolved_at": "2026-12-03T15:21:16.354Z"
+      },
       "created_at": "2026-12-01T13:57:25.207Z",
-      "updated_at": "2026-12-01T13:57:25.207Z"
+      "updated_at": "2026-12-03T15:21:16.354Z"
     },
     {
       "key": "5f61ce33-46af-522a-ab83-9132d5c85570",
@@ -734,7 +770,7 @@
       "answer_shape": "boolean",
       "audience": "product_owner",
       "audience_declared": true,
-      "status": "open",
+      "status": "waived",
       "occurrences": [
         {
           "capability": "product-definition",
@@ -750,9 +786,21 @@
           "work_item": "session:product-definition/proj-01"
         }
       ],
+      "answer": {
+        "value": "Deterministic script behavior left as-is — no field invented, truncation documented in the audit trail; the full ACs remain authoritative in EPICS-SPEC-proj-01-20261130.md.",
+        "answered_by": "operator",
+        "answered_at": "2026-12-03T15:21:17.657Z",
+        "contradicts_assumption": false
+      },
       "kind": "assumption",
+      "resolved_by": "operator",
+      "impact": {
+        "stale_steps": [],
+        "stale_artifacts": [],
+        "resolved_at": "2026-12-03T15:21:17.657Z"
+      },
       "created_at": "2026-12-01T13:57:25.209Z",
-      "updated_at": "2026-12-01T13:57:25.209Z"
+      "updated_at": "2026-12-03T15:21:17.657Z"
     },
     {
       "key": "be74517a-d7f7-593c-99cb-8eea12df4111",
@@ -961,7 +1009,7 @@
       "answer_shape": "free_text",
       "audience": "product_owner",
       "audience_declared": true,
-      "status": "open",
+      "status": "waived",
       "occurrences": [
         {
           "capability": "software-architecture",
@@ -980,9 +1028,21 @@
           "work_item": "session:software-architecture/proj-01"
         }
       ],
+      "answer": {
+        "value": "El nivel de competencia técnica de los usuarios no está especificado; se asume interfaz con complejidad estándar de backoffice editorial",
+        "answered_by": "operator",
+        "answered_at": "2026-12-03T15:21:18.612Z",
+        "contradicts_assumption": false
+      },
       "kind": "assumption",
+      "resolved_by": "operator",
+      "impact": {
+        "stale_steps": [],
+        "stale_artifacts": [],
+        "resolved_at": "2026-12-03T15:21:18.612Z"
+      },
       "created_at": "2026-12-01T16:55:15.521Z",
-      "updated_at": "2026-12-01T16:55:15.521Z"
+      "updated_at": "2026-12-03T15:21:18.612Z"
     },
     {
       "key": "a48d80bf-3f51-5d2b-aab7-2dc246f25bc0",
@@ -998,7 +1058,7 @@
       "answer_shape": "boolean",
       "audience": "product_owner",
       "audience_declared": true,
-      "status": "open",
+      "status": "waived",
       "occurrences": [
         {
           "capability": "software-architecture",
@@ -1014,9 +1074,21 @@
           "work_item": "session:software-architecture/proj-01"
         }
       ],
+      "answer": {
+        "value": "vistas públicas y backoffice construidos con la misma prioridad must_have",
+        "answered_by": "operator",
+        "answered_at": "2026-12-03T15:21:19.457Z",
+        "contradicts_assumption": false
+      },
       "kind": "assumption",
+      "resolved_by": "operator",
+      "impact": {
+        "stale_steps": [],
+        "stale_artifacts": [],
+        "resolved_at": "2026-12-03T15:21:19.457Z"
+      },
       "created_at": "2026-12-01T16:55:15.521Z",
-      "updated_at": "2026-12-01T16:55:15.521Z"
+      "updated_at": "2026-12-03T15:21:19.457Z"
     },
     {
       "key": "aa00e354-abbd-5ddf-9a6c-cf4ec13179f4",
@@ -1042,7 +1114,7 @@
       ],
       "audience": "architect",
       "audience_declared": true,
-      "status": "open",
+      "status": "waived",
       "occurrences": [
         {
           "capability": "software-architecture",
@@ -1059,9 +1131,21 @@
           "work_item": "session:software-architecture/proj-01"
         }
       ],
+      "answer": {
+        "value": "cualquiera de los dos algoritmos cumple el requisito de hashing robusto; decisión técnica en la fase de arquitectura",
+        "answered_by": "operator",
+        "answered_at": "2026-12-03T15:21:20.251Z",
+        "contradicts_assumption": false
+      },
       "kind": "assumption",
+      "resolved_by": "operator",
+      "impact": {
+        "stale_steps": [],
+        "stale_artifacts": [],
+        "resolved_at": "2026-12-03T15:21:20.251Z"
+      },
       "created_at": "2026-12-01T16:55:15.522Z",
-      "updated_at": "2026-12-01T16:55:15.522Z"
+      "updated_at": "2026-12-03T15:21:20.251Z"
     },
     {
       "key": "2367b845-89a0-5b13-969f-2f315c53e28f",
@@ -1077,7 +1161,7 @@
       "answer_shape": "free_text",
       "audience": "architect",
       "audience_declared": true,
-      "status": "open",
+      "status": "waived",
       "occurrences": [
         {
           "capability": "software-architecture",
@@ -1094,9 +1178,21 @@
           "work_item": "session:software-architecture/proj-01"
         }
       ],
+      "answer": {
+        "value": "colección intermedia usuario-artículo (ASM-04 del PRD); cualquiera de las dos estructuras garantiza 1 like por usuario",
+        "answered_by": "operator",
+        "answered_at": "2026-12-03T15:21:21.100Z",
+        "contradicts_assumption": false
+      },
       "kind": "assumption",
+      "resolved_by": "operator",
+      "impact": {
+        "stale_steps": [],
+        "stale_artifacts": [],
+        "resolved_at": "2026-12-03T15:21:21.100Z"
+      },
       "created_at": "2026-12-01T16:55:15.522Z",
-      "updated_at": "2026-12-01T16:55:15.522Z"
+      "updated_at": "2026-12-03T15:21:21.100Z"
     },
     {
       "key": "cb3636f5-a532-5216-9d00-0b6b179bbf0d",
@@ -1112,7 +1208,7 @@
       "answer_shape": "boolean",
       "audience": "product_owner",
       "audience_declared": true,
-      "status": "open",
+      "status": "waived",
       "occurrences": [
         {
           "capability": "software-architecture",
@@ -1128,9 +1224,21 @@
           "work_item": "session:software-architecture/proj-01"
         }
       ],
+      "answer": {
+        "value": "Se asume equipo con experiencia previa en NestJS/Next.js; el scoring de Team Expertise se marcó [Assumption] en el manifest (EA-01)",
+        "answered_by": "operator",
+        "answered_at": "2026-12-03T15:21:27.713Z",
+        "contradicts_assumption": false
+      },
       "kind": "assumption",
+      "resolved_by": "operator",
+      "impact": {
+        "stale_steps": [],
+        "stale_artifacts": [],
+        "resolved_at": "2026-12-03T15:21:27.713Z"
+      },
       "created_at": "2026-12-01T18:31:33.532Z",
-      "updated_at": "2026-12-01T18:31:33.532Z"
+      "updated_at": "2026-12-03T15:21:27.713Z"
     },
     {
       "key": "f7962195-a993-559a-99a4-79f32883ef90",
@@ -1156,7 +1264,7 @@
       ],
       "audience": "architect",
       "audience_declared": true,
-      "status": "open",
+      "status": "waived",
       "occurrences": [
         {
           "capability": "software-architecture",
@@ -1172,9 +1280,21 @@
           "work_item": "session:software-architecture/proj-01"
         }
       ],
+      "answer": {
+        "value": "ADR-007 fija argon2id 0.45.x con parámetros OWASP (m=19 MiB, t=2, p=1); cualquiera de los dos algoritmos cumple el hashing robusto exigido por el brief",
+        "answered_by": "operator",
+        "answered_at": "2026-12-03T15:21:30.032Z",
+        "contradicts_assumption": false
+      },
       "kind": "assumption",
+      "resolved_by": "operator",
+      "impact": {
+        "stale_steps": [],
+        "stale_artifacts": [],
+        "resolved_at": "2026-12-03T15:21:30.032Z"
+      },
       "created_at": "2026-12-01T18:31:33.532Z",
-      "updated_at": "2026-12-01T18:31:33.532Z"
+      "updated_at": "2026-12-03T15:21:30.032Z"
     },
     {
       "key": "52dc6792-808e-5e86-a557-921938229df8",
@@ -1190,7 +1310,7 @@
       "answer_shape": "free_text",
       "audience": "architect",
       "audience_declared": true,
-      "status": "open",
+      "status": "waived",
       "occurrences": [
         {
           "capability": "software-architecture",
@@ -1207,9 +1327,21 @@
           "work_item": "session:software-architecture/proj-01"
         }
       ],
+      "answer": {
+        "value": "ADR-008 procedió con sanitize-html whitelist estándar y pruebas de regresión de formato; la sincronización con el editor elegido se valida en la fase de implementación",
+        "answered_by": "operator",
+        "answered_at": "2026-12-03T15:21:32.416Z",
+        "contradicts_assumption": false
+      },
       "kind": "assumption",
+      "resolved_by": "operator",
+      "impact": {
+        "stale_steps": [],
+        "stale_artifacts": [],
+        "resolved_at": "2026-12-03T15:21:32.416Z"
+      },
       "created_at": "2026-12-01T18:31:33.533Z",
-      "updated_at": "2026-12-01T18:31:33.533Z"
+      "updated_at": "2026-12-03T15:21:32.416Z"
     },
     {
       "key": "866e2f2e-b3c0-5a7c-82ef-6e38e76f90ad",
@@ -1225,7 +1357,7 @@
       "answer_shape": "boolean",
       "audience": "architect",
       "audience_declared": true,
-      "status": "open",
+      "status": "waived",
       "occurrences": [
         {
           "capability": "software-architecture",
@@ -1243,9 +1375,21 @@
           "work_item": "session:software-architecture/proj-01"
         }
       ],
+      "answer": {
+        "value": "la arquitectura procede con eventos in-process no persistentes (EventEmitter2) y 0 sagas, según el análisis de coordinación de domain-boundaries",
+        "answered_by": "operator",
+        "answered_at": "2026-12-03T15:21:34.192Z",
+        "contradicts_assumption": false
+      },
       "kind": "assumption",
+      "resolved_by": "operator",
+      "impact": {
+        "stale_steps": [],
+        "stale_artifacts": [],
+        "resolved_at": "2026-12-03T15:21:34.192Z"
+      },
       "created_at": "2026-12-01T19:58:25.974Z",
-      "updated_at": "2026-12-01T19:58:25.974Z"
+      "updated_at": "2026-12-03T15:21:34.192Z"
     },
     {
       "key": "38fc39a1-9e72-5e73-bda5-6ec8d4c44a71",
@@ -1261,7 +1405,7 @@
       "answer_shape": "free_text",
       "audience": "architect",
       "audience_declared": true,
-      "status": "open",
+      "status": "waived",
       "occurrences": [
         {
           "capability": "software-architecture",
@@ -1283,9 +1427,21 @@
           "work_item": "session:software-architecture/proj-01"
         }
       ],
+      "answer": {
+        "value": "el catálogo de 8 servicios mantiene 1:1 los 7 contextos de domain-boundaries sin reagrupación",
+        "answered_by": "operator",
+        "answered_at": "2026-12-03T15:21:36.888Z",
+        "contradicts_assumption": false
+      },
       "kind": "assumption",
+      "resolved_by": "operator",
+      "impact": {
+        "stale_steps": [],
+        "stale_artifacts": [],
+        "resolved_at": "2026-12-03T15:21:36.888Z"
+      },
       "created_at": "2026-12-01T19:58:25.974Z",
-      "updated_at": "2026-12-01T19:58:25.974Z"
+      "updated_at": "2026-12-03T15:21:36.888Z"
     },
     {
       "key": "a745a28d-178b-5ff9-a67b-66af354781c1",
@@ -1301,7 +1457,7 @@
       "answer_shape": "free_text",
       "audience": "architect",
       "audience_declared": true,
-      "status": "open",
+      "status": "waived",
       "occurrences": [
         {
           "capability": "software-architecture",
@@ -1317,9 +1473,21 @@
           "work_item": "session:software-architecture/proj-01"
         }
       ],
+      "answer": {
+        "value": "Se procedió con eventos in-process no persistentes (EventEmitter2), handlers idempotentes con Retry, y read models reconstruibles por proyección; sin sagas ni compensaciones en el alcance actual.",
+        "answered_by": "operator",
+        "answered_at": "2026-12-03T15:21:40.393Z",
+        "contradicts_assumption": false
+      },
       "kind": "assumption",
+      "resolved_by": "operator",
+      "impact": {
+        "stale_steps": [],
+        "stale_artifacts": [],
+        "resolved_at": "2026-12-03T15:21:40.393Z"
+      },
       "created_at": "2026-12-02T13:11:18.798Z",
-      "updated_at": "2026-12-02T13:11:18.798Z"
+      "updated_at": "2026-12-03T15:21:40.393Z"
     },
     {
       "key": "8cfae686-ad56-591c-9636-42c28ec6ef29",
@@ -1335,7 +1503,7 @@
       "answer_shape": "free_text",
       "audience": "architect",
       "audience_declared": true,
-      "status": "open",
+      "status": "waived",
       "occurrences": [
         {
           "capability": "software-architecture",
@@ -1351,9 +1519,21 @@
           "work_item": "session:software-architecture/proj-01"
         }
       ],
+      "answer": {
+        "value": "Se procedió con los 7 bounded contexts tal como los delimitó el run de domain-boundaries (BC-01..BC-07), con 1 módulo NestJS por BC (ADR-003) y colecciones por contexto (ADR-005).",
+        "answered_by": "operator",
+        "answered_at": "2026-12-03T15:21:41.427Z",
+        "contradicts_assumption": false
+      },
       "kind": "assumption",
+      "resolved_by": "operator",
+      "impact": {
+        "stale_steps": [],
+        "stale_artifacts": [],
+        "resolved_at": "2026-12-03T15:21:41.427Z"
+      },
       "created_at": "2026-12-02T13:11:18.802Z",
-      "updated_at": "2026-12-02T13:11:18.802Z"
+      "updated_at": "2026-12-03T15:21:41.427Z"
     },
     {
       "key": "5718523f-bdf5-5115-90c9-62c59f0f82c4",
@@ -1369,7 +1549,7 @@
       "answer_shape": "free_text",
       "audience": "architect",
       "audience_declared": true,
-      "status": "open",
+      "status": "waived",
       "occurrences": [
         {
           "capability": "software-architecture",
@@ -1385,9 +1565,21 @@
           "work_item": "session:software-architecture/proj-01"
         }
       ],
+      "answer": {
+        "value": "Se procedió con Team Expertise = 5 (experiencia moderada-alta con NestJS/Next.js/TypeScript), manteniendo el stack de ADR-001 y descartando ALT-2.",
+        "answered_by": "operator",
+        "answered_at": "2026-12-03T15:21:44.660Z",
+        "contradicts_assumption": false
+      },
       "kind": "assumption",
+      "resolved_by": "operator",
+      "impact": {
+        "stale_steps": [],
+        "stale_artifacts": [],
+        "resolved_at": "2026-12-03T15:21:44.660Z"
+      },
       "created_at": "2026-12-02T13:11:18.802Z",
-      "updated_at": "2026-12-02T13:11:18.802Z"
+      "updated_at": "2026-12-03T15:21:44.660Z"
     },
     {
       "key": "b43cc78e-5f35-5aec-8a4a-6b0216cc0ecc",
@@ -1403,7 +1595,7 @@
       "answer_shape": "free_text",
       "audience": "product_owner",
       "audience_declared": true,
-      "status": "open",
+      "status": "waived",
       "occurrences": [
         {
           "capability": "software-architecture",
@@ -1420,9 +1612,21 @@
           "work_item": "session:software-architecture/proj-01"
         }
       ],
+      "answer": {
+        "value": "Se procedió con derived-defaults de capacidad y disponibilidad por subdominio (core más estricto que supporting/generic), documentados en UNIT-04/UNIT-06, sin SLA comprometido con el negocio.",
+        "answered_by": "operator",
+        "answered_at": "2026-12-03T15:21:46.091Z",
+        "contradicts_assumption": false
+      },
       "kind": "assumption",
+      "resolved_by": "operator",
+      "impact": {
+        "stale_steps": [],
+        "stale_artifacts": [],
+        "resolved_at": "2026-12-03T15:21:46.091Z"
+      },
       "created_at": "2026-12-02T13:11:18.802Z",
-      "updated_at": "2026-12-02T13:11:18.802Z"
+      "updated_at": "2026-12-03T15:21:46.091Z"
     },
     {
       "key": "289a868f-7c14-50ad-9c17-11650ca665c6",
@@ -1438,7 +1642,7 @@
       "answer_shape": "free_text",
       "audience": "internal",
       "audience_declared": true,
-      "status": "open",
+      "status": "waived",
       "occurrences": [
         {
           "capability": "software-architecture",
@@ -1454,9 +1658,21 @@
           "work_item": "session:software-architecture/proj-01"
         }
       ],
+      "answer": {
+        "value": "Se procedió con sanitize-html como pipeline obligatorio de guardado (KPI-01) y la sincronización whitelist/editor como responsabilidad de la fase de implementación, con pruebas de regresión de formato.",
+        "answered_by": "operator",
+        "answered_at": "2026-12-03T15:21:50.543Z",
+        "contradicts_assumption": false
+      },
       "kind": "assumption",
+      "resolved_by": "operator",
+      "impact": {
+        "stale_steps": [],
+        "stale_artifacts": [],
+        "resolved_at": "2026-12-03T15:21:50.543Z"
+      },
       "created_at": "2026-12-02T13:11:18.802Z",
-      "updated_at": "2026-12-02T13:11:18.802Z"
+      "updated_at": "2026-12-03T15:21:50.543Z"
     },
     {
       "key": "e7774919-df03-50cf-b06d-cacac0554432",
@@ -1482,7 +1698,7 @@
       ],
       "audience": "internal",
       "audience_declared": true,
-      "status": "open",
+      "status": "answered",
       "occurrences": [
         {
           "capability": "code-development",
@@ -1499,9 +1715,41 @@
           "work_item": "session:code-development/proj-01-slice-01-infra-backend-base"
         }
       ],
+      "answer": {
+        "value": "backend/ y frontend/ en la raíz del proyecto (convención DTR/validation-tools.md)",
+        "answered_by": "operator",
+        "answered_at": "2026-12-03T14:59:17.177Z",
+        "contradicts_assumption": true
+      },
       "kind": "question",
+      "resolved_by": "operator",
+      "impact": {
+        "stale_steps": [
+          {
+            "capability": "code-development",
+            "session": "proj-01-slice-01-infra-backend-base",
+            "step_id": "researching-code-design"
+          },
+          {
+            "capability": "code-development",
+            "session": "proj-01-slice-01-infra-backend-base",
+            "step_id": "planning"
+          },
+          {
+            "capability": "code-development",
+            "session": "proj-01-slice-01-infra-backend-base",
+            "step_id": "implementation",
+            "resolved_at": "2026-12-03T15:29:29.715Z",
+            "resolved_by": "step re-run",
+            "content_check": "no_match"
+          }
+        ],
+        "stale_artifacts": [
+          "./artifacts/outputs/code-development/slice-01-infra-backend-base/research-output/RESEARCH-SPEC-RESEARCH-PROJECT-01-BLOG-SLICE-01-INFRA-BACKEND-BASE-20261203.md#open-questions"
+        ]
+      },
       "created_at": "2026-12-03T12:55:06.380Z",
-      "updated_at": "2026-12-03T12:55:06.380Z"
+      "updated_at": "2026-12-03T15:29:29.715Z"
     },
     {
       "key": "e268060f-f7b2-52bd-934c-1b39494be044",
@@ -1531,7 +1779,7 @@
       ],
       "audience": "architect",
       "audience_declared": true,
-      "status": "open",
+      "status": "waived",
       "occurrences": [
         {
           "capability": "code-development",
@@ -1552,19 +1800,31 @@
           "session": "proj-01-slice-01-infra-backend-base",
           "step_id": "planning",
           "run_id": "1796303689210-3ywp7z56",
-          "work_item": "session:code-development/proj-01-slice-01-infra-backend-base",
           "artifact_ref": "./artifacts/outputs/code-development/slice-01-infra-backend-base/code-task-planning/PLAN-SPEC-PLAN-PROJECT-01-BLOG-SLICE-01-INFRA-BACKEND-BASE-20261203.md#open-questions",
           "traces_to": [
             "US-08-03-BE",
             "SLICE-AC-02"
           ],
           "raised_at": "2026-12-03T13:30:14.406Z",
-          "source": "sidecar"
+          "source": "sidecar",
+          "work_item": "session:code-development/proj-01-slice-01-infra-backend-base"
         }
       ],
+      "answer": {
+        "value": "cabecera de prueba x-simulated-roles (CV-14b) con valores de roles LIT-01, fail-closed, documentada como temporal y retirable en US-01-01-BE",
+        "answered_by": "operator",
+        "answered_at": "2026-12-03T14:59:36.105Z",
+        "contradicts_assumption": false
+      },
       "kind": "question",
+      "resolved_by": "operator",
+      "impact": {
+        "stale_steps": [],
+        "stale_artifacts": [],
+        "resolved_at": "2026-12-03T14:59:36.105Z"
+      },
       "created_at": "2026-12-03T12:55:06.384Z",
-      "updated_at": "2026-12-03T13:30:14.406Z"
+      "updated_at": "2026-12-03T14:59:36.105Z"
     },
     {
       "key": "7761cc6a-5f2d-5dd1-a188-ee6b5f147c5f",
@@ -1580,7 +1840,7 @@
       "answer_shape": "boolean",
       "audience": "architect",
       "audience_declared": true,
-      "status": "open",
+      "status": "waived",
       "occurrences": [
         {
           "capability": "code-development",
@@ -1597,9 +1857,21 @@
           "work_item": "session:code-development/proj-01-slice-01-infra-backend-base"
         }
       ],
+      "answer": {
+        "value": "La autenticación simulada para Guards usa un mecanismo temporal (cabecera de prueba o stub) que se retira con US-01-01-BE",
+        "answered_by": "operator",
+        "answered_at": "2026-12-03T15:21:51.927Z",
+        "contradicts_assumption": false
+      },
       "kind": "assumption",
+      "resolved_by": "operator",
+      "impact": {
+        "stale_steps": [],
+        "stale_artifacts": [],
+        "resolved_at": "2026-12-03T15:21:51.927Z"
+      },
       "created_at": "2026-12-03T12:55:06.384Z",
-      "updated_at": "2026-12-03T12:55:06.384Z"
+      "updated_at": "2026-12-03T15:21:51.927Z"
     },
     {
       "key": "93452b0f-fa03-5912-b920-bd1c0c35eca2",
@@ -1616,7 +1888,7 @@
       "answer_shape": "free_text",
       "audience": "product_owner",
       "audience_declared": true,
-      "status": "open",
+      "status": "waived",
       "occurrences": [
         {
           "capability": "code-development",
@@ -1638,7 +1910,6 @@
           "session": "proj-01-slice-01-infra-backend-base",
           "step_id": "planning",
           "run_id": "1796303689210-3ywp7z56",
-          "work_item": "session:code-development/proj-01-slice-01-infra-backend-base",
           "artifact_ref": "./artifacts/outputs/code-development/slice-01-infra-backend-base/code-task-planning/PLAN-SPEC-PLAN-PROJECT-01-BLOG-SLICE-01-INFRA-BACKEND-BASE-20261203.md#open-questions",
           "traces_to": [
             "US-08-01-INFRA",
@@ -1646,12 +1917,25 @@
             "US-08-03-BE"
           ],
           "raised_at": "2026-12-03T13:30:14.407Z",
-          "source": "sidecar"
+          "source": "sidecar",
+          "work_item": "session:code-development/proj-01-slice-01-infra-backend-base"
         }
       ],
+      "answer": {
+        "value": "este slice define su propia cobertura de tests en test_strategy con test_case_id [derived]; los FTCs llegarán cuando se ejecute el paso upstream de quality-engineering-design",
+        "answered_by": "operator",
+        "answered_at": "2026-12-03T14:59:42.407Z",
+        "contradicts_assumption": false
+      },
       "kind": "question",
+      "resolved_by": "operator",
+      "impact": {
+        "stale_steps": [],
+        "stale_artifacts": [],
+        "resolved_at": "2026-12-03T14:59:42.407Z"
+      },
       "created_at": "2026-12-03T12:55:06.384Z",
-      "updated_at": "2026-12-03T13:30:14.407Z"
+      "updated_at": "2026-12-03T14:59:42.407Z"
     },
     {
       "key": "0dd0d5e6-22b9-522a-872f-2840ebdd5ff5",
@@ -1661,7 +1945,6 @@
       "question": "¿backend/ y frontend/ en la raíz del proyecto o bajo ./source?",
       "subject": "scope",
       "why_it_matters": "El planning y la implementación necesitan una única raíz de entrega; validation-tools.md ya fija backend/ y frontend/ como working dirs del toolchain (OQ-e7774919)",
-      "kind": "question",
       "blocking": false,
       "blocking_override": null,
       "assumption_if_unanswered": "backend/, frontend/ y seed/ se crean en la raíz del proyecto (convención DTR/validation-tools.md ya fijada); ./source queda vacío en greenfield",
@@ -1678,25 +1961,53 @@
       ],
       "audience": "architect",
       "audience_declared": true,
-      "status": "open",
+      "status": "answered",
       "occurrences": [
         {
           "capability": "code-development",
           "session": "proj-01-slice-01-infra-backend-base",
           "step_id": "planning",
           "run_id": "1796303689210-3ywp7z56",
-          "work_item": "session:code-development/proj-01-slice-01-infra-backend-base",
           "artifact_ref": "./artifacts/outputs/code-development/slice-01-infra-backend-base/code-task-planning/PLAN-SPEC-PLAN-PROJECT-01-BLOG-SLICE-01-INFRA-BACKEND-BASE-20261203.md#open-questions",
           "traces_to": [
             "US-08-01-INFRA",
             "US-08-02-BE"
           ],
           "raised_at": "2026-12-03T13:30:14.399Z",
-          "source": "sidecar"
+          "source": "sidecar",
+          "work_item": "session:code-development/proj-01-slice-01-infra-backend-base"
         }
       ],
+      "answer": {
+        "value": "En la raíz del proyecto (convención DTR/validation-tools.md)",
+        "answered_by": "operator",
+        "answered_at": "2026-12-03T14:59:23.855Z",
+        "contradicts_assumption": true
+      },
+      "kind": "question",
+      "resolved_by": "operator",
+      "impact": {
+        "stale_steps": [
+          {
+            "capability": "code-development",
+            "session": "proj-01-slice-01-infra-backend-base",
+            "step_id": "planning"
+          },
+          {
+            "capability": "code-development",
+            "session": "proj-01-slice-01-infra-backend-base",
+            "step_id": "implementation",
+            "resolved_at": "2026-12-03T15:29:29.715Z",
+            "resolved_by": "step re-run",
+            "content_check": "no_match"
+          }
+        ],
+        "stale_artifacts": [
+          "./artifacts/outputs/code-development/slice-01-infra-backend-base/code-task-planning/PLAN-SPEC-PLAN-PROJECT-01-BLOG-SLICE-01-INFRA-BACKEND-BASE-20261203.md#open-questions"
+        ]
+      },
       "created_at": "2026-12-03T13:30:14.399Z",
-      "updated_at": "2026-12-03T13:30:14.399Z"
+      "updated_at": "2026-12-03T15:29:29.715Z"
     },
     {
       "key": "b7395229-cc00-51d0-8a09-3551942c7bae",
@@ -1706,31 +2017,43 @@
       "question": "El esqueleto backend NestJS arranca sin módulos de negocio implementados (controladores/DTOs mínimos por módulo, sin lógica)",
       "subject": "scope",
       "why_it_matters": "Si el esqueleto requiere lógica de negocio, el stack no levanta o los Guards no son verificables (US-08-02-BE)",
-      "kind": "assumption",
       "blocking": false,
       "blocking_override": null,
       "assumption_if_unanswered": "El esqueleto backend NestJS arranca sin módulos de negocio implementados (controladores/DTOs mínimos por módulo, sin lógica)",
       "answer_shape": "free_text",
       "audience": "internal",
       "audience_declared": true,
-      "status": "open",
+      "status": "waived",
       "occurrences": [
         {
           "capability": "code-development",
           "session": "proj-01-slice-01-infra-backend-base",
           "step_id": "planning",
           "run_id": "1796303689210-3ywp7z56",
-          "work_item": "session:code-development/proj-01-slice-01-infra-backend-base",
           "artifact_ref": "./artifacts/outputs/code-development/slice-01-infra-backend-base/code-task-planning/PLAN-SPEC-PLAN-PROJECT-01-BLOG-SLICE-01-INFRA-BACKEND-BASE-20261203.md#open-questions",
           "traces_to": [
             "US-08-02-BE"
           ],
           "raised_at": "2026-12-03T13:30:14.407Z",
-          "source": "sidecar"
+          "source": "sidecar",
+          "work_item": "session:code-development/proj-01-slice-01-infra-backend-base"
         }
       ],
+      "answer": {
+        "value": "El esqueleto backend NestJS arranca sin módulos de negocio implementados (controladores/DTOs mínimos por módulo, sin lógica)",
+        "answered_by": "operator",
+        "answered_at": "2026-12-03T15:21:52.848Z",
+        "contradicts_assumption": false
+      },
+      "kind": "assumption",
+      "resolved_by": "operator",
+      "impact": {
+        "stale_steps": [],
+        "stale_artifacts": [],
+        "resolved_at": "2026-12-03T15:21:52.848Z"
+      },
       "created_at": "2026-12-03T13:30:14.407Z",
-      "updated_at": "2026-12-03T13:30:14.407Z"
+      "updated_at": "2026-12-03T15:21:52.848Z"
     },
     {
       "key": "70a5a740-52b9-5203-bc80-808de628ebc1",
@@ -1740,31 +2063,43 @@
       "question": "La autenticación simulada para Guards usa la cabecera de prueba x-simulated-roles (CV-14b), retirable en US-01-01-BE",
       "subject": "security",
       "why_it_matters": "Los tests de Guards se reescriben en US-01-01-BE si el mecanismo difiere (US-08-03-BE, SLICE-AC-02)",
-      "kind": "assumption",
       "blocking": false,
       "blocking_override": null,
       "assumption_if_unanswered": "La autenticación simulada para Guards usa la cabecera de prueba x-simulated-roles (CV-14b), retirable en US-01-01-BE",
       "answer_shape": "free_text",
       "audience": "architect",
       "audience_declared": true,
-      "status": "open",
+      "status": "waived",
       "occurrences": [
         {
           "capability": "code-development",
           "session": "proj-01-slice-01-infra-backend-base",
           "step_id": "planning",
           "run_id": "1796303689210-3ywp7z56",
-          "work_item": "session:code-development/proj-01-slice-01-infra-backend-base",
           "artifact_ref": "./artifacts/outputs/code-development/slice-01-infra-backend-base/code-task-planning/PLAN-SPEC-PLAN-PROJECT-01-BLOG-SLICE-01-INFRA-BACKEND-BASE-20261203.md#open-questions",
           "traces_to": [
             "US-08-03-BE"
           ],
           "raised_at": "2026-12-03T13:30:14.407Z",
-          "source": "sidecar"
+          "source": "sidecar",
+          "work_item": "session:code-development/proj-01-slice-01-infra-backend-base"
         }
       ],
+      "answer": {
+        "value": "La autenticación simulada para Guards usa la cabecera de prueba x-simulated-roles (CV-14b), retirable en US-01-01-BE",
+        "answered_by": "operator",
+        "answered_at": "2026-12-03T15:21:53.704Z",
+        "contradicts_assumption": false
+      },
+      "kind": "assumption",
+      "resolved_by": "operator",
+      "impact": {
+        "stale_steps": [],
+        "stale_artifacts": [],
+        "resolved_at": "2026-12-03T15:21:53.704Z"
+      },
       "created_at": "2026-12-03T13:30:14.407Z",
-      "updated_at": "2026-12-03T13:30:14.407Z"
+      "updated_at": "2026-12-03T15:21:53.704Z"
     },
     {
       "key": "e1c12ddb-42cd-591b-8e21-386341575f03",
@@ -1774,31 +2109,43 @@
       "question": "El esqueleto frontend Next.js es una app App Router mínima que responde en el puerto expuesto por compose",
       "subject": "scope",
       "why_it_matters": "KPI-03 falla si el frontend no arranca (US-08-01-INFRA)",
-      "kind": "assumption",
       "blocking": false,
       "blocking_override": null,
       "assumption_if_unanswered": "El esqueleto frontend Next.js es una app App Router mínima que responde en el puerto expuesto por compose",
       "answer_shape": "free_text",
       "audience": "internal",
       "audience_declared": true,
-      "status": "open",
+      "status": "waived",
       "occurrences": [
         {
           "capability": "code-development",
           "session": "proj-01-slice-01-infra-backend-base",
           "step_id": "planning",
           "run_id": "1796303689210-3ywp7z56",
-          "work_item": "session:code-development/proj-01-slice-01-infra-backend-base",
           "artifact_ref": "./artifacts/outputs/code-development/slice-01-infra-backend-base/code-task-planning/PLAN-SPEC-PLAN-PROJECT-01-BLOG-SLICE-01-INFRA-BACKEND-BASE-20261203.md#open-questions",
           "traces_to": [
             "US-08-01-INFRA"
           ],
           "raised_at": "2026-12-03T13:30:14.407Z",
-          "source": "sidecar"
+          "source": "sidecar",
+          "work_item": "session:code-development/proj-01-slice-01-infra-backend-base"
         }
       ],
+      "answer": {
+        "value": "El esqueleto frontend Next.js es una app App Router mínima que responde en el puerto expuesto por compose",
+        "answered_by": "operator",
+        "answered_at": "2026-12-03T15:21:54.594Z",
+        "contradicts_assumption": false
+      },
+      "kind": "assumption",
+      "resolved_by": "operator",
+      "impact": {
+        "stale_steps": [],
+        "stale_artifacts": [],
+        "resolved_at": "2026-12-03T15:21:54.594Z"
+      },
       "created_at": "2026-12-03T13:30:14.407Z",
-      "updated_at": "2026-12-03T13:30:14.407Z"
+      "updated_at": "2026-12-03T15:21:54.594Z"
     },
     {
       "key": "70b54099-32f2-57bf-b8a8-599d5fff5ffb",
@@ -1808,31 +2155,43 @@
       "question": "El contenedor seed ejecuta un script idempotente mínimo (conexión al store y salida limpia); la creación del admin es US-01-03-BE",
       "subject": "scope",
       "why_it_matters": "El AC-02 de idempotencia se verifica con el esqueleto, no con datos reales (US-08-01-INFRA)",
-      "kind": "assumption",
       "blocking": false,
       "blocking_override": null,
       "assumption_if_unanswered": "El contenedor seed ejecuta un script idempotente mínimo (conexión al store y salida limpia); la creación del admin es US-01-03-BE",
       "answer_shape": "free_text",
       "audience": "internal",
       "audience_declared": true,
-      "status": "open",
+      "status": "waived",
       "occurrences": [
         {
           "capability": "code-development",
           "session": "proj-01-slice-01-infra-backend-base",
           "step_id": "planning",
           "run_id": "1796303689210-3ywp7z56",
-          "work_item": "session:code-development/proj-01-slice-01-infra-backend-base",
           "artifact_ref": "./artifacts/outputs/code-development/slice-01-infra-backend-base/code-task-planning/PLAN-SPEC-PLAN-PROJECT-01-BLOG-SLICE-01-INFRA-BACKEND-BASE-20261203.md#open-questions",
           "traces_to": [
             "US-08-01-INFRA"
           ],
           "raised_at": "2026-12-03T13:30:14.407Z",
-          "source": "sidecar"
+          "source": "sidecar",
+          "work_item": "session:code-development/proj-01-slice-01-infra-backend-base"
         }
       ],
+      "answer": {
+        "value": "El contenedor seed ejecuta un script idempotente mínimo (conexión al store y salida limpia); la creación del admin es US-01-03-BE",
+        "answered_by": "operator",
+        "answered_at": "2026-12-03T15:21:55.468Z",
+        "contradicts_assumption": false
+      },
+      "kind": "assumption",
+      "resolved_by": "operator",
+      "impact": {
+        "stale_steps": [],
+        "stale_artifacts": [],
+        "resolved_at": "2026-12-03T15:21:55.468Z"
+      },
       "created_at": "2026-12-03T13:30:14.407Z",
-      "updated_at": "2026-12-03T13:30:14.407Z"
+      "updated_at": "2026-12-03T15:21:55.468Z"
     },
     {
       "key": "fb8cb84f-f4a2-5a1d-afd0-801602ace02f",
@@ -1842,32 +2201,43 @@
       "question": "Los healthchecks de compose son suficientes para NFR-03 en despliegue local (sin réplicas ni orquestador)",
       "subject": "availability",
       "why_it_matters": "Disponibilidad limitada al entorno local; aceptado por OQ-6fe32970 (NFR-03)",
-      "kind": "assumption",
       "blocking": false,
       "blocking_override": null,
       "assumption_if_unanswered": "Los healthchecks de compose son suficientes para NFR-03 en despliegue local (sin réplicas ni orquestador)",
       "answer_shape": "free_text",
       "audience": "architect",
       "audience_declared": true,
-      "status": "open",
-      "possible_restatement_of": "6fe32970-87cf-56b3-b5a6-87fedb252c35",
+      "status": "waived",
       "occurrences": [
         {
           "capability": "code-development",
           "session": "proj-01-slice-01-infra-backend-base",
           "step_id": "planning",
           "run_id": "1796303689210-3ywp7z56",
-          "work_item": "session:code-development/proj-01-slice-01-infra-backend-base",
           "artifact_ref": "./artifacts/outputs/code-development/slice-01-infra-backend-base/code-task-planning/PLAN-SPEC-PLAN-PROJECT-01-BLOG-SLICE-01-INFRA-BACKEND-BASE-20261203.md#open-questions",
           "traces_to": [
             "NFR-03"
           ],
           "raised_at": "2026-12-03T13:30:14.407Z",
-          "source": "sidecar"
+          "source": "sidecar",
+          "work_item": "session:code-development/proj-01-slice-01-infra-backend-base"
         }
       ],
+      "answer": {
+        "value": "Los healthchecks de compose son suficientes para NFR-03 en despliegue local (sin réplicas ni orquestador)",
+        "answered_by": "operator",
+        "answered_at": "2026-12-03T15:21:57.512Z",
+        "contradicts_assumption": false
+      },
+      "kind": "assumption",
+      "resolved_by": "operator",
+      "impact": {
+        "stale_steps": [],
+        "stale_artifacts": [],
+        "resolved_at": "2026-12-03T15:21:57.512Z"
+      },
       "created_at": "2026-12-03T13:30:14.407Z",
-      "updated_at": "2026-12-03T13:30:14.407Z"
+      "updated_at": "2026-12-03T15:21:57.512Z"
     },
     {
       "key": "832db930-470f-5e45-bc16-3ce81641c857",
@@ -1877,31 +2247,147 @@
       "question": "El volumen /images se crea en este slice aunque la subida de imágenes sea US-07-01-BE (LIT-10 define la ruta)",
       "subject": "infrastructure",
       "why_it_matters": "El volumen queda sin uso hasta US-07-01-BE; requisito de ADR-010 (C-VOL) para US-08-01-INFRA",
-      "kind": "assumption",
       "blocking": false,
       "blocking_override": null,
       "assumption_if_unanswered": "El volumen /images se crea en este slice aunque la subida de imágenes sea US-07-01-BE (LIT-10 define la ruta)",
       "answer_shape": "free_text",
       "audience": "architect",
       "audience_declared": true,
-      "status": "open",
+      "status": "waived",
       "occurrences": [
         {
           "capability": "code-development",
           "session": "proj-01-slice-01-infra-backend-base",
           "step_id": "planning",
           "run_id": "1796303689210-3ywp7z56",
-          "work_item": "session:code-development/proj-01-slice-01-infra-backend-base",
           "artifact_ref": "./artifacts/outputs/code-development/slice-01-infra-backend-base/code-task-planning/PLAN-SPEC-PLAN-PROJECT-01-BLOG-SLICE-01-INFRA-BACKEND-BASE-20261203.md#open-questions",
           "traces_to": [
             "US-08-01-INFRA"
           ],
           "raised_at": "2026-12-03T13:30:14.408Z",
-          "source": "sidecar"
+          "source": "sidecar",
+          "work_item": "session:code-development/proj-01-slice-01-infra-backend-base"
         }
       ],
+      "answer": {
+        "value": "El volumen /images se crea en este slice aunque la subida de imágenes sea US-07-01-BE (LIT-10 define la ruta)",
+        "answered_by": "operator",
+        "answered_at": "2026-12-03T15:22:00.332Z",
+        "contradicts_assumption": false
+      },
+      "kind": "assumption",
+      "resolved_by": "operator",
+      "impact": {
+        "stale_steps": [],
+        "stale_artifacts": [],
+        "resolved_at": "2026-12-03T15:22:00.332Z"
+      },
       "created_at": "2026-12-03T13:30:14.408Z",
-      "updated_at": "2026-12-03T13:30:14.408Z"
+      "updated_at": "2026-12-03T15:22:00.332Z"
+    },
+    {
+      "key": "61994a2f-2fc2-59d0-a908-ffa9b3c83a28",
+      "local_ids": [
+        "PI-ENV-01"
+      ],
+      "question": "El entorno de ejecución no puede levantar el daemon Docker (Docker Desktop exige sign-in organizativo vía registry.json, org banexus): ¿en qué entorno se ejecutará el smoke compose (US-08-01-AC-01, KPI-03) para validar los 4 servicios running?",
+      "subject": "Verificación e2e del stack dockerizado (compose smoke)",
+      "why_it_matters": "FAC-01 y FAC-12 (KPI-03, LIT-18) quedan verificados solo sintácticamente (docker compose config OK); la validación real de 4 servicios running requiere un daemon Docker accesible — el código está listo en scripts/compose-smoke.sh",
+      "blocking": false,
+      "blocking_override": null,
+      "assumption_if_unanswered": "El código compose se entrega validado sintácticamente (docker compose config OK, 4 servicios CV-03); la verificación de arranque real se ejecutará en un entorno con Docker Desktop con sesión iniciada",
+      "answer_shape": "free_text",
+      "audience": "internal",
+      "audience_declared": true,
+      "status": "waived",
+      "occurrences": [
+        {
+          "capability": "code-development",
+          "session": "proj-01-slice-01-infra-backend-base",
+          "step_id": "implementation",
+          "run_id": "1796305430983-8f8utwme",
+          "artifact_ref": "./artifacts/outputs/code-development/slice-01-infra-backend-base/implementation/IMPL-STATE-proj-01-slice-01-infra-backend-base.md#blockers",
+          "traces_to": [
+            "US-08-01-INFRA"
+          ],
+          "raised_at": "2026-12-03T14:37:21.088Z",
+          "source": "sidecar",
+          "retracted_at": "2026-12-03T15:29:29.564Z",
+          "work_item": "session:code-development/proj-01-slice-01-infra-backend-base"
+        }
+      ],
+      "answer": {
+        "value": "El código compose se entrega validado sintácticamente (docker compose config OK, 4 servicios CV-03); la verificación de arranque real se ejecutará en un entorno con Docker Desktop con sesión iniciada",
+        "answered_by": "operator",
+        "answered_at": "2026-12-03T15:14:16.374Z",
+        "contradicts_assumption": false
+      },
+      "producer_guidance": {
+        "at": "2026-12-03T15:12:25.601Z",
+        "context": "<what it means here>",
+        "action_rationale": "<why, in one or two sentences>",
+        "downstream_impact": "<named artifacts and what changes>",
+        "recommended_answer": "<the answer, or the correction for correct_assumption — omit unless you found it>",
+        "citation": "<file#section — required whenever recommended_answer is present>",
+        "how_to_ask": "<ready-to-send phrasing>",
+        "merge_into_key": "<required for merge_into, omitted otherwise>"
+      },
+      "kind": "question",
+      "resolved_by": "operator",
+      "impact": {
+        "stale_steps": [],
+        "stale_artifacts": [],
+        "resolved_at": "2026-12-03T15:14:16.374Z"
+      },
+      "created_at": "2026-12-03T14:37:21.088Z",
+      "updated_at": "2026-12-03T15:29:29.564Z"
+    },
+    {
+      "key": "c7d32874-c401-54cb-81c4-5dfc130f466c",
+      "local_ids": [
+        "PI-RV-01"
+      ],
+      "question": "¿Las entradas `backend/` y `frontend/` en `.gitignore:2-3` (\"entradas originales preservadas\") deben eliminarse para versionar el código entregado, o hay una razón para mantenerlo fuera del control de versiones?",
+      "subject": "Versionado del código de entrega (backend/, frontend/) excluido por .gitignore preexistente",
+      "why_it_matters": "Sostiene B-01 (BLOCKING) y la trazabilidad de US-08-01/CV-04: sin commitear backend/ y frontend/, ningún clon puede ejecutar los 27 tests en verde ni reconstruir el stack; el PR de este slice no contendría los entregables",
+      "blocking": false,
+      "blocking_override": null,
+      "assumption_if_unanswered": "Se procedió marcándolo BLOCKING: el código de entrega debe commitearse; la reparación elimina esas dos líneas y añade backend/ + frontend/ (sin node_modules/dist) al commit",
+      "answer_shape": "boolean",
+      "audience": "client",
+      "audience_declared": true,
+      "status": "waived",
+      "occurrences": [
+        {
+          "capability": "code-development",
+          "session": "proj-01-slice-01-infra-backend-base",
+          "step_id": "code-review",
+          "run_id": "1796313502280-bto9ms31",
+          "artifact_ref": "./artifacts/outputs/code-development/slice-01-infra-backend-base/code-review-output/REVIEW-SPEC-proj-01-slice-01-infra-backend-base.md#open-questions",
+          "traces_to": [
+            "EPIC-08"
+          ],
+          "raised_at": "2026-12-03T16:10:47.882Z",
+          "source": "sidecar",
+          "work_item": "session:code-development/proj-01-slice-01-infra-backend-base"
+        }
+      ],
+      "answer": {
+        "value": "Se procedió marcándolo BLOCKING: el código de entrega debe commitearse; la reparación elimina esas dos líneas y añade backend/ + frontend/ (sin node_modules/dist) al commit",
+        "answered_by": "operator",
+        "answered_at": "2026-12-03T16:57:56.029Z",
+        "note": "Accepted when the work it belonged to finished.",
+        "contradicts_assumption": false
+      },
+      "kind": "question",
+      "resolved_by": "session_end",
+      "impact": {
+        "stale_steps": [],
+        "stale_artifacts": [],
+        "resolved_at": "2026-12-03T16:57:56.029Z"
+      },
+      "created_at": "2026-12-03T16:10:47.882Z",
+      "updated_at": "2026-12-03T16:57:56.029Z"
     }
   ],
   "aliases": {}

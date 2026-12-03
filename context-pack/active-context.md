@@ -1,43 +1,33 @@
 # Active Context — proj-01
 
 ## session
-- skill: planning-code-tasks
-- session_id: PLAN-PROJECT-01-BLOG-SLICE-01-INFRA-BACKEND-BASE-20261203
-- mode: BUILD, version 1.0.0
+- skill: implementing-code
+- session_id: proj-01-slice-01-infra-backend-base
+- mode: STANDARD (BUILD), execution_contract_mode: PLAN
 - scope: FULL_SDLC, tdad_mode: true
-- status: COMPLETED — PLAN-SPEC + PLAN-AUDIT (2 planning-docs)
+- status: COMPLETED_WITH_WARNINGS — 3 fases implementadas y verificadas
 
 ## scope
 - feature_id: slice-01-infra-backend-base (primer slice, greenfield)
-- scope binding: SOLO EPIC-08 — US-08-01-INFRA, US-08-02-BE, US-08-03-BE (custom_message)
-- orden vinculante: US-08-01-INFRA -> US-08-02-BE -> US-08-03-BE
+- scope binding: SOLO EPIC-08 — US-08-01-INFRA, US-08-02-BE, US-08-03-BE
+- delivery root: backend/, frontend/, seed/ en la raíz del proyecto (PI-01 fallback, OQ-0dd0d5e6); ./source vacío
 
-## planning result
-- 3 fases (1:1 con stories), 40 files_to_create + 2 files_to_modify, 37 canonical_values
-- tdad_mode: true — secuencias RED-GREEN-REFACTOR explícitas por fase
-- plan_status: CONDITIONAL (2 pending inputs MEDIUM con fallback determinista; 0 blockers)
-- quality_score: 100 (V01..V21 PASS con evidencia ejecutada; V22 n/a)
-- mecanismo de auth simulada fijado: cabecera x-simulated-roles (CV-14b), retirable en US-01-01-BE
-- entregables por fase: phase_1 stack dockerizado (compose 4 servicios + Dockerfiles + esqueletos seed/frontend), phase_2 (esqueleto NestJS 7 módulos LIT-19 + /api/v1 + Mongoose), phase_3 (RolesGuard + ValidationPipe + helmet + filtro RFC 7807 con auth simulada)
-
-## decisions
-- backend/ + frontend/ + seed/ en la raíz del proyecto (PI-01 fallback, convención DTR/validation-tools.md) — OQ-e7774919
-- autenticación simulada = cabecera x-simulated-roles (CV-14b), fail-closed, retirable en US-01-01-BE — OQ-e268060f
-- docker-compose.yml + .env.example en raíz del proyecto (excepción documentada ADR-010/UNIT-05)
-- decisiones OQ aplicadas y citadas: OQ-a82971d8, OQ-6834c10c, OQ-a6f5efd6, OQ-6fe32970, OQ-1cec3fae, OQ-5fa313b6, OQ-9b249921
+## implementation result
+- phase_1 (US-08-01-INFRA): docker-compose.yml (4 servicios CV-03, volúmenes mongo-data + /images), .env.example, Dockerfiles backend/seed/frontend, esqueleto Next.js 16.4.6, seed idempotente (3/3 tests), compose-smoke.sh — COMPLETED_WITH_WARNINGS (smoke BLOCKED-ENV)
+- phase_2 (US-08-02-BE): esqueleto NestJS 12.6.3 ESM, 7 módulos LIT-19 sin ciclos, /api/v1, Mongoose lazyConnection, filtro RFC 7807 en español — COMPLETED (6/6 tests)
+- phase_3 (US-08-03-BE): RolesGuard global fail-closed + @Roles (jerarquía CV-02), ValidationPipe global CV-08, helmet 8.3.0, endpoint temporal /api/v1/auth/verify (retirable en US-01-01-BE) — COMPLETED (24/24 tests)
 
 ## decisions log
-| date | decision | rationale |
-|------|----------|-----------|
-| 2026-12-03 | 3 fases 1:1 con stories | research implementation_sequencing; sin triggers de split (≤17 files, M, 1 BC) |
-| 2026-12-03 | tdad_mode true | RED-GREEN-REFACTOR explícito por archivo con tests |
-| 2026-12-03 | x-simulated-roles como mecanismo de auth simulada | ASM-02/PI-02 fallback determinista, fail-closed, retirable |
-| 2026-12-03 | seed/ como tercer directorio de entrega | research file_specifications define seed/Dockerfile+package.json+src/index propios |
+- NestJS 12 es ESM-only → Jest en modo ESM (--experimental-vm-modules) y e2e vía NestFactory directo (@nestjs/testing no cargable desde Jest CJS)
+- Mongoose lazyConnection: true — el API arranca aunque la BD no responda (US-08-02-AC-02); error gestionado en filtro global
+- class-transformer ^0.5.1 y nestjs-pino ^5.3.2: literales del plan (0.15.1/10.x) inexistentes en npm (D-AUTO-01/02)
+- tsconfig raíz module ES2022 (tests con import.meta) + tsconfig.build CommonJS (runtime CJS)
 
-## blockers
-- ninguno bloqueante; PI-01/PI-02 con fallback determinista; IG-01 (sin FTCs upstream) registrado
+## open items
+- compose smoke (US-08-01-AC-01, KPI-03): BLOCKED-ENV — Docker Desktop exige sign-in organizativo (registry.json); re-ejecutar scripts/compose-smoke.sh con sesión iniciada
+- Autenticación simulada x-simulated-roles (CV-14b): retirar en US-01-01-BE junto con verification.controller.ts
+- Dependencias diferidas (NO instaladas): @nestjs/jwt, @nestjs/passport, passport-jwt, argon2, sanitize-html, multer
 
-## key artifacts
-- artifacts/outputs/code-development/slice-01-infra-backend-base/code-task-planning/PLAN-SPEC-PLAN-PROJECT-01-BLOG-SLICE-01-INFRA-BACKEND-BASE-20261203.md
-- artifacts/outputs/code-development/slice-01-infra-backend-base/code-task-planning/PLAN-AUDIT-PLAN-PROJECT-01-BLOG-SLICE-01-INFRA-BACKEND-BASE-20261203.md
-- artifacts/outputs/code-development/slice-01-infra-backend-base/research-output/RESEARCH-SPEC-RESEARCH-PROJECT-01-BLOG-SLICE-01-INFRA-BACKEND-BASE-20261203.md
+## next session
+- Siguiente slice: US-01-01-BE (JWT real) reescribirá los tests de Guards (PRISK-01)
+- Re-ejecutar compose smoke cuando Docker esté disponible
