@@ -73,6 +73,10 @@ output_contract:
 | phase_2 | backend/jest.config.js | create | completed | N/A |
 | phase_2 | backend/eslint.config.js | create | completed | N/A |
 | phase_2 | backend/package-lock.json | create | completed | N/A |
+| phase_2 | backend/src/mongoose.config.ts (lazyConnection fix) | modify | completed | backend/test/db-down.e2e-spec.ts |
+| phase_2 | backend/test/db-down.e2e-spec.ts (NestFactory rewrite, ESM) | modify | completed | backend/test/db-down.e2e-spec.ts |
+| phase_2 | backend/jest.config.js (ESM preset) | modify | completed | N/A |
+| phase_2 | backend/@types/express (devDep) | modify | completed | N/A |
 
 ## repair_log
 | iteration | phase | feedback | files_modified |
@@ -113,6 +117,8 @@ output_contract:
 | npx jest --ci --passWithNoTests | seed/ | 0 | PASS 3/0/0 | idempotencia US-08-01-AC-02, CV-15/16 |
 | npx tsc --noEmit | frontend/ | 0 | PASS | CV-13 |
 | scripts/compose-smoke.sh | raíz | 1 | BLOCKED-ENV | Docker daemon exige sign-in org (registry.json); re-ejecutar cuando haya sesión |
+| npx tsc --noEmit | backend/ | 0 | PASS | CV-13 |
+| npx jest --ci --passWithNoTests (ESM) | backend/ | 0 | PASS 6/0/0 | modules-structure 4 + db-down 2 (US-08-02-AC-01/02) |
 
 ## execution_log
 | phase | timestamp | entry |
