@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updated_at": "2026-12-03T16:57:56.029Z",
+  "updated_at": "2026-12-04T13:29:44.752Z",
   "project_id": "path:default",
   "questions": [
     {
@@ -2388,6 +2388,294 @@
       },
       "created_at": "2026-12-03T16:10:47.882Z",
       "updated_at": "2026-12-03T16:57:56.029Z"
+    },
+    {
+      "key": "961cc845-e712-5091-ab5f-b4a8e41a607d",
+      "local_ids": [
+        "EG-01"
+      ],
+      "question": "El PRD/ADR-007 no especifica la duración (TTL) de access_token y refresh_token ni la política de rotación del refresh token",
+      "subject": "authentication",
+      "why_it_matters": "US-01-01-BE no puede fijar la configuración de cookies ni la caducidad de sesión sin estos valores; el plan heredaría valores no decididos (FR-01, LIT-20)",
+      "blocking": false,
+      "blocking_override": null,
+      "assumption_if_unanswered": "el plan fija TTLs razonables (access corto, refresh largo) y los documenta; el spec no los inventa",
+      "answer_shape": "free_text",
+      "audience": "architect",
+      "audience_declared": true,
+      "status": "waived",
+      "occurrences": [
+        {
+          "capability": "code-development",
+          "session": "proj-01-slice-02-auth-backend",
+          "step_id": "researching-code-design",
+          "run_id": "1796320944415-atwuh170",
+          "artifact_ref": "./artifacts/outputs/code-development/slice-02-auth-backend/research-output/RESEARCH-SPEC-proj-01-slice-02-auth-backend.md#open-questions",
+          "traces_to": [
+            "FR-01",
+            "US-01-01-BE"
+          ],
+          "raised_at": "2026-12-03T18:28:51.200Z",
+          "source": "sidecar",
+          "work_item": "session:code-development/proj-01-slice-02-auth-backend"
+        }
+      ],
+      "answer": {
+        "value": "el plan fija TTLs razonables (access corto, refresh largo) y los documenta; el spec no los inventa",
+        "answered_by": "operator",
+        "answered_at": "2026-12-04T13:29:44.751Z",
+        "note": "Accepted when the work it belonged to finished.",
+        "contradicts_assumption": false
+      },
+      "kind": "question",
+      "resolved_by": "session_end",
+      "impact": {
+        "stale_steps": [],
+        "stale_artifacts": [],
+        "resolved_at": "2026-12-04T13:29:44.751Z"
+      },
+      "created_at": "2026-12-03T18:28:51.200Z",
+      "updated_at": "2026-12-04T13:29:44.751Z"
+    },
+    {
+      "key": "f0929ab0-1d6f-5043-9e5d-d0e0bfcc91b5",
+      "local_ids": [
+        "EG-02"
+      ],
+      "question": "El PRD no define el contrato exacto de logout/refresh (métodos HTTP, códigos de estado); SVC-01 api_contract solo los nombra (login, logout, refresh)",
+      "subject": "api_contract",
+      "why_it_matters": "el contrato REST de /api/v1/auth/logout y /api/v1/auth/refresh queda sin especificar; el plan debe definirlo conforme a ADR-006 sin desviarse del api_contract de SVC-01",
+      "blocking": false,
+      "blocking_override": null,
+      "assumption_if_unanswered": "el plan define POST /api/v1/auth/logout y POST /api/v1/auth/refresh conforme a ADR-006 y al api_contract de SVC-01",
+      "answer_shape": "free_text",
+      "audience": "architect",
+      "audience_declared": true,
+      "status": "waived",
+      "occurrences": [
+        {
+          "capability": "code-development",
+          "session": "proj-01-slice-02-auth-backend",
+          "step_id": "researching-code-design",
+          "run_id": "1796320944415-atwuh170",
+          "artifact_ref": "./artifacts/outputs/code-development/slice-02-auth-backend/research-output/RESEARCH-SPEC-proj-01-slice-02-auth-backend.md#open-questions",
+          "traces_to": [
+            "FR-01",
+            "US-01-01-BE"
+          ],
+          "raised_at": "2026-12-03T18:28:51.202Z",
+          "source": "sidecar",
+          "work_item": "session:code-development/proj-01-slice-02-auth-backend"
+        }
+      ],
+      "answer": {
+        "value": "el plan define POST /api/v1/auth/logout y POST /api/v1/auth/refresh conforme a ADR-006 y al api_contract de SVC-01",
+        "answered_by": "operator",
+        "answered_at": "2026-12-04T13:29:44.751Z",
+        "note": "Accepted when the work it belonged to finished.",
+        "contradicts_assumption": false
+      },
+      "kind": "question",
+      "resolved_by": "session_end",
+      "impact": {
+        "stale_steps": [],
+        "stale_artifacts": [],
+        "resolved_at": "2026-12-04T13:29:44.751Z"
+      },
+      "created_at": "2026-12-03T18:28:51.202Z",
+      "updated_at": "2026-12-04T13:29:44.751Z"
+    },
+    {
+      "key": "8a327a15-6989-5170-8369-0af29f568424",
+      "local_ids": [
+        "EG-03"
+      ],
+      "question": "El job seed necesita argon2 como dependencia propia en seed/package.json (contenedor independiente del backend); ADR-007 no lo declara explícitamente para el job",
+      "subject": "dependencies",
+      "why_it_matters": "sin argon2 en el contenedor seed, US-01-03-BE no puede hashear la contraseña del admin semilla (FR-04, LIT-06)",
+      "blocking": false,
+      "blocking_override": null,
+      "assumption_if_unanswered": "El job seed necesita argon2 como dependencia propia en seed/package.json (contenedor independiente del backend); ADR-007 no lo declara explícitamente para el job",
+      "answer_shape": "free_text",
+      "audience": "architect",
+      "audience_declared": true,
+      "status": "waived",
+      "occurrences": [
+        {
+          "capability": "code-development",
+          "session": "proj-01-slice-02-auth-backend",
+          "step_id": "researching-code-design",
+          "run_id": "1796320944415-atwuh170",
+          "artifact_ref": "./artifacts/outputs/code-development/slice-02-auth-backend/research-output/RESEARCH-SPEC-proj-01-slice-02-auth-backend.md#open-questions",
+          "traces_to": [
+            "FR-04",
+            "US-01-03-BE"
+          ],
+          "raised_at": "2026-12-03T18:28:51.202Z",
+          "source": "sidecar",
+          "work_item": "session:code-development/proj-01-slice-02-auth-backend"
+        }
+      ],
+      "answer": {
+        "value": "El job seed necesita argon2 como dependencia propia en seed/package.json (contenedor independiente del backend); ADR-007 no lo declara explícitamente para el job",
+        "answered_by": "operator",
+        "answered_at": "2026-12-04T13:29:44.751Z",
+        "note": "Accepted when the work it belonged to finished.",
+        "contradicts_assumption": false
+      },
+      "kind": "assumption",
+      "resolved_by": "session_end",
+      "impact": {
+        "stale_steps": [],
+        "stale_artifacts": [],
+        "resolved_at": "2026-12-04T13:29:44.751Z"
+      },
+      "created_at": "2026-12-03T18:28:51.202Z",
+      "updated_at": "2026-12-04T13:29:44.751Z"
+    },
+    {
+      "key": "9abd9ad1-44e8-5bf0-95c7-7be7a9461ad6",
+      "local_ids": [
+        "AV-01"
+      ],
+      "question": "Las versiones @nestjs/jwt 12.0.5, @nestjs/passport 12.0.2, passport-jwt 4.0.1 y argon2 0.45.2 citadas en ADR-007 están disponibles en npm y son compatibles con NestJS 12.6.3 ESM",
+      "subject": "dependencies",
+      "why_it_matters": "la instalación con versiones fijadas (custom_message) fallaría o introduciría incompatibilidades ESM en los tests (AGENTS.md)",
+      "blocking": false,
+      "blocking_override": null,
+      "assumption_if_unanswered": "Las versiones @nestjs/jwt 12.0.5, @nestjs/passport 12.0.2, passport-jwt 4.0.1 y argon2 0.45.2 citadas en ADR-007 están disponibles en npm y son compatibles con NestJS 12.6.3 ESM",
+      "answer_shape": "free_text",
+      "audience": "architect",
+      "audience_declared": true,
+      "status": "waived",
+      "occurrences": [
+        {
+          "capability": "code-development",
+          "session": "proj-01-slice-02-auth-backend",
+          "step_id": "researching-code-design",
+          "run_id": "1796320944415-atwuh170",
+          "artifact_ref": "./artifacts/outputs/code-development/slice-02-auth-backend/research-output/RESEARCH-SPEC-proj-01-slice-02-auth-backend.md#open-questions",
+          "traces_to": [
+            "FR-01",
+            "US-01-01-BE"
+          ],
+          "raised_at": "2026-12-03T18:28:51.203Z",
+          "source": "sidecar",
+          "work_item": "session:code-development/proj-01-slice-02-auth-backend"
+        }
+      ],
+      "answer": {
+        "value": "Las versiones @nestjs/jwt 12.0.5, @nestjs/passport 12.0.2, passport-jwt 4.0.1 y argon2 0.45.2 citadas en ADR-007 están disponibles en npm y son compatibles con NestJS 12.6.3 ESM",
+        "answered_by": "operator",
+        "answered_at": "2026-12-04T13:29:44.751Z",
+        "note": "Accepted when the work it belonged to finished.",
+        "contradicts_assumption": false
+      },
+      "kind": "assumption",
+      "resolved_by": "session_end",
+      "impact": {
+        "stale_steps": [],
+        "stale_artifacts": [],
+        "resolved_at": "2026-12-04T13:29:44.751Z"
+      },
+      "created_at": "2026-12-03T18:28:51.203Z",
+      "updated_at": "2026-12-04T13:29:44.751Z"
+    },
+    {
+      "key": "3032e230-5338-5972-a9b1-fd3e56eb3e3e",
+      "local_ids": [
+        "AV-02"
+      ],
+      "question": "El claim del JWT incluye rol y estado de cuenta (sub, role, status) para que RolesGuard aplique la jerarquía LIT-01 sin lookup por request",
+      "subject": "authorization",
+      "why_it_matters": "sin rol en el claim, el RolesGuard necesitaría consultar la BD en cada request (degrada NFR-02) o el rol quedaría desactualizado hasta expiración del access_token",
+      "blocking": false,
+      "blocking_override": null,
+      "assumption_if_unanswered": "El claim del JWT incluye rol y estado de cuenta (sub, role, status) para que RolesGuard aplique la jerarquía LIT-01 sin lookup por request",
+      "answer_shape": "free_text",
+      "audience": "architect",
+      "audience_declared": true,
+      "status": "waived",
+      "occurrences": [
+        {
+          "capability": "code-development",
+          "session": "proj-01-slice-02-auth-backend",
+          "step_id": "researching-code-design",
+          "run_id": "1796320944415-atwuh170",
+          "artifact_ref": "./artifacts/outputs/code-development/slice-02-auth-backend/research-output/RESEARCH-SPEC-proj-01-slice-02-auth-backend.md#open-questions",
+          "traces_to": [
+            "FR-01",
+            "US-01-01-BE"
+          ],
+          "raised_at": "2026-12-03T18:28:51.203Z",
+          "source": "sidecar",
+          "work_item": "session:code-development/proj-01-slice-02-auth-backend"
+        }
+      ],
+      "answer": {
+        "value": "El claim del JWT incluye rol y estado de cuenta (sub, role, status) para que RolesGuard aplique la jerarquía LIT-01 sin lookup por request",
+        "answered_by": "operator",
+        "answered_at": "2026-12-04T13:29:44.751Z",
+        "note": "Accepted when the work it belonged to finished.",
+        "contradicts_assumption": false
+      },
+      "kind": "assumption",
+      "resolved_by": "session_end",
+      "impact": {
+        "stale_steps": [],
+        "stale_artifacts": [],
+        "resolved_at": "2026-12-04T13:29:44.751Z"
+      },
+      "created_at": "2026-12-03T18:28:51.203Z",
+      "updated_at": "2026-12-04T13:29:44.751Z"
+    },
+    {
+      "key": "3f603a2f-ceb2-5306-902f-3a8dc085b520",
+      "local_ids": [
+        "AV-03"
+      ],
+      "question": "La imagen Docker del backend/seed soporta la compilación nativa de argon2 (node-gyp)",
+      "subject": "infrastructure",
+      "why_it_matters": "si el build del contenedor falla, KPI-03 (arranque reproducible con 1 comando) no se verifica; ADR-007 ya lo lista como trade-off con mitigación de toolchain",
+      "blocking": false,
+      "blocking_override": null,
+      "assumption_if_unanswered": "La imagen Docker del backend/seed soporta la compilación nativa de argon2 (node-gyp)",
+      "answer_shape": "free_text",
+      "audience": "architect",
+      "audience_declared": true,
+      "status": "waived",
+      "occurrences": [
+        {
+          "capability": "code-development",
+          "session": "proj-01-slice-02-auth-backend",
+          "step_id": "researching-code-design",
+          "run_id": "1796320944415-atwuh170",
+          "artifact_ref": "./artifacts/outputs/code-development/slice-02-auth-backend/research-output/RESEARCH-SPEC-proj-01-slice-02-auth-backend.md#open-questions",
+          "traces_to": [
+            "FR-04",
+            "US-01-03-BE"
+          ],
+          "raised_at": "2026-12-03T18:28:51.203Z",
+          "source": "sidecar",
+          "work_item": "session:code-development/proj-01-slice-02-auth-backend"
+        }
+      ],
+      "answer": {
+        "value": "La imagen Docker del backend/seed soporta la compilación nativa de argon2 (node-gyp)",
+        "answered_by": "operator",
+        "answered_at": "2026-12-04T13:29:44.751Z",
+        "note": "Accepted when the work it belonged to finished.",
+        "contradicts_assumption": false
+      },
+      "kind": "assumption",
+      "resolved_by": "session_end",
+      "impact": {
+        "stale_steps": [],
+        "stale_artifacts": [],
+        "resolved_at": "2026-12-04T13:29:44.751Z"
+      },
+      "created_at": "2026-12-03T18:28:51.203Z",
+      "updated_at": "2026-12-04T13:29:44.751Z"
     }
   ],
   "aliases": {}

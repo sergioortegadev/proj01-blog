@@ -1,0 +1,25 @@
+{
+  "skill": "implementing-code",
+  "session_id": "proj-01-slice-02-auth-backend",
+  "status": "COMPLETED",
+  "started_at": "2026-12-03T16:10:30Z",
+  "completed_at": "2026-12-03T21:10:00Z",
+  "resume_of": "1796324984225-83rh8h4x",
+  "phase": "D",
+  "total_phases": 3,
+  "completed_phases": 3,
+  "output_contract": {
+    "progress_folder_path": "./artifacts/outputs/code-development/slice-02-auth-backend/implementation",
+    "impl_state_file": "IMPL-STATE-proj-01-slice-02-auth-backend.md",
+    "source_path": "./.",
+    "expected_outputs": ["source_path", "impl_state_path"]
+  },
+  "items": [
+    { "id": "phase_1", "status": "COMPLETED", "evidence": "IMPL-STATE phases table; 23 files; backend 42/42 tests" },
+    { "id": "phase_2", "status": "COMPLETED", "evidence": "IMPL-STATE phases table; 6 files; backend 48/48 tests" },
+    { "id": "phase_3", "status": "COMPLETED", "evidence": "IMPL-STATE phases table; seed 6/6 tests; argon2@0.45.2 en seed/package.json (EG-03/OQ-8a327a15)" },
+    { "id": "phase_C_verify", "status": "COMPLETED", "evidence": "IMPL-STATE validations: backend 48/48, seed 6/6, tsc OK, eslint OK; compose-smoke SKIPPED (Docker sin sesión)" },
+    { "id": "phase_D_finalize", "status": "COMPLETED", "evidence": "IMPL-STATE summary COMPLETED_WITH_WARNINGS; Memory Bank (context-pack/progress.md) actualizado" },
+    { "id": "sidecar", "status": "PENDING", "note": "write to _stepwise_outputs_1796388970301-b0la1xjq.json" }
+  ]
+}

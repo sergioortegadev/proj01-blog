@@ -1,0 +1,16 @@
+{
+  "artifacts/outputs/code-development/slice-02-auth-backend/implementation/IMPL-STATE-proj-01-slice-02-auth-backend.md": "8210f4193496ab91b3f83a531293abf56cf824fd5fe4fc72dedec45d4646e021",
+  "artifacts/outputs/code-development/slice-02-auth-backend/code-task-planning/PLAN-SPEC-proj-01-slice-02-auth-backend.md": "18085f3084b70a4773b632d89ade241ae624db40a7dae33706525ea02068876f",
+  "backend/src/auth/auth.service.ts": "0def928fc6e5ed25723be8e3e1fe234611d80c57db1b800973f7285b9114f1f8",
+  "backend/src/common/guards/roles.guard.ts": "6848a5e787bc04c4e3673694f89da2ad12c3a7e2bcf9cb4b3a55c72371b921c2",
+  "backend/src/auth/auth.controller.ts": "d4f79c0eeb74e4cbf8e594ffee8a27c91dd77e3395c63c8a6c5e29990e25cd88",
+  "backend/src/auth/jwt.strategy.ts": "ab4c04d7cd2d8cdc7fd3f03fd4989fb8bd785882146f8735fe8356d78852ee53",
+  "backend/src/auth/jwt-refresh.strategy.ts": "6071afe86440b84e8c083616911c57f64a4fa7c67e4250e008d38ca4992205ad",
+  "backend/src/users/users.service.ts": "bafd3ca052844689904bd70b8637f1b31e9da35fb6c5b1d1c89920c76ca7670c",
+  "backend/src/users/dto/register.dto.ts": "c17b7527a7e27d041b44d434676458eb45909cec5bbdbbb307c98e8e7d9266c8",
+  "backend/src/auth/dto/login.dto.ts": "85bc3144f9f2b1be928f3180492be0166c1f9fb87bb6da91cab6a8fc9f510a73",
+  "backend/src/main.ts": "e27d0ff796964f55b3dd347a63a93d7f9c6fbb86028657466f8c72bdca44cd3c",
+  "backend/src/common/guards/jwt-auth.guard.ts": "02577c295b24085fbccf1a7a7967fefdabfd7acca5d0812304ed27fc1e1b1993",
+  "backend/src/auth/auth.module.ts": "464af6dcadbbaf32c4162f1cb9b641b8ab9cd42f880101538a2b63d207556ffb",
+  "seed/src/index.ts": "5f6943779e2f52ef95c93759c7add70e205baec6643d7bbb4119b5ddc9580098"
+}

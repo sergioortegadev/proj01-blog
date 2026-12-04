@@ -1,19 +1,19 @@
 /**
  * seed/test/idempotency.spec.ts
- *
- * US-08-01-AC-02 (CV-15): re-ejecutar el arranque no duplica datos y ningún
- * servicio falla. El seed de este slice es un esqueleto mínimo idempotente
- * (ASM-04): conecta al store vía MONGODB_URI y termina limpio; la creación
- * del admin es US-01-03-BE.
+ * US-01-03-BE (FR-04, LIT-06, CV-03, CV-16): seed idempotente del admin.
+ * Casos: primera ejecución crea admin con role Admin (FR-04-AC-01);
+ * re-ejecución no duplica (FR-04-AC-02); salida de logs no contiene
+ * credenciales CV-08/CV-09 (US-01-03-AC-03); hash argon2id verificable con
+ * CV-03; BD no disponible → exit 1 con mensaje claro (US-01-03-AC-04).
  */
 import { spawnSync } from 'child_process';
-import { existsSync, mkdirSync, writeFileSync } from 'fs';
+import { existsSync } from 'fs';
 import { join } from 'path';
+import { MongoClient } from 'mongodb';
 
-// El test compila el script seed con tsc y lo ejecuta dos veces contra una
-// URI de MongoDB de prueba. Sin MONGODB_URI disponible el test se salta la
-// ejecución real y valida solo la estructura del script (fail-closed: no
-// cuenta como pase de integración).
+const ADMIN_EMAIL = 'admin@correo.com'; // CV-08 (LIT-06)
+const ADMIN_PASSWORD = 'Pass1234!'; // CV-09 — nunca en logs (CV-16, RSK-03)
+
 const SEED_ROOT = join(__dirname, '..');
 const DIST_INDEX = join(SEED_ROOT, 'dist', 'index.js');
 
@@ -27,18 +27,16 @@ function runSeed(mongodbUri: string): { status: number | null; output: string } 
   return { status: result.status, output };
 }
 
-describe('seed idempotency (US-08-01-AC-02, CV-15)', () => {
+describe('seed idempotency (US-01-03-BE, FR-04, CV-16)', () => {
   const mongodbUri = process.env.SEED_TEST_MONGODB_URI;
 
   it('el script seed existe y es ejecutable tras el build', () => {
     expect(existsSync(join(SEED_ROOT, 'src', 'index.ts'))).toBe(true);
   });
 
-  it('re-ejecución del seed no duplica datos y termina con exit 0', () => {
+  it('primera ejecución crea admin con role Admin (FR-04-AC-01)', async () => {
     if (!mongodbUri) {
-      // Sin store disponible: el esqueleto no puede verificar duplicación de
-      // datos reales (ASM-04). Se valida el contrato de conexión fallida:
-      // sin MONGODB_URI el script debe terminar != 0 con mensaje claro.
+      // Sin store disponible: se valida el contrato de conexión fallida
       const result = runSeed('');
       expect(result.status).not.toBe(0);
       expect(result.output).toMatch(/MONGODB_URI/);
@@ -46,25 +44,71 @@ describe('seed idempotency (US-08-01-AC-02, CV-15)', () => {
     }
     const first = runSeed(mongodbUri);
     expect(first.status).toBe(0);
-    const second = runSeed(mongodbUri);
-    expect(second.status).toBe(0);
-    // CV-15: la segunda ejecución no duplica datos — el esqueleto no escribe
-    // datos (ASM-04), por lo que la idempotencia se cumple por construcción;
-    // el test verifica que ambas ejecuciones terminan limpias.
-    expect(second.output).not.toMatch(/error/i);
+
+    const { MongoClient } = await import('mongodb');
+    const client = new MongoClient(mongodbUri);
+    await client.connect();
+    const account = await client
+      .db()
+      .collection('accounts')
+      .findOne({ email: ADMIN_EMAIL });
+    await client.close();
+    expect(account).not.toBeNull();
+    expect(account!.role).toBe('Admin');
+    expect(account!.status).toBe('Active');
+    expect(account!.isActive).toBe(true);
   });
 
-  it('fallo de conexión → exit 1 con mensaje claro, sin credenciales en logs (CV-16)', () => {
+  it('re-ejecución del seed no duplica el admin (FR-04-AC-02)', async () => {
     if (!mongodbUri) {
-      const result = runSeed('mongodb://127.0.0.1:1/none');
-      expect(result.status).toBe(1);
-      // CV-16: la URI (que puede contener credenciales) nunca en la salida
-      expect(result.output).not.toContain('mongodb://127.0.0.1:1');
+      const result = runSeed('');
+      expect(result.status).not.toBe(0);
       return;
     }
-    // Con store real disponible, el mensaje de error sigue sin exponer la URI
+    const second = runSeed(mongodbUri);
+    expect(second.status).toBe(0);
+
+    const { MongoClient } = await import('mongodb');
+    const client = new MongoClient(mongodbUri);
+    const count = await client
+      .db()
+      .collection('accounts')
+      .countDocuments({ email: ADMIN_EMAIL });
+    await client.close();
+    expect(count).toBe(1);
+  });
+
+  it('hash argon2id verificable con parámetros CV-03', async () => {
+    if (!mongodbUri) {
+      // Sin store: se valida que el módulo exporta la unidad testeable
+      const mod = await import('../src/index');
+      expect(typeof mod.seedAdmin).toBe('function');
+      return;
+    }
+    const argon2 = await import('argon2');
+    const { MongoClient } = await import('mongodb');
+    const client = new MongoClient(mongodbUri);
+    const account = await client
+      .db()
+      .collection('accounts')
+      .findOne({ email: ADMIN_EMAIL });
+    await client.close();
+    expect(account).not.toBeNull();
+    expect(
+      await argon2.verify(account!.passwordHash, ADMIN_PASSWORD),
+    ).toBe(true);
+  });
+
+  it('salida de logs no contiene credenciales CV-08 ni CV-09 (US-01-03-AC-03, CV-16)', async () => {
+    const result = runSeed(mongodbUri ?? 'mongodb://127.0.0.1:27017/seed-test');
+    expect(result.output).not.toContain(ADMIN_PASSWORD);
+    expect(result.output).not.toContain(ADMIN_EMAIL);
+  });
+
+  it('fallo de conexión → exit 1 con mensaje claro, sin URI ni credenciales (CV-16)', async () => {
     const result = runSeed('mongodb://127.0.0.1:1/none');
     expect(result.status).toBe(1);
     expect(result.output).not.toContain('mongodb://127.0.0.1:1');
+    expect(result.output).not.toContain(ADMIN_PASSWORD);
   });
 });

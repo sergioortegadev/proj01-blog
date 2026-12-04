@@ -1,0 +1,13 @@
+{
+  "skill": "generating-run-report",
+  "version": "1.0.0",
+  "session_id": "proj-01-slice-02-auth-backend",
+  "project_name": "Project 01 - Blog",
+  "feature_id": "slice-02-auth-backend",
+  "scope_type": "code-development",
+  "status": "COMPLETED",
+  "overall_run_status": "PARTIAL",
+  "started_at": "2026-12-04T10:24:07Z",
+  "completed_at": "2026-12-04T10:58:00Z",
+  "run_report_file": "run-report-proj-01-slice-02-auth-backend.md"
+}

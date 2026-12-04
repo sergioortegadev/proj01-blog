@@ -1,0 +1,283 @@
+[
+  {
+    "execution_id": "b51feefe-b571-4f8e-9db5-4086184cd2d2",
+    "step_id": "researching-code-design",
+    "version_sequence": 1,
+    "session_name": "proj-01-slice-02-auth-backend",
+    "capability_name": "code-development",
+    "started_at": "2026-12-03T18:02:24.415Z",
+    "completed_at": "2026-12-03T18:28:51.179Z",
+    "duration_seconds": 1587,
+    "status": "Success",
+    "request_type": "Generation",
+    "executor": "coda",
+    "run_id": "1796320944415-atwuh170",
+    "model": "globant_dgx/GLM-5.3-Flash",
+    "model_tier": "orchestrator",
+    "provider": "glob-ai",
+    "provider_profile_id": "globai-clients-apikey-1",
+    "provider_source": "active-profile",
+    "session_resume": {
+      "resumed": false,
+      "cold_reason": "first_run"
+    },
+    "parallel_delegation": {
+      "available": true,
+      "used": false,
+      "count": 0
+    },
+    "token_usage": {
+      "input_tokens": 7638367,
+      "output_tokens": 29958,
+      "cache_creation_tokens": 0,
+      "cache_read_tokens": 0,
+      "first_call_input_tokens": 7638367,
+      "first_call_cache_read_tokens": 0,
+      "first_call_cache_creation_tokens": 0,
+      "first_call_is_run_total": true,
+      "cost_status": "unpriced",
+      "cost_source": "unpriced"
+    },
+    "items_spawned": 3,
+    "artifact_group_id": "a563bf0b-a228-4c99-b110-8359c348546c",
+    "user_id_source": "git",
+    "user_id": "sergioortegadev@gmail.com",
+    "user_id_raw": "sergioortegadev@gmail.com",
+    "archetype": "discover-internal",
+    "billing_state": "pending",
+    "input_fingerprint": {
+      "path": "input-fingerprints/researching-code-design/1796320944415-atwuh170.json",
+      "hash": "febee1bbf77563b48de3d29e71ad00b1eb2fcdaa6d59cf0f72b98fcadace8a5c",
+      "complete": true
+    }
+  },
+  {
+    "execution_id": "3f1e95c7-b4f8-4965-9603-a1a87f16862e",
+    "step_id": "planning",
+    "version_sequence": 1,
+    "session_name": "proj-01-slice-02-auth-backend",
+    "capability_name": "code-development",
+    "started_at": "2026-12-03T18:39:26.684Z",
+    "completed_at": "2026-12-03T18:55:44.800Z",
+    "duration_seconds": 978,
+    "status": "Success",
+    "request_type": "Generation",
+    "executor": "coda",
+    "run_id": "1796323166684-c72to0yy",
+    "model": "globant_dgx/GLM-5.3-Flash",
+    "model_tier": "orchestrator",
+    "provider": "glob-ai",
+    "provider_profile_id": "globai-clients-apikey-1",
+    "provider_source": "active-profile",
+    "session_resume": {
+      "resumed": false,
+      "cold_reason": "first_run"
+    },
+    "parallel_delegation": {
+      "available": true,
+      "used": false,
+      "count": 0
+    },
+    "token_usage": {
+      "input_tokens": 6013536,
+      "output_tokens": 29291,
+      "cache_creation_tokens": 0,
+      "cache_read_tokens": 0,
+      "cost_status": "unpriced",
+      "cost_source": "unpriced"
+    },
+    "items_spawned": 3,
+    "artifact_group_id": "f15a5a23-fe29-4d6a-97c9-a22e5e0f6d8a",
+    "user_id_source": "git",
+    "user_id": "sergioortegadev@gmail.com",
+    "user_id_raw": "sergioortegadev@gmail.com",
+    "archetype": "synthesize",
+    "billing_state": "pending",
+    "input_fingerprint": {
+      "path": "input-fingerprints/planning/1796323166684-c72to0yy.json",
+      "hash": "e03f5b23fd209dbef1cb4989d6931a45b0ce40dabb91c645e270c0699caca197",
+      "complete": true
+    }
+  },
+  {
+    "execution_id": "eafc2f8d-837b-4a18-813b-a2588b7d8252",
+    "step_id": "implementation",
+    "version_sequence": 1,
+    "session_name": "proj-01-slice-02-auth-backend",
+    "capability_name": "code-development",
+    "started_at": "2026-12-03T19:09:44.225Z",
+    "completed_at": "2026-12-03T21:09:45.322Z",
+    "duration_seconds": 7201,
+    "status": "Error_Timeout",
+    "request_type": "Generation",
+    "executor": "coda",
+    "run_id": "1796324984225-83rh8h4x",
+    "model": "globant_dgx/GLM-5.3-Flash",
+    "model_tier": "worker",
+    "session_resume": {
+      "resumed": false,
+      "cold_reason": "first_run"
+    },
+    "parallel_delegation": {
+      "available": true,
+      "used": false,
+      "count": 0
+    },
+    "token_usage": {
+      "input_tokens": 28941500,
+      "output_tokens": 58439,
+      "cache_creation_tokens": 0,
+      "cache_read_tokens": 32,
+      "cost_status": "unpriced",
+      "cost_source": "unpriced"
+    },
+    "error_message": "Execution timed out after 7200 seconds\n\nThis run's work appears finished but its outputs cannot be adopted, so the step was NOT completed automatically:\n  - no output sidecar on disk\n\nReview the artifacts and complete the step manually if they are correct.",
+    "timed_out": true,
+    "user_id_source": "git",
+    "user_id": "sergioortegadev@gmail.com",
+    "user_id_raw": "sergioortegadev@gmail.com",
+    "archetype": "generate",
+    "billing_state": "pending",
+    "input_fingerprint": {
+      "path": "input-fingerprints/implementation/1796324984225-83rh8h4x.json",
+      "hash": "34277afed003997adb0339221b1f6ab8d5f7156588bed65f0550f605d0a96e64",
+      "complete": true
+    }
+  },
+  {
+    "execution_id": "b8a3abd3-e75d-4d99-afd4-02105e1e2922",
+    "step_id": "implementation",
+    "version_sequence": 2,
+    "session_name": "proj-01-slice-02-auth-backend",
+    "capability_name": "code-development",
+    "started_at": "2026-12-04T12:56:10.301Z",
+    "completed_at": "2026-12-04T13:00:53.207Z",
+    "duration_seconds": 283,
+    "status": "Success",
+    "request_type": "Fix",
+    "executor": "coda",
+    "run_id": "1796388970301-b0la1xjq",
+    "model": "globant_dgx/GLM-5.3-Flash",
+    "model_tier": "worker",
+    "provider": "glob-ai",
+    "provider_profile_id": "globai-clients-apikey-1",
+    "provider_source": "active-profile",
+    "session_resume": {
+      "resumed": true,
+      "provider_session_id": "08677f21-c041-49d6-8c89-ab9197d982ab"
+    },
+    "parallel_delegation": {
+      "available": true,
+      "used": false,
+      "count": 0
+    },
+    "token_usage": {
+      "input_tokens": 30617603,
+      "output_tokens": 83491,
+      "cache_creation_tokens": 0,
+      "cache_read_tokens": 32,
+      "first_call_input_tokens": 30617603,
+      "first_call_cache_read_tokens": 32,
+      "first_call_cache_creation_tokens": 0,
+      "first_call_is_run_total": true,
+      "cost_status": "unpriced",
+      "cost_source": "unpriced"
+    },
+    "items_spawned": 2,
+    "artifact_group_id": "d3798502-a33d-48a2-abeb-6e6e62f3a4f5",
+    "user_id_source": "git",
+    "user_id": "sergioortegadev@gmail.com",
+    "user_id_raw": "sergioortegadev@gmail.com",
+    "archetype": "generate",
+    "billing_state": "pending",
+    "input_fingerprint": {
+      "path": "input-fingerprints/implementation/1796388970301-b0la1xjq.json",
+      "hash": "63a73e87d689e09ca2b48777c9cd6846d1fe4ca36fb5e8db21c80c33e606e67a",
+      "complete": true
+    }
+  },
+  {
+    "execution_id": "2e101fb1-4359-48fa-b221-c43afd950bdb",
+    "step_id": "code-review",
+    "version_sequence": 1,
+    "session_name": "proj-01-slice-02-auth-backend",
+    "capability_name": "code-development",
+    "started_at": "2026-12-04T13:11:27.228Z",
+    "completed_at": "2026-12-04T13:23:43.433Z",
+    "duration_seconds": 736,
+    "status": "Success",
+    "request_type": "Generation",
+    "executor": "coda",
+    "run_id": "1796389887228-24pt14j3",
+    "model": "globant_dgx/GLM-5.3-Flash",
+    "model_tier": "grader",
+    "provider": "glob-ai",
+    "provider_profile_id": "globai-clients-apikey-1",
+    "provider_source": "active-profile",
+    "session_resume": {
+      "resumed": false,
+      "cold_reason": "first_run"
+    },
+    "parallel_delegation": {
+      "available": true,
+      "used": false,
+      "count": 0
+    },
+    "token_usage": {
+      "input_tokens": 4959511,
+      "output_tokens": 17116,
+      "cache_creation_tokens": 0,
+      "cache_read_tokens": 0,
+      "first_call_input_tokens": 4959511,
+      "first_call_cache_read_tokens": 0,
+      "first_call_cache_creation_tokens": 0,
+      "first_call_is_run_total": true,
+      "cost_status": "unpriced",
+      "cost_source": "unpriced"
+    },
+    "items_spawned": 3,
+    "artifact_group_id": "e8bf4fcc-b7cc-4edd-b661-74b979ae3408",
+    "user_id_source": "git",
+    "user_id": "sergioortegadev@gmail.com",
+    "user_id_raw": "sergioortegadev@gmail.com",
+    "archetype": "review",
+    "billing_state": "pending",
+    "input_fingerprint": {
+      "path": "input-fingerprints/code-review/1796389887228-24pt14j3.json",
+      "hash": "28189cd88d0b35f565caa409b06725bcea06d3706f1bf4325d07cfe6f91603ff",
+      "complete": true
+    }
+  },
+  {
+    "execution_id": "87d0143f-ced2-454a-83df-2fe56dcb49a0",
+    "step_id": "generate-run-report",
+    "version_sequence": 1,
+    "session_name": "proj-01-slice-02-auth-backend",
+    "capability_name": "code-development",
+    "started_at": "2026-12-04T13:24:04.860Z",
+    "completed_at": "2026-12-04T13:29:44.797Z",
+    "duration_seconds": 340,
+    "status": "Error_Format",
+    "request_type": "Generation",
+    "executor": "coda",
+    "run_id": "1796390644860-ccfnf1jc",
+    "model": "globant_dgx/GLM-5.3-Flash",
+    "model_tier": "worker",
+    "session_resume": {
+      "resumed": false,
+      "cold_reason": "first_run"
+    },
+    "error_message": "Session 'proj-01-slice-02-auth-backend' is completed or cancelled and cannot be modified",
+    "artifact_group_id": "61e2672e-fad5-469f-b84f-c78f41bf2913",
+    "user_id_source": "git",
+    "user_id": "sergioortegadev@gmail.com",
+    "user_id_raw": "sergioortegadev@gmail.com",
+    "archetype": "synthesize",
+    "billing_state": "pending",
+    "input_fingerprint": {
+      "path": "input-fingerprints/generate-run-report/1796390644860-ccfnf1jc.json",
+      "hash": "8ba725fc45c3dd723291bc8b9bd95cafeb75f1058c542fc0f178037732c5c0c2",
+      "complete": true
+    }
+  }
+]
