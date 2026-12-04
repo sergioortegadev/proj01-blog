@@ -1,0 +1,7 @@
+{
+  "artifacts/outputs/code-development/slice-02-auth-backend/implementation/IMPL-STATE-proj-01-slice-02-auth-backend.md": "8210f4193496ab91b3f83a531293abf56cf824fd5fe4fc72dedec45d4646e021",
+  "seed/jest.config.js": "b7be5ce2d42a4ef235939023277c7c781f5362ea8ac311b10ac7a579f0904f54",
+  "seed/tsconfig.json": "8fe78b995d7c996399e4a6971cde96d8e26c493a0b480fca309590096dbfdd51",
+  ".coda/tmp/seed-jest.log": "8c7b99e42201db051e333f2e35cb97a4944a739293adfb643c6cbc17629a8672",
+  "seed/src/index.ts": "5f6943779e2f52ef95c93759c7add70e205baec6643d7bbb4119b5ddc9580098"
+}

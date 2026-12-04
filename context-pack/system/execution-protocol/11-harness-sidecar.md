@@ -1,4 +1,4 @@
-> **Execution Protocol section file — §11 Harness Output Sidecar (§11.1–§11.5).** Routing lives in [`execution-protocol.md`](../execution-protocol.md); §2, §10.5, and §11 are each in their own file under `execution-protocol/`. § numbering is preserved. §11.6 (Open Questions in the sidecar) is in [`11-6-open-questions-sidecar.md`](11-6-open-questions-sidecar.md).
+> **Execution Protocol section file — §11 Harness Output Sidecar (§11.1–§11.5).** Routing lives in [`execution-protocol.md`](../execution-protocol.md); §2, §10.5, and §11 are each in their own file under `execution-protocol/`. § numbering is preserved. §11.6 (Open Questions in the sidecar) is in [`11-6-open-questions-sidecar.md`](11-6-open-questions-sidecar.md). §11.7 (Run notes) is in [`11-7-run-notes.md`](11-7-run-notes.md).
 
 ## 11. Harness Output Sidecar
 
@@ -227,3 +227,5 @@ than being left implicit.
 ---
 
 > **§11.6 Open Questions in the sidecar** is in a separate file to keep this file within read budget: [`11-6-open-questions-sidecar.md`](11-6-open-questions-sidecar.md). Read it when your skill raises, mirrors or tracks open questions (the `_open_questions` key). The key itself is written in EVERY sidecar (`[]` when nothing was raised), as stated above.
+
+> **§11.7 Run notes (`_run_notes`)** is in [`11-7-run-notes.md`](11-7-run-notes.md). Read it only when `_run_notes` is a row of your prompt's `## Output parameters` table.

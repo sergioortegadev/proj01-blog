@@ -1,0 +1,65 @@
+# docker-compose.yml — orquestación de los 4 servicios (CV-03, ADR-010, UNIT-05 SPEC-05-01)
+# Arranque con 1 comando: docker-compose up --build (CV-04, LIT-18)
+# Ubicación: raíz del proyecto (CV-18, excepción documentada ADR-010/UNIT-05)
+services:
+  mongodb:
+    image: mongo:7
+    container_name: proj01-mongodb
+    restart: unless-stopped
+    volumes:
+      - mongo-data:/data/db
+    healthcheck:
+      test: ["CMD", "mongosh", "--quiet", "--eval", "db.adminCommand('ping')"]
+      interval: 10s
+      timeout: 5s
+      retries: 5
+      start_period: 20s
+
+  seed:
+    build: ./seed
+    environment:
+      - MONGODB_URI=${MONGODB_URI:-mongodb://mongodb:27017/blog}
+      - LOG_LEVEL=${LOG_LEVEL:-info}
+    depends_on:
+      mongodb:
+        condition: service_healthy
+    restart: "no"
+
+  backend:
+    build: ./backend
+    env_file:
+      - .env
+    environment:
+      - MONGODB_URI=mongodb://mongodb:27017/blog
+    volumes:
+      - images:/images
+    ports:
+      - "3000:3000"
+    depends_on:
+      mongodb:
+        condition: service_healthy
+    healthcheck:
+      test: ["CMD", "wget", "-qO-", "http://127.0.0.1:3000/api/v1/health"]
+      interval: 15s
+      timeout: 5s
+      retries: 5
+      start_period: 30s
+
+  frontend:
+    build: ./frontend
+    ports:
+      - "3001:3000"
+    depends_on:
+      backend:
+        condition: service_healthy
+    healthcheck:
+      test: ["CMD", "wget", "-qO-", "http://127.0.0.1:3000/"]
+      interval: 10s
+      timeout: 5s
+      retries: 5
+      start_period: 30s
+
+volumes:
+  mongo-data:
+    name: mongo-data
+  images:

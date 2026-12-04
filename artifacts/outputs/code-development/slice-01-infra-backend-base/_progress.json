@@ -1,0 +1,13 @@
+{
+  "skill": "generating-run-report",
+  "version": "1.0.0",
+  "session_id": "proj-01-slice-01-infra-backend-base",
+  "project_name": "Project 01 - Blog",
+  "feature_id": "slice-01-infra-backend-base",
+  "scope_type": "code-development",
+  "status": "COMPLETED",
+  "overall_run_status": "FAILED",
+  "started_at": "2026-12-03T13:50:00Z",
+  "completed_at": "2026-12-03T16:55:00Z",
+  "run_report_file": "run-report-proj-01-slice-01-infra-backend-base.md"
+}

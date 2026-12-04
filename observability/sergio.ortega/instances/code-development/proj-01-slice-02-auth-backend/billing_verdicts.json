@@ -1,0 +1,427 @@
+[
+  {
+    "execution_id": "b51feefe-b571-4f8e-9db5-4086184cd2d2",
+    "step_id": "researching-code-design",
+    "version_sequence": 1,
+    "user_id": "sergioortegadev@gmail.com",
+    "state": "approved",
+    "decided_at": "2026-12-03T18:39:21.957Z",
+    "kept_state": "primary",
+    "iteration_index": 0,
+    "failure_mode": "none",
+    "is_billable": true,
+    "supervised_tokens": 7788157,
+    "billable_tokens": 7788157,
+    "applied_factors": {
+      "iteration_billable_factor": 1
+    }
+  },
+  {
+    "execution_id": "b51feefe-b571-4f8e-9db5-4086184cd2d2",
+    "step_id": "researching-code-design",
+    "version_sequence": 1,
+    "user_id": "sergioortegadev@gmail.com",
+    "state": "approved",
+    "decided_at": "2026-12-03T18:55:45.132Z",
+    "kept_state": "primary",
+    "iteration_index": 0,
+    "failure_mode": "none",
+    "is_billable": true,
+    "supervised_tokens": 7788157,
+    "billable_tokens": 7788157,
+    "applied_factors": {
+      "iteration_billable_factor": 1
+    }
+  },
+  {
+    "execution_id": "b51feefe-b571-4f8e-9db5-4086184cd2d2",
+    "step_id": "researching-code-design",
+    "version_sequence": 1,
+    "user_id": "sergioortegadev@gmail.com",
+    "state": "approved",
+    "decided_at": "2026-12-03T19:09:38.708Z",
+    "kept_state": "primary",
+    "iteration_index": 0,
+    "failure_mode": "none",
+    "is_billable": true,
+    "supervised_tokens": 7788157,
+    "billable_tokens": 7788157,
+    "applied_factors": {
+      "iteration_billable_factor": 1
+    }
+  },
+  {
+    "execution_id": "3f1e95c7-b4f8-4965-9603-a1a87f16862e",
+    "step_id": "planning",
+    "version_sequence": 1,
+    "user_id": "sergioortegadev@gmail.com",
+    "state": "approved",
+    "decided_at": "2026-12-03T19:09:38.708Z",
+    "kept_state": "primary",
+    "iteration_index": 0,
+    "failure_mode": "none",
+    "is_billable": true,
+    "supervised_tokens": 6159991,
+    "billable_tokens": 6159991,
+    "applied_factors": {
+      "iteration_billable_factor": 1
+    }
+  },
+  {
+    "execution_id": "b51feefe-b571-4f8e-9db5-4086184cd2d2",
+    "step_id": "researching-code-design",
+    "version_sequence": 1,
+    "user_id": "sergioortegadev@gmail.com",
+    "state": "approved",
+    "decided_at": "2026-12-04T13:00:53.593Z",
+    "kept_state": "primary",
+    "iteration_index": 0,
+    "failure_mode": "none",
+    "is_billable": true,
+    "supervised_tokens": 7788157,
+    "billable_tokens": 7788157,
+    "applied_factors": {
+      "iteration_billable_factor": 1
+    }
+  },
+  {
+    "execution_id": "3f1e95c7-b4f8-4965-9603-a1a87f16862e",
+    "step_id": "planning",
+    "version_sequence": 1,
+    "user_id": "sergioortegadev@gmail.com",
+    "state": "approved",
+    "decided_at": "2026-12-04T13:00:53.593Z",
+    "kept_state": "primary",
+    "iteration_index": 0,
+    "failure_mode": "none",
+    "is_billable": true,
+    "supervised_tokens": 6159991,
+    "billable_tokens": 6159991,
+    "applied_factors": {
+      "iteration_billable_factor": 1
+    }
+  },
+  {
+    "execution_id": "eafc2f8d-837b-4a18-813b-a2588b7d8252",
+    "step_id": "implementation",
+    "version_sequence": 1,
+    "user_id": "sergioortegadev@gmail.com",
+    "state": "rejected",
+    "decided_at": "2026-12-04T13:00:53.593Z",
+    "kept_state": "infra_failure",
+    "iteration_index": 0,
+    "failure_mode": "infrastructure",
+    "is_billable": false,
+    "supervised_tokens": 29233698.2,
+    "billable_tokens": 0,
+    "applied_factors": {
+      "iteration_billable_factor": 0
+    }
+  },
+  {
+    "execution_id": "b51feefe-b571-4f8e-9db5-4086184cd2d2",
+    "step_id": "researching-code-design",
+    "version_sequence": 1,
+    "user_id": "sergioortegadev@gmail.com",
+    "state": "approved",
+    "decided_at": "2026-12-04T13:11:21.765Z",
+    "kept_state": "primary",
+    "iteration_index": 0,
+    "failure_mode": "none",
+    "is_billable": true,
+    "supervised_tokens": 7788157,
+    "billable_tokens": 7788157,
+    "applied_factors": {
+      "iteration_billable_factor": 1
+    }
+  },
+  {
+    "execution_id": "3f1e95c7-b4f8-4965-9603-a1a87f16862e",
+    "step_id": "planning",
+    "version_sequence": 1,
+    "user_id": "sergioortegadev@gmail.com",
+    "state": "approved",
+    "decided_at": "2026-12-04T13:11:21.765Z",
+    "kept_state": "primary",
+    "iteration_index": 0,
+    "failure_mode": "none",
+    "is_billable": true,
+    "supervised_tokens": 6159991,
+    "billable_tokens": 6159991,
+    "applied_factors": {
+      "iteration_billable_factor": 1
+    }
+  },
+  {
+    "execution_id": "eafc2f8d-837b-4a18-813b-a2588b7d8252",
+    "step_id": "implementation",
+    "version_sequence": 1,
+    "user_id": "sergioortegadev@gmail.com",
+    "state": "rejected",
+    "decided_at": "2026-12-04T13:11:21.765Z",
+    "kept_state": "infra_failure",
+    "iteration_index": 0,
+    "failure_mode": "infrastructure",
+    "is_billable": false,
+    "supervised_tokens": 29233698.2,
+    "billable_tokens": 0,
+    "applied_factors": {
+      "iteration_billable_factor": 0
+    }
+  },
+  {
+    "execution_id": "b8a3abd3-e75d-4d99-afd4-02105e1e2922",
+    "step_id": "implementation",
+    "version_sequence": 2,
+    "user_id": "sergioortegadev@gmail.com",
+    "state": "approved",
+    "decided_at": "2026-12-04T13:11:21.765Z",
+    "kept_state": "primary",
+    "iteration_index": 1,
+    "failure_mode": "none",
+    "is_billable": true,
+    "supervised_tokens": 31035061.2,
+    "billable_tokens": 31035061.2,
+    "applied_factors": {
+      "iteration_billable_factor": 1
+    }
+  },
+  {
+    "execution_id": "b51feefe-b571-4f8e-9db5-4086184cd2d2",
+    "step_id": "researching-code-design",
+    "version_sequence": 1,
+    "user_id": "sergioortegadev@gmail.com",
+    "state": "approved",
+    "decided_at": "2026-12-04T13:23:43.883Z",
+    "kept_state": "primary",
+    "iteration_index": 0,
+    "failure_mode": "none",
+    "is_billable": true,
+    "supervised_tokens": 7788157,
+    "billable_tokens": 7788157,
+    "applied_factors": {
+      "iteration_billable_factor": 1
+    }
+  },
+  {
+    "execution_id": "3f1e95c7-b4f8-4965-9603-a1a87f16862e",
+    "step_id": "planning",
+    "version_sequence": 1,
+    "user_id": "sergioortegadev@gmail.com",
+    "state": "approved",
+    "decided_at": "2026-12-04T13:23:43.883Z",
+    "kept_state": "primary",
+    "iteration_index": 0,
+    "failure_mode": "none",
+    "is_billable": true,
+    "supervised_tokens": 6159991,
+    "billable_tokens": 6159991,
+    "applied_factors": {
+      "iteration_billable_factor": 1
+    }
+  },
+  {
+    "execution_id": "eafc2f8d-837b-4a18-813b-a2588b7d8252",
+    "step_id": "implementation",
+    "version_sequence": 1,
+    "user_id": "sergioortegadev@gmail.com",
+    "state": "rejected",
+    "decided_at": "2026-12-04T13:23:43.883Z",
+    "kept_state": "infra_failure",
+    "iteration_index": 0,
+    "failure_mode": "infrastructure",
+    "is_billable": false,
+    "supervised_tokens": 29233698.2,
+    "billable_tokens": 0,
+    "applied_factors": {
+      "iteration_billable_factor": 0
+    }
+  },
+  {
+    "execution_id": "b8a3abd3-e75d-4d99-afd4-02105e1e2922",
+    "step_id": "implementation",
+    "version_sequence": 2,
+    "user_id": "sergioortegadev@gmail.com",
+    "state": "approved",
+    "decided_at": "2026-12-04T13:23:43.883Z",
+    "kept_state": "primary",
+    "iteration_index": 1,
+    "failure_mode": "none",
+    "is_billable": true,
+    "supervised_tokens": 31035061.2,
+    "billable_tokens": 31035061.2,
+    "applied_factors": {
+      "iteration_billable_factor": 1
+    }
+  },
+  {
+    "execution_id": "b51feefe-b571-4f8e-9db5-4086184cd2d2",
+    "step_id": "researching-code-design",
+    "version_sequence": 1,
+    "user_id": "sergioortegadev@gmail.com",
+    "state": "approved",
+    "decided_at": "2026-12-04T13:24:00.553Z",
+    "kept_state": "primary",
+    "iteration_index": 0,
+    "failure_mode": "none",
+    "is_billable": true,
+    "supervised_tokens": 7788157,
+    "billable_tokens": 7788157,
+    "applied_factors": {
+      "iteration_billable_factor": 1
+    }
+  },
+  {
+    "execution_id": "3f1e95c7-b4f8-4965-9603-a1a87f16862e",
+    "step_id": "planning",
+    "version_sequence": 1,
+    "user_id": "sergioortegadev@gmail.com",
+    "state": "approved",
+    "decided_at": "2026-12-04T13:24:00.553Z",
+    "kept_state": "primary",
+    "iteration_index": 0,
+    "failure_mode": "none",
+    "is_billable": true,
+    "supervised_tokens": 6159991,
+    "billable_tokens": 6159991,
+    "applied_factors": {
+      "iteration_billable_factor": 1
+    }
+  },
+  {
+    "execution_id": "eafc2f8d-837b-4a18-813b-a2588b7d8252",
+    "step_id": "implementation",
+    "version_sequence": 1,
+    "user_id": "sergioortegadev@gmail.com",
+    "state": "rejected",
+    "decided_at": "2026-12-04T13:24:00.553Z",
+    "kept_state": "infra_failure",
+    "iteration_index": 0,
+    "failure_mode": "infrastructure",
+    "is_billable": false,
+    "supervised_tokens": 29233698.2,
+    "billable_tokens": 0,
+    "applied_factors": {
+      "iteration_billable_factor": 0
+    }
+  },
+  {
+    "execution_id": "b8a3abd3-e75d-4d99-afd4-02105e1e2922",
+    "step_id": "implementation",
+    "version_sequence": 2,
+    "user_id": "sergioortegadev@gmail.com",
+    "state": "approved",
+    "decided_at": "2026-12-04T13:24:00.553Z",
+    "kept_state": "primary",
+    "iteration_index": 1,
+    "failure_mode": "none",
+    "is_billable": true,
+    "supervised_tokens": 31035061.2,
+    "billable_tokens": 31035061.2,
+    "applied_factors": {
+      "iteration_billable_factor": 1
+    }
+  },
+  {
+    "execution_id": "2e101fb1-4359-48fa-b221-c43afd950bdb",
+    "step_id": "code-review",
+    "version_sequence": 1,
+    "user_id": "sergioortegadev@gmail.com",
+    "state": "approved",
+    "decided_at": "2026-12-04T13:24:00.553Z",
+    "kept_state": "primary",
+    "iteration_index": 0,
+    "failure_mode": "none",
+    "is_billable": false,
+    "supervised_tokens": 5045091,
+    "billable_tokens": 0,
+    "applied_factors": {
+      "iteration_billable_factor": 1
+    }
+  },
+  {
+    "execution_id": "b51feefe-b571-4f8e-9db5-4086184cd2d2",
+    "step_id": "researching-code-design",
+    "version_sequence": 1,
+    "user_id": "sergioortegadev@gmail.com",
+    "state": "approved",
+    "decided_at": "2026-12-04T13:29:44.681Z",
+    "kept_state": "primary",
+    "iteration_index": 0,
+    "failure_mode": "none",
+    "is_billable": true,
+    "supervised_tokens": 7788157,
+    "billable_tokens": 7788157,
+    "applied_factors": {
+      "iteration_billable_factor": 1
+    }
+  },
+  {
+    "execution_id": "3f1e95c7-b4f8-4965-9603-a1a87f16862e",
+    "step_id": "planning",
+    "version_sequence": 1,
+    "user_id": "sergioortegadev@gmail.com",
+    "state": "approved",
+    "decided_at": "2026-12-04T13:29:44.681Z",
+    "kept_state": "primary",
+    "iteration_index": 0,
+    "failure_mode": "none",
+    "is_billable": true,
+    "supervised_tokens": 6159991,
+    "billable_tokens": 6159991,
+    "applied_factors": {
+      "iteration_billable_factor": 1
+    }
+  },
+  {
+    "execution_id": "eafc2f8d-837b-4a18-813b-a2588b7d8252",
+    "step_id": "implementation",
+    "version_sequence": 1,
+    "user_id": "sergioortegadev@gmail.com",
+    "state": "rejected",
+    "decided_at": "2026-12-04T13:29:44.681Z",
+    "kept_state": "infra_failure",
+    "iteration_index": 0,
+    "failure_mode": "infrastructure",
+    "is_billable": false,
+    "supervised_tokens": 29233698.2,
+    "billable_tokens": 0,
+    "applied_factors": {
+      "iteration_billable_factor": 0
+    }
+  },
+  {
+    "execution_id": "b8a3abd3-e75d-4d99-afd4-02105e1e2922",
+    "step_id": "implementation",
+    "version_sequence": 2,
+    "user_id": "sergioortegadev@gmail.com",
+    "state": "approved",
+    "decided_at": "2026-12-04T13:29:44.681Z",
+    "kept_state": "primary",
+    "iteration_index": 1,
+    "failure_mode": "none",
+    "is_billable": true,
+    "supervised_tokens": 31035061.2,
+    "billable_tokens": 31035061.2,
+    "applied_factors": {
+      "iteration_billable_factor": 1
+    }
+  },
+  {
+    "execution_id": "2e101fb1-4359-48fa-b221-c43afd950bdb",
+    "step_id": "code-review",
+    "version_sequence": 1,
+    "user_id": "sergioortegadev@gmail.com",
+    "state": "approved",
+    "decided_at": "2026-12-04T13:29:44.681Z",
+    "kept_state": "primary",
+    "iteration_index": 0,
+    "failure_mode": "none",
+    "is_billable": false,
+    "supervised_tokens": 5045091,
+    "billable_tokens": 0,
+    "applied_factors": {
+      "iteration_billable_factor": 1
+    }
+  }
+]

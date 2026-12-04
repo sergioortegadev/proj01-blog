@@ -1,0 +1,19 @@
+{
+  "status": "SCOPE_REFUSED",
+  "score": 101,
+  "us_count": 33,
+  "bc_count": 0,
+  "adr_count": 0,
+  "open_q_hint": 0,
+  "epic_heavy": 0,
+  "arch_breadth_hint": 1,
+  "envelope_source": "default (no sub-goal decomposition audit found)",
+  "recommended_decomposition": "per-US",
+  "spec_folder": "./artifacts/outputs/code-development/research-output",
+  "session_id": "RESEARCH-PROJ-01-20261202",
+  "operation_mode": "BUILD",
+  "build_context": "GREENFIELD",
+  "input_mode": "FULL_SDLC",
+  "research_mode": "ASSEMBLY",
+  "updated_at": "2026-12-02T16:30:00Z"
+}

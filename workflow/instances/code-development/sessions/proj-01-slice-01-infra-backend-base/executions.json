@@ -1,0 +1,295 @@
+[
+  {
+    "execution_id": "c61c80d3-3422-4a55-81da-42d257e3e0dc",
+    "step_id": "researching-code-design",
+    "version_sequence": 1,
+    "session_name": "proj-01-slice-01-infra-backend-base",
+    "capability_name": "code-development",
+    "started_at": "2026-12-03T12:43:10.306Z",
+    "completed_at": "2026-12-03T12:55:06.363Z",
+    "duration_seconds": 716,
+    "status": "Success",
+    "request_type": "Generation",
+    "executor": "coda",
+    "run_id": "1796301790306-anwfnu3t",
+    "model": "globant_dgx/GLM-5.3-Flash",
+    "model_tier": "orchestrator",
+    "session_resume": {
+      "resumed": false,
+      "cold_reason": "first_run"
+    },
+    "parallel_delegation": {
+      "available": true,
+      "used": false,
+      "count": 0
+    },
+    "token_usage": {
+      "input_tokens": 4234078,
+      "output_tokens": 30626,
+      "cache_creation_tokens": 0,
+      "cache_read_tokens": 0
+    },
+    "items_spawned": 3,
+    "artifact_group_id": "d14525c3-2526-4a3f-a364-d5218431dd1f",
+    "user_id_source": "git",
+    "user_id": "sergioortegadev@gmail.com",
+    "user_id_raw": "sergioortegadev@gmail.com",
+    "archetype": "discover-internal",
+    "billing_state": "pending"
+  },
+  {
+    "execution_id": "9e0b6f0f-6ecb-427e-b994-61e9d8d6d2fc",
+    "step_id": "planning",
+    "version_sequence": 1,
+    "session_name": "proj-01-slice-01-infra-backend-base",
+    "capability_name": "code-development",
+    "started_at": "2026-12-03T13:14:49.210Z",
+    "completed_at": "2026-12-03T13:30:14.380Z",
+    "duration_seconds": 925,
+    "status": "Success",
+    "request_type": "Generation",
+    "executor": "coda",
+    "run_id": "1796303689210-3ywp7z56",
+    "model": "globant_dgx/GLM-5.3-Flash",
+    "model_tier": "orchestrator",
+    "session_resume": {
+      "resumed": false,
+      "cold_reason": "first_run"
+    },
+    "parallel_delegation": {
+      "available": true,
+      "used": false,
+      "count": 0
+    },
+    "token_usage": {
+      "input_tokens": 2970243,
+      "output_tokens": 28664,
+      "cache_creation_tokens": 0,
+      "cache_read_tokens": 0
+    },
+    "items_spawned": 3,
+    "artifact_group_id": "a7022e65-dae4-45fc-a224-a1f96afce788",
+    "user_id_source": "git",
+    "user_id": "sergioortegadev@gmail.com",
+    "user_id_raw": "sergioortegadev@gmail.com",
+    "archetype": "synthesize",
+    "billing_state": "pending"
+  },
+  {
+    "execution_id": "5e1eaaf4-1b8f-4d9e-a7a3-0c746abeaf7c",
+    "step_id": "implementation",
+    "version_sequence": 1,
+    "session_name": "proj-01-slice-01-infra-backend-base",
+    "capability_name": "code-development",
+    "started_at": "2026-12-03T13:43:50.983Z",
+    "completed_at": "2026-12-03T14:37:21.055Z",
+    "duration_seconds": 3210,
+    "status": "Error_Format",
+    "request_type": "Generation",
+    "executor": "coda",
+    "run_id": "1796305430983-8f8utwme",
+    "model": "globant_dgx/GLM-5.3-Flash",
+    "model_tier": "worker",
+    "session_resume": {
+      "resumed": false,
+      "cold_reason": "first_run"
+    },
+    "parallel_delegation": {
+      "available": true,
+      "used": false,
+      "count": 0
+    },
+    "token_usage": {
+      "input_tokens": 23721368,
+      "output_tokens": 57720,
+      "cache_creation_tokens": 0,
+      "cache_read_tokens": 0,
+      "first_call_input_tokens": 23721368,
+      "first_call_cache_read_tokens": 0,
+      "first_call_cache_creation_tokens": 0,
+      "first_call_is_run_total": true,
+      "cost_status": "unpriced",
+      "cost_source": "unpriced"
+    },
+    "error_message": "Step 'implementation' exited successfully but produced incomplete outputs:\n  - required output 'source_path' is an empty directory (no non-empty files): ./source",
+    "user_id_source": "git",
+    "user_id": "sergioortegadev@gmail.com",
+    "user_id_raw": "sergioortegadev@gmail.com",
+    "archetype": "generate",
+    "billing_state": "pending",
+    "input_fingerprint": {
+      "path": "input-fingerprints/implementation/1796305430983-8f8utwme.json",
+      "hash": "f2b9d8bad6454e0c177119f1598e8b03c36e1ad98a18cfbdc3a807362352dc71",
+      "complete": true
+    }
+  },
+  {
+    "execution_id": "e0262e94-4596-4af2-b53a-fb27e6495bf6",
+    "step_id": "implementation",
+    "version_sequence": 2,
+    "session_name": "proj-01-slice-01-infra-backend-base",
+    "capability_name": "code-development",
+    "started_at": "2026-12-03T15:26:11.568Z",
+    "completed_at": "2026-12-03T15:29:29.561Z",
+    "duration_seconds": 198,
+    "status": "Success",
+    "request_type": "Fix",
+    "executor": "coda",
+    "run_id": "1796311571568-49u8hop3",
+    "model": "globant_dgx/GLM-5.3-Flash",
+    "model_tier": "worker",
+    "provider": "glob-ai",
+    "provider_profile_id": "globai-clients-apikey-1",
+    "provider_source": "active-profile",
+    "session_resume": {
+      "resumed": true,
+      "provider_session_id": "636ae4c4-93b0-4f5b-a16e-2ccd3bcf4090"
+    },
+    "parallel_delegation": {
+      "available": true,
+      "used": false,
+      "count": 0
+    },
+    "token_usage": {
+      "input_tokens": 638898,
+      "output_tokens": 2370,
+      "cache_creation_tokens": 0,
+      "cache_read_tokens": 0,
+      "cost_status": "unpriced",
+      "cost_source": "unpriced"
+    },
+    "items_spawned": 2,
+    "artifact_group_id": "5d28b971-7e79-444e-bbf0-9bfb9fd08d4c",
+    "user_id_source": "git",
+    "user_id": "sergioortegadev@gmail.com",
+    "user_id_raw": "sergioortegadev@gmail.com",
+    "archetype": "generate",
+    "billing_state": "pending",
+    "input_fingerprint": {
+      "path": "input-fingerprints/implementation/1796311571568-49u8hop3.json",
+      "hash": "1256c410b260f4b1df006461ae33e5800e745e45a8936e82ebdbbb3f60934c27",
+      "complete": true
+    }
+  },
+  {
+    "execution_id": "c01584e6-1edf-49c1-8826-52cef1befde1",
+    "step_id": "code-review",
+    "version_sequence": 1,
+    "session_name": "proj-01-slice-01-infra-backend-base",
+    "capability_name": "code-development",
+    "started_at": "2026-12-03T15:34:11.553Z",
+    "completed_at": "2026-12-03T15:56:24.848Z",
+    "duration_seconds": 1333,
+    "status": "Error_Format",
+    "request_type": "Generation",
+    "executor": "coda",
+    "run_id": "1796312051553-cykmrbwn",
+    "model": "globant_dgx/GLM-5.3-Flash",
+    "model_tier": "grader",
+    "session_resume": {
+      "resumed": false,
+      "cold_reason": "first_run"
+    },
+    "parallel_delegation": {
+      "available": true,
+      "used": true,
+      "count": 3,
+      "maxConcurrent": 1
+    },
+    "error_message": "The model stopped without completing the response (finish reason: unknown).\n\nThis run's work appears finished but its outputs cannot be adopted, so the step was NOT completed automatically:\n  - no output sidecar on disk\n\nReview the artifacts and complete the step manually if they are correct.",
+    "user_id_source": "git",
+    "user_id": "sergioortegadev@gmail.com",
+    "user_id_raw": "sergioortegadev@gmail.com",
+    "archetype": "review",
+    "billing_state": "pending",
+    "input_fingerprint": {
+      "path": "input-fingerprints/code-review/1796312051553-cykmrbwn.json",
+      "hash": "7f56625b572b105ea34a1a62bd6ffabe261d3d1d0489c7d650c98b109e94a864",
+      "complete": true
+    }
+  },
+  {
+    "execution_id": "9ba50c82-a552-44bf-ada8-ec19192e956b",
+    "step_id": "code-review",
+    "version_sequence": 2,
+    "session_name": "proj-01-slice-01-infra-backend-base",
+    "capability_name": "code-development",
+    "started_at": "2026-12-03T15:58:22.280Z",
+    "completed_at": "2026-12-03T16:10:47.876Z",
+    "duration_seconds": 746,
+    "status": "Success",
+    "request_type": "Fix",
+    "executor": "coda",
+    "run_id": "1796313502280-bto9ms31",
+    "model": "globant_dgx/GLM-5.3-Flash",
+    "model_tier": "grader",
+    "provider": "glob-ai",
+    "provider_profile_id": "globai-clients-apikey-1",
+    "provider_source": "active-profile",
+    "session_resume": {
+      "resumed": true,
+      "provider_session_id": "581c67f5-0994-4588-816e-7b0ace85af85"
+    },
+    "parallel_delegation": {
+      "available": true,
+      "used": false,
+      "count": 0
+    },
+    "token_usage": {
+      "input_tokens": 4632514,
+      "output_tokens": 23812,
+      "cache_creation_tokens": 0,
+      "cache_read_tokens": 0,
+      "first_call_input_tokens": 4632514,
+      "first_call_cache_read_tokens": 0,
+      "first_call_cache_creation_tokens": 0,
+      "first_call_is_run_total": true,
+      "cost_status": "unpriced",
+      "cost_source": "unpriced"
+    },
+    "items_spawned": 1,
+    "artifact_group_id": "5bf0f196-e190-4dc7-882b-67147a807bdb",
+    "user_id_source": "git",
+    "user_id": "sergioortegadev@gmail.com",
+    "user_id_raw": "sergioortegadev@gmail.com",
+    "archetype": "review",
+    "billing_state": "pending",
+    "input_fingerprint": {
+      "path": "input-fingerprints/code-review/1796313502280-bto9ms31.json",
+      "hash": "96715f50eb9f4687603d95ffbc82e2963c572223dea2809f1a1cafb0f096203b",
+      "complete": true
+    }
+  },
+  {
+    "execution_id": "82928271-4700-4063-92a6-123a92bc8c7f",
+    "step_id": "generate-run-report",
+    "version_sequence": 1,
+    "session_name": "proj-01-slice-01-infra-backend-base",
+    "capability_name": "code-development",
+    "started_at": "2026-12-03T16:48:17.099Z",
+    "completed_at": "2026-12-03T16:57:56.058Z",
+    "duration_seconds": 579,
+    "status": "Error_Format",
+    "request_type": "Generation",
+    "executor": "coda",
+    "run_id": "1796316497099-ah9gek7y",
+    "model": "globant_dgx/GLM-5.3-Flash",
+    "model_tier": "worker",
+    "session_resume": {
+      "resumed": false,
+      "cold_reason": "first_run"
+    },
+    "error_message": "Session 'proj-01-slice-01-infra-backend-base' is completed or cancelled and cannot be modified",
+    "artifact_group_id": "9a9b9d79-df59-4266-a4c0-2aca35173af8",
+    "user_id_source": "git",
+    "user_id": "sergioortegadev@gmail.com",
+    "user_id_raw": "sergioortegadev@gmail.com",
+    "archetype": "synthesize",
+    "billing_state": "pending",
+    "input_fingerprint": {
+      "path": "input-fingerprints/generate-run-report/1796316497099-ah9gek7y.json",
+      "hash": "8145eaa61124dd512849c143d98e28faa8d8448ea40db1b2b9bfc442c0988da6",
+      "complete": true
+    }
+  }
+]

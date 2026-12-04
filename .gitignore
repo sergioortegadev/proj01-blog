@@ -1,5 +1,31 @@
+# === Entradas originales del repositorio (preservadas) ===
 backend/
 frontend/
 .env
 .coda/skills/
 producer/
+
+# === Convención de entrega del slice (US-08-01-INFRA) ===
+# Dependencias
+node_modules/
+
+# Builds
+dist/
+.next/
+out/
+
+# Entorno — secretos reales nunca en el repositorio (SEC-02, CV-07)
+.env.local
+.env.*.local
+
+# Volúmenes locales
+volumes/
+data/
+
+# Sistema
+.DS_Store
+*.log
+
+# TypeScript
+*.tsbuildinfo
+next-env.d.ts

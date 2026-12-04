@@ -1,33 +1,84 @@
 {
-  "generated_at": "2026-12-02T12:54:44.481Z",
+  "generated_at": "2026-12-03T13:37:49.064Z",
   "project_root": "/Users/sergio.ortega/udemy-proy/sw-proj/proj01-blog",
   "totals": {
-    "sessions": 2,
-    "supervised_tokens": 33200106,
-    "billable_supervised_tokens": 29403571.4,
+    "sessions": 5,
+    "supervised_tokens": 83902931,
+    "billable_supervised_tokens": 81309931.4,
     "held_supervised_tokens": 0,
     "cost_usd": 0,
-    "artifact_count": 53,
-    "reported_sessions": 2,
+    "artifact_count": 107,
+    "reported_sessions": 5,
     "supervised_cost_usd": 0,
     "billable_cost_usd": 0,
     "coverage": "full"
   },
   "sessions": [
     {
-      "capability": "software-architecture",
-      "session": "proj-01",
+      "capability": "code-development",
+      "session": "proj-01-slice-01-infra-backend-base",
       "status": "in_progress",
       "reported": true,
-      "supervised_tokens": 20747960,
-      "billable_supervised_tokens": 16430862,
+      "supervised_tokens": 7500771,
+      "billable_supervised_tokens": 4387208,
       "held_supervised_tokens": 0,
       "cost_usd": 0,
       "supervised_cost_usd": 0,
       "billable_cost_usd": 0,
-      "artifact_count": 40,
+      "artifact_count": 8,
       "by_archetype": {
-        "synthesize": 12481499,
+        "synthesize": 3113563,
+        "discover-internal": 4387208
+      }
+    },
+    {
+      "capability": "code-development",
+      "session": "proj-01",
+      "status": "cancelled",
+      "reported": true,
+      "supervised_tokens": 1438159,
+      "billable_supervised_tokens": 1438159,
+      "held_supervised_tokens": 0,
+      "cost_usd": 0,
+      "supervised_cost_usd": 0,
+      "billable_cost_usd": 0,
+      "artifact_count": 4,
+      "by_archetype": {
+        "discover-internal": 1438159
+      }
+    },
+    {
+      "capability": "product-delivery",
+      "session": "proj-01",
+      "status": "completed",
+      "reported": true,
+      "supervised_tokens": 25114485,
+      "billable_supervised_tokens": 25114485,
+      "held_supervised_tokens": 0,
+      "cost_usd": 0,
+      "supervised_cost_usd": 0,
+      "billable_cost_usd": 0,
+      "artifact_count": 22,
+      "by_archetype": {
+        "generate": 13985704,
+        "review": 10454402,
+        "transform": 674379
+      }
+    },
+    {
+      "capability": "software-architecture",
+      "session": "proj-01",
+      "status": "completed",
+      "reported": true,
+      "supervised_tokens": 37397370,
+      "billable_supervised_tokens": 37397370,
+      "held_supervised_tokens": 0,
+      "cost_usd": 0,
+      "supervised_cost_usd": 0,
+      "billable_cost_usd": 0,
+      "artifact_count": 60,
+      "by_archetype": {
+        "synthesize": 29130909,
         "generate": 4317098,
         "discover-deliverable": 3949363
       }
@@ -52,13 +103,29 @@
     }
   ],
   "by_capability": {
-    "software-architecture": {
-      "sessions": 1,
-      "supervised_tokens": 20747960,
-      "billable_supervised_tokens": 16430862,
+    "code-development": {
+      "sessions": 2,
+      "supervised_tokens": 8938930,
+      "billable_supervised_tokens": 5825367,
       "held_supervised_tokens": 0,
       "cost_usd": 0,
-      "artifact_count": 40
+      "artifact_count": 12
+    },
+    "product-delivery": {
+      "sessions": 1,
+      "supervised_tokens": 25114485,
+      "billable_supervised_tokens": 25114485,
+      "held_supervised_tokens": 0,
+      "cost_usd": 0,
+      "artifact_count": 22
+    },
+    "software-architecture": {
+      "sessions": 1,
+      "supervised_tokens": 37397370,
+      "billable_supervised_tokens": 37397370,
+      "held_supervised_tokens": 0,
+      "cost_usd": 0,
+      "artifact_count": 60
     },
     "product-definition": {
       "sessions": 1,
@@ -71,10 +138,12 @@
   },
   "by_instance": {},
   "by_archetype": {
-    "synthesize": 18103606,
-    "generate": 9318125,
-    "discover-deliverable": 3949363,
-    "transform": 1829012
+    "synthesize": 37866579,
+    "discover-internal": 5825367,
+    "generate": 23303829,
+    "review": 10454402,
+    "transform": 2503391,
+    "discover-deliverable": 3949363
   },
   "notes": [
     "COST perspective only (what was paid to the LLM provider, from the billing aggregator).",

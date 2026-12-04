@@ -1,0 +1,13 @@
+{
+  "/Users/sergio.ortega/udemy-proy/sw-proj/proj01-blog/context-pack/decisions.md": "9d03648090d91566316df964064ac961002047193918d06f56141840063b49d0",
+  "/Users/sergio.ortega/udemy-proy/sw-proj/proj01-blog/.coda/skills/implementing-code/SKILL.md": "f4db619b98709d2726e9e9ce85dde526af7f1824b57ea1bee905a58eefabaf4e",
+  "/Users/sergio.ortega/udemy-proy/sw-proj/proj01-blog/artifacts/outputs/code-development/slice-01-infra-backend-base/code-task-planning/PLAN-SPEC-PLAN-PROJECT-01-BLOG-SLICE-01-INFRA-BACKEND-BASE-20261203.md": "1a45f0614554dae7bbc80e282b624b456c9f79ddc3b6fc7fc20a7b9e80f377bd",
+  "/Users/sergio.ortega/udemy-proy/sw-proj/proj01-blog/.coda/skills/implementing-code/references/phase-a-initialize.md": "367be895cb21cc9e8dfc06e5dad5487e8129eb4cb770ac39b9fd83ccd4ba4c08",
+  "/Users/sergio.ortega/udemy-proy/sw-proj/proj01-blog/.coda/skills/implementing-code/references/consistency-rules.md": "7f8830c6cc1d2ec0b03de2504647d23a3e1f937613b281728af2ab048c498738",
+  "/Users/sergio.ortega/udemy-proy/sw-proj/proj01-blog/.coda/skills/implementing-code/references/phase-b-execute.md": "724482b3ac597de0b77e133e5ff0db96cce722d010499bcfe24b4d24f5b3e88d",
+  "/Users/sergio.ortega/udemy-proy/sw-proj/proj01-blog/context-pack/validation-tools.md": "34cb81f0a874360028b0db185ece4bbc616eac37611918b92eabd28ad556322b",
+  "/Users/sergio.ortega/udemy-proy/sw-proj/proj01-blog/backend/src/common/filters/http-exception.filter.ts": "79982885d8234b8299aa16a91abe1e1f0e022e22bc7e58e57bd1f4c2a6317636",
+  "/Users/sergio.ortega/udemy-proy/sw-proj/proj01-blog/backend/test/db-down.e2e-spec.ts": "46afd70f4ac0a8c2cdfc963f8aab7d3207e646448722a191beaadd975c2f46d9",
+  "/Users/sergio.ortega/udemy-proy/sw-proj/proj01-blog/backend/node_modules/@nestjs/mongoose/dist/mongoose-core.module.js": "2c9e1017b3c4de91b8961e6d9c496c3f4762ba43e608869c7213e864e75a49cf",
+  "/Users/sergio.ortega/udemy-proy/sw-proj/proj01-blog/backend/src/common/guards/roles.guard.ts": "f1486c4225ba4e61d61df4772f0998e90a2126b3d06ce6c8964f2559e23b9469"
+}

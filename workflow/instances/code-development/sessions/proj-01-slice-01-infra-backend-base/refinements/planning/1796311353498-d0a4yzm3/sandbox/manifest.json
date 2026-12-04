@@ -1,0 +1,14 @@
+{
+  "project_root": "/Users/sergio.ortega/udemy-proy/sw-proj/proj01-blog",
+  "sandbox_root": "/Users/sergio.ortega/udemy-proy/sw-proj/proj01-blog/workflow/instances/code-development/sessions/proj-01-slice-01-infra-backend-base/refinements/planning/1796311353498-d0a4yzm3/sandbox",
+  "original_root": "/Users/sergio.ortega/udemy-proy/sw-proj/proj01-blog/workflow/instances/code-development/sessions/proj-01-slice-01-infra-backend-base/refinements/planning/1796311353498-d0a4yzm3/original",
+  "target_roots": [
+    {
+      "path": "artifacts/outputs/code-development/slice-01-infra-backend-base/code-task-planning/PLAN-SPEC-PLAN-PROJECT-01-BLOG-SLICE-01-INFRA-BACKEND-BASE-20261203.md",
+      "type": "file"
+    }
+  ],
+  "original_files": {
+    "artifacts/outputs/code-development/slice-01-infra-backend-base/code-task-planning/PLAN-SPEC-PLAN-PROJECT-01-BLOG-SLICE-01-INFRA-BACKEND-BASE-20261203.md": "1a45f0614554dae7bbc80e282b624b456c9f79ddc3b6fc7fc20a7b9e80f377bd"
+  }
+}

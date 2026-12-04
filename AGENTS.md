@@ -1,0 +1,51 @@
+# AGENTS.md — Project 01 Blog (slice-01-infra-backend-base)
+
+Metadata agéntica para sesiones futuras que trabajen en este repositorio.
+
+## Estructura de entrega
+
+```
+backend/    API NestJS 12.6.3 (ESM) — 7 módulos LIT-19, capa transversal de seguridad
+frontend/   Next.js 16.4.6 App Router (esqueleto)
+seed/       Job seed idempotente mínimo (el admin real es US-01-03-BE)
+scripts/    compose-smoke.sh (CV-12)
+docker-compose.yml, .env.example   (raíz, CV-18 — excepción ADR-010/UNIT-05)
+```
+
+## Convenciones críticas
+
+- **NestJS 12 es ESM-only**: los tests backend requieren
+  `NODE_OPTIONS=--experimental-vm-modules` bajo Node 20. `@nestjs/testing` no
+  es cargable desde Jest CJS; los e2e arrancan la app vía `NestFactory` directo.
+- **Prefijo API único**: `/api/v1` (CV-01, ADR-006). No inventar otras rutas.
+- **Fail-closed**: toda ruta sin metadata `@Roles` deniega por defecto (SEC-04).
+- **Jerarquía de roles**: `backend/src/common/roles.constants.ts` es la fuente
+  única de CV-02/CV-14c (Reader < Author < Editor < Admin, inclusiva).
+- **Autenticación simulada temporal**: cabecera `x-simulated-roles` (CV-14b) —
+  retirar en US-01-01-BE junto con `verification.controller.ts`.
+- **Sin secretos en el repo**: `.env.example` sin valores reales; JWT secret
+  ≥ 32 chars (CV-07); credenciales nunca en logs (CV-16).
+- **Sin dependencias diferidas**: @nestjs/jwt, @nestjs/passport, passport-jwt,
+  argon2, sanitize-html, multer NO están instalados (llegan en slices futuros).
+- **Mongoose `lazyConnection: true`**: la app arranca aunque la BD no responda
+  (US-08-02-AC-02); el error de conexión se gestiona en el filtro global.
+- **Errores**: RFC 7807-style en español, sin stack/queries (CV-09, SEC-06).
+
+## Comandos de validación (validation-tools.md)
+
+| Herramienta | Comando | Working dir |
+|-------------|---------|-------------|
+| typecheck | `npx tsc --noEmit` | backend/, frontend/ |
+| tests | `npx jest --ci --passWithNoTests` | backend/ (con NODE_OPTIONS ESM), seed/ |
+| lint | `npx eslint .` | backend/ |
+| smoke compose | `./scripts/compose-smoke.sh` | raíz (requiere Docker con sesión) |
+| teardown | `docker compose down -v` | raíz |
+
+## Estado del slice
+
+- 3 fases completadas (infra, esqueleto NestJS, seguridad transversal).
+- 24 tests backend + 3 tests seed en verde (pass/skip/fail: 27/0/0).
+- Pendiente ambiental: compose smoke requiere Docker Desktop con sesión
+  iniciada (bloqueo registry.json del entorno de ejecución).
+- class-transformer ^0.5.1 y nestjs-pino ^5.3.2: los literales 0.15.1/10.x del
+  plan no existen en npm (ver IMPL-STATE deviations D-AUTO-01/02).

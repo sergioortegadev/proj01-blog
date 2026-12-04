@@ -1,0 +1,14 @@
+{
+  ".coda/skills/planning-code-tasks/SKILL.md": "10da5d30df5f6f508a792acbf14a9a7c582f208be45ca61b281f30be62b853b2",
+  "artifacts/outputs/code-development/slice-02-auth-backend/research-output/RESEARCH-SPEC-proj-01-slice-02-auth-backend.md": "b6399bb4fb74bcb5226a9c87f2a9768095b50a9d84d7898ebe065d5b4cdc76ab",
+  ".coda/skills/planning-code-tasks/references/code-task-planning-template.md": "fe765c933daf8c56f96e67921a1607ba77a838a8b74271907c543d95623c7de5",
+  ".coda/skills/planning-code-tasks/references/phase-decomposition-rules.md": "78b642a0bbe35e0fcab9464a091ef919c70beb44437993b989e476f72be0e5e6",
+  "backend/src/common/guards/roles.guard.ts": "f1486c4225ba4e61d61df4772f0998e90a2126b3d06ce6c8964f2559e23b9469",
+  "context-pack/system/execution-protocol/10-5-tool-discipline.md": "5ca422db555b01fe3fc78960a5bc960f0c30d5026e969556db8c8c7ab094f208",
+  "backend/src/common/roles.constants.ts": "082019a038032beec9f7febe74459397c37c293214b94b7f14437f237bb9da88",
+  "backend/src/auth/auth.module.ts": "18310428a19dac9cb90d6520de9e1623d9048fc7c31a5ebf832584d694fdc6dc",
+  "backend/src/users/users.module.ts": "6f5a29865a3fb626b3603e1a12445a6065dd2569bbf87324404ca104274e517d",
+  "seed/src/index.ts": "ecb50a668cfe644cb1d3fea52755e5a83c1f0ceb0cbe4f147c51b795b59bcb24",
+  "backend/src/main.ts": "e7da3bf431f57d2666113fffe1270076f763b4af111999388b6d1e7c16946459",
+  "backend/src/common/decorators/roles.decorator.ts": "e0ad0d8d5844c50aaece545ce81d656da44dfdb049adb6bb41564be0826f4b35"
+}
