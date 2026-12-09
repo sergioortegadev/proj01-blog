@@ -1,0 +1,422 @@
+[
+  {
+    "execution_id": "d285bdc8-c434-4d29-ae62-7aebfbd5b461",
+    "step_id": "researching-code-design",
+    "version_sequence": 1,
+    "session_name": "proj-01-slice-03-storage-taxonomias-perfil",
+    "capability_name": "code-development",
+    "started_at": "2026-12-04T14:29:10.096Z",
+    "completed_at": "2026-12-04T15:00:57.930Z",
+    "duration_seconds": 1908,
+    "status": "Success",
+    "request_type": "Generation",
+    "executor": "coda",
+    "run_id": "1796394550096-28zy1h5v",
+    "model": "globant_dgx/GLM-5.3-Flash",
+    "model_tier": "orchestrator",
+    "provider": "glob-ai",
+    "provider_profile_id": "globai-clients-apikey-1",
+    "provider_source": "active-profile",
+    "session_resume": {
+      "resumed": false,
+      "cold_reason": "first_run"
+    },
+    "parallel_delegation": {
+      "available": true,
+      "used": false,
+      "count": 0
+    },
+    "token_usage": {
+      "input_tokens": 7347209,
+      "output_tokens": 33147,
+      "cache_creation_tokens": 0,
+      "cache_read_tokens": 0,
+      "first_call_input_tokens": 7347209,
+      "first_call_cache_read_tokens": 0,
+      "first_call_cache_creation_tokens": 0,
+      "first_call_is_run_total": true,
+      "cost_status": "unpriced",
+      "cost_source": "unpriced"
+    },
+    "items_spawned": 3,
+    "artifact_group_id": "8d2a0faf-eade-4f7a-bb2b-83d88702d399",
+    "user_id_source": "git",
+    "user_id": "sergioortegadev@gmail.com",
+    "user_id_raw": "sergioortegadev@gmail.com",
+    "archetype": "discover-internal",
+    "billing_state": "pending",
+    "input_fingerprint": {
+      "path": "input-fingerprints/researching-code-design/1796394550096-28zy1h5v.json",
+      "hash": "a0ba2dacbea41985ada2827b7694a8ae3e9c38ef7d6aad9526826e8edaed3c9f",
+      "complete": true
+    }
+  },
+  {
+    "execution_id": "e573dfe2-7ea2-4931-9dba-d6034c0179f1",
+    "step_id": "planning",
+    "version_sequence": 1,
+    "session_name": "proj-01-slice-03-storage-taxonomias-perfil",
+    "capability_name": "code-development",
+    "started_at": "2026-12-04T15:06:12.440Z",
+    "completed_at": "2026-12-04T15:40:53.286Z",
+    "duration_seconds": 2081,
+    "status": "Success",
+    "request_type": "Generation",
+    "executor": "coda",
+    "run_id": "1796396772440-5cglaqzh",
+    "model": "globant_dgx/GLM-5.3-Flash",
+    "model_tier": "orchestrator",
+    "provider": "glob-ai",
+    "provider_profile_id": "globai-clients-apikey-1",
+    "provider_source": "active-profile",
+    "session_resume": {
+      "resumed": false,
+      "cold_reason": "first_run"
+    },
+    "parallel_delegation": {
+      "available": true,
+      "used": false,
+      "count": 0
+    },
+    "token_usage": {
+      "input_tokens": 3065124,
+      "output_tokens": 35438,
+      "cache_creation_tokens": 0,
+      "cache_read_tokens": 0,
+      "first_call_input_tokens": 3065124,
+      "first_call_cache_read_tokens": 0,
+      "first_call_cache_creation_tokens": 0,
+      "first_call_is_run_total": true,
+      "cost_status": "unpriced",
+      "cost_source": "unpriced"
+    },
+    "items_spawned": 3,
+    "artifact_group_id": "d3986abc-3e5a-412e-bf8e-db672d623069",
+    "user_id_source": "git",
+    "user_id": "sergioortegadev@gmail.com",
+    "user_id_raw": "sergioortegadev@gmail.com",
+    "archetype": "synthesize",
+    "billing_state": "pending",
+    "input_fingerprint": {
+      "path": "input-fingerprints/planning/1796396772440-5cglaqzh.json",
+      "hash": "bad274b1519ca2483606c3ac352b4608e8ab7f6b261bd7c58444f5b235e13872",
+      "complete": true
+    }
+  },
+  {
+    "execution_id": "bc73c644-824f-48e9-a983-10efebf41584",
+    "step_id": "implementation",
+    "version_sequence": 1,
+    "session_name": "proj-01-slice-03-storage-taxonomias-perfil",
+    "capability_name": "code-development",
+    "started_at": "2026-12-04T16:09:42.418Z",
+    "completed_at": "2026-12-04T18:16:59.606Z",
+    "duration_seconds": 7637,
+    "status": "Error_Timeout",
+    "request_type": "Generation",
+    "executor": "coda",
+    "run_id": "1796400582418-3fq4d10z",
+    "model": "globant_dgx/GLM-5.3-Flash",
+    "model_tier": "worker",
+    "session_resume": {
+      "resumed": false,
+      "cold_reason": "first_run"
+    },
+    "parallel_delegation": {
+      "available": true,
+      "used": false,
+      "count": 0
+    },
+    "token_usage": {
+      "input_tokens": 1312052,
+      "output_tokens": 3323,
+      "cache_creation_tokens": 0,
+      "cache_read_tokens": 32,
+      "cost_status": "unpriced",
+      "cost_source": "unpriced"
+    },
+    "error_message": "Execution timed out after 7200 seconds\n\nThis run's work appears finished but its outputs cannot be adopted, so the step was NOT completed automatically:\n  - no output sidecar on disk\n\nReview the artifacts and complete the step manually if they are correct.",
+    "timed_out": true,
+    "user_id_source": "git",
+    "user_id": "sergioortegadev@gmail.com",
+    "user_id_raw": "sergioortegadev@gmail.com",
+    "archetype": "generate",
+    "billing_state": "pending",
+    "input_fingerprint": {
+      "path": "input-fingerprints/implementation/1796400582418-3fq4d10z.json",
+      "hash": "d605195f0fc6c070ec891ec073e9d7de8b6f06da8902b50a2aeed00ee721def9",
+      "complete": true
+    }
+  },
+  {
+    "execution_id": "fd213746-0521-4d80-8c42-43a6595ed8d6",
+    "step_id": "implementation",
+    "version_sequence": 2,
+    "session_name": "proj-01-slice-03-storage-taxonomias-perfil",
+    "capability_name": "code-development",
+    "started_at": "2026-12-04T18:31:48.567Z",
+    "completed_at": "2026-12-04T19:51:02.566Z",
+    "duration_seconds": 4754,
+    "status": "Success",
+    "request_type": "Fix",
+    "executor": "coda",
+    "run_id": "1796409108567-d4nl3rdx",
+    "model": "globant_dgx/GLM-5.3-Flash",
+    "model_tier": "worker",
+    "provider": "glob-ai",
+    "provider_profile_id": "globai-clients-apikey-1",
+    "provider_source": "active-profile",
+    "session_resume": {
+      "resumed": true,
+      "provider_session_id": "5b58b941-1fd8-47cf-9078-4aaeb1f47f4a"
+    },
+    "parallel_delegation": {
+      "available": true,
+      "used": false,
+      "count": 0
+    },
+    "token_usage": {
+      "input_tokens": 20051312,
+      "output_tokens": 69310,
+      "cache_creation_tokens": 0,
+      "cache_read_tokens": 32,
+      "first_call_input_tokens": 20051312,
+      "first_call_cache_read_tokens": 32,
+      "first_call_cache_creation_tokens": 0,
+      "first_call_is_run_total": true,
+      "cost_status": "unpriced",
+      "cost_source": "unpriced"
+    },
+    "items_spawned": 2,
+    "artifact_group_id": "4fac07c0-e09b-4fc1-b91a-cd3aa1b9b269",
+    "user_id_source": "git",
+    "user_id": "sergioortegadev@gmail.com",
+    "user_id_raw": "sergioortegadev@gmail.com",
+    "archetype": "generate",
+    "billing_state": "pending",
+    "input_fingerprint": {
+      "path": "input-fingerprints/implementation/1796409108567-d4nl3rdx.json",
+      "hash": "24fd1f3bbe0c946d551c3016c66cfbe6672bf296504185dc32a540c35223d6de",
+      "complete": true
+    }
+  },
+  {
+    "execution_id": "69e4f13d-d279-4784-b41c-21e3566c8622",
+    "step_id": "code-review",
+    "version_sequence": 1,
+    "session_name": "proj-01-slice-03-storage-taxonomias-perfil",
+    "capability_name": "code-development",
+    "started_at": "2026-12-04T20:14:13.308Z",
+    "completed_at": "2026-12-04T20:36:31.225Z",
+    "duration_seconds": 1338,
+    "status": "Success",
+    "request_type": "Generation",
+    "executor": "coda",
+    "run_id": "1796415253308-1nxv2nr6",
+    "model": "globant_dgx/GLM-5.3-Flash",
+    "model_tier": "grader",
+    "provider": "glob-ai",
+    "provider_profile_id": "globai-clients-apikey-1",
+    "provider_source": "active-profile",
+    "session_resume": {
+      "resumed": false,
+      "cold_reason": "first_run"
+    },
+    "parallel_delegation": {
+      "available": true,
+      "used": false,
+      "count": 0
+    },
+    "token_usage": {
+      "input_tokens": 5626335,
+      "output_tokens": 17567,
+      "cache_creation_tokens": 0,
+      "cache_read_tokens": 290304,
+      "first_call_input_tokens": 5626335,
+      "first_call_cache_read_tokens": 290304,
+      "first_call_cache_creation_tokens": 0,
+      "first_call_is_run_total": true,
+      "cost_status": "unpriced",
+      "cost_source": "unpriced"
+    },
+    "items_spawned": 3,
+    "artifact_group_id": "ab4e1afb-9a06-4258-bf71-94a227565ff1",
+    "user_id_source": "git",
+    "user_id": "sergioortegadev@gmail.com",
+    "user_id_raw": "sergioortegadev@gmail.com",
+    "archetype": "review",
+    "billing_state": "pending",
+    "input_fingerprint": {
+      "path": "input-fingerprints/code-review/1796415253308-1nxv2nr6.json",
+      "hash": "4e01973ab386cbee778992736b63086ce3acddf71ea8d3549a0fac4773a579c5",
+      "complete": true
+    }
+  },
+  {
+    "execution_id": "af13b7c6-0a2b-4c39-a2ad-2f8a26d2a809",
+    "step_id": "generate-run-report",
+    "version_sequence": 1,
+    "session_name": "proj-01-slice-03-storage-taxonomias-perfil",
+    "capability_name": "code-development",
+    "started_at": "2026-12-04T20:37:10.788Z",
+    "completed_at": "2026-12-04T20:47:11.541Z",
+    "duration_seconds": 601,
+    "status": "Error_Timeout",
+    "request_type": "Generation",
+    "executor": "coda",
+    "run_id": "1796416630788-cgvdenby",
+    "model": "globant_dgx/GLM-5.3-Flash",
+    "model_tier": "worker",
+    "session_resume": {
+      "resumed": false,
+      "cold_reason": "first_run"
+    },
+    "parallel_delegation": {
+      "available": true,
+      "used": false,
+      "count": 0
+    },
+    "token_usage": {
+      "input_tokens": 84661,
+      "output_tokens": 1052,
+      "cache_creation_tokens": 0,
+      "cache_read_tokens": 257536,
+      "cost_status": "unpriced",
+      "cost_source": "unpriced"
+    },
+    "error_message": "Execution timed out after 600 seconds\n\nThis run's work appears finished but its outputs cannot be adopted, so the step was NOT completed automatically:\n  - no output sidecar on disk\n\nReview the artifacts and complete the step manually if they are correct.",
+    "timed_out": true,
+    "user_id_source": "git",
+    "user_id": "sergioortegadev@gmail.com",
+    "user_id_raw": "sergioortegadev@gmail.com",
+    "archetype": "synthesize",
+    "billing_state": "pending",
+    "input_fingerprint": {
+      "path": "input-fingerprints/generate-run-report/1796416630788-cgvdenby.json",
+      "hash": "55ec397c7b8cf226c00397a1f5d8166afb04becccaf78abf2f4f947e576f6e70",
+      "complete": true
+    }
+  },
+  {
+    "execution_id": "ef321dd4-c672-4c17-a7cf-914eada0ccf9",
+    "step_id": "generate-run-report",
+    "version_sequence": 2,
+    "session_name": "proj-01-slice-03-storage-taxonomias-perfil",
+    "capability_name": "code-development",
+    "started_at": "2026-12-04T20:53:24.574Z",
+    "completed_at": "2026-12-04T21:11:32.511Z",
+    "duration_seconds": 1088,
+    "status": "Error_Timeout",
+    "request_type": "Fix",
+    "executor": "coda",
+    "run_id": "1796417604574-dv1yogkm",
+    "model": "globant_dgx/GLM-5.3-Flash",
+    "model_tier": "worker",
+    "session_resume": {
+      "resumed": true,
+      "provider_session_id": "ba6be53e-8c6e-4f86-9bd5-7d8731078f4b"
+    },
+    "parallel_delegation": {
+      "available": true,
+      "used": false,
+      "count": 0
+    },
+    "token_usage": {
+      "input_tokens": 153410,
+      "output_tokens": 1915,
+      "cache_creation_tokens": 0,
+      "cache_read_tokens": 291712,
+      "cost_status": "unpriced",
+      "cost_source": "unpriced"
+    },
+    "error_message": "Execution timed out after 600 seconds\n\nThis run's work appears finished but its outputs cannot be adopted, so the step was NOT completed automatically:\n  - no output sidecar on disk\n\nReview the artifacts and complete the step manually if they are correct.",
+    "timed_out": true,
+    "user_id_source": "git",
+    "user_id": "sergioortegadev@gmail.com",
+    "user_id_raw": "sergioortegadev@gmail.com",
+    "archetype": "synthesize",
+    "billing_state": "pending",
+    "input_fingerprint": {
+      "path": "input-fingerprints/generate-run-report/1796417604574-dv1yogkm.json",
+      "hash": "97b6a674ad8f3d1cb0a075cfa3c6daffb3f540e8bcd9a7b03cd06ab4511dcf59",
+      "complete": true
+    }
+  },
+  {
+    "execution_id": "fbfbbccf-5c90-464d-b360-ef7d661c6977",
+    "step_id": "generate-run-report",
+    "version_sequence": 3,
+    "session_name": "proj-01-slice-03-storage-taxonomias-perfil",
+    "capability_name": "code-development",
+    "started_at": "2026-12-04T22:28:53.470Z",
+    "completed_at": "2026-12-04T22:45:04.476Z",
+    "duration_seconds": 971,
+    "status": "Error_Timeout",
+    "request_type": "Fix",
+    "executor": "coda",
+    "run_id": "1796423333470-dzitlsu2",
+    "model": "globant_dgx/GLM-5.3-Flash",
+    "model_tier": "worker",
+    "session_resume": {
+      "resumed": true,
+      "provider_session_id": "ba6be53e-8c6e-4f86-9bd5-7d8731078f4b"
+    },
+    "parallel_delegation": {
+      "available": true,
+      "used": false,
+      "count": 0
+    },
+    "token_usage": {
+      "input_tokens": 320761,
+      "output_tokens": 2746,
+      "cache_creation_tokens": 0,
+      "cache_read_tokens": 291712,
+      "cost_status": "unpriced",
+      "cost_source": "unpriced"
+    },
+    "error_message": "Execution timed out after 600 seconds\n\nThis run's work appears finished but its outputs cannot be adopted, so the step was NOT completed automatically:\n  - no output sidecar on disk\n\nReview the artifacts and complete the step manually if they are correct.",
+    "timed_out": true,
+    "user_id_source": "git",
+    "user_id": "sergioortegadev@gmail.com",
+    "user_id_raw": "sergioortegadev@gmail.com",
+    "archetype": "synthesize",
+    "billing_state": "pending",
+    "input_fingerprint": {
+      "path": "input-fingerprints/generate-run-report/1796423333470-dzitlsu2.json",
+      "hash": "2345be329b36aebe0672ad109d517448fc4a61009fe306ee93f35de60e7fdda7",
+      "complete": true
+    }
+  },
+  {
+    "execution_id": "bb24d910-f752-4467-ba33-582ce8141e29",
+    "step_id": "generate-run-report",
+    "version_sequence": 4,
+    "session_name": "proj-01-slice-03-storage-taxonomias-perfil",
+    "capability_name": "code-development",
+    "started_at": "2026-12-09T13:50:45.505Z",
+    "completed_at": "2026-12-09T13:55:18.289Z",
+    "duration_seconds": 273,
+    "status": "Error_Format",
+    "request_type": "Fix",
+    "executor": "coda",
+    "run_id": "1796824245505-6mevxqc7",
+    "model": "globant_dgx/GLM-5.3-Flash",
+    "model_tier": "worker",
+    "session_resume": {
+      "resumed": true,
+      "provider_session_id": "ba6be53e-8c6e-4f86-9bd5-7d8731078f4b"
+    },
+    "error_message": "Session 'proj-01-slice-03-storage-taxonomias-perfil' is completed or cancelled and cannot be modified",
+    "artifact_group_id": "6963ba3e-a114-45ac-a6e6-f207d54e9529",
+    "user_id_source": "git",
+    "user_id": "sergioortegadev@gmail.com",
+    "user_id_raw": "sergioortegadev@gmail.com",
+    "archetype": "synthesize",
+    "billing_state": "pending",
+    "input_fingerprint": {
+      "path": "input-fingerprints/generate-run-report/1796824245505-6mevxqc7.json",
+      "hash": "dc039d085f6f8ae9112c4fd8705ea93f7efdfb271268b76a2ef7df859abcff1d",
+      "complete": true
+    }
+  }
+]

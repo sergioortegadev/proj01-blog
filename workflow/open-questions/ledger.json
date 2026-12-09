@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updated_at": "2026-12-04T13:29:44.752Z",
+  "updated_at": "2026-12-09T13:55:18.237Z",
   "project_id": "path:default",
   "questions": [
     {
@@ -2676,6 +2676,593 @@
       },
       "created_at": "2026-12-03T18:28:51.203Z",
       "updated_at": "2026-12-04T13:29:44.751Z"
+    },
+    {
+      "key": "9b776452-e665-51d9-9508-418733eb01b3",
+      "local_ids": [
+        "PI-01"
+      ],
+      "question": "¿Qué política de slug único aplica cuando una taxonomía con soft delete (isActive=false) colisiona con una nueva creación?",
+      "subject": "data_modeling",
+      "why_it_matters": "El índice único slug (LIT-26, ADR-005) puede bloquear reutilizar el slug de una taxonomía desactivada; afecta a US-04-01-BE y al índice de categories/tags",
+      "blocking": false,
+      "blocking_override": null,
+      "assumption_if_unanswered": "índice único parcial sobre {slug, isActive: true}; la decisión se registra en el plan",
+      "answer_shape": "enum",
+      "options": [
+        {
+          "id": "partial_index",
+          "label": "Índice único parcial {slug, isActive:true} — permite reutilizar slugs de inactivas"
+        },
+        {
+          "id": "strict_unique",
+          "label": "Índice único total sobre slug — los slugs de desactivadas no se reutilizan"
+        }
+      ],
+      "audience": "architect",
+      "audience_declared": true,
+      "status": "waived",
+      "occurrences": [
+        {
+          "capability": "code-development",
+          "session": "proj-01-slice-03-storage-taxonomias-perfil",
+          "step_id": "researching-code-design",
+          "run_id": "1796394550096-28zy1h5v",
+          "artifact_ref": "./artifacts/outputs/code-development/slice-03-storage-taxonomias-perfil/research-output/RESEARCH-SPEC-RESEARCH-PROJ-01-SLICE-03-STORAGE-TAXONOMIAS-PERFIL-20261204.md#open-questions",
+          "traces_to": [
+            "FR-10",
+            "US-04-01-BE"
+          ],
+          "raised_at": "2026-12-04T15:00:57.953Z",
+          "source": "sidecar",
+          "work_item": "session:code-development/proj-01-slice-03-storage-taxonomias-perfil"
+        }
+      ],
+      "answer": {
+        "value": "índice único parcial sobre {slug, isActive: true}; la decisión se registra en el plan",
+        "answered_by": "operator",
+        "answered_at": "2026-12-09T13:55:18.237Z",
+        "note": "Accepted when the work it belonged to finished.",
+        "contradicts_assumption": false
+      },
+      "kind": "question",
+      "resolved_by": "session_end",
+      "impact": {
+        "stale_steps": [],
+        "stale_artifacts": [],
+        "resolved_at": "2026-12-09T13:55:18.237Z"
+      },
+      "created_at": "2026-12-04T15:00:57.953Z",
+      "updated_at": "2026-12-09T13:55:18.237Z"
+    },
+    {
+      "key": "83b6b797-5bd0-5b94-81c7-0056c8b778c9",
+      "local_ids": [
+        "PI-02"
+      ],
+      "question": "¿Qué código exacto devuelve el backend cuando una imagen excede 2 MB: 400 Bad Request, 413 Payload Too Large, o ambos según la causa?",
+      "subject": "api_contract",
+      "why_it_matters": "LIT-09 ofrece '400 Bad Request / 413 Payload Too Large' sin criterio de elección; el FE (US-01-06-FE, US-03-03-FE) mostrará el error según el código",
+      "blocking": false,
+      "blocking_override": null,
+      "assumption_if_unanswered": "413 para exceso de tamaño (multer PayloadTooLargeError), 400 para MIME inválido",
+      "answer_shape": "enum",
+      "options": [
+        {
+          "id": "413_size_400_mime",
+          "label": "413 para tamaño excedido, 400 para MIME inválido"
+        },
+        {
+          "id": "always_400",
+          "label": "Siempre 400 Bad Request"
+        },
+        {
+          "id": "always_413",
+          "label": "Siempre 413 Payload Too Large"
+        }
+      ],
+      "audience": "product_owner",
+      "audience_declared": true,
+      "status": "waived",
+      "occurrences": [
+        {
+          "capability": "code-development",
+          "session": "proj-01-slice-03-storage-taxonomias-perfil",
+          "step_id": "researching-code-design",
+          "run_id": "1796394550096-28zy1h5v",
+          "artifact_ref": "./artifacts/outputs/code-development/slice-03-storage-taxonomias-perfil/research-output/RESEARCH-SPEC-RESEARCH-PROJ-01-SLICE-03-STORAGE-TAXONOMIAS-PERFIL-20261204.md#open-questions",
+          "traces_to": [
+            "FR-21",
+            "US-07-01-BE",
+            "NFR-06"
+          ],
+          "raised_at": "2026-12-04T15:00:57.957Z",
+          "source": "sidecar",
+          "work_item": "session:code-development/proj-01-slice-03-storage-taxonomias-perfil"
+        }
+      ],
+      "answer": {
+        "value": "413 para exceso de tamaño (multer PayloadTooLargeError), 400 para MIME inválido",
+        "answered_by": "operator",
+        "answered_at": "2026-12-09T13:55:18.237Z",
+        "note": "Accepted when the work it belonged to finished.",
+        "contradicts_assumption": false
+      },
+      "kind": "question",
+      "resolved_by": "session_end",
+      "impact": {
+        "stale_steps": [],
+        "stale_artifacts": [],
+        "resolved_at": "2026-12-09T13:55:18.237Z"
+      },
+      "created_at": "2026-12-04T15:00:57.957Z",
+      "updated_at": "2026-12-09T13:55:18.237Z"
+    },
+    {
+      "key": "45a92e6f-91e0-5519-b6c3-59815a0c12d4",
+      "local_ids": [
+        "PI-03"
+      ],
+      "question": "¿Cuál es la ruta canónica del perfil propio: /api/v1/profile (SVC-01-BE) o /api/v1/users/profile (agrupación BC-01 de ADR-006)?",
+      "subject": "api_contract",
+      "why_it_matters": "Dos artefactos upstream declaran rutas distintas para el mismo recurso; el FE (US-01-06-FE) consumirá la ruta que se fije",
+      "blocking": false,
+      "blocking_override": null,
+      "assumption_if_unanswered": "/api/v1/users/profile (GET/PUT) + /api/v1/users/profile/password (PUT), conforme a la agrupación de ADR-006",
+      "answer_shape": "enum",
+      "options": [
+        {
+          "id": "users_profile",
+          "label": "/api/v1/users/profile (agrupación ADR-006)"
+        },
+        {
+          "id": "profile",
+          "label": "/api/v1/profile (service card SVC-01-BE)"
+        }
+      ],
+      "audience": "architect",
+      "audience_declared": true,
+      "status": "waived",
+      "occurrences": [
+        {
+          "capability": "code-development",
+          "session": "proj-01-slice-03-storage-taxonomias-perfil",
+          "step_id": "researching-code-design",
+          "run_id": "1796394550096-28zy1h5v",
+          "artifact_ref": "./artifacts/outputs/code-development/slice-03-storage-taxonomias-perfil/research-output/RESEARCH-SPEC-RESEARCH-PROJ-01-SLICE-03-STORAGE-TAXONOMIAS-PERFIL-20261204.md#open-questions",
+          "traces_to": [
+            "FR-16",
+            "US-01-05-BE"
+          ],
+          "raised_at": "2026-12-04T15:00:57.957Z",
+          "source": "sidecar",
+          "work_item": "session:code-development/proj-01-slice-03-storage-taxonomias-perfil"
+        }
+      ],
+      "answer": {
+        "value": "/api/v1/users/profile (GET/PUT) + /api/v1/users/profile/password (PUT), conforme a la agrupación de ADR-006",
+        "answered_by": "operator",
+        "answered_at": "2026-12-09T13:55:18.237Z",
+        "note": "Accepted when the work it belonged to finished.",
+        "contradicts_assumption": false
+      },
+      "kind": "question",
+      "resolved_by": "session_end",
+      "impact": {
+        "stale_steps": [],
+        "stale_artifacts": [],
+        "resolved_at": "2026-12-09T13:55:18.237Z"
+      },
+      "created_at": "2026-12-04T15:00:57.957Z",
+      "updated_at": "2026-12-09T13:55:18.237Z"
+    },
+    {
+      "key": "168e5421-0caf-534e-b314-a30c38ba049d",
+      "local_ids": [
+        "AV-01"
+      ],
+      "question": "La whitelist MIME de imágenes es image/jpeg, image/png, image/webp, image/gif (el PRD no la enumera; ADR-008 dice 'whitelist estándar')",
+      "subject": "security",
+      "why_it_matters": "Una imagen legítima del editor podría rechazarse o un formato no deseado aceptarse; afecta a US-07-01-BE y NFR-05",
+      "blocking": false,
+      "blocking_override": null,
+      "assumption_if_unanswered": "La whitelist MIME de imágenes es image/jpeg, image/png, image/webp, image/gif (el PRD no la enumera; ADR-008 dice 'whitelist estándar')",
+      "answer_shape": "free_text",
+      "audience": "product_owner",
+      "audience_declared": true,
+      "status": "waived",
+      "occurrences": [
+        {
+          "capability": "code-development",
+          "session": "proj-01-slice-03-storage-taxonomias-perfil",
+          "step_id": "researching-code-design",
+          "run_id": "1796394550096-28zy1h5v",
+          "artifact_ref": "./artifacts/outputs/code-development/slice-03-storage-taxonomias-perfil/research-output/RESEARCH-SPEC-RESEARCH-PROJ-01-SLICE-03-STORAGE-TAXONOMIAS-PERFIL-20261204.md#open-questions",
+          "traces_to": [
+            "FR-21",
+            "NFR-05"
+          ],
+          "raised_at": "2026-12-04T15:00:57.957Z",
+          "source": "sidecar",
+          "work_item": "session:code-development/proj-01-slice-03-storage-taxonomias-perfil"
+        }
+      ],
+      "answer": {
+        "value": "La whitelist MIME de imágenes es image/jpeg, image/png, image/webp, image/gif (el PRD no la enumera; ADR-008 dice 'whitelist estándar')",
+        "answered_by": "operator",
+        "answered_at": "2026-12-09T13:55:18.237Z",
+        "note": "Accepted when the work it belonged to finished.",
+        "contradicts_assumption": false
+      },
+      "kind": "assumption",
+      "resolved_by": "session_end",
+      "impact": {
+        "stale_steps": [],
+        "stale_artifacts": [],
+        "resolved_at": "2026-12-09T13:55:18.237Z"
+      },
+      "created_at": "2026-12-04T15:00:57.957Z",
+      "updated_at": "2026-12-09T13:55:18.237Z"
+    },
+    {
+      "key": "ac49ebfd-96cd-5f63-9b07-84f1aa49e4d2",
+      "local_ids": [
+        "AV-02"
+      ],
+      "question": "El endpoint de subida acepta un solo archivo por petición (campo multipart 'file'); subidas múltiples fuera de alcance",
+      "subject": "api_contract",
+      "why_it_matters": "El contrato de subida debe coincidir con lo que consumirá el editor (US-03-03-FE) y el perfil (US-01-06-FE)",
+      "blocking": false,
+      "blocking_override": null,
+      "assumption_if_unanswered": "El endpoint de subida acepta un solo archivo por petición (campo multipart 'file'); subidas múltiples fuera de alcance",
+      "answer_shape": "free_text",
+      "audience": "product_owner",
+      "audience_declared": true,
+      "status": "waived",
+      "occurrences": [
+        {
+          "capability": "code-development",
+          "session": "proj-01-slice-03-storage-taxonomias-perfil",
+          "step_id": "researching-code-design",
+          "run_id": "1796394550096-28zy1h5v",
+          "artifact_ref": "./artifacts/outputs/code-development/slice-03-storage-taxonomias-perfil/research-output/RESEARCH-SPEC-RESEARCH-PROJ-01-SLICE-03-STORAGE-TAXONOMIAS-PERFIL-20261204.md#open-questions",
+          "traces_to": [
+            "FR-21",
+            "US-07-01-BE"
+          ],
+          "raised_at": "2026-12-04T15:00:57.957Z",
+          "source": "sidecar",
+          "work_item": "session:code-development/proj-01-slice-03-storage-taxonomias-perfil"
+        }
+      ],
+      "answer": {
+        "value": "El endpoint de subida acepta un solo archivo por petición (campo multipart 'file'); subidas múltiples fuera de alcance",
+        "answered_by": "operator",
+        "answered_at": "2026-12-09T13:55:18.237Z",
+        "note": "Accepted when the work it belonged to finished.",
+        "contradicts_assumption": false
+      },
+      "kind": "assumption",
+      "resolved_by": "session_end",
+      "impact": {
+        "stale_steps": [],
+        "stale_artifacts": [],
+        "resolved_at": "2026-12-09T13:55:18.237Z"
+      },
+      "created_at": "2026-12-04T15:00:57.957Z",
+      "updated_at": "2026-12-09T13:55:18.237Z"
+    },
+    {
+      "key": "3fc8b66c-59c5-59ce-93bf-f9a1f9180163",
+      "local_ids": [
+        "AV-03"
+      ],
+      "question": "El cambio de contraseña exige la contraseña actual (el PRD no especifica el flujo)",
+      "subject": "api_contract",
+      "why_it_matters": "El flujo de cambio de contraseña difiere del esperado por US-01-06-FE si no se exige",
+      "blocking": false,
+      "blocking_override": null,
+      "assumption_if_unanswered": "El cambio de contraseña exige la contraseña actual (el PRD no especifica el flujo)",
+      "answer_shape": "free_text",
+      "audience": "product_owner",
+      "audience_declared": true,
+      "status": "waived",
+      "occurrences": [
+        {
+          "capability": "code-development",
+          "session": "proj-01-slice-03-storage-taxonomias-perfil",
+          "step_id": "researching-code-design",
+          "run_id": "1796394550096-28zy1h5v",
+          "artifact_ref": "./artifacts/outputs/code-development/slice-03-storage-taxonomias-perfil/research-output/RESEARCH-SPEC-RESEARCH-PROJ-01-SLICE-03-STORAGE-TAXONOMIAS-PERFIL-20261204.md#open-questions",
+          "traces_to": [
+            "FR-16",
+            "US-01-05-BE"
+          ],
+          "raised_at": "2026-12-04T15:00:57.957Z",
+          "source": "sidecar",
+          "work_item": "session:code-development/proj-01-slice-03-storage-taxonomias-perfil"
+        }
+      ],
+      "answer": {
+        "value": "El cambio de contraseña exige la contraseña actual (el PRD no especifica el flujo)",
+        "answered_by": "operator",
+        "answered_at": "2026-12-09T13:55:18.237Z",
+        "note": "Accepted when the work it belonged to finished.",
+        "contradicts_assumption": false
+      },
+      "kind": "assumption",
+      "resolved_by": "session_end",
+      "impact": {
+        "stale_steps": [],
+        "stale_artifacts": [],
+        "resolved_at": "2026-12-09T13:55:18.237Z"
+      },
+      "created_at": "2026-12-04T15:00:57.957Z",
+      "updated_at": "2026-12-09T13:55:18.237Z"
+    },
+    {
+      "key": "da762bcb-7948-5f3b-b6f8-737e040b948e",
+      "local_ids": [
+        "AV-04"
+      ],
+      "question": "multer 2.x es compatible con NestJS 12 ESM bajo Node 22",
+      "subject": "dependencies",
+      "why_it_matters": "Fallo de instalación/compatibilidad bloquearía US-07-01-BE; la versión exacta se fija en implementación",
+      "blocking": false,
+      "blocking_override": null,
+      "assumption_if_unanswered": "multer 2.x es compatible con NestJS 12 ESM bajo Node 22",
+      "answer_shape": "free_text",
+      "audience": "internal",
+      "audience_declared": true,
+      "status": "waived",
+      "occurrences": [
+        {
+          "capability": "code-development",
+          "session": "proj-01-slice-03-storage-taxonomias-perfil",
+          "step_id": "researching-code-design",
+          "run_id": "1796394550096-28zy1h5v",
+          "artifact_ref": "./artifacts/outputs/code-development/slice-03-storage-taxonomias-perfil/research-output/RESEARCH-SPEC-RESEARCH-PROJ-01-SLICE-03-STORAGE-TAXONOMIAS-PERFIL-20261204.md#open-questions",
+          "traces_to": [
+            "FR-21",
+            "US-07-01-BE"
+          ],
+          "raised_at": "2026-12-04T15:00:57.958Z",
+          "source": "sidecar",
+          "work_item": "session:code-development/proj-01-slice-03-storage-taxonomias-perfil"
+        }
+      ],
+      "answer": {
+        "value": "multer 2.x es compatible con NestJS 12 ESM bajo Node 22",
+        "answered_by": "operator",
+        "answered_at": "2026-12-09T13:55:18.237Z",
+        "note": "Accepted when the work it belonged to finished.",
+        "contradicts_assumption": false
+      },
+      "kind": "assumption",
+      "resolved_by": "session_end",
+      "impact": {
+        "stale_steps": [],
+        "stale_artifacts": [],
+        "resolved_at": "2026-12-09T13:55:18.237Z"
+      },
+      "created_at": "2026-12-04T15:00:57.958Z",
+      "updated_at": "2026-12-09T13:55:18.237Z"
+    },
+    {
+      "key": "6292f98a-5bbc-578c-b4d1-91b47274e05f",
+      "local_ids": [
+        "AV-05"
+      ],
+      "question": "El avatar del perfil se sube vía POST /api/v1/images y el perfil guarda solo avatarUrl (UsersModule importa StorageModule como OHS)",
+      "subject": "architecture",
+      "why_it_matters": "Un acoplamiento incorrecto entre módulos violaría el desacoplamiento CV-19b/ADR-012",
+      "blocking": false,
+      "blocking_override": null,
+      "assumption_if_unanswered": "El avatar del perfil se sube vía POST /api/v1/images y el perfil guarda solo avatarUrl (UsersModule importa StorageModule como OHS)",
+      "answer_shape": "free_text",
+      "audience": "architect",
+      "audience_declared": true,
+      "status": "waived",
+      "occurrences": [
+        {
+          "capability": "code-development",
+          "session": "proj-01-slice-03-storage-taxonomias-perfil",
+          "step_id": "researching-code-design",
+          "run_id": "1796394550096-28zy1h5v",
+          "artifact_ref": "./artifacts/outputs/code-development/slice-03-storage-taxonomias-perfil/research-output/RESEARCH-SPEC-RESEARCH-PROJ-01-SLICE-03-STORAGE-TAXONOMIAS-PERFIL-20261204.md#open-questions",
+          "traces_to": [
+            "FR-16",
+            "US-01-05-BE"
+          ],
+          "raised_at": "2026-12-04T15:00:57.958Z",
+          "source": "sidecar",
+          "work_item": "session:code-development/proj-01-slice-03-storage-taxonomias-perfil"
+        }
+      ],
+      "answer": {
+        "value": "El avatar del perfil se sube vía POST /api/v1/images y el perfil guarda solo avatarUrl (UsersModule importa StorageModule como OHS)",
+        "answered_by": "operator",
+        "answered_at": "2026-12-09T13:55:18.237Z",
+        "note": "Accepted when the work it belonged to finished.",
+        "contradicts_assumption": false
+      },
+      "kind": "assumption",
+      "resolved_by": "session_end",
+      "impact": {
+        "stale_steps": [],
+        "stale_artifacts": [],
+        "resolved_at": "2026-12-09T13:55:18.237Z"
+      },
+      "created_at": "2026-12-04T15:00:57.958Z",
+      "updated_at": "2026-12-09T13:55:18.237Z"
+    },
+    {
+      "key": "a046c8a2-ec33-5e7c-a739-e935678db75b",
+      "local_ids": [
+        "PI-01"
+      ],
+      "question": "¿Se exige verificación de magic bytes en el slice o basta el mimetype declarado de multer?",
+      "subject": "Validación efectiva de MIME en subida de imágenes (US-07-01-BE)",
+      "why_it_matters": "FR-23-AC-03 exige validación efectiva del contenido; si solo se valida el mimetype declarado, un archivo disfrazado de imagen (SEC-RSK-01) podría almacenarse, debilitando NFR-05/KPI-02",
+      "blocking": false,
+      "blocking_override": null,
+      "assumption_if_unanswered": "Se implementa verificación de magic bytes (firmas JPEG FF D8 FF, PNG 89 50 4E 47, GIF 47 49 46 38, WEBP RIFF....WEBP) además del mimetype declarado — la interpretación más estricta de FR-23-AC-03",
+      "answer_shape": "boolean",
+      "audience": "architect",
+      "audience_declared": true,
+      "status": "waived",
+      "occurrences": [
+        {
+          "capability": "code-development",
+          "session": "proj-01-slice-03-storage-taxonomias-perfil",
+          "step_id": "planning",
+          "run_id": "1796396772440-5cglaqzh",
+          "artifact_ref": "./artifacts/outputs/code-development/slice-03-storage-taxonomias-perfil/code-task-planning/PLAN-SPEC-PLAN-PROJ-01-SLICE-03-STORAGE-TAXONOMIAS-PERFIL-20261204.md#open_questions",
+          "traces_to": [
+            "US-07-01-BE",
+            "FR-23",
+            "NFR-05"
+          ],
+          "raised_at": "2026-12-04T15:40:53.307Z",
+          "source": "sidecar",
+          "work_item": "session:code-development/proj-01-slice-03-storage-taxonomias-perfil"
+        }
+      ],
+      "answer": {
+        "value": "Se implementa verificación de magic bytes (firmas JPEG FF D8 FF, PNG 89 50 4E 47, GIF 47 49 46 38, WEBP RIFF....WEBP) además del mimetype declarado — la interpretación más estricta de FR-23-AC-03",
+        "answered_by": "operator",
+        "answered_at": "2026-12-09T13:55:18.237Z",
+        "note": "Accepted when the work it belonged to finished.",
+        "contradicts_assumption": false
+      },
+      "kind": "question",
+      "resolved_by": "session_end",
+      "impact": {
+        "stale_steps": [],
+        "stale_artifacts": [],
+        "resolved_at": "2026-12-09T13:55:18.237Z"
+      },
+      "created_at": "2026-12-04T15:40:53.307Z",
+      "updated_at": "2026-12-09T13:55:18.237Z"
+    },
+    {
+      "key": "f4ad36dc-bfb4-56e9-b57e-01f64b9d2519",
+      "local_ids": [
+        "PI-02"
+      ],
+      "question": "¿Qué rol mínimo requiere POST /api/v1/images: Reader (cualquier autenticado) o Author?",
+      "subject": "Roles de la subida de imágenes (US-07-01-BE)",
+      "why_it_matters": "El PRD no fija el rol mínimo de subida; un rol demasiado restrictivo bloquearía el avatar del perfil Reader (US-01-05-AC-01) y uno demasiado laxo ampliaría la superficie de subida",
+      "blocking": false,
+      "blocking_override": null,
+      "assumption_if_unanswered": "@Roles('Reader') — cualquier rol autenticado puede subir (jerarquía inclusiva LIT-01), porque el perfil Reader sube su avatar (US-01-05-AC-01)",
+      "answer_shape": "enum",
+      "options": [
+        {
+          "id": "a",
+          "label": "Reader (cualquier autenticado)"
+        },
+        {
+          "id": "b",
+          "label": "Author (autores y superiores)"
+        },
+        {
+          "id": "c",
+          "label": "Editor (editores y Admin)"
+        }
+      ],
+      "audience": "product_owner",
+      "audience_declared": true,
+      "status": "waived",
+      "occurrences": [
+        {
+          "capability": "code-development",
+          "session": "proj-01-slice-03-storage-taxonomias-perfil",
+          "step_id": "planning",
+          "run_id": "1796396772440-5cglaqzh",
+          "artifact_ref": "./artifacts/outputs/code-development/slice-03-storage-taxonomias-perfil/code-task-planning/PLAN-SPEC-PLAN-PROJ-01-SLICE-03-STORAGE-TAXONOMIAS-PERFIL-20261204.md#open_questions",
+          "traces_to": [
+            "US-07-01-BE",
+            "US-01-05-BE"
+          ],
+          "raised_at": "2026-12-04T15:40:53.308Z",
+          "source": "sidecar",
+          "work_item": "session:code-development/proj-01-slice-03-storage-taxonomias-perfil"
+        }
+      ],
+      "answer": {
+        "value": "@Roles('Reader') — cualquier rol autenticado puede subir (jerarquía inclusiva LIT-01), porque el perfil Reader sube su avatar (US-01-05-AC-01)",
+        "answered_by": "operator",
+        "answered_at": "2026-12-09T13:55:18.237Z",
+        "note": "Accepted when the work it belonged to finished.",
+        "contradicts_assumption": false
+      },
+      "kind": "question",
+      "resolved_by": "session_end",
+      "impact": {
+        "stale_steps": [],
+        "stale_artifacts": [],
+        "resolved_at": "2026-12-09T13:55:18.237Z"
+      },
+      "created_at": "2026-12-04T15:40:53.308Z",
+      "updated_at": "2026-12-09T13:55:18.237Z"
+    },
+    {
+      "key": "48535a51-9121-5289-936d-fe0d015f0443",
+      "local_ids": [
+        "PI-03"
+      ],
+      "question": "¿400 o 401 cuando currentPassword es incorrecta en PUT /api/v1/users/profile/password?",
+      "subject": "Código de error del cambio de contraseña (US-01-05-BE)",
+      "why_it_matters": "El FE (US-01-06-FE) mostrará el error según el código; LIT-09 no cubre este caso y el PRD no lo especifica",
+      "blocking": false,
+      "blocking_override": null,
+      "assumption_if_unanswered": "400 BadRequestException con mensaje genérico en español sin enumeración de cuentas (SEC-D05, CV-09)",
+      "answer_shape": "enum",
+      "options": [
+        {
+          "id": "a",
+          "label": "400 Bad Request"
+        },
+        {
+          "id": "b",
+          "label": "401 Unauthorized"
+        }
+      ],
+      "audience": "product_owner",
+      "audience_declared": true,
+      "status": "waived",
+      "occurrences": [
+        {
+          "capability": "code-development",
+          "session": "proj-01-slice-03-storage-taxonomias-perfil",
+          "step_id": "planning",
+          "run_id": "1796396772440-5cglaqzh",
+          "artifact_ref": "./artifacts/outputs/code-development/slice-03-storage-taxonomias-perfil/code-task-planning/PLAN-SPEC-PLAN-PROJ-01-SLICE-03-STORAGE-TAXONOMIAS-PERFIL-20261204.md#open_questions",
+          "traces_to": [
+            "US-01-05-BE"
+          ],
+          "raised_at": "2026-12-04T15:40:53.309Z",
+          "source": "sidecar",
+          "work_item": "session:code-development/proj-01-slice-03-storage-taxonomias-perfil"
+        }
+      ],
+      "answer": {
+        "value": "400 BadRequestException con mensaje genérico en español sin enumeración de cuentas (SEC-D05, CV-09)",
+        "answered_by": "operator",
+        "answered_at": "2026-12-09T13:55:18.237Z",
+        "note": "Accepted when the work it belonged to finished.",
+        "contradicts_assumption": false
+      },
+      "kind": "question",
+      "resolved_by": "session_end",
+      "impact": {
+        "stale_steps": [],
+        "stale_artifacts": [],
+        "resolved_at": "2026-12-09T13:55:18.237Z"
+      },
+      "created_at": "2026-12-04T15:40:53.309Z",
+      "updated_at": "2026-12-09T13:55:18.237Z"
     }
   ],
   "aliases": {}
