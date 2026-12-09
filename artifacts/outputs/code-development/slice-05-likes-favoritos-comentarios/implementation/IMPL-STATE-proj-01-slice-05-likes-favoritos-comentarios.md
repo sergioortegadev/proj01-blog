@@ -87,3 +87,17 @@ token_consumption:
 - TDAD: RED (Cannot find module) → GREEN (7/7 unit) → e2e fail-closed 2/2
 - deviation D-AUTO-01: CommentsService inyecta ArticleModel directamente (MongooseModel, sin importar ArticlesModule — CV-19b respetado); el plan no listaba el modelo Article en phase_1 pero assertArticlePublished lo requiere
 - environmental fix: contenedor proj01-mongodb recreado con -p 27017:27017 (estaba sin publicar puerto; 6 suites e2e fallaban por ECONNREFUSED, no por código)
+| phase_2 | backend/src/comments/schemas/favorite.schema.ts | create | completed | src/comments/comments.service.spec.ts |
+| phase_2 | backend/src/comments/dto/add-favorite.dto.ts | create | completed | src/comments/comments.service.spec.ts |
+| phase_2 | backend/src/comments/comments.service.ts | modify | completed | src/comments/comments.service.spec.ts |
+| phase_2 | backend/src/comments/comments.controller.ts | modify | completed | src/comments/comments.service.spec.ts |
+| phase_2 | backend/src/comments/comments.module.ts | modify | completed | src/comments/comments.service.spec.ts |
+| phase_2 | backend/test/comments.e2e-spec.ts | modify | completed | N/A |
+
+## WFF-SECTION:phase_2:complete
+- status: COMPLETED
+- files: 5 (1 create schema, 1 create dto, 3 modify)
+- tests: 10 new (7 unit fav + 3 e2e fav); comments specs total 19 passed / 0 failed / 0 skipped
+- tool_results: tsc --noEmit PASS (tras fix favoritoEliminado); jest PASS; eslint PASS
+- TDAD: RED (7 fav tests fallan) → GREEN (14/14 unit) → e2e 5/5
+- deviation D-AUTO-02: se añadió dto/add-favorite.dto.ts (no listado explícito en files_to_create de phase_2 pero requerido por interface_contracts POST /api/v1/favorites body {articleId})
