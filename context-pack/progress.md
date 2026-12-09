@@ -32,3 +32,4 @@ proj-01-slice-04-articulos-destacados | 2026-12-09 | code-development | planning
 | proj-01-slice-04-articulos-destacados | 2026-12-09 | code-development | implementing-code | COMPLETED (phase_3) | 5 files, 8 tests | PUT /api/v1/featured: reemplazo atómico 3 destacados Published (CV-16, OQ-d1662275); @Roles('Editor') CV-11 |
 | 2026-12-09 | proj-01-slice-04-articulos-destacados | code-review | 2 review-findings (1 medium, 2 low) — PASSED |
 | slice-04-articulos-destacados-20261209 | 2026-12-09 | code-development | generating-run-report | PASSED | run-report-slice-04-articulos-destacados-20261209.md | code-development / 3 phases / 16 files |
+| proj-01-slice-05-likes-favoritos-comentarios | 2026-12-09 | code-development | implementing-code | COMPLETED (phase_1) | 6 files, 9 tests | Likes API (US-05-01-BE): colección intermedia + índice único {user,article} (CV-03), likeCount derivado (CV-04), 404/400 CV-05, @Roles('Reader') fail-closed; 133/133 tests en verde |

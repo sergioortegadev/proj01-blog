@@ -77,3 +77,13 @@ token_consumption:
 | phase_1 | backend/src/comments/comments.module.ts | modify | completed | src/comments/comments.service.spec.ts |
 | phase_1 | backend/src/comments/comments.service.spec.ts | create | completed | N/A |
 | phase_1 | backend/test/comments.e2e-spec.ts | create | completed | N/A |
+
+## WFF-SECTION:phase_1:complete
+- status: COMPLETED
+- files: 6 (4 create, 2 modify/create-test)
+- tests: 9 new (7 unit + 2 e2e); suite total 133 passed / 0 failed / 0 skipped (19 suites)
+- tool_results: tsc --noEmit PASS; jest --ci PASS (133/133); eslint PASS
+- wip_commit: ver git log (phase_1)
+- TDAD: RED (Cannot find module) → GREEN (7/7 unit) → e2e fail-closed 2/2
+- deviation D-AUTO-01: CommentsService inyecta ArticleModel directamente (MongooseModel, sin importar ArticlesModule — CV-19b respetado); el plan no listaba el modelo Article en phase_1 pero assertArticlePublished lo requiere
+- environmental fix: contenedor proj01-mongodb recreado con -p 27017:27017 (estaba sin publicar puerto; 6 suites e2e fallaban por ECONNREFUSED, no por código)
