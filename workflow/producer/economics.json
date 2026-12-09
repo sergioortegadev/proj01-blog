@@ -1,14 +1,14 @@
 {
-  "generated_at": "2026-12-03T13:37:49.064Z",
+  "generated_at": "2026-12-09T13:50:06.480Z",
   "project_root": "/Users/sergio.ortega/udemy-proy/sw-proj/proj01-blog",
   "totals": {
-    "sessions": 5,
-    "supervised_tokens": 83902931,
-    "billable_supervised_tokens": 81309931.4,
-    "held_supervised_tokens": 0,
+    "sessions": 7,
+    "supervised_tokens": 178988134.8,
+    "billable_supervised_tokens": 108075846.60000001,
+    "held_supervised_tokens": 15539865.4,
     "cost_usd": 0,
-    "artifact_count": 107,
-    "reported_sessions": 5,
+    "artifact_count": 144,
+    "reported_sessions": 7,
     "supervised_cost_usd": 0,
     "billable_cost_usd": 0,
     "coverage": "full"
@@ -16,19 +16,59 @@
   "sessions": [
     {
       "capability": "code-development",
-      "session": "proj-01-slice-01-infra-backend-base",
+      "session": "proj-01-slice-03-storage-taxonomias-perfil",
       "status": "in_progress",
       "reported": true,
-      "supervised_tokens": 7500771,
-      "billable_supervised_tokens": 4387208,
-      "held_supervised_tokens": 0,
+      "supervised_tokens": 36896323.6,
+      "billable_supervised_tokens": 31153123.2,
+      "held_supervised_tokens": 5743200.4,
       "cost_usd": 0,
       "supervised_cost_usd": 0,
       "billable_cost_usd": 0,
-      "artifact_count": 8,
+      "artifact_count": 15,
       "by_archetype": {
-        "synthesize": 3113563,
-        "discover-internal": 4387208
+        "synthesize": 3242314,
+        "generate": 20397865.2,
+        "discover-internal": 7512944,
+        "review": 5743200.4
+      }
+    },
+    {
+      "capability": "code-development",
+      "session": "proj-01-slice-02-auth-backend",
+      "status": "completed",
+      "reported": true,
+      "supervised_tokens": 50999450.2,
+      "billable_supervised_tokens": 0,
+      "held_supervised_tokens": 5045091,
+      "cost_usd": 0,
+      "supervised_cost_usd": 0,
+      "billable_cost_usd": 0,
+      "artifact_count": 16,
+      "by_archetype": {
+        "synthesize": 7131141,
+        "generate": 31035061.2,
+        "discover-internal": 7788157,
+        "review": 5045091
+      }
+    },
+    {
+      "capability": "code-development",
+      "session": "proj-01-slice-01-infra-backend-base",
+      "status": "completed",
+      "reported": true,
+      "supervised_tokens": 14690201,
+      "billable_supervised_tokens": 0,
+      "held_supervised_tokens": 4751574,
+      "cost_usd": 0,
+      "supervised_cost_usd": 0,
+      "billable_cost_usd": 0,
+      "artifact_count": 14,
+      "by_archetype": {
+        "synthesize": 4900671,
+        "generate": 650748,
+        "discover-internal": 4387208,
+        "review": 4751574
       }
     },
     {
@@ -104,12 +144,12 @@
   ],
   "by_capability": {
     "code-development": {
-      "sessions": 2,
-      "supervised_tokens": 8938930,
-      "billable_supervised_tokens": 5825367,
-      "held_supervised_tokens": 0,
+      "sessions": 4,
+      "supervised_tokens": 104024133.80000001,
+      "billable_supervised_tokens": 32591282.2,
+      "held_supervised_tokens": 15539865.4,
       "cost_usd": 0,
-      "artifact_count": 12
+      "artifact_count": 49
     },
     "product-delivery": {
       "sessions": 1,
@@ -138,10 +178,10 @@
   },
   "by_instance": {},
   "by_archetype": {
-    "synthesize": 37866579,
-    "discover-internal": 5825367,
-    "generate": 23303829,
-    "review": 10454402,
+    "synthesize": 50027142,
+    "generate": 75387503.4,
+    "discover-internal": 21126468,
+    "review": 25994267.4,
     "transform": 2503391,
     "discover-deliverable": 3949363
   },
