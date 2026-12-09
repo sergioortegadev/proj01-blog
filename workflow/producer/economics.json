@@ -1,13 +1,13 @@
 {
-  "generated_at": "2026-12-09T13:50:06.480Z",
+  "generated_at": "2026-12-09T14:00:49.521Z",
   "project_root": "/Users/sergio.ortega/udemy-proy/sw-proj/proj01-blog",
   "totals": {
     "sessions": 7,
-    "supervised_tokens": 178988134.8,
-    "billable_supervised_tokens": 108075846.60000001,
+    "supervised_tokens": 180161744,
+    "billable_supervised_tokens": 76922723.4,
     "held_supervised_tokens": 15539865.4,
     "cost_usd": 0,
-    "artifact_count": 144,
+    "artifact_count": 146,
     "reported_sessions": 7,
     "supervised_cost_usd": 0,
     "billable_cost_usd": 0,
@@ -17,17 +17,17 @@
     {
       "capability": "code-development",
       "session": "proj-01-slice-03-storage-taxonomias-perfil",
-      "status": "in_progress",
+      "status": "completed",
       "reported": true,
-      "supervised_tokens": 36896323.6,
-      "billable_supervised_tokens": 31153123.2,
+      "supervised_tokens": 38069932.800000004,
+      "billable_supervised_tokens": 0,
       "held_supervised_tokens": 5743200.4,
       "cost_usd": 0,
       "supervised_cost_usd": 0,
       "billable_cost_usd": 0,
-      "artifact_count": 15,
+      "artifact_count": 17,
       "by_archetype": {
-        "synthesize": 3242314,
+        "synthesize": 4415923.2,
         "generate": 20397865.2,
         "discover-internal": 7512944,
         "review": 5743200.4
@@ -145,11 +145,11 @@
   "by_capability": {
     "code-development": {
       "sessions": 4,
-      "supervised_tokens": 104024133.80000001,
-      "billable_supervised_tokens": 32591282.2,
+      "supervised_tokens": 105197743,
+      "billable_supervised_tokens": 1438159,
       "held_supervised_tokens": 15539865.4,
       "cost_usd": 0,
-      "artifact_count": 49
+      "artifact_count": 51
     },
     "product-delivery": {
       "sessions": 1,
@@ -178,7 +178,7 @@
   },
   "by_instance": {},
   "by_archetype": {
-    "synthesize": 50027142,
+    "synthesize": 51200751.2,
     "generate": 75387503.4,
     "discover-internal": 21126468,
     "review": 25994267.4,

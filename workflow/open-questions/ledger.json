@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updated_at": "2026-12-09T13:55:18.237Z",
+  "updated_at": "2026-12-09T21:09:26.737Z",
   "project_id": "path:default",
   "questions": [
     {
@@ -3263,6 +3263,676 @@
       },
       "created_at": "2026-12-04T15:40:53.309Z",
       "updated_at": "2026-12-09T13:55:18.237Z"
+    },
+    {
+      "key": "d1662275-8072-5b76-8583-03e962632391",
+      "local_ids": [
+        "PI-S4-01",
+        "PI-04"
+      ],
+      "question": "¿La asignación de destacados reemplaza el conjunto completo de 3 posiciones en una sola operación atómica, o permite asignación posición a posición?",
+      "subject": "US-04-03-BE API design (featured contract)",
+      "why_it_matters": "define el contrato de /api/v1/featured y la estrategia de atomicidad; afecta US-04-03-AC-04 (sin posiciones inconsistentes); el plan aplica OQ-d1662275 (reemplazo del conjunto completo)",
+      "blocking": false,
+      "blocking_override": null,
+      "assumption_if_unanswered": "operación de reemplazo del conjunto completo: PUT /api/v1/featured con 3 pares {articleId, position}, validando Published + unicidad antes de persistir, conforme a OQ-d1662275",
+      "answer_shape": "enum",
+      "options": [
+        {
+          "id": "a",
+          "label": "Reemplazo del conjunto completo (PUT con 3 pares)"
+        },
+        {
+          "id": "b",
+          "label": "Asignación posición a posición"
+        }
+      ],
+      "audience": "product_owner",
+      "audience_declared": true,
+      "status": "waived",
+      "occurrences": [
+        {
+          "capability": "code-development",
+          "session": "proj-01-slice-04-articulos-destacados",
+          "step_id": "researching-code-design",
+          "run_id": "1796825113473-38tv7sse",
+          "artifact_ref": "./artifacts/outputs/code-development/slice-04-articulos-destacados/research-output/RESEARCH-SPEC-proj-01-slice-04-articulos-destacados.md#open-questions",
+          "traces_to": [
+            "US-04-03-BE"
+          ],
+          "raised_at": "2026-12-09T14:15:42.073Z",
+          "source": "sidecar",
+          "work_item": "session:code-development/proj-01-slice-04-articulos-destacados"
+        },
+        {
+          "capability": "code-development",
+          "session": "proj-01-slice-04-articulos-destacados",
+          "step_id": "planning",
+          "run_id": "1796825763155-ci65lkb2",
+          "artifact_ref": "./artifacts/outputs/code-development/slice-04-articulos-destacados/code-task-planning/PLAN-SPEC-proj-01-slice-04-articulos-destacados.md#open_questions",
+          "traces_to": [
+            "US-04-03-BE"
+          ],
+          "raised_at": "2026-12-09T14:32:23.716Z",
+          "source": "sidecar",
+          "work_item": "session:code-development/proj-01-slice-04-articulos-destacados"
+        }
+      ],
+      "answer": {
+        "value": "operación de reemplazo del conjunto completo: PUT /api/v1/featured con 3 pares {articleId, position}, validando Published + unicidad antes de persistir, conforme a OQ-d1662275",
+        "answered_by": "operator",
+        "answered_at": "2026-12-09T19:03:41.098Z",
+        "note": "Accepted when the work it belonged to finished.",
+        "contradicts_assumption": false
+      },
+      "kind": "question",
+      "resolved_by": "session_end",
+      "impact": {
+        "stale_steps": [],
+        "stale_artifacts": [],
+        "resolved_at": "2026-12-09T19:03:41.098Z"
+      },
+      "created_at": "2026-12-09T14:15:42.073Z",
+      "updated_at": "2026-12-09T19:03:41.098Z"
+    },
+    {
+      "key": "5e92ff83-6d53-5eb5-857f-282703c7499a",
+      "local_ids": [
+        "PI-S4-02"
+      ],
+      "question": "¿Qué código HTTP exacto para 'artículo ajeno' cuando un Author intenta editarlo: 403 Forbidden o 404 Not Found (no revelar existencia)?",
+      "subject": "US-03-01-BE error semantics",
+      "why_it_matters": "afecta US-03-01-AC-02 y la superficie de enumeración de recursos",
+      "blocking": false,
+      "blocking_override": null,
+      "assumption_if_unanswered": "403 Forbidden con mensaje genérico en español (el recurso existe pero no es propio); consistente con fail-closed",
+      "answer_shape": "enum",
+      "options": [
+        {
+          "id": "a",
+          "label": "403 Forbidden con mensaje genérico en español"
+        },
+        {
+          "id": "b",
+          "label": "404 Not Found (no revelar existencia)"
+        }
+      ],
+      "audience": "architect",
+      "audience_declared": true,
+      "status": "waived",
+      "occurrences": [
+        {
+          "capability": "code-development",
+          "session": "proj-01-slice-04-articulos-destacados",
+          "step_id": "researching-code-design",
+          "run_id": "1796825113473-38tv7sse",
+          "artifact_ref": "./artifacts/outputs/code-development/slice-04-articulos-destacados/research-output/RESEARCH-SPEC-proj-01-slice-04-articulos-destacados.md#open-questions",
+          "traces_to": [
+            "US-03-01-BE"
+          ],
+          "raised_at": "2026-12-09T14:15:42.082Z",
+          "source": "sidecar",
+          "work_item": "session:code-development/proj-01-slice-04-articulos-destacados"
+        }
+      ],
+      "answer": {
+        "value": "403 Forbidden con mensaje genérico en español (el recurso existe pero no es propio); consistente con fail-closed",
+        "answered_by": "operator",
+        "answered_at": "2026-12-09T19:03:41.098Z",
+        "note": "Accepted when the work it belonged to finished.",
+        "contradicts_assumption": false
+      },
+      "kind": "question",
+      "resolved_by": "session_end",
+      "impact": {
+        "stale_steps": [],
+        "stale_artifacts": [],
+        "resolved_at": "2026-12-09T19:03:41.098Z"
+      },
+      "created_at": "2026-12-09T14:15:42.082Z",
+      "updated_at": "2026-12-09T19:03:41.098Z"
+    },
+    {
+      "key": "abbd105a-7392-5c69-9223-5cb69f793e3c",
+      "local_ids": [
+        "PI-S4-03"
+      ],
+      "question": "¿La lista GET /api/v1/articles para Author incluye artículos en cualquier estado (propios) y para Editor/Admin todos los estados?",
+      "subject": "US-03-01-BE query semantics",
+      "why_it_matters": "FR-08 habla de 'gestión' (CRUD + estados); el filtro exacto afecta al FE de gestión (US-03-04-FE)",
+      "blocking": false,
+      "blocking_override": null,
+      "assumption_if_unanswered": "sí: gestión ve todos los estados propios (Author) o totales (Editor/Admin); la restricción Published solo aplica a vistas públicas (LIT-16)",
+      "answer_shape": "boolean",
+      "audience": "product_owner",
+      "audience_declared": true,
+      "status": "waived",
+      "occurrences": [
+        {
+          "capability": "code-development",
+          "session": "proj-01-slice-04-articulos-destacados",
+          "step_id": "researching-code-design",
+          "run_id": "1796825113473-38tv7sse",
+          "artifact_ref": "./artifacts/outputs/code-development/slice-04-articulos-destacados/research-output/RESEARCH-SPEC-proj-01-slice-04-articulos-destacados.md#open-questions",
+          "traces_to": [
+            "US-03-01-BE"
+          ],
+          "raised_at": "2026-12-09T14:15:42.082Z",
+          "source": "sidecar",
+          "work_item": "session:code-development/proj-01-slice-04-articulos-destacados"
+        }
+      ],
+      "answer": {
+        "value": "sí: gestión ve todos los estados propios (Author) o totales (Editor/Admin); la restricción Published solo aplica a vistas públicas (LIT-16)",
+        "answered_by": "operator",
+        "answered_at": "2026-12-09T19:03:41.098Z",
+        "note": "Accepted when the work it belonged to finished.",
+        "contradicts_assumption": false
+      },
+      "kind": "question",
+      "resolved_by": "session_end",
+      "impact": {
+        "stale_steps": [],
+        "stale_artifacts": [],
+        "resolved_at": "2026-12-09T19:03:41.098Z"
+      },
+      "created_at": "2026-12-09T14:15:42.082Z",
+      "updated_at": "2026-12-09T19:03:41.098Z"
+    },
+    {
+      "key": "bcf16179-f106-515e-b4d1-7aa6654d41d0",
+      "local_ids": [
+        "PI-S4-04",
+        "PI-03"
+      ],
+      "question": "¿featuredPosition debe limpiarse (null) automáticamente cuando un artículo destacado pasa a Draft/Archived o se desactiva?",
+      "subject": "US-03-01-BE ↔ US-04-03-BE interacción (featuredPosition cleanup)",
+      "why_it_matters": "LIT-21 permite null; si no se limpia, la portada pública podría referenciar artículos no publicados; el plan aplica OQ-bcf16179 como invariante CV-17",
+      "blocking": false,
+      "blocking_override": null,
+      "assumption_if_unanswered": "sí: al cambiar estado fuera de Published o soft delete, el servicio limpia featuredPosition a null (invariante CV-17), conforme a OQ-bcf16179",
+      "answer_shape": "boolean",
+      "audience": "architect",
+      "audience_declared": true,
+      "status": "waived",
+      "occurrences": [
+        {
+          "capability": "code-development",
+          "session": "proj-01-slice-04-articulos-destacados",
+          "step_id": "researching-code-design",
+          "run_id": "1796825113473-38tv7sse",
+          "artifact_ref": "./artifacts/outputs/code-development/slice-04-articulos-destacados/research-output/RESEARCH-SPEC-proj-01-slice-04-articulos-destacados.md#open-questions",
+          "traces_to": [
+            "US-03-01-BE",
+            "US-04-03-BE"
+          ],
+          "raised_at": "2026-12-09T14:15:42.084Z",
+          "source": "sidecar",
+          "work_item": "session:code-development/proj-01-slice-04-articulos-destacados"
+        },
+        {
+          "capability": "code-development",
+          "session": "proj-01-slice-04-articulos-destacados",
+          "step_id": "planning",
+          "run_id": "1796825763155-ci65lkb2",
+          "artifact_ref": "./artifacts/outputs/code-development/slice-04-articulos-destacados/code-task-planning/PLAN-SPEC-proj-01-slice-04-articulos-destacados.md#open_questions",
+          "traces_to": [
+            "US-03-01-BE",
+            "US-04-03-BE"
+          ],
+          "raised_at": "2026-12-09T14:32:23.716Z",
+          "source": "sidecar",
+          "work_item": "session:code-development/proj-01-slice-04-articulos-destacados"
+        }
+      ],
+      "answer": {
+        "value": "sí: al cambiar estado fuera de Published o soft delete, el servicio limpia featuredPosition a null (invariante CV-17), conforme a OQ-bcf16179",
+        "answered_by": "operator",
+        "answered_at": "2026-12-09T19:03:41.098Z",
+        "note": "Accepted when the work it belonged to finished.",
+        "contradicts_assumption": false
+      },
+      "kind": "question",
+      "resolved_by": "session_end",
+      "impact": {
+        "stale_steps": [],
+        "stale_artifacts": [],
+        "resolved_at": "2026-12-09T19:03:41.098Z"
+      },
+      "created_at": "2026-12-09T14:15:42.084Z",
+      "updated_at": "2026-12-09T19:03:41.098Z"
+    },
+    {
+      "key": "edac3092-0005-52c5-9a65-ae9176622634",
+      "local_ids": [
+        "PI-01"
+      ],
+      "question": "¿403 o 404 para artículo ajeno cuando un Author intenta modificarlo?",
+      "subject": "US-03-01-BE error semantics (ownership error code)",
+      "why_it_matters": "afecta US-03-01-AC-02 y la superficie de enumeración de recursos; el plan aplica la decisión asentada OQ-5e92ff83 (403 Forbidden con CV-07) como restricción normativa",
+      "blocking": false,
+      "blocking_override": null,
+      "assumption_if_unanswered": "403 Forbidden con mensaje genérico en español (CV-07), conforme a la decisión asentada OQ-5e92ff83",
+      "answer_shape": "enum",
+      "options": [
+        {
+          "id": "a",
+          "label": "403 Forbidden"
+        },
+        {
+          "id": "b",
+          "label": "404 Not Found"
+        }
+      ],
+      "audience": "architect",
+      "audience_declared": true,
+      "status": "waived",
+      "occurrences": [
+        {
+          "capability": "code-development",
+          "session": "proj-01-slice-04-articulos-destacados",
+          "step_id": "planning",
+          "run_id": "1796825763155-ci65lkb2",
+          "artifact_ref": "./artifacts/outputs/code-development/slice-04-articulos-destacados/code-task-planning/PLAN-SPEC-proj-01-slice-04-articulos-destacados.md#open_questions",
+          "traces_to": [
+            "US-03-01-BE"
+          ],
+          "raised_at": "2026-12-09T14:32:23.706Z",
+          "source": "sidecar",
+          "work_item": "session:code-development/proj-01-slice-04-articulos-destacados"
+        }
+      ],
+      "answer": {
+        "value": "403 Forbidden con mensaje genérico en español (CV-07), conforme a la decisión asentada OQ-5e92ff83",
+        "answered_by": "operator",
+        "answered_at": "2026-12-09T19:03:41.098Z",
+        "note": "Accepted when the work it belonged to finished.",
+        "contradicts_assumption": false
+      },
+      "kind": "question",
+      "resolved_by": "session_end",
+      "impact": {
+        "stale_steps": [],
+        "stale_artifacts": [],
+        "resolved_at": "2026-12-09T19:03:41.098Z"
+      },
+      "created_at": "2026-12-09T14:32:23.706Z",
+      "updated_at": "2026-12-09T19:03:41.098Z"
+    },
+    {
+      "key": "899c0a0a-3a8e-5821-ad89-49967108fac5",
+      "local_ids": [
+        "PI-02"
+      ],
+      "question": "¿La lista GET /api/v1/articles de gestión incluye artículos en cualquier estado (propios para Author, todos para Editor/Admin)?",
+      "subject": "US-03-01-BE query semantics (list state filter)",
+      "why_it_matters": "FR-08 habla de gestión (CRUD + estados); el filtro exacto afecta al FE de gestión (US-03-04-FE); el plan aplica OQ-abbd105a como restricción normativa",
+      "blocking": false,
+      "blocking_override": null,
+      "assumption_if_unanswered": "sí: gestión ve todos los estados propios (Author) o totales (Editor/Admin); la restricción Published solo aplica a vistas públicas (LIT-16), conforme a OQ-abbd105a",
+      "answer_shape": "boolean",
+      "audience": "product_owner",
+      "audience_declared": true,
+      "status": "waived",
+      "occurrences": [
+        {
+          "capability": "code-development",
+          "session": "proj-01-slice-04-articulos-destacados",
+          "step_id": "planning",
+          "run_id": "1796825763155-ci65lkb2",
+          "artifact_ref": "./artifacts/outputs/code-development/slice-04-articulos-destacados/code-task-planning/PLAN-SPEC-proj-01-slice-04-articulos-destacados.md#open_questions",
+          "traces_to": [
+            "US-03-01-BE"
+          ],
+          "raised_at": "2026-12-09T14:32:23.716Z",
+          "source": "sidecar",
+          "work_item": "session:code-development/proj-01-slice-04-articulos-destacados"
+        }
+      ],
+      "answer": {
+        "value": "sí: gestión ve todos los estados propios (Author) o totales (Editor/Admin); la restricción Published solo aplica a vistas públicas (LIT-16), conforme a OQ-abbd105a",
+        "answered_by": "operator",
+        "answered_at": "2026-12-09T19:03:41.098Z",
+        "note": "Accepted when the work it belonged to finished.",
+        "contradicts_assumption": false
+      },
+      "kind": "question",
+      "resolved_by": "session_end",
+      "impact": {
+        "stale_steps": [],
+        "stale_artifacts": [],
+        "resolved_at": "2026-12-09T19:03:41.098Z"
+      },
+      "created_at": "2026-12-09T14:32:23.716Z",
+      "updated_at": "2026-12-09T19:03:41.098Z"
+    },
+    {
+      "key": "b24f21e4-9ac1-5c2b-83aa-e11ce45e47c6",
+      "local_ids": [
+        "PI-S5-01"
+      ],
+      "question": "¿El contador de likes se expone como likeCount derivado (count de la colección likes en cada respuesta) o como campo persistido en Article actualizado atómicamente?",
+      "subject": "US-05-01-BE data model",
+      "why_it_matters": "define el shape de respuesta de POST/DELETE likes y la estrategia de consistencia del contador (US-05-01-AC-05: sin contador inconsistente); afecta al FE de EPIC-06",
+      "blocking": false,
+      "blocking_override": null,
+      "assumption_if_unanswered": "likeCount derivado por count de la colección likes en la respuesta (sin campo persistido); consistencia garantizada por el índice único",
+      "answer_shape": "enum",
+      "options": [
+        {
+          "id": "a",
+          "label": "likeCount derivado por count de la colección likes en cada respuesta"
+        },
+        {
+          "id": "b",
+          "label": "campo persistido en Article actualizado atómicamente"
+        }
+      ],
+      "audience": "architect",
+      "audience_declared": true,
+      "status": "open",
+      "occurrences": [
+        {
+          "capability": "code-development",
+          "session": "proj-01-slice-05-likes-favoritos-comentarios",
+          "step_id": "researching-code-design",
+          "run_id": "1796847659354-4akvuwyn",
+          "artifact_ref": "./artifacts/outputs/code-development/slice-05-likes-favoritos-comentarios/research-output/RESEARCH-SPEC-proj-01-slice-05-likes-favoritos-comentarios.md#open-questions",
+          "traces_to": [
+            "US-05-01-BE"
+          ],
+          "raised_at": "2026-12-09T20:24:30.407Z",
+          "source": "sidecar",
+          "work_item": "session:code-development/proj-01-slice-05-likes-favoritos-comentarios"
+        }
+      ],
+      "kind": "question",
+      "created_at": "2026-12-09T20:24:30.407Z",
+      "updated_at": "2026-12-09T20:24:30.407Z"
+    },
+    {
+      "key": "673eb53e-f891-5ea9-9cb0-b88253fc65fa",
+      "local_ids": [
+        "PI-S5-02"
+      ],
+      "question": "¿El evento CommentCreated se emite en US-05-03-BE (requiriendo instalar @nestjs/event-emitter en este slice) o se difiere a US-05-04-BE junto con su consumidor?",
+      "subject": "US-05-03-BE ↔ US-05-04-BE interacción",
+      "why_it_matters": "ADR-004 fija EventEmitter2 para CommentCreated → NotificationCreated; emitirlo ahora evita instrumentar CommentsService retroactivamente, pero añade una dependencia nueva sin consumidor inmediato",
+      "blocking": false,
+      "blocking_override": null,
+      "assumption_if_unanswered": "se emite en US-05-03-BE con @nestjs/event-emitter (ASM-S5-02); el handler de notificaciones llega con US-05-04-BE",
+      "answer_shape": "enum",
+      "options": [
+        {
+          "id": "a",
+          "label": "emitir en US-05-03-BE con @nestjs/event-emitter"
+        },
+        {
+          "id": "b",
+          "label": "diferir a US-05-04-BE junto con su consumidor"
+        }
+      ],
+      "audience": "architect",
+      "audience_declared": true,
+      "status": "open",
+      "occurrences": [
+        {
+          "capability": "code-development",
+          "session": "proj-01-slice-05-likes-favoritos-comentarios",
+          "step_id": "researching-code-design",
+          "run_id": "1796847659354-4akvuwyn",
+          "artifact_ref": "./artifacts/outputs/code-development/slice-05-likes-favoritos-comentarios/research-output/RESEARCH-SPEC-proj-01-slice-05-likes-favoritos-comentarios.md#open-questions",
+          "traces_to": [
+            "US-05-03-BE",
+            "US-05-04-BE"
+          ],
+          "raised_at": "2026-12-09T20:24:30.408Z",
+          "source": "sidecar",
+          "work_item": "session:code-development/proj-01-slice-05-likes-favoritos-comentarios"
+        }
+      ],
+      "kind": "question",
+      "created_at": "2026-12-09T20:24:30.408Z",
+      "updated_at": "2026-12-09T20:24:30.408Z"
+    },
+    {
+      "key": "752816d7-28df-5331-aa9e-40cdfe5edf36",
+      "local_ids": [
+        "PI-S5-03"
+      ],
+      "question": "¿Qué código HTTP exacto para like sobre artículo no Published o inexistente: 400 Bad Request, 404 Not Found, o 404 solo para inexistente y 400/409 para no-Published?",
+      "subject": "US-05-01-BE/US-05-03-BE error semantics",
+      "why_it_matters": "afecta US-05-01-AC-04 y US-05-03-AC-04 (\"error claro\") y la superficie de enumeración de recursos",
+      "blocking": false,
+      "blocking_override": null,
+      "assumption_if_unanswered": "404 para artículo inexistente; 400 BadRequestException con mensaje genérico en español para artículo no Published (no revela estados internos)",
+      "answer_shape": "enum",
+      "options": [
+        {
+          "id": "a",
+          "label": "404 inexistente; 400 genérico para no-Published"
+        },
+        {
+          "id": "b",
+          "label": "400 para ambos casos"
+        },
+        {
+          "id": "c",
+          "label": "404 para ambos casos"
+        }
+      ],
+      "audience": "architect",
+      "audience_declared": true,
+      "status": "open",
+      "occurrences": [
+        {
+          "capability": "code-development",
+          "session": "proj-01-slice-05-likes-favoritos-comentarios",
+          "step_id": "researching-code-design",
+          "run_id": "1796847659354-4akvuwyn",
+          "artifact_ref": "./artifacts/outputs/code-development/slice-05-likes-favoritos-comentarios/research-output/RESEARCH-SPEC-proj-01-slice-05-likes-favoritos-comentarios.md#open-questions",
+          "traces_to": [
+            "US-05-01-BE",
+            "US-05-03-BE"
+          ],
+          "raised_at": "2026-12-09T20:24:30.408Z",
+          "source": "sidecar",
+          "work_item": "session:code-development/proj-01-slice-05-likes-favoritos-comentarios"
+        }
+      ],
+      "kind": "question",
+      "created_at": "2026-12-09T20:24:30.408Z",
+      "updated_at": "2026-12-09T20:24:30.408Z"
+    },
+    {
+      "key": "cc1afaa9-06d8-513d-8a05-baccb6aebda8",
+      "local_ids": [
+        "PI-S5-04"
+      ],
+      "question": "¿El listado GET /api/v1/comments de un artículo devuelve solo comentarios activos (isActive=true) ordenados por hilo, y qué forma tiene la respuesta (plana con parentComment o árbol anidado)?",
+      "subject": "US-05-03-BE read model",
+      "why_it_matters": "LIT-24 define campos pero no el shape de lectura del hilo; afecta al FE de detalle de artículo (US-06-04-FE) y a la moderación futura",
+      "blocking": false,
+      "blocking_override": null,
+      "assumption_if_unanswered": "lista plana ordenada por createdAt con parentComment incluido; el árbol lo compone el FE; solo comentarios isActive=true",
+      "answer_shape": "enum",
+      "options": [
+        {
+          "id": "a",
+          "label": "lista plana con parentComment; el FE compone el árbol"
+        },
+        {
+          "id": "b",
+          "label": "árbol anidado devuelto por el backend"
+        }
+      ],
+      "audience": "product_owner",
+      "audience_declared": true,
+      "status": "open",
+      "occurrences": [
+        {
+          "capability": "code-development",
+          "session": "proj-01-slice-05-likes-favoritos-comentarios",
+          "step_id": "researching-code-design",
+          "run_id": "1796847659354-4akvuwyn",
+          "artifact_ref": "./artifacts/outputs/code-development/slice-05-likes-favoritos-comentarios/research-output/RESEARCH-SPEC-proj-01-slice-05-likes-favoritos-comentarios.md#open-questions",
+          "traces_to": [
+            "US-05-03-BE"
+          ],
+          "raised_at": "2026-12-09T20:24:30.409Z",
+          "source": "sidecar",
+          "work_item": "session:code-development/proj-01-slice-05-likes-favoritos-comentarios"
+        }
+      ],
+      "kind": "question",
+      "created_at": "2026-12-09T20:24:30.409Z",
+      "updated_at": "2026-12-09T20:24:30.409Z"
+    },
+    {
+      "key": "f309278c-2dbd-52a1-af7b-462596d9b735",
+      "local_ids": [
+        "PI-S5-05"
+      ],
+      "question": "¿La lista GET /api/v1/favorites devuelve artículos completos (con paginación) o solo referencias {articleId}?",
+      "subject": "US-05-02-BE response shape",
+      "why_it_matters": "FR-12 habla de \"lista de favoritos\" que el FE (US-05-02-FE) renderiza como tarjetas; el shape afecta al contrato del API",
+      "blocking": false,
+      "blocking_override": null,
+      "assumption_if_unanswered": "devuelve artículos completos (populate de Article Published + isActive) con paginación por query string (patrón ADR-006)",
+      "answer_shape": "enum",
+      "options": [
+        {
+          "id": "a",
+          "label": "artículos completos con paginación"
+        },
+        {
+          "id": "b",
+          "label": "solo referencias {articleId}"
+        }
+      ],
+      "audience": "product_owner",
+      "audience_declared": true,
+      "status": "open",
+      "occurrences": [
+        {
+          "capability": "code-development",
+          "session": "proj-01-slice-05-likes-favoritos-comentarios",
+          "step_id": "researching-code-design",
+          "run_id": "1796847659354-4akvuwyn",
+          "artifact_ref": "./artifacts/outputs/code-development/slice-05-likes-favoritos-comentarios/research-output/RESEARCH-SPEC-proj-01-slice-05-likes-favoritos-comentarios.md#open-questions",
+          "traces_to": [
+            "US-05-02-BE"
+          ],
+          "raised_at": "2026-12-09T20:24:30.409Z",
+          "source": "sidecar",
+          "work_item": "session:code-development/proj-01-slice-05-likes-favoritos-comentarios"
+        }
+      ],
+      "kind": "question",
+      "created_at": "2026-12-09T20:24:30.409Z",
+      "updated_at": "2026-12-09T20:24:30.409Z"
+    },
+    {
+      "key": "21645ea2-1439-55dd-a35d-445ab0bfec4d",
+      "local_ids": [
+        "IG-01"
+      ],
+      "question": "longitud máxima exacta de content no está en el research; el DTO usará IsNotEmpty + IsString y longitud máxima razonable documentada en el DTO",
+      "subject": "Longitud máxima del campo content de un comentario (LIT-24)",
+      "why_it_matters": "El DTO CreateCommentDto de US-05-03-BE necesita un límite de longitud para class-validator; sin valor upstream, el límite elegido define el contrato del API y podría diferir de LIT-24 cuando se confirme",
+      "kind": "question",
+      "blocking": false,
+      "blocking_override": null,
+      "assumption_if_unanswered": "El plan procede con IsNotEmpty + IsString y una longitud máxima razonable documentada en el propio DTO (fallback determinista, ajustable al confirmar LIT-24)",
+      "answer_shape": "number",
+      "audience": "architect",
+      "audience_declared": true,
+      "status": "open",
+      "occurrences": [
+        {
+          "capability": "code-development",
+          "session": "proj-01-slice-05-likes-favoritos-comentarios",
+          "step_id": "planning",
+          "run_id": "1796849784424-22soiy2b",
+          "work_item": "session:code-development/proj-01-slice-05-likes-favoritos-comentarios",
+          "artifact_ref": "./artifacts/outputs/code-development/slice-05-likes-favoritos-comentarios/code-task-planning/PLAN-SPEC-proj-01-slice-05-likes-favoritos-comentarios.md#open-questions",
+          "traces_to": [
+            "US-05-03-BE"
+          ],
+          "raised_at": "2026-12-09T21:09:26.734Z",
+          "source": "sidecar"
+        }
+      ],
+      "created_at": "2026-12-09T21:09:26.734Z",
+      "updated_at": "2026-12-09T21:09:26.734Z"
+    },
+    {
+      "key": "17bef53b-e686-56af-94ed-4202a502c48f",
+      "local_ids": [
+        "ASM-01"
+      ],
+      "question": "sanitizeArticleContent es utilizable como función pura importada sin acoplar CommentsModule a ArticlesModule (CV-19b)",
+      "subject": "Reutilización de sanitizeArticleContent (backend/src/articles/sanitization.ts) como función pura importada en phase_3",
+      "why_it_matters": "Si la función no es una utilidad pura sin dependencias de Nest, importarla acoplaría CommentsModule a ArticlesModule y violaría CV-19b (FR-24-AC-01)",
+      "kind": "assumption",
+      "blocking": false,
+      "blocking_override": null,
+      "assumption_if_unanswered": "El plan procede asumiendo que sanitization.ts exporta una función pura sin dependencias de Nest (verificada contra el código real en disco, donde sanitization.ts exporta sanitizeArticleContent como función); validación en phase_3 paso 8",
+      "answer_shape": "boolean",
+      "audience": "internal",
+      "audience_declared": true,
+      "status": "open",
+      "occurrences": [
+        {
+          "capability": "code-development",
+          "session": "proj-01-slice-05-likes-favoritos-comentarios",
+          "step_id": "planning",
+          "run_id": "1796849784424-22soiy2b",
+          "work_item": "session:code-development/proj-01-slice-05-likes-favoritos-comentarios",
+          "artifact_ref": "./artifacts/outputs/code-development/slice-05-likes-favoritos-comentarios/code-task-planning/PLAN-SPEC-proj-01-slice-05-likes-favoritos-comentarios.md#open-questions",
+          "traces_to": [
+            "US-05-03-BE"
+          ],
+          "raised_at": "2026-12-09T21:09:26.735Z",
+          "source": "sidecar"
+        }
+      ],
+      "created_at": "2026-12-09T21:09:26.735Z",
+      "updated_at": "2026-12-09T21:09:26.735Z"
+    },
+    {
+      "key": "f8e11838-5da0-5571-8c2f-a8e19839f074",
+      "local_ids": [
+        "ASM-02"
+      ],
+      "question": "@nestjs/event-emitter ^2.x es compatible con NestJS 12 ESM",
+      "subject": "Compatibilidad de @nestjs/event-emitter con NestJS 12 ESM para el evento CommentCreated (PRISK-01)",
+      "why_it_matters": "Si la versión instalada no es compatible con NestJS 12 ESM, el arranque de la app se rompe y el rollback del phase_3 (retirar el evento) se activaría",
+      "kind": "assumption",
+      "blocking": false,
+      "blocking_override": null,
+      "assumption_if_unanswered": "El plan procede fijando la versión exacta al instalar y verificando `npx tsc --noEmit` + suite jest en verde; rollback definido: revertir la instalación y EventEmitterModule.forRoot() si rompe el arranque ESM",
+      "answer_shape": "boolean",
+      "audience": "architect",
+      "audience_declared": true,
+      "status": "open",
+      "occurrences": [
+        {
+          "capability": "code-development",
+          "session": "proj-01-slice-05-likes-favoritos-comentarios",
+          "step_id": "planning",
+          "run_id": "1796849784424-22soiy2b",
+          "work_item": "session:code-development/proj-01-slice-05-likes-favoritos-comentarios",
+          "artifact_ref": "./artifacts/outputs/code-development/slice-05-likes-favoritos-comentarios/code-task-planning/PLAN-SPEC-proj-01-slice-05-likes-favoritos-comentarios.md#open-questions",
+          "traces_to": [
+            "US-05-03-BE"
+          ],
+          "raised_at": "2026-12-09T21:09:26.736Z",
+          "source": "sidecar"
+        }
+      ],
+      "created_at": "2026-12-09T21:09:26.736Z",
+      "updated_at": "2026-12-09T21:09:26.736Z"
     }
   ],
   "aliases": {}

@@ -1,7 +1,7 @@
 # Project 01 — Blog (slice-01-infra-backend-base)
 
 Stack dockerizado arrancable con 1 comando (LIT-18): MongoDB + seed idempotente
-+ API NestJS 12.6.3 modular (7 módulos LIT-19) + frontend Next.js 16.4.6 App
++ API NestJS 12.6.3 modular (7 módulos LIT-19 + ArticlesModule BC-02) + frontend Next.js 16.4.6 App
 Router, con capa transversal de seguridad (RolesGuard + ValidationPipe +
 helmet + filtro RFC 7807 en español).
 

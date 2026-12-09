@@ -5,7 +5,7 @@ Metadata agéntica para sesiones futuras que trabajen en este repositorio.
 ## Estructura de entrega
 
 ```
-backend/    API NestJS 12.6.3 (ESM) — 7 módulos LIT-19, capa transversal de seguridad
+backend/    API NestJS 12.6.3 (ESM) — 7 módulos LIT-19 + ArticlesModule (BC-02: CRUD artículos, sanitización XSS, destacados), capa transversal de seguridad
 frontend/   Next.js 16.4.6 App Router (esqueleto)
 seed/       Job seed idempotente mínimo (el admin real es US-01-03-BE)
 scripts/    compose-smoke.sh (CV-12)
