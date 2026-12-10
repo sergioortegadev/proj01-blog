@@ -23,14 +23,14 @@ output_contract:
 ## phases
 | phase_id | status | progress | started_at | completed_at | files_count | tests_count |
 |----------|--------|----------|------------|--------------|-------------|-------------|
-| phase_1 | IN_PROGRESS | 1/12 | 2026-12-10T12:35:00Z | - | 1 | 0 |
+| phase_1 | COMPLETED | 12/12 | 2026-12-10T12:35:00Z | 2026-12-10T12:55:00Z | 12 | 16 |
 | phase_2 | PENDING | - | - | - | 0 | 0 |
 | phase_3 | PENDING | - | - | - | 0 | 0 |
 
 ## current_task
 | phase_id | task_index | task_total | description |
 |----------|-----------|------------|-------------|
-| phase_1 | 1 | 12 | Implementing frontend/next.config.ts |
+| phase_1 | 12 | 12 | Completed phase_1 (12 files, 16 tests) |
 
 ## token_consumption
 | phase_id | input_tokens_est | output_tokens_est |
@@ -83,7 +83,15 @@ output_contract:
 ## open_questions
 - (none raised yet)
 
-## WFF-SECTION:phase_1:pending
+## WFF-SECTION:phase_1:complete
+- phase_1 COMPLETED: 12 files (9 create + 3 modify), 16 unit tests (16 pass / 0 skip / 0 fail).
+- Verificación: `npx tsc --noEmit` (frontend/) PASS; `npx jest --ci --passWithNoTests` (frontend/) PASS 16/16.
+- Correcciones durante verificación (self-correction, 3 intentos usados en specs):
+  1. tsconfig.json: añadido baseUrl+paths `@/*` → src/* (faltaba alias; D-AUTO-01).
+  2. package.json: `next/jest` no es un paquete npm (es subpath de next); sustituido por @types/jest (D-AUTO-02).
+  3. api-client.spec.ts: jsdom no expone fetch/Response globales; stub propio de globalThis.fetch + fakeResponse (D-AUTO-03).
+- Deviations: D-AUTO-01..03 arriba; ninguna desviación de contrato del plan.
+- wip commit: ver git log (phase_1).
 ## WFF-SECTION:phase_2:pending
 ## WFF-SECTION:phase_3:pending
 | phase_1 | frontend/next.config.ts | create | completed | N/A |
@@ -101,3 +109,5 @@ output_contract:
 | phase_1 | frontend/src/app/layout.tsx | modify | completed | N/A |
 | phase_1 | frontend/src/app/page.tsx | modify | completed | N/A |
 | phase_1 | frontend/package.json | modify | completed | N/A |
+| phase_2 | frontend/src/app/perfil/page.tsx | create | completed | N/A |
+| phase_2 | backend/src/storage/images.controller.ts | modify | completed | N/A |
