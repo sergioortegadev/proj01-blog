@@ -1,0 +1,103 @@
+# IMPL-STATE — proj-01-slice-07-frontend-auth-admin
+
+```yaml
+session_id: proj-01-slice-07-frontend-auth-admin
+project_name: Project 01 - Blog
+source_path: ./
+project_root: ./
+mode: STANDARD
+execution_contract_mode: PLAN
+input_format: AGENT_NATIVE
+plan_file: artifacts/outputs/code-development/slice-07-frontend-auth-admin/code-task-planning/PLAN-SPEC-proj-01-slice-07-frontend-auth-admin.md
+plan_status: CONDITIONAL
+tdad_mode: false
+baseline_sha: 16235e1aaa5b40dfa127f075e1bec860e1c4e801
+active_phase: phase_1
+output_contract:
+  progress_folder_path: ./artifacts/outputs/code-development/slice-07-frontend-auth-admin/implementation
+  impl_state_file: IMPL-STATE-proj-01-slice-07-frontend-auth-admin.md
+  source_path: ./
+  expected_outputs: [source_path, impl_state_path]
+```
+
+## phases
+| phase_id | status | progress | started_at | completed_at | files_count | tests_count |
+|----------|--------|----------|------------|--------------|-------------|-------------|
+| phase_1 | IN_PROGRESS | 1/12 | 2026-12-10T12:35:00Z | - | 1 | 0 |
+| phase_2 | PENDING | - | - | - | 0 | 0 |
+| phase_3 | PENDING | - | - | - | 0 | 0 |
+
+## current_task
+| phase_id | task_index | task_total | description |
+|----------|-----------|------------|-------------|
+| phase_1 | 1 | 12 | Implementing frontend/next.config.ts |
+
+## token_consumption
+| phase_id | input_tokens_est | output_tokens_est |
+|----------|------------------|-------------------|
+| phase_1 | 0 | 0 |
+| phase_2 | 0 | 0 |
+| phase_3 | 0 | 0 |
+| total | 0 | 0 |
+
+## files_touched
+| phase | file_path | action | status | test_file |
+|-------|-----------|--------|--------|-----------|
+
+## repair_log
+| iteration | phase | feedback | files_modified |
+|-----------|-------|----------|----------------|
+
+## blockers
+| phase | description | timestamp | resolution |
+|-------|-------------|-----------|------------|
+
+## deviations
+| phase | description | reason | impact |
+|-------|-------------|--------|--------|
+
+## build_commands_discovered
+- (pending Phase C)
+
+## tech_stack_detected
+- (pending Phase C)
+
+## tool_results
+| command | working_dir | exit_code | result |
+|---------|-------------|-----------|--------|
+
+## execution_log
+| phase | entry | timestamp |
+|-------|-------|-----------|
+
+## metrics
+- files_written: 0
+- tests_passed: 0
+- tests_failed: 0
+- tests_skipped: 0
+
+## validations
+| check | verdict | evidence |
+|-------|---------|----------|
+
+## open_questions
+- (none raised yet)
+
+## WFF-SECTION:phase_1:pending
+## WFF-SECTION:phase_2:pending
+## WFF-SECTION:phase_3:pending
+| phase_1 | frontend/next.config.ts | create | completed | N/A |
+| phase_1 | frontend/src/lib/api-client.ts | create | completed | frontend/src/lib/api-client.spec.ts |
+| phase_1 | frontend/src/lib/password-policy.ts | create | completed | frontend/src/lib/password-policy.spec.ts |
+| phase_1 | frontend/src/lib/session-context.tsx | create | completed | N/A |
+| phase_1 | frontend/src/components/ui/input.tsx | create | completed | N/A |
+| phase_1 | frontend/src/components/ui/password-guide.tsx | create | completed | N/A |
+| phase_1 | frontend/src/components/ui/alert.tsx | create | completed | N/A |
+| phase_1 | frontend/src/app/(auth)/login/page.tsx | create | completed | N/A |
+| phase_1 | frontend/src/app/(auth)/registro/page.tsx | create | completed | N/A |
+| phase_1 | frontend/jest.config.mjs | create | completed | N/A |
+| phase_1 | frontend/src/lib/password-policy.spec.ts | create | completed | frontend/src/lib/password-policy.spec.ts |
+| phase_1 | frontend/src/lib/api-client.spec.ts | create | completed | frontend/src/lib/api-client.spec.ts |
+| phase_1 | frontend/src/app/layout.tsx | modify | completed | N/A |
+| phase_1 | frontend/src/app/page.tsx | modify | completed | N/A |
+| phase_1 | frontend/package.json | modify | completed | N/A |

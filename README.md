@@ -81,6 +81,22 @@ npx jest --ci --passWithNoTests
 - helmet 8.3.0; errores RFC 7807-style en español sin detalles internos (CV-09).
 - Sin secretos en el repositorio: `.env.example` sin valores reales (SEC-02).
 
+## API por slice (resumen)
+
+- S5 (likes/favoritos/comentarios): `/api/v1/articles/:id/likes`,
+  `/api/v1/favorites`, `/api/v1/comments`, `/api/v1/articles/:id/comments`.
+- S6 (notificaciones/moderación/admin usuarios):
+  - Notificaciones (US-05-04-BE): `GET /api/v1/notifications/unread-count`,
+    `PUT /api/v1/notifications/:id/read`, `PUT /api/v1/notifications/read-all`
+    — handler in-process de `CommentCreated` notifica al autor del artículo y
+    Editor/Admin activos (sin auto-notificación).
+  - Moderación (US-04-04-BE): `POST /api/v1/moderation/comments/:commentId/reply`,
+    `DELETE /api/v1/moderation/comments/:commentId` — `@Roles('Author')`
+    (Author/Editor/Admin), soft delete preservando el hilo.
+  - Admin usuarios (US-02-01-BE): `GET /api/v1/admin/users`,
+    `PUT /api/v1/admin/users/:id/role`, `PUT /api/v1/admin/users/:id/status`
+    — `@Roles('Admin')`, sin auto-desactivación/auto-cambio de rol propio.
+
 ## Variables de entorno
 
 Ver `.env.example`: `MONGODB_URI`, `JWT_SECRET` (≥ 32 chars, CV-07), `LOG_LEVEL`.

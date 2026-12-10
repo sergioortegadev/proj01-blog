@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updated_at": "2026-12-09T21:09:26.737Z",
+  "updated_at": "2026-12-10T13:13:22.013Z",
   "project_id": "path:default",
   "questions": [
     {
@@ -3630,7 +3630,7 @@
       ],
       "audience": "architect",
       "audience_declared": true,
-      "status": "open",
+      "status": "waived",
       "occurrences": [
         {
           "capability": "code-development",
@@ -3646,9 +3646,22 @@
           "work_item": "session:code-development/proj-01-slice-05-likes-favoritos-comentarios"
         }
       ],
+      "answer": {
+        "value": "likeCount derivado por count de la colección likes en la respuesta (sin campo persistido); consistencia garantizada por el índice único",
+        "answered_by": "operator",
+        "answered_at": "2026-12-09T22:48:23.097Z",
+        "note": "Accepted when the work it belonged to finished.",
+        "contradicts_assumption": false
+      },
       "kind": "question",
+      "resolved_by": "session_end",
+      "impact": {
+        "stale_steps": [],
+        "stale_artifacts": [],
+        "resolved_at": "2026-12-09T22:48:23.097Z"
+      },
       "created_at": "2026-12-09T20:24:30.407Z",
-      "updated_at": "2026-12-09T20:24:30.407Z"
+      "updated_at": "2026-12-09T22:48:23.097Z"
     },
     {
       "key": "673eb53e-f891-5ea9-9cb0-b88253fc65fa",
@@ -3674,7 +3687,7 @@
       ],
       "audience": "architect",
       "audience_declared": true,
-      "status": "open",
+      "status": "waived",
       "occurrences": [
         {
           "capability": "code-development",
@@ -3691,9 +3704,22 @@
           "work_item": "session:code-development/proj-01-slice-05-likes-favoritos-comentarios"
         }
       ],
+      "answer": {
+        "value": "se emite en US-05-03-BE con @nestjs/event-emitter (ASM-S5-02); el handler de notificaciones llega con US-05-04-BE",
+        "answered_by": "operator",
+        "answered_at": "2026-12-09T22:48:23.097Z",
+        "note": "Accepted when the work it belonged to finished.",
+        "contradicts_assumption": false
+      },
       "kind": "question",
+      "resolved_by": "session_end",
+      "impact": {
+        "stale_steps": [],
+        "stale_artifacts": [],
+        "resolved_at": "2026-12-09T22:48:23.097Z"
+      },
       "created_at": "2026-12-09T20:24:30.408Z",
-      "updated_at": "2026-12-09T20:24:30.408Z"
+      "updated_at": "2026-12-09T22:48:23.097Z"
     },
     {
       "key": "752816d7-28df-5331-aa9e-40cdfe5edf36",
@@ -3723,7 +3749,7 @@
       ],
       "audience": "architect",
       "audience_declared": true,
-      "status": "open",
+      "status": "waived",
       "occurrences": [
         {
           "capability": "code-development",
@@ -3740,9 +3766,22 @@
           "work_item": "session:code-development/proj-01-slice-05-likes-favoritos-comentarios"
         }
       ],
+      "answer": {
+        "value": "404 para artículo inexistente; 400 BadRequestException con mensaje genérico en español para artículo no Published (no revela estados internos)",
+        "answered_by": "operator",
+        "answered_at": "2026-12-09T22:48:23.097Z",
+        "note": "Accepted when the work it belonged to finished.",
+        "contradicts_assumption": false
+      },
       "kind": "question",
+      "resolved_by": "session_end",
+      "impact": {
+        "stale_steps": [],
+        "stale_artifacts": [],
+        "resolved_at": "2026-12-09T22:48:23.097Z"
+      },
       "created_at": "2026-12-09T20:24:30.408Z",
-      "updated_at": "2026-12-09T20:24:30.408Z"
+      "updated_at": "2026-12-09T22:48:23.097Z"
     },
     {
       "key": "cc1afaa9-06d8-513d-8a05-baccb6aebda8",
@@ -3768,7 +3807,7 @@
       ],
       "audience": "product_owner",
       "audience_declared": true,
-      "status": "open",
+      "status": "waived",
       "occurrences": [
         {
           "capability": "code-development",
@@ -3784,9 +3823,22 @@
           "work_item": "session:code-development/proj-01-slice-05-likes-favoritos-comentarios"
         }
       ],
+      "answer": {
+        "value": "lista plana ordenada por createdAt con parentComment incluido; el árbol lo compone el FE; solo comentarios isActive=true",
+        "answered_by": "operator",
+        "answered_at": "2026-12-09T22:48:23.097Z",
+        "note": "Accepted when the work it belonged to finished.",
+        "contradicts_assumption": false
+      },
       "kind": "question",
+      "resolved_by": "session_end",
+      "impact": {
+        "stale_steps": [],
+        "stale_artifacts": [],
+        "resolved_at": "2026-12-09T22:48:23.097Z"
+      },
       "created_at": "2026-12-09T20:24:30.409Z",
-      "updated_at": "2026-12-09T20:24:30.409Z"
+      "updated_at": "2026-12-09T22:48:23.097Z"
     },
     {
       "key": "f309278c-2dbd-52a1-af7b-462596d9b735",
@@ -3812,7 +3864,7 @@
       ],
       "audience": "product_owner",
       "audience_declared": true,
-      "status": "open",
+      "status": "waived",
       "occurrences": [
         {
           "capability": "code-development",
@@ -3828,9 +3880,22 @@
           "work_item": "session:code-development/proj-01-slice-05-likes-favoritos-comentarios"
         }
       ],
+      "answer": {
+        "value": "devuelve artículos completos (populate de Article Published + isActive) con paginación por query string (patrón ADR-006)",
+        "answered_by": "operator",
+        "answered_at": "2026-12-09T22:48:23.097Z",
+        "note": "Accepted when the work it belonged to finished.",
+        "contradicts_assumption": false
+      },
       "kind": "question",
+      "resolved_by": "session_end",
+      "impact": {
+        "stale_steps": [],
+        "stale_artifacts": [],
+        "resolved_at": "2026-12-09T22:48:23.097Z"
+      },
       "created_at": "2026-12-09T20:24:30.409Z",
-      "updated_at": "2026-12-09T20:24:30.409Z"
+      "updated_at": "2026-12-09T22:48:23.097Z"
     },
     {
       "key": "21645ea2-1439-55dd-a35d-445ab0bfec4d",
@@ -3840,31 +3905,44 @@
       "question": "longitud máxima exacta de content no está en el research; el DTO usará IsNotEmpty + IsString y longitud máxima razonable documentada en el DTO",
       "subject": "Longitud máxima del campo content de un comentario (LIT-24)",
       "why_it_matters": "El DTO CreateCommentDto de US-05-03-BE necesita un límite de longitud para class-validator; sin valor upstream, el límite elegido define el contrato del API y podría diferir de LIT-24 cuando se confirme",
-      "kind": "question",
       "blocking": false,
       "blocking_override": null,
       "assumption_if_unanswered": "El plan procede con IsNotEmpty + IsString y una longitud máxima razonable documentada en el propio DTO (fallback determinista, ajustable al confirmar LIT-24)",
       "answer_shape": "number",
       "audience": "architect",
       "audience_declared": true,
-      "status": "open",
+      "status": "waived",
       "occurrences": [
         {
           "capability": "code-development",
           "session": "proj-01-slice-05-likes-favoritos-comentarios",
           "step_id": "planning",
           "run_id": "1796849784424-22soiy2b",
-          "work_item": "session:code-development/proj-01-slice-05-likes-favoritos-comentarios",
           "artifact_ref": "./artifacts/outputs/code-development/slice-05-likes-favoritos-comentarios/code-task-planning/PLAN-SPEC-proj-01-slice-05-likes-favoritos-comentarios.md#open-questions",
           "traces_to": [
             "US-05-03-BE"
           ],
           "raised_at": "2026-12-09T21:09:26.734Z",
-          "source": "sidecar"
+          "source": "sidecar",
+          "work_item": "session:code-development/proj-01-slice-05-likes-favoritos-comentarios"
         }
       ],
+      "answer": {
+        "value": "El plan procede con IsNotEmpty + IsString y una longitud máxima razonable documentada en el propio DTO (fallback determinista, ajustable al confirmar LIT-24)",
+        "answered_by": "operator",
+        "answered_at": "2026-12-09T22:48:23.097Z",
+        "note": "Accepted when the work it belonged to finished.",
+        "contradicts_assumption": false
+      },
+      "kind": "question",
+      "resolved_by": "session_end",
+      "impact": {
+        "stale_steps": [],
+        "stale_artifacts": [],
+        "resolved_at": "2026-12-09T22:48:23.097Z"
+      },
       "created_at": "2026-12-09T21:09:26.734Z",
-      "updated_at": "2026-12-09T21:09:26.734Z"
+      "updated_at": "2026-12-09T22:48:23.097Z"
     },
     {
       "key": "17bef53b-e686-56af-94ed-4202a502c48f",
@@ -3874,31 +3952,44 @@
       "question": "sanitizeArticleContent es utilizable como función pura importada sin acoplar CommentsModule a ArticlesModule (CV-19b)",
       "subject": "Reutilización de sanitizeArticleContent (backend/src/articles/sanitization.ts) como función pura importada en phase_3",
       "why_it_matters": "Si la función no es una utilidad pura sin dependencias de Nest, importarla acoplaría CommentsModule a ArticlesModule y violaría CV-19b (FR-24-AC-01)",
-      "kind": "assumption",
       "blocking": false,
       "blocking_override": null,
       "assumption_if_unanswered": "El plan procede asumiendo que sanitization.ts exporta una función pura sin dependencias de Nest (verificada contra el código real en disco, donde sanitization.ts exporta sanitizeArticleContent como función); validación en phase_3 paso 8",
       "answer_shape": "boolean",
       "audience": "internal",
       "audience_declared": true,
-      "status": "open",
+      "status": "waived",
       "occurrences": [
         {
           "capability": "code-development",
           "session": "proj-01-slice-05-likes-favoritos-comentarios",
           "step_id": "planning",
           "run_id": "1796849784424-22soiy2b",
-          "work_item": "session:code-development/proj-01-slice-05-likes-favoritos-comentarios",
           "artifact_ref": "./artifacts/outputs/code-development/slice-05-likes-favoritos-comentarios/code-task-planning/PLAN-SPEC-proj-01-slice-05-likes-favoritos-comentarios.md#open-questions",
           "traces_to": [
             "US-05-03-BE"
           ],
           "raised_at": "2026-12-09T21:09:26.735Z",
-          "source": "sidecar"
+          "source": "sidecar",
+          "work_item": "session:code-development/proj-01-slice-05-likes-favoritos-comentarios"
         }
       ],
+      "answer": {
+        "value": "El plan procede asumiendo que sanitization.ts exporta una función pura sin dependencias de Nest (verificada contra el código real en disco, donde sanitization.ts exporta sanitizeArticleContent como función); validación en phase_3 paso 8",
+        "answered_by": "operator",
+        "answered_at": "2026-12-09T22:48:23.097Z",
+        "note": "Accepted when the work it belonged to finished.",
+        "contradicts_assumption": false
+      },
+      "kind": "assumption",
+      "resolved_by": "session_end",
+      "impact": {
+        "stale_steps": [],
+        "stale_artifacts": [],
+        "resolved_at": "2026-12-09T22:48:23.097Z"
+      },
       "created_at": "2026-12-09T21:09:26.735Z",
-      "updated_at": "2026-12-09T21:09:26.735Z"
+      "updated_at": "2026-12-09T22:48:23.097Z"
     },
     {
       "key": "f8e11838-5da0-5571-8c2f-a8e19839f074",
@@ -3908,10 +3999,552 @@
       "question": "@nestjs/event-emitter ^2.x es compatible con NestJS 12 ESM",
       "subject": "Compatibilidad de @nestjs/event-emitter con NestJS 12 ESM para el evento CommentCreated (PRISK-01)",
       "why_it_matters": "Si la versión instalada no es compatible con NestJS 12 ESM, el arranque de la app se rompe y el rollback del phase_3 (retirar el evento) se activaría",
-      "kind": "assumption",
       "blocking": false,
       "blocking_override": null,
       "assumption_if_unanswered": "El plan procede fijando la versión exacta al instalar y verificando `npx tsc --noEmit` + suite jest en verde; rollback definido: revertir la instalación y EventEmitterModule.forRoot() si rompe el arranque ESM",
+      "answer_shape": "boolean",
+      "audience": "architect",
+      "audience_declared": true,
+      "status": "waived",
+      "occurrences": [
+        {
+          "capability": "code-development",
+          "session": "proj-01-slice-05-likes-favoritos-comentarios",
+          "step_id": "planning",
+          "run_id": "1796849784424-22soiy2b",
+          "artifact_ref": "./artifacts/outputs/code-development/slice-05-likes-favoritos-comentarios/code-task-planning/PLAN-SPEC-proj-01-slice-05-likes-favoritos-comentarios.md#open-questions",
+          "traces_to": [
+            "US-05-03-BE"
+          ],
+          "raised_at": "2026-12-09T21:09:26.736Z",
+          "source": "sidecar",
+          "work_item": "session:code-development/proj-01-slice-05-likes-favoritos-comentarios"
+        }
+      ],
+      "answer": {
+        "value": "El plan procede fijando la versión exacta al instalar y verificando `npx tsc --noEmit` + suite jest en verde; rollback definido: revertir la instalación y EventEmitterModule.forRoot() si rompe el arranque ESM",
+        "answered_by": "operator",
+        "answered_at": "2026-12-09T22:48:23.097Z",
+        "note": "Accepted when the work it belonged to finished.",
+        "contradicts_assumption": false
+      },
+      "kind": "assumption",
+      "resolved_by": "session_end",
+      "impact": {
+        "stale_steps": [],
+        "stale_artifacts": [],
+        "resolved_at": "2026-12-09T22:48:23.097Z"
+      },
+      "created_at": "2026-12-09T21:09:26.736Z",
+      "updated_at": "2026-12-09T22:48:23.097Z"
+    },
+    {
+      "key": "55fc2ccb-a219-51ce-857a-f01ab18ff0af",
+      "local_ids": [
+        "PI-S6-01"
+      ],
+      "question": "¿Los destinatarios de la notificación de comentario son exactamente: autor del artículo + todas las cuentas activas con rol Editor o Admin, excluyendo al autor del comentario (sin auto-notificación)?",
+      "subject": "US-05-04-BE destinatarios de notificación",
+      "why_it_matters": "BR-01 de US-05-04-BE dice 'para el autor del artículo y los editores/admins' sin precisar exclusión del comentarista ni estado de cuenta; afecta INV-08 y el volumen de notificaciones",
+      "blocking": false,
+      "blocking_override": null,
+      "assumption_if_unanswered": "autor del artículo + cuentas Editor/Admin activas, excluyendo al autor del comentario (evita auto-notificación); deduplicación por recipient — per OQ-55fc2ccb",
+      "answer_shape": "free_text",
+      "audience": "architect",
+      "audience_declared": true,
+      "status": "waived",
+      "occurrences": [
+        {
+          "capability": "code-development",
+          "session": "proj-01-slice-06-moderacion-destacados-lectura",
+          "step_id": "researching-code-design",
+          "run_id": "1796857464650-4is1hkws",
+          "artifact_ref": "./artifacts/outputs/code-development/slice-06-moderacion-destacados-lectura/research-output/RESEARCH-SPEC-proj-01-slice-06-moderacion-destacados-lectura.md#open-questions",
+          "traces_to": [
+            "US-05-04-BE"
+          ],
+          "raised_at": "2026-12-09T23:15:18.241Z",
+          "source": "sidecar",
+          "work_item": "session:code-development/proj-01-slice-06-moderacion-destacados-lectura"
+        },
+        {
+          "capability": "code-development",
+          "session": "proj-01-slice-06-moderacion-destacados-lectura",
+          "step_id": "planning",
+          "run_id": "1796858957508-4ipq97ii",
+          "artifact_ref": "./artifacts/outputs/code-development/slice-06-moderacion-destacados-lectura/code-task-planning/PLAN-SPEC-proj-01-slice-06-moderacion-destacados-lectura.md#open_questions",
+          "traces_to": [
+            "US-05-04-BE"
+          ],
+          "raised_at": "2026-12-09T23:35:55.186Z",
+          "source": "sidecar",
+          "work_item": "session:code-development/proj-01-slice-06-moderacion-destacados-lectura"
+        }
+      ],
+      "answer": {
+        "value": "autor del artículo + cuentas Editor/Admin activas, excluyendo al autor del comentario (evita auto-notificación); deduplicación por recipient — per OQ-55fc2ccb",
+        "answered_by": "operator",
+        "answered_at": "2026-12-10T12:06:14.894Z",
+        "note": "Accepted when the work it belonged to finished.",
+        "contradicts_assumption": false
+      },
+      "kind": "question",
+      "resolved_by": "session_end",
+      "impact": {
+        "stale_steps": [],
+        "stale_artifacts": [],
+        "resolved_at": "2026-12-10T12:06:14.894Z"
+      },
+      "created_at": "2026-12-09T23:15:18.241Z",
+      "updated_at": "2026-12-10T12:06:14.894Z"
+    },
+    {
+      "key": "738fc512-751e-56f6-88a4-1e41f5d2d011",
+      "local_ids": [
+        "PI-S6-02"
+      ],
+      "question": "¿'Marcar como leídas' (isRead) opera por notificación individual (PUT /api/v1/notifications/:id) o masiva (PUT /api/v1/notifications marcando todas)?",
+      "subject": "US-05-04-BE API shape",
+      "why_it_matters": "FR-15-AC-02 dice 'puede marcarlas como leídas (isRead)' sin precisar granularidad; define el shape del endpoint y del FE campanita (US-05-04-FE)",
+      "blocking": false,
+      "blocking_override": null,
+      "assumption_if_unanswered": "ambas operaciones: PUT /api/v1/notifications/:id (individual) y PUT /api/v1/notifications/read-all (masiva); el FE elige",
+      "answer_shape": "free_text",
+      "audience": "product_owner",
+      "audience_declared": true,
+      "status": "waived",
+      "occurrences": [
+        {
+          "capability": "code-development",
+          "session": "proj-01-slice-06-moderacion-destacados-lectura",
+          "step_id": "researching-code-design",
+          "run_id": "1796857464650-4is1hkws",
+          "artifact_ref": "./artifacts/outputs/code-development/slice-06-moderacion-destacados-lectura/research-output/RESEARCH-SPEC-proj-01-slice-06-moderacion-destacados-lectura.md#open-questions",
+          "traces_to": [
+            "US-05-04-BE"
+          ],
+          "raised_at": "2026-12-09T23:15:18.242Z",
+          "source": "sidecar",
+          "work_item": "session:code-development/proj-01-slice-06-moderacion-destacados-lectura"
+        }
+      ],
+      "answer": {
+        "value": "ambas operaciones: PUT /api/v1/notifications/:id (individual) y PUT /api/v1/notifications/read-all (masiva); el FE elige",
+        "answered_by": "operator",
+        "answered_at": "2026-12-10T12:06:14.894Z",
+        "note": "Accepted when the work it belonged to finished.",
+        "contradicts_assumption": false
+      },
+      "kind": "question",
+      "resolved_by": "session_end",
+      "impact": {
+        "stale_steps": [],
+        "stale_artifacts": [],
+        "resolved_at": "2026-12-10T12:06:14.894Z"
+      },
+      "created_at": "2026-12-09T23:15:18.242Z",
+      "updated_at": "2026-12-10T12:06:14.894Z"
+    },
+    {
+      "key": "4b4962c6-18f2-5193-9ad8-04bfec2478d2",
+      "local_ids": [
+        "PI-S6-03"
+      ],
+      "question": "¿El campo type de Notification (LIT-25) toma el valor 'comment' o un enum más rico (p. ej. 'comment_reply', 'moderation')?",
+      "subject": "US-05-04-BE data model (LIT-25)",
+      "why_it_matters": "LIT-25 define el campo pero no sus valores; afecta al filtrado del FE campanita y a la extensibilidad futura",
+      "blocking": false,
+      "blocking_override": null,
+      "assumption_if_unanswered": "type = 'comment' para toda notificación generada por CommentCreated — per OQ-4b4962c6",
+      "answer_shape": "free_text",
+      "audience": "architect",
+      "audience_declared": true,
+      "status": "waived",
+      "occurrences": [
+        {
+          "capability": "code-development",
+          "session": "proj-01-slice-06-moderacion-destacados-lectura",
+          "step_id": "researching-code-design",
+          "run_id": "1796857464650-4is1hkws",
+          "artifact_ref": "./artifacts/outputs/code-development/slice-06-moderacion-destacados-lectura/research-output/RESEARCH-SPEC-proj-01-slice-06-moderacion-destacados-lectura.md#open-questions",
+          "traces_to": [
+            "US-05-04-BE"
+          ],
+          "raised_at": "2026-12-09T23:15:18.242Z",
+          "source": "sidecar",
+          "work_item": "session:code-development/proj-01-slice-06-moderacion-destacados-lectura"
+        },
+        {
+          "capability": "code-development",
+          "session": "proj-01-slice-06-moderacion-destacados-lectura",
+          "step_id": "planning",
+          "run_id": "1796858957508-4ipq97ii",
+          "artifact_ref": "./PLAN-SPEC-proj-01-slice-06-moderacion-destacados-lectura.md#open_questions",
+          "traces_to": [
+            "US-05-04-BE"
+          ],
+          "raised_at": "2026-12-09T23:35:55.187Z",
+          "source": "sidecar",
+          "work_item": "session:code-development/proj-01-slice-06-moderacion-destacados-lectura"
+        }
+      ],
+      "answer": {
+        "value": "type = 'comment' para toda notificación generada por CommentCreated — per OQ-4b4962c6",
+        "answered_by": "operator",
+        "answered_at": "2026-12-10T12:06:14.894Z",
+        "note": "Accepted when the work it belonged to finished.",
+        "contradicts_assumption": false
+      },
+      "kind": "question",
+      "resolved_by": "session_end",
+      "impact": {
+        "stale_steps": [],
+        "stale_artifacts": [],
+        "resolved_at": "2026-12-10T12:06:14.894Z"
+      },
+      "created_at": "2026-12-09T23:15:18.242Z",
+      "updated_at": "2026-12-10T12:06:14.894Z"
+    },
+    {
+      "key": "16f0b30f-2c8f-59ae-9931-8dfb0ff5b57e",
+      "local_ids": [
+        "PI-S6-04"
+      ],
+      "question": "¿Puede un Admin desactivar o degradar su propia cuenta (auto-desactivación/auto-cambio de rol), o se rechaza para evitar dejar la plataforma sin administración?",
+      "subject": "US-02-01-BE business rule de auto-cambio",
+      "why_it_matters": "BR-01/BR-02 de US-02-01-BE no contemplan el caso; un Admin auto-desactivado no podría reactivarse (no puede iniciar sesión)",
+      "blocking": false,
+      "blocking_override": null,
+      "assumption_if_unanswered": "se rechaza la auto-desactivación y el auto-cambio de rol del propio Admin (BadRequestException en español) — per OQ-16f0b30f",
+      "answer_shape": "boolean",
+      "audience": "architect",
+      "audience_declared": true,
+      "status": "waived",
+      "occurrences": [
+        {
+          "capability": "code-development",
+          "session": "proj-01-slice-06-moderacion-destacados-lectura",
+          "step_id": "researching-code-design",
+          "run_id": "1796857464650-4is1hkws",
+          "artifact_ref": "./artifacts/outputs/code-development/slice-06-moderacion-destacados-lectura/research-output/RESEARCH-SPEC-proj-01-slice-06-moderacion-destacados-lectura.md#open-questions",
+          "traces_to": [
+            "US-02-01-BE"
+          ],
+          "raised_at": "2026-12-09T23:15:18.242Z",
+          "source": "sidecar",
+          "work_item": "session:code-development/proj-01-slice-06-moderacion-destacados-lectura"
+        },
+        {
+          "capability": "code-development",
+          "session": "proj-01-slice-06-moderacion-destacados-lectura",
+          "step_id": "planning",
+          "run_id": "1796858957508-4ipq97ii",
+          "artifact_ref": "./PLAN-SPEC-proj-01-slice-06-moderacion-destacados-lectura.md#open_questions",
+          "traces_to": [
+            "US-02-01-BE"
+          ],
+          "raised_at": "2026-12-09T23:35:55.187Z",
+          "source": "sidecar",
+          "work_item": "session:code-development/proj-01-slice-06-moderacion-destacados-lectura"
+        }
+      ],
+      "answer": {
+        "value": "se rechaza la auto-desactivación y el auto-cambio de rol del propio Admin (BadRequestException en español) — per OQ-16f0b30f",
+        "answered_by": "operator",
+        "answered_at": "2026-12-10T12:06:14.894Z",
+        "note": "Accepted when the work it belonged to finished.",
+        "contradicts_assumption": false
+      },
+      "kind": "question",
+      "resolved_by": "session_end",
+      "impact": {
+        "stale_steps": [],
+        "stale_artifacts": [],
+        "resolved_at": "2026-12-10T12:06:14.894Z"
+      },
+      "created_at": "2026-12-09T23:15:18.242Z",
+      "updated_at": "2026-12-10T12:06:14.894Z"
+    },
+    {
+      "key": "64457448-2e58-5281-8859-db0de869099e",
+      "local_ids": [
+        "PI-S6-05"
+      ],
+      "question": "¿La respuesta de moderación (US-04-04-BE) genera notificación al autor del comentario original además de al autor del artículo/editores?",
+      "subject": "US-04-04-BE ↔ US-05-04-BE interacción de eventos",
+      "why_it_matters": "la respuesta de moderación es un comentario (emite CommentCreated); INV-08 notifica a autor del artículo y editores/admins, pero no menciona al autor del comentario respondido",
+      "blocking": false,
+      "blocking_override": null,
+      "assumption_if_unanswered": "la respuesta de moderación emite CommentCreated y genera notificación solo según INV-08 (autor del artículo + editores/admins); no se notifica al autor del comentario respondido — per OQ-64457448",
+      "answer_shape": "boolean",
+      "audience": "product_owner",
+      "audience_declared": true,
+      "status": "waived",
+      "occurrences": [
+        {
+          "capability": "code-development",
+          "session": "proj-01-slice-06-moderacion-destacados-lectura",
+          "step_id": "researching-code-design",
+          "run_id": "1796857464650-4is1hkws",
+          "artifact_ref": "./artifacts/outputs/code-development/slice-06-moderacion-destacados-lectura/research-output/RESEARCH-SPEC-proj-01-slice-06-moderacion-destacados-lectura.md#open-questions",
+          "traces_to": [
+            "US-04-04-BE",
+            "US-05-04-BE"
+          ],
+          "raised_at": "2026-12-09T23:15:18.242Z",
+          "source": "sidecar",
+          "work_item": "session:code-development/proj-01-slice-06-moderacion-destacados-lectura"
+        },
+        {
+          "capability": "code-development",
+          "session": "proj-01-slice-06-moderacion-destacados-lectura",
+          "step_id": "planning",
+          "run_id": "1796858957508-4ipq97ii",
+          "artifact_ref": "./PLAN-SPEC-proj-01-slice-06-moderacion-destacados-lectura.md#open_questions",
+          "traces_to": [
+            "US-04-04-BE",
+            "US-05-04-BE"
+          ],
+          "raised_at": "2026-12-09T23:35:55.187Z",
+          "source": "sidecar",
+          "work_item": "session:code-development/proj-01-slice-06-moderacion-destacados-lectura"
+        }
+      ],
+      "answer": {
+        "value": "la respuesta de moderación emite CommentCreated y genera notificación solo según INV-08 (autor del artículo + editores/admins); no se notifica al autor del comentario respondido — per OQ-64457448",
+        "answered_by": "operator",
+        "answered_at": "2026-12-10T12:06:14.894Z",
+        "note": "Accepted when the work it belonged to finished.",
+        "contradicts_assumption": false
+      },
+      "kind": "question",
+      "resolved_by": "session_end",
+      "impact": {
+        "stale_steps": [],
+        "stale_artifacts": [],
+        "resolved_at": "2026-12-10T12:06:14.894Z"
+      },
+      "created_at": "2026-12-09T23:15:18.242Z",
+      "updated_at": "2026-12-10T12:06:14.894Z"
+    },
+    {
+      "key": "314ad372-6b46-555b-9fc2-a0b859e6b55e",
+      "local_ids": [
+        "PI-S6-06"
+      ],
+      "question": "¿El listado GET /api/v1/admin/users incluye paginación y qué campos exactos expone por usuario (¿bio, avatarUrl, favorites)?",
+      "subject": "US-02-01-BE response shape del listado admin",
+      "why_it_matters": "FR-05-AC-01 pide listado con búsqueda y filtro; LIT-22 define campos de User pero no el shape de respuesta del listado admin",
+      "blocking": false,
+      "blocking_override": null,
+      "assumption_if_unanswered": "listado paginado (page/limit por query string, ADR-006) con campos email, firstName, lastName, role, status, createdAt; sin passwordHash, bio ni avatarUrl — per OQ-314ad372",
+      "answer_shape": "free_text",
+      "audience": "product_owner",
+      "audience_declared": true,
+      "status": "waived",
+      "occurrences": [
+        {
+          "capability": "code-development",
+          "session": "proj-01-slice-06-moderacion-destacados-lectura",
+          "step_id": "researching-code-design",
+          "run_id": "1796857464650-4is1hkws",
+          "artifact_ref": "./artifacts/outputs/code-development/slice-06-moderacion-destacados-lectura/research-output/RESEARCH-SPEC-proj-01-slice-06-moderacion-destacados-lectura.md#open-questions",
+          "traces_to": [
+            "US-02-01-BE"
+          ],
+          "raised_at": "2026-12-09T23:15:18.243Z",
+          "source": "sidecar",
+          "work_item": "session:code-development/proj-01-slice-06-moderacion-destacados-lectura"
+        },
+        {
+          "capability": "code-development",
+          "session": "proj-01-slice-06-moderacion-destacados-lectura",
+          "step_id": "planning",
+          "run_id": "1796858957508-4ipq97ii",
+          "artifact_ref": "./PLAN-SPEC-proj-01-slice-06-moderacion-destacados-lectura.md#open_questions",
+          "traces_to": [
+            "US-02-01-BE"
+          ],
+          "raised_at": "2026-12-09T23:35:55.187Z",
+          "source": "sidecar",
+          "work_item": "session:code-development/proj-01-slice-06-moderacion-destacados-lectura"
+        }
+      ],
+      "answer": {
+        "value": "listado paginado (page/limit por query string, ADR-006) con campos email, firstName, lastName, role, status, createdAt; sin passwordHash, bio ni avatarUrl — per OQ-314ad372",
+        "answered_by": "operator",
+        "answered_at": "2026-12-10T12:06:14.894Z",
+        "note": "Accepted when the work it belonged to finished.",
+        "contradicts_assumption": false
+      },
+      "kind": "question",
+      "resolved_by": "session_end",
+      "impact": {
+        "stale_steps": [],
+        "stale_artifacts": [],
+        "resolved_at": "2026-12-10T12:06:14.894Z"
+      },
+      "created_at": "2026-12-09T23:15:18.243Z",
+      "updated_at": "2026-12-10T12:06:14.894Z"
+    },
+    {
+      "key": "9b0f1cef-0ec3-53ca-937c-9b9e704bf22e",
+      "local_ids": [
+        "PI-S6-02"
+      ],
+      "question": "¿'Marcar como leídas' (isRead) opera por notificación individual (PUT /api/v1/notifications/:id/read) o masiva (PUT /api/v1/notifications/read-all)?",
+      "subject": "US-05-04-BE API shape de marcar leídas",
+      "why_it_matters": "FR-15-AC-02 dice 'puede marcarlas como leídas (isRead)' sin precisar granularidad; define el shape del endpoint y del FE campanita (US-05-04-FE)",
+      "blocking": false,
+      "blocking_override": null,
+      "assumption_if_unanswered": "ambas operaciones: PUT /api/v1/notifications/:id/read (individual) y PUT /api/v1/notifications/read-all (masiva); el FE elige — per OQ-738fc512",
+      "answer_shape": "enum",
+      "options": [
+        {
+          "id": "a",
+          "label": "solo individual"
+        },
+        {
+          "id": "b",
+          "label": "solo masiva"
+        },
+        {
+          "id": "c",
+          "label": "ambas (fallback aplicado)"
+        }
+      ],
+      "audience": "product_owner",
+      "audience_declared": true,
+      "status": "waived",
+      "occurrences": [
+        {
+          "capability": "code-development",
+          "session": "proj-01-slice-06-moderacion-destacados-lectura",
+          "step_id": "planning",
+          "run_id": "1796858957508-4ipq97ii",
+          "artifact_ref": "./PLAN-SPEC-proj-01-slice-06-moderacion-destacados-lectura.md#open_questions",
+          "traces_to": [
+            "US-05-04-BE"
+          ],
+          "raised_at": "2026-12-09T23:35:55.187Z",
+          "source": "sidecar",
+          "work_item": "session:code-development/proj-01-slice-06-moderacion-destacados-lectura"
+        }
+      ],
+      "answer": {
+        "value": "ambas operaciones: PUT /api/v1/notifications/:id/read (individual) y PUT /api/v1/notifications/read-all (masiva); el FE elige — per OQ-738fc512",
+        "answered_by": "operator",
+        "answered_at": "2026-12-10T12:06:14.894Z",
+        "note": "Accepted when the work it belonged to finished.",
+        "contradicts_assumption": false
+      },
+      "kind": "question",
+      "resolved_by": "session_end",
+      "impact": {
+        "stale_steps": [],
+        "stale_artifacts": [],
+        "resolved_at": "2026-12-10T12:06:14.894Z"
+      },
+      "created_at": "2026-12-09T23:35:55.187Z",
+      "updated_at": "2026-12-10T12:06:14.894Z"
+    },
+    {
+      "key": "ad527dae-0eea-5d7e-a5b1-eb48c74fb544",
+      "local_ids": [
+        "PI-08"
+      ],
+      "question": "¿Cómo se sirven las imágenes subidas (urls /images/YYYY/MM/DD/<uuid>.<ext> devueltas por POST /api/v1/images) si el backend no tiene handler GET estático y el FE no las proxifica?",
+      "subject": "Servido GET de /images/* para el avatar de Mi Perfil (US-01-06-FE, FR-21)",
+      "why_it_matters": "Sin servido, la foto de perfil se guarda pero no se muestra (ARCH-RSK-02/EG-02); afecta US-01-06-AC-01 y el flujo avatar de 2 pasos",
+      "blocking": false,
+      "blocking_override": null,
+      "assumption_if_unanswered": "Añadir rewrites /images/* en next.config.ts + servir estático en backend (ajuste mínimo justificado en IMPL-STATE); si no se confirma, el avatar se guarda pero no se visualiza",
+      "answer_shape": "enum",
+      "options": [
+        {
+          "id": "a",
+          "label": "Ajuste mínimo en backend: servir /images/* estático (NestJS useStaticAssets) + rewrites FE"
+        },
+        {
+          "id": "b",
+          "label": "Solo proxy FE (rewrites /images/*) sin tocar backend — requiere que el backend ya sirva estático"
+        },
+        {
+          "id": "c",
+          "label": "Documentar limitación: avatar se guarda pero no se muestra en este slice"
+        }
+      ],
+      "audience": "architect",
+      "audience_declared": true,
+      "status": "open",
+      "occurrences": [
+        {
+          "capability": "code-development",
+          "session": "proj-01-slice-07-frontend-auth-admin",
+          "step_id": "researching-code-design",
+          "run_id": "1796905953009-cw35tiwe",
+          "artifact_ref": "./artifacts/outputs/code-development/slice-07-frontend-auth-admin/research-output/RESEARCH-SPEC-proj-01-slice-07-frontend-auth-admin.md#open-questions",
+          "traces_to": [
+            "US-01-06-FE",
+            "FR-21"
+          ],
+          "raised_at": "2026-12-10T12:52:28.993Z",
+          "source": "sidecar",
+          "work_item": "session:code-development/proj-01-slice-07-frontend-auth-admin"
+        }
+      ],
+      "kind": "question",
+      "created_at": "2026-12-10T12:52:28.993Z",
+      "updated_at": "2026-12-10T12:52:28.993Z"
+    },
+    {
+      "key": "ec774682-fc25-5f71-91ff-0fc4dfad6a0a",
+      "local_ids": [
+        "PI-09"
+      ],
+      "question": "¿Qué framework e2e se usa para validar los flujos FE (DTR declara TBD) y hay mockups/design specs para las 3 vistas?",
+      "subject": "Estrategia de validación FE y diseño visual (US-01-04-FE, US-01-06-FE, US-02-02-FE)",
+      "why_it_matters": "El DoD FE exige visual_qa/responsive/accessibility; sin framework e2e ni design specs la validación queda en typecheck + unit + visual_qa manual",
+      "blocking": false,
+      "blocking_override": null,
+      "assumption_if_unanswered": "Validación FE con npx tsc --noEmit + npx jest --ci --passWithNoTests + visual_qa manual; UI implementada desde la prosa de las stories (Mobile-First, español) sin mockups",
+      "answer_shape": "free_text",
+      "audience": "internal",
+      "audience_declared": true,
+      "status": "open",
+      "occurrences": [
+        {
+          "capability": "code-development",
+          "session": "proj-01-slice-07-frontend-auth-admin",
+          "step_id": "researching-code-design",
+          "run_id": "1796905953009-cw35tiwe",
+          "artifact_ref": "./artifacts/outputs/code-development/slice-07-frontend-auth-admin/research-output/RESEARCH-SPEC-proj-01-slice-07-frontend-auth-admin.md#open-questions",
+          "traces_to": [
+            "US-01-04-FE",
+            "US-01-06-FE",
+            "US-02-02-FE"
+          ],
+          "raised_at": "2026-12-10T12:52:28.995Z",
+          "source": "sidecar",
+          "work_item": "session:code-development/proj-01-slice-07-frontend-auth-admin"
+        }
+      ],
+      "kind": "question",
+      "created_at": "2026-12-10T12:52:28.995Z",
+      "updated_at": "2026-12-10T12:52:28.995Z"
+    },
+    {
+      "key": "e4081107-3548-5028-9e39-b368ebcebe09",
+      "local_ids": [
+        "PI-01"
+      ],
+      "question": "¿Se confirma el ajuste mínimo del backend para servir GET estático de /images/* (ARCH-RSK-02, EG-02)?",
+      "subject": "Servido de imágenes subidas (urls /images/YYYY/MM/DD/<uuid>.<ext> de POST /api/v1/images)",
+      "why_it_matters": "Sin servido GET, la foto de perfil se guarda pero no se visualiza (ARCH-RSK-02/EG-02); afecta US-01-06-AC-01 y el flujo avatar de 2 pasos de phase_2",
+      "kind": "question",
+      "blocking": false,
+      "blocking_override": null,
+      "assumption_if_unanswered": "Se procede con rewrites /images/* en next.config.ts (CV-17) y el ajuste mínimo del backend (servir estático) como files_to_modify condicional de phase_2, justificado en IMPL-STATE; si no se confirma, el avatar se guarda pero no se visualiza y se documenta la limitación en IMPL-STATE",
       "answer_shape": "boolean",
       "audience": "architect",
       "audience_declared": true,
@@ -3919,20 +4552,90 @@
       "occurrences": [
         {
           "capability": "code-development",
-          "session": "proj-01-slice-05-likes-favoritos-comentarios",
+          "session": "proj-01-slice-07-frontend-auth-admin",
           "step_id": "planning",
-          "run_id": "1796849784424-22soiy2b",
-          "work_item": "session:code-development/proj-01-slice-05-likes-favoritos-comentarios",
-          "artifact_ref": "./artifacts/outputs/code-development/slice-05-likes-favoritos-comentarios/code-task-planning/PLAN-SPEC-proj-01-slice-05-likes-favoritos-comentarios.md#open-questions",
+          "run_id": "1796907625175-ce25g69d",
+          "work_item": "session:code-development/proj-01-slice-07-frontend-auth-admin",
+          "artifact_ref": "./artifacts/outputs/code-development/slice-07-frontend-auth-admin/code-task-planning/PLAN-SPEC-proj-01-slice-07-frontend-auth-admin.md#open_questions",
           "traces_to": [
-            "US-05-03-BE"
+            "US-01-06-FE"
           ],
-          "raised_at": "2026-12-09T21:09:26.736Z",
+          "raised_at": "2026-12-10T13:13:22.010Z",
           "source": "sidecar"
         }
       ],
-      "created_at": "2026-12-09T21:09:26.736Z",
-      "updated_at": "2026-12-09T21:09:26.736Z"
+      "created_at": "2026-12-10T13:13:22.010Z",
+      "updated_at": "2026-12-10T13:13:22.010Z"
+    },
+    {
+      "key": "56e748c6-9fea-5479-8aa0-204f832bfb92",
+      "local_ids": [
+        "PI-02"
+      ],
+      "question": "¿Existen mockups/design specs para las 3 vistas FE (login/registro, Mi Perfil, admin usuarios)?",
+      "subject": "Diseño UI de las 3 vistas (design_specs_path vacío; OQ-ec774682)",
+      "why_it_matters": "El DoD FE exige visual_qa/responsive/accessibility; sin design specs la UI se implementa desde la prosa de las stories",
+      "kind": "question",
+      "blocking": false,
+      "blocking_override": null,
+      "assumption_if_unanswered": "UI implementada desde la prosa de las stories (Mobile-First, español) con convenciones Tailwind 4; visual_qa manual del DoD FE como validación",
+      "answer_shape": "boolean",
+      "audience": "product_owner",
+      "audience_declared": true,
+      "status": "open",
+      "occurrences": [
+        {
+          "capability": "code-development",
+          "session": "proj-01-slice-07-frontend-auth-admin",
+          "step_id": "planning",
+          "run_id": "1796907625175-ce25g69d",
+          "work_item": "session:code-development/proj-01-slice-07-frontend-auth-admin",
+          "artifact_ref": "./artifacts/outputs/code-development/slice-07-frontend-auth-admin/code-task-planning/PLAN-SPEC-proj-01-slice-07-frontend-auth-admin.md#open_questions",
+          "traces_to": [
+            "US-01-04-FE",
+            "US-01-06-FE",
+            "US-02-02-FE"
+          ],
+          "raised_at": "2026-12-10T13:13:22.011Z",
+          "source": "sidecar"
+        }
+      ],
+      "created_at": "2026-12-10T13:13:22.011Z",
+      "updated_at": "2026-12-10T13:13:22.011Z"
+    },
+    {
+      "key": "f52a866a-9eae-5528-8ccd-d305c28f2c33",
+      "local_ids": [
+        "IG-01"
+      ],
+      "question": "El flujo avatar en 2 pasos (POST /api/v1/images → PUT /users/profile con url) no tiene test unitario FE (requiere FormData/multipart); ¿se acepta verificación manual en compose?",
+      "subject": "Cobertura de tests del flujo avatar (perfil/page.tsx)",
+      "why_it_matters": "KPI-02 exige validación de subida en cliente; sin test unitario la verificación queda en visual_qa manual",
+      "kind": "assumption",
+      "blocking": false,
+      "blocking_override": null,
+      "assumption_if_unanswered": "El flujo avatar se verifica manualmente en compose (upload → PUT profile → avatar visible); los tests unitarios FE cubren password-policy, api-client y gating de sesión",
+      "answer_shape": "boolean",
+      "audience": "internal",
+      "audience_declared": true,
+      "status": "open",
+      "occurrences": [
+        {
+          "capability": "code-development",
+          "session": "proj-01-slice-07-frontend-auth-admin",
+          "step_id": "planning",
+          "run_id": "1796907625175-ce25g69d",
+          "work_item": "session:code-development/proj-01-slice-07-frontend-auth-admin",
+          "artifact_ref": "./artifacts/outputs/code-development/slice-07-frontend-auth-admin/code-task-planning/PLAN-SPEC-proj-01-slice-07-frontend-auth-admin.md#open_questions",
+          "traces_to": [
+            "US-01-06-FE"
+          ],
+          "raised_at": "2026-12-10T13:13:22.012Z",
+          "source": "sidecar"
+        }
+      ],
+      "created_at": "2026-12-10T13:13:22.012Z",
+      "updated_at": "2026-12-10T13:13:22.012Z"
     }
   ],
   "aliases": {}

@@ -43,8 +43,14 @@ docker-compose.yml, .env.example   (raíz, CV-18 — excepción ADR-010/UNIT-05)
 
 ## Estado del slice
 
-- 3 fases completadas (infra, esqueleto NestJS, seguridad transversal).
-- 24 tests backend + 3 tests seed en verde (pass/skip/fail: 27/0/0).
+- Slices S1-S6 completados. S6 (moderación/destacados/lectura): notificaciones
+  internas (handler CommentCreated + API campanita), moderación de comentarios
+  (responder/soft delete con @Roles('Author')) y administración de usuarios
+  (listado/rol/estado con @Roles('Admin')).
+- 127 tests unit backend en verde (pass/skip/fail: 127/0/0); los e2e
+  (`backend/test/*.e2e-spec.ts`) requieren MongoDB vivo (compose stack) —
+  fallan con `process.exit(1)` en NestFactory.create si la BD no responde
+  (limitación ambiental preexistente, no de código).
 - Pendiente ambiental: compose smoke requiere Docker Desktop con sesión
   iniciada (bloqueo registry.json del entorno de ejecución).
 - class-transformer ^0.5.1 y nestjs-pino ^5.3.2: los literales 0.15.1/10.x del

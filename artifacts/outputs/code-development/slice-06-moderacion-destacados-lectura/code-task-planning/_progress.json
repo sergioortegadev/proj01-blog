@@ -1,0 +1,29 @@
+{
+  "skill": "planning-code-tasks",
+  "session_id": "proj-01-slice-06-moderacion-destacados-lectura",
+  "status": "COMPLETED",
+  "started_at": "2026-12-09T23:30:00Z",
+  "completed_at": "2026-12-09T23:40:00Z",
+  "mode": "BUILD",
+  "scope": "FULL_SDLC",
+  "audit_written": true,
+  "sections": {
+    "header": "complete",
+    "required_artifacts": "complete",
+    "canonical_values": "complete",
+    "plan_status_semantics": "complete",
+    "security_decisions": "complete",
+    "plan_overview": "complete",
+    "blocker_resolution": "complete",
+    "current_state": "complete",
+    "desired_end_state": "complete",
+    "implementation_strategy": "complete",
+    "phases": "complete",
+    "cross_phase": "complete",
+    "risks": "complete",
+    "deployment": "complete",
+    "acceptance_criteria": "complete",
+    "validation_summary": "complete",
+    "open_questions": "complete"
+  }
+}

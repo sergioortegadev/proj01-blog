@@ -1,0 +1,14 @@
+{
+  "/Users/sergio.ortega/udemy-proy/sw-proj/proj01-blog/artifacts/outputs/code-development/slice-05-likes-favoritos-comentarios/implementation/IMPL-STATE-proj-01-slice-05-likes-favoritos-comentarios.md": "91d67e144170d4add77203c3a4e9754f5cae020ad297f2fe4736ce33935ba25b",
+  "/Users/sergio.ortega/udemy-proy/sw-proj/proj01-blog/artifacts/outputs/code-development/slice-05-likes-favoritos-comentarios/code-task-planning/PLAN-SPEC-proj-01-slice-05-likes-favoritos-comentarios.md": "c97324817d6cda6ed3a756ae0b02e26df819b1193c1aa14acaf1fbaa37c42c23",
+  "/Users/sergio.ortega/udemy-proy/sw-proj/proj01-blog/backend/src/comments/comments.service.ts": "062058d84640e916ee44bfe4d8f05a7e704c2cc630399a93c5f930028131a9f3",
+  "/Users/sergio.ortega/udemy-proy/sw-proj/proj01-blog/backend/src/comments/comments.controller.ts": "a49abea1bd060317147b6268df26e6de48a0cc9397c3df194b437346a80fcc36",
+  "/Users/sergio.ortega/udemy-proy/sw-proj/proj01-blog/backend/src/comments/schemas/like.schema.ts": "3b339556cdf6517339ea07983254a40e641e280943f4e9a4c92b3ffd1ed2c119",
+  "/Users/sergio.ortega/udemy-proy/sw-proj/proj01-blog/backend/src/comments/schemas/favorite.schema.ts": "c1f494e3f8e7b57e348f8cc801d615a0af1e299ab698037a93ef7244189bdfc2",
+  "/Users/sergio.ortega/udemy-proy/sw-proj/proj01-blog/backend/src/comments/schemas/comment.schema.ts": "0487b91d7f8212277847d4504d653c653f6aea84cff646a317138fd5d17011bc",
+  "/Users/sergio.ortega/udemy-proy/sw-proj/proj01-blog/backend/src/comments/dto/create-comment.dto.ts": "0ffc1269cd5cf33073ffd7969d923fcbfdeeee96526bd41eced5dee2355f9454",
+  "/Users/sergio.ortega/udemy-proy/sw-proj/proj01-blog/backend/src/comments/dto/add-favorite.dto.ts": "1b5b9c59be411b1eb9aac1f8a9756e6c0cc515681e808f7d0ef945474347e811",
+  "/Users/sergio.ortega/udemy-proy/sw-proj/proj01-blog/backend/src/comments/comments.module.ts": "88bbc82882de668bf86097b263d4a1adc4a818b4d565727050361d14309f1a0f",
+  "/Users/sergio.ortega/udemy-proy/sw-proj/proj01-blog/backend/src/comments/comments.service.spec.ts": "be6568709ed419880dfbb1f65a6907cf748979580fced35294c67a3633bec47e",
+  "/Users/sergio.ortega/udemy-proy/sw-proj/proj01-blog/backend/test/comments.e2e-spec.ts": "b350ec530b2239efa8a2fea23cb8c66232a6dcbd61218bce7bd4feeaa90e789f"
+}

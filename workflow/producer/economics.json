@@ -1,19 +1,76 @@
 {
-  "generated_at": "2026-12-09T14:00:49.521Z",
+  "generated_at": "2026-12-10T12:30:54.079Z",
   "project_root": "/Users/sergio.ortega/udemy-proy/sw-proj/proj01-blog",
   "totals": {
-    "sessions": 7,
-    "supervised_tokens": 180161744,
-    "billable_supervised_tokens": 76922723.4,
-    "held_supervised_tokens": 15539865.4,
+    "sessions": 9,
+    "supervised_tokens": 266263349.60000002,
+    "billable_supervised_tokens": 101397960,
+    "held_supervised_tokens": 27759993.4,
     "cost_usd": 0,
-    "artifact_count": 146,
-    "reported_sessions": 7,
+    "artifact_count": 191,
+    "reported_sessions": 9,
     "supervised_cost_usd": 0,
     "billable_cost_usd": 0,
     "coverage": "full"
   },
   "sessions": [
+    {
+      "capability": "code-development",
+      "session": "proj-01-slice-06-moderacion-destacados-lectura",
+      "status": "completed",
+      "reported": true,
+      "supervised_tokens": 23969898,
+      "billable_supervised_tokens": 0,
+      "held_supervised_tokens": 7197330,
+      "cost_usd": 0,
+      "supervised_cost_usd": 0,
+      "billable_cost_usd": 0,
+      "artifact_count": 16,
+      "by_archetype": {
+        "synthesize": 3213336,
+        "generate": 8865325,
+        "discover-internal": 4693907,
+        "review": 7197330
+      }
+    },
+    {
+      "capability": "code-development",
+      "session": "proj-01-slice-05-likes-favoritos-comentarios",
+      "status": "completed",
+      "reported": true,
+      "supervised_tokens": 36638560,
+      "billable_supervised_tokens": 0,
+      "held_supervised_tokens": 5022798,
+      "cost_usd": 0,
+      "supervised_cost_usd": 0,
+      "billable_cost_usd": 0,
+      "artifact_count": 16,
+      "by_archetype": {
+        "synthesize": 2539962,
+        "generate": 24705837,
+        "discover-internal": 4369963,
+        "review": 5022798
+      }
+    },
+    {
+      "capability": "code-development",
+      "session": "proj-01-slice-04-articulos-destacados",
+      "status": "completed",
+      "reported": true,
+      "supervised_tokens": 26931306.6,
+      "billable_supervised_tokens": 25913395.6,
+      "held_supervised_tokens": 0,
+      "cost_usd": 0,
+      "supervised_cost_usd": 0,
+      "billable_cost_usd": 0,
+      "artifact_count": 17,
+      "by_archetype": {
+        "synthesize": 4661668,
+        "generate": 13211876,
+        "discover-internal": 3412700,
+        "review": 5645062.6
+      }
+    },
     {
       "capability": "code-development",
       "session": "proj-01-slice-03-storage-taxonomias-perfil",
@@ -69,22 +126,6 @@
         "generate": 650748,
         "discover-internal": 4387208,
         "review": 4751574
-      }
-    },
-    {
-      "capability": "code-development",
-      "session": "proj-01",
-      "status": "cancelled",
-      "reported": true,
-      "supervised_tokens": 1438159,
-      "billable_supervised_tokens": 1438159,
-      "held_supervised_tokens": 0,
-      "cost_usd": 0,
-      "supervised_cost_usd": 0,
-      "billable_cost_usd": 0,
-      "artifact_count": 4,
-      "by_archetype": {
-        "discover-internal": 1438159
       }
     },
     {
@@ -144,12 +185,12 @@
   ],
   "by_capability": {
     "code-development": {
-      "sessions": 4,
-      "supervised_tokens": 105197743,
-      "billable_supervised_tokens": 1438159,
-      "held_supervised_tokens": 15539865.4,
+      "sessions": 6,
+      "supervised_tokens": 191299348.60000002,
+      "billable_supervised_tokens": 25913395.6,
+      "held_supervised_tokens": 27759993.4,
       "cost_usd": 0,
-      "artifact_count": 51
+      "artifact_count": 96
     },
     "product-delivery": {
       "sessions": 1,
@@ -178,10 +219,10 @@
   },
   "by_instance": {},
   "by_archetype": {
-    "synthesize": 51200751.2,
-    "generate": 75387503.4,
-    "discover-internal": 21126468,
-    "review": 25994267.4,
+    "synthesize": 61615717.2,
+    "generate": 122170541.4,
+    "discover-internal": 32164879,
+    "review": 43859458,
     "transform": 2503391,
     "discover-deliverable": 3949363
   },
