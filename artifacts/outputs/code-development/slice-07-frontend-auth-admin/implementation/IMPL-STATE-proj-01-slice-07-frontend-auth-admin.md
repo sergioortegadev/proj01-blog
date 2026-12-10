@@ -24,13 +24,13 @@ output_contract:
 | phase_id | status | progress | started_at | completed_at | files_count | tests_count |
 |----------|--------|----------|------------|--------------|-------------|-------------|
 | phase_1 | COMPLETED | 12/12 | 2026-12-10T12:35:00Z | 2026-12-10T12:55:00Z | 12 | 16 |
-| phase_2 | PENDING | - | - | - | 0 | 0 |
+| phase_2 | COMPLETED | 2/2 | 2026-12-10T13:00:00Z | 2026-12-10T13:10:00Z | 2 | 0 |
 | phase_3 | PENDING | - | - | - | 0 | 0 |
 
 ## current_task
 | phase_id | task_index | task_total | description |
 |----------|-----------|------------|-------------|
-| phase_1 | 12 | 12 | Completed phase_1 (12 files, 16 tests) |
+| phase_2 | 2 | 2 | Completed phase_2 (2 files) |
 
 ## token_consumption
 | phase_id | input_tokens_est | output_tokens_est |
@@ -92,7 +92,11 @@ output_contract:
   3. api-client.spec.ts: jsdom no expone fetch/Response globales; stub propio de globalThis.fetch + fakeResponse (D-AUTO-03).
 - Deviations: D-AUTO-01..03 arriba; ninguna desviación de contrato del plan.
 - wip commit: ver git log (phase_1).
-## WFF-SECTION:phase_2:pending
+## WFF-SECTION:phase_2:complete
+- phase_2 COMPLETED: 2 files (perfil/page.tsx + ajuste mínimo backend images.controller.ts GET /images/*).
+- PI-01 CONFIRMADO-EN-EJECUCIÓN (OQ-e4081107/OQ-ad527dae): se añadió GET estático /images/* con path-traversal fail-closed (SEC-D03) y MIME por extensión; justificado en el propio handler. Sin él, el avatar se guarda pero no se visualiza (ARCH-RSK-02/EG-02).
+- Verificación: backend `npx tsc --noEmit` PASS; frontend `npx tsc --noEmit` PASS; `npx jest --ci --passWithNoTests` PASS 16/16 (sin tests nuevos: IG-01 flujo avatar sin test unitario FE, verificación manual en compose per OQ-f52a866a).
+- Nota: primer Write de perfil/page.tsx llegó corrupto (stream); reescrito íntegro vía heredoc y verificado con tsc (integridad OK).
 ## WFF-SECTION:phase_3:pending
 | phase_1 | frontend/next.config.ts | create | completed | N/A |
 | phase_1 | frontend/src/lib/api-client.ts | create | completed | frontend/src/lib/api-client.spec.ts |
@@ -111,3 +115,5 @@ output_contract:
 | phase_1 | frontend/package.json | modify | completed | N/A |
 | phase_2 | frontend/src/app/perfil/page.tsx | create | completed | N/A |
 | phase_2 | backend/src/storage/images.controller.ts | modify | completed | N/A |
+| phase_3 | frontend/src/app/admin/usuarios/page.tsx | create | completed | N/A |
+| phase_3 | frontend/src/lib/session-context.spec.tsx | create | completed | frontend/src/lib/session-context.spec.tsx |
