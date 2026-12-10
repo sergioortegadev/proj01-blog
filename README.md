@@ -25,7 +25,7 @@ Servicios (CV-03, ADR-010):
 | mongodb | 27017 (interno) | MongoDB 7 con volumen persistente `mongo-data` |
 | seed | — | Job idempotente mínimo (conecta al store y termina; CV-15) |
 | backend | 3000 | API NestJS bajo `/api/v1` (CV-01) |
-| frontend | 3001 | Next.js 16.4.6 App Router (esqueleto) |
+| frontend | 3001 | Next.js 16.4.6 App Router (login/registro, Mi Perfil, admin usuarios) |
 
 ## Verificación
 
@@ -59,8 +59,16 @@ Nota: NestJS 12 es ESM-only; los tests requieren
 cd frontend
 npm install
 npx tsc --noEmit            # typecheck (CV-13)
+npx jest --ci --passWithNoTests   # tests unitarios FE (19 tests)
 npm run dev                 # desarrollo
 ```
+
+Vistas FE (slice-07, US-01-04-FE / US-01-06-FE / US-02-02-FE): `/login`,
+`/registro`, `/perfil` (datos, avatar 2 pasos con límite 2 MB en cliente,
+cambio de contraseña) y `/admin/usuarios` (gating rol Admin). El proxy
+same-origin de `next.config.ts` reescribe `/api/v1/*` y `/images/*` al backend
+(CV-17) para que las cookies HTTP-only viajen sin CORS; en dev fuera de compose
+usar `API_INTERNAL_URL` (default `http://127.0.0.1:3000`).
 
 ### seed/
 

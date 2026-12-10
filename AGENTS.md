@@ -5,8 +5,8 @@ Metadata agéntica para sesiones futuras que trabajen en este repositorio.
 ## Estructura de entrega
 
 ```
-backend/    API NestJS 12.6.3 (ESM) — 7 módulos LIT-19 + ArticlesModule (BC-02: CRUD artículos, sanitización XSS, destacados), capa transversal de seguridad
-frontend/   Next.js 16.4.6 App Router (esqueleto)
+backend/    API NestJS 12.6.3 (ESM) — 7 módulos LIT-19 + ArticlesModule (BC-02: CRUD artículos, sanitización XSS, destacados), capa transversal de seguridad; slice-07 añadió GET estático /images/* en ImagesController (PI-01)
+frontend/   Next.js 16.4.6 App Router — slice-07: capa transversal (next.config.ts rewrites same-origin CV-17, api-client con refresh 401, password-policy CV-05/06, session-context), vistas /login, /registro, /perfil (avatar 2 pasos, 2 MB en cliente) y /admin/usuarios (gating Admin); jest FE (19 tests)
 seed/       Job seed idempotente mínimo (el admin real es US-01-03-BE)
 scripts/    compose-smoke.sh (CV-12)
 docker-compose.yml, .env.example   (raíz, CV-18 — excepción ADR-010/UNIT-05)

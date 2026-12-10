@@ -25,12 +25,12 @@ output_contract:
 |----------|--------|----------|------------|--------------|-------------|-------------|
 | phase_1 | COMPLETED | 12/12 | 2026-12-10T12:35:00Z | 2026-12-10T12:55:00Z | 12 | 16 |
 | phase_2 | COMPLETED | 2/2 | 2026-12-10T13:00:00Z | 2026-12-10T13:10:00Z | 2 | 0 |
-| phase_3 | PENDING | - | - | - | 0 | 0 |
+| phase_3 | COMPLETED | 2/2 | 2026-12-10T13:15:00Z | 2026-12-10T13:40:00Z | 2 | 3 |
 
 ## current_task
 | phase_id | task_index | task_total | description |
 |----------|-----------|------------|-------------|
-| phase_2 | 2 | 2 | Completed phase_2 (2 files) |
+| phase_3 | 2 | 2 | Completed phase_3 (2 files, 3 tests) |
 
 ## token_consumption
 | phase_id | input_tokens_est | output_tokens_est |
@@ -71,14 +71,20 @@ output_contract:
 |-------|-------|-----------|
 
 ## metrics
-- files_written: 0
-- tests_passed: 0
+- files_written: 16
+- tests_passed: 19 (FE) + 140 (BE unit, preexistentes re-verificados)
 - tests_failed: 0
 - tests_skipped: 0
 
 ## validations
 | check | verdict | evidence |
 |-------|---------|----------|
+| plan_adherence | PASS | 16/16 archivos del plan creados/modificados; contratos CV-01..CV-18 respetados verbatim |
+| plan_file_coverage | PASS | 16 files_touched = 15 plan + 1 emergente (tsconfig paths) |
+| ac_coverage | PASS | FAC-01..FAC-04 (unit: password-policy, api-client), FAC-05..FAC-08 (manual compose + código), FAC-09..FAC-12 (unit: session-context gating + manual compose) |
+| artifact_fidelity | PASS | CV-05/06 réplica exacta; CV-07 2097152; CV-12/13/14/15 shapes exactos; rutas CV-16; sin localStorage (SEC-02) |
+| tdad_compliance | N/A | tdad_mode: false (FULL_SDLC); tests escritos CON implementación |
+| tool_verification | PASS | FE tsc 0; FE jest 19/19; BE tsc 0; BE jest 140/140 unit (8 suites e2e BLOCKED ambiental: MongoDB no vivo, limitación preexistente documentada en AGENTS.md) |
 
 ## open_questions
 - (none raised yet)
@@ -97,7 +103,11 @@ output_contract:
 - PI-01 CONFIRMADO-EN-EJECUCIÓN (OQ-e4081107/OQ-ad527dae): se añadió GET estático /images/* con path-traversal fail-closed (SEC-D03) y MIME por extensión; justificado en el propio handler. Sin él, el avatar se guarda pero no se visualiza (ARCH-RSK-02/EG-02).
 - Verificación: backend `npx tsc --noEmit` PASS; frontend `npx tsc --noEmit` PASS; `npx jest --ci --passWithNoTests` PASS 16/16 (sin tests nuevos: IG-01 flujo avatar sin test unitario FE, verificación manual en compose per OQ-f52a866a).
 - Nota: primer Write de perfil/page.tsx llegó corrupto (stream); reescrito íntegro vía heredoc y verificado con tsc (integridad OK).
-## WFF-SECTION:phase_3:pending
+## WFF-SECTION:phase_3:complete
+- phase_3 COMPLETED: 2 files (admin/usuarios/page.tsx + session-context.spec.tsx).
+- Verificación: FE tsc PASS; FE jest 19/19 (16 phase_1 + 3 gating phase_3); BE tsc PASS; BE jest unit 140/140 (8 suites e2e fallan por MongoDB no disponible — limitación ambiental preexistente documentada en AGENTS.md, no de código).
+- Correcciones self-correction: cierre </thead> faltante (D-AUTO-01), isAdmin no declarado (D-AUTO-02), @testing-library/react + jest-dom instalados y mock de next/navigation en spec (D-AUTO-03).
+- Gating Admin fail-closed en cliente (SEC-04, RES-ASM-03); auto-cambio de rol del propio Admin → `message` del backend (OQ-16f0b30f).
 | phase_1 | frontend/next.config.ts | create | completed | N/A |
 | phase_1 | frontend/src/lib/api-client.ts | create | completed | frontend/src/lib/api-client.spec.ts |
 | phase_1 | frontend/src/lib/password-policy.ts | create | completed | frontend/src/lib/password-policy.spec.ts |
