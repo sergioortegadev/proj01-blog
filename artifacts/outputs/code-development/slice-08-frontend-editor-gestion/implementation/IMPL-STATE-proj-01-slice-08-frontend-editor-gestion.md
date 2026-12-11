@@ -68,7 +68,23 @@ phase_1:
     - "D-AUTO-02: jest.config.mjs añade moduleNameMapper @/* (infraestructura de test, no capa transversal runtime; necesario para jest.mock del alias)"
     - "D-DEF-01: npx eslint . no ejecutable en frontend/ (eslint + parser no instalados; añadirlos no está en el plan) — mismo tratamiento que S7"
 ```
-<!-- WFF-SECTION:phase_2:pending -->
+<!-- WFF-SECTION:phase_2:complete -->
+```yaml
+phase_2:
+  status: COMPLETED
+  completed_at: 2026-12-11T12:10:00Z
+  files_count: 8
+  tests_count: 21
+  tdad: "RED→GREEN→REFACTOR (16 lib + 5 component tests en verde)"
+  tool_results:
+    - { command: "npm install (frontend/)", result: "PASS — @tiptap/* 3.35.2 instaladas; peer deps react ^19.0.0 confirmadas (ASM-01 validada)" }
+    - { command: "npx tsc --noEmit (frontend/)", result: PASS }
+    - { command: "npx jest --ci --passWithNoTests (frontend/)", result: "PASS 61/61 (40 previos + 21 nuevos, sin regresiones S7)" }
+  deviations:
+    - "D-AUTO-03: setContent(content, false) → setContent(content, { emitUpdate: false }) — firma de la API Tiptap 3.35.2 (SetContentOptions)"
+    - "D-AUTO-04: guards Array.isArray en la carga de taxonomías del ArticleForm (defensa ante respuesta no-array; el contrato real es array plano)"
+    - "IG-01: rich-text-editor.tsx sin test unitario propio (jsdom no ejecuta contenteditable; OQ-d32cd606) — cobertura indirecta vía article-form.spec.tsx con mock del editor + prueba de regresión de formato editor→payload (EA-04, ASM-03)"
+```
 <!-- WFF-SECTION:phase_3:pending -->
 | phase_1 | frontend/src/lib/taxonomy-form.spec.ts | create | completed | src/lib/taxonomy-form.spec.ts |
 | phase_1 | frontend/src/lib/taxonomy-form.ts | create | completed | frontend/src/lib/taxonomy-form.spec.ts |
@@ -77,3 +93,13 @@ phase_1:
 | phase_1 | frontend/src/app/admin/taxonomias/page.spec.tsx | create | completed | src/app/admin/taxonomias/page.spec.tsx |
 | phase_1 | frontend/src/app/admin/taxonomias/page.tsx | create | completed | frontend/src/app/admin/taxonomias/page.spec.tsx |
 | phase_1 | frontend/jest.config.mjs | modify | completed | N/A (infra de test) |
+| phase_2 | frontend/package.json | modify | completed | N/A (deps CV-12) |
+| phase_2 | frontend/src/lib/article-form.spec.ts | create | completed | src/lib/article-form.spec.ts |
+| phase_2 | frontend/src/lib/article-form.ts | create | completed | frontend/src/lib/article-form.spec.ts |
+| phase_2 | frontend/src/components/articles/rich-text-editor.tsx | create | completed | N/A (IG-01, cobertura indirecta) |
+| phase_2 | frontend/src/components/articles/cover-image-upload.tsx | create | completed | N/A (validación cubierta por article-form.spec.ts) |
+| phase_2 | frontend/src/components/articles/article-form.spec.tsx | create | completed | src/components/articles/article-form.spec.tsx |
+| phase_2 | frontend/src/components/articles/article-form.tsx | create | completed | frontend/src/components/articles/article-form.spec.tsx |
+| phase_2 | frontend/src/app/articulos/nuevo/page.tsx | create | completed | N/A (wrapper) |
+| phase_2 | frontend/src/app/articulos/[id]/editar/page.tsx | create | completed | N/A (wrapper) |
+| phase_2 | frontend/package-lock.json | modify | completed | N/A (npm install CV-12) |
