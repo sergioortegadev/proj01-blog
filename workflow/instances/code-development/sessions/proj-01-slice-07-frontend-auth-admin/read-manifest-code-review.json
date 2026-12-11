@@ -1,0 +1,21 @@
+{
+  "artifacts/outputs/code-development/slice-07-frontend-auth-admin/implementation/IMPL-STATE-proj-01-slice-07-frontend-auth-admin.md": "b8ebca3699552514a5344b8a5afd831583bbbe0caf547badc1aa5405b59cec33",
+  "artifacts/outputs/code-development/slice-07-frontend-auth-admin/code-task-planning/PLAN-SPEC-proj-01-slice-07-frontend-auth-admin.md": "1b175cc04b358995604853ebff4eba0928959c7fb28abdb0d89eb9b7e4409ccb",
+  "artifacts/outputs/code-development/slice-07-frontend-auth-admin/research-output/RESEARCH-SPEC-proj-01-slice-07-frontend-auth-admin.md": "ee9e7c9828ea1616d72b9a1fd8ed3df825cfc2222b95f5a3988c211f2e82d13a",
+  "frontend/next.config.ts": "1c600d2909692e68f6a1880870265d35a6ca535bf9ed2416ff24131b2c5f66d8",
+  "frontend/src/lib/api-client.ts": "4a818fcc648dea69e94e5dde829e0c05535e7fba0061c96d817c1329e5107105",
+  "frontend/src/lib/password-policy.ts": "0f85c4da81faf413833c3e7b0c34de318270893ea20f8b0afff8d6dbd47deb40",
+  "frontend/src/lib/session-context.tsx": "3660bc5697af0fcdc8191056a5ac5db260fb900f7a0b3aa035aa0222c605f393",
+  "frontend/jest.config.mjs": "7991aa26ceee6c80711c2c3b3acc84f06ac9c448e8dd9a6c80426b3ab86ac263",
+  "frontend/src/app/(auth)/login/page.tsx": "e039201a20a06cca72c0e2f9ba8e9fcd43427460c0102546372f3b807eba9b0f",
+  "frontend/src/app/(auth)/registro/page.tsx": "37a48155f8ee78ea29599d78345b1d51fcde843caa6b531db22bed34b37f3a67",
+  "frontend/src/app/perfil/page.tsx": "a6442e63ec43b48f37a20f48796c06eb1d4cf2a77e171ee52e4f96be96ea236f",
+  "backend/src/storage/images.controller.ts": "2dbe7d9d2c2e7b6a843ad21a07d9854efd1deec6f097ed2e3a84932d17dad77d",
+  "backend/src/main.ts": "e27d0ff796964f55b3dd347a63a93d7f9c6fbb86028657466f8c72bdca44cd3c",
+  "frontend/src/app/admin/usuarios/page.tsx": "ad8ec7e350ca040684c28a73254a0d99c4f81834c774face3bb5adf9689c97a7",
+  "frontend/src/app/layout.tsx": "d3b8ceba9c54af344f34b4626589123b239fd154c1f8d822f6434ef3df13ec9c",
+  "frontend/src/app/page.tsx": "bfcba0479d96bb6e0ae8f7093f133e12a3a03c7e3a239d653475fdbfa6ffd7b2",
+  "frontend/src/lib/password-policy.spec.ts": "6a3063d40f21f9f96142b7a54760bd373c57289e849cec5f6b0723a0d7193226",
+  "frontend/src/lib/api-client.spec.ts": "315657624361ae6549e48852cc8092660e5e37f74dcd4249e46caac35871dcc2",
+  "frontend/src/lib/session-context.spec.tsx": "9cb1b1138c7d150e2cc57c330a6fa3c3b6c7ecea47e5a508bf7e6347702f9e9e"
+}

@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updated_at": "2026-12-10T13:13:22.013Z",
+  "updated_at": "2026-12-11T13:55:38.088Z",
   "project_id": "path:default",
   "questions": [
     {
@@ -4476,7 +4476,7 @@
       ],
       "audience": "architect",
       "audience_declared": true,
-      "status": "open",
+      "status": "waived",
       "occurrences": [
         {
           "capability": "code-development",
@@ -4493,9 +4493,22 @@
           "work_item": "session:code-development/proj-01-slice-07-frontend-auth-admin"
         }
       ],
+      "answer": {
+        "value": "Añadir rewrites /images/* en next.config.ts + servir estático en backend (ajuste mínimo justificado en IMPL-STATE); si no se confirma, el avatar se guarda pero no se visualiza",
+        "answered_by": "operator",
+        "answered_at": "2026-12-10T17:53:55.084Z",
+        "note": "Accepted when the work it belonged to finished.",
+        "contradicts_assumption": false
+      },
       "kind": "question",
+      "resolved_by": "session_end",
+      "impact": {
+        "stale_steps": [],
+        "stale_artifacts": [],
+        "resolved_at": "2026-12-10T17:53:55.084Z"
+      },
       "created_at": "2026-12-10T12:52:28.993Z",
-      "updated_at": "2026-12-10T12:52:28.993Z"
+      "updated_at": "2026-12-10T17:53:55.084Z"
     },
     {
       "key": "ec774682-fc25-5f71-91ff-0fc4dfad6a0a",
@@ -4511,7 +4524,7 @@
       "answer_shape": "free_text",
       "audience": "internal",
       "audience_declared": true,
-      "status": "open",
+      "status": "waived",
       "occurrences": [
         {
           "capability": "code-development",
@@ -4529,9 +4542,22 @@
           "work_item": "session:code-development/proj-01-slice-07-frontend-auth-admin"
         }
       ],
+      "answer": {
+        "value": "Validación FE con npx tsc --noEmit + npx jest --ci --passWithNoTests + visual_qa manual; UI implementada desde la prosa de las stories (Mobile-First, español) sin mockups",
+        "answered_by": "operator",
+        "answered_at": "2026-12-10T17:53:55.084Z",
+        "note": "Accepted when the work it belonged to finished.",
+        "contradicts_assumption": false
+      },
       "kind": "question",
+      "resolved_by": "session_end",
+      "impact": {
+        "stale_steps": [],
+        "stale_artifacts": [],
+        "resolved_at": "2026-12-10T17:53:55.084Z"
+      },
       "created_at": "2026-12-10T12:52:28.995Z",
-      "updated_at": "2026-12-10T12:52:28.995Z"
+      "updated_at": "2026-12-10T17:53:55.084Z"
     },
     {
       "key": "e4081107-3548-5028-9e39-b368ebcebe09",
@@ -4541,31 +4567,44 @@
       "question": "¿Se confirma el ajuste mínimo del backend para servir GET estático de /images/* (ARCH-RSK-02, EG-02)?",
       "subject": "Servido de imágenes subidas (urls /images/YYYY/MM/DD/<uuid>.<ext> de POST /api/v1/images)",
       "why_it_matters": "Sin servido GET, la foto de perfil se guarda pero no se visualiza (ARCH-RSK-02/EG-02); afecta US-01-06-AC-01 y el flujo avatar de 2 pasos de phase_2",
-      "kind": "question",
       "blocking": false,
       "blocking_override": null,
       "assumption_if_unanswered": "Se procede con rewrites /images/* en next.config.ts (CV-17) y el ajuste mínimo del backend (servir estático) como files_to_modify condicional de phase_2, justificado en IMPL-STATE; si no se confirma, el avatar se guarda pero no se visualiza y se documenta la limitación en IMPL-STATE",
       "answer_shape": "boolean",
       "audience": "architect",
       "audience_declared": true,
-      "status": "open",
+      "status": "waived",
       "occurrences": [
         {
           "capability": "code-development",
           "session": "proj-01-slice-07-frontend-auth-admin",
           "step_id": "planning",
           "run_id": "1796907625175-ce25g69d",
-          "work_item": "session:code-development/proj-01-slice-07-frontend-auth-admin",
           "artifact_ref": "./artifacts/outputs/code-development/slice-07-frontend-auth-admin/code-task-planning/PLAN-SPEC-proj-01-slice-07-frontend-auth-admin.md#open_questions",
           "traces_to": [
             "US-01-06-FE"
           ],
           "raised_at": "2026-12-10T13:13:22.010Z",
-          "source": "sidecar"
+          "source": "sidecar",
+          "work_item": "session:code-development/proj-01-slice-07-frontend-auth-admin"
         }
       ],
+      "answer": {
+        "value": "Se procede con rewrites /images/* en next.config.ts (CV-17) y el ajuste mínimo del backend (servir estático) como files_to_modify condicional de phase_2, justificado en IMPL-STATE; si no se confirma, el avatar se guarda pero no se visualiza y se documenta la limitación en IMPL-STATE",
+        "answered_by": "operator",
+        "answered_at": "2026-12-10T17:53:55.084Z",
+        "note": "Accepted when the work it belonged to finished.",
+        "contradicts_assumption": false
+      },
+      "kind": "question",
+      "resolved_by": "session_end",
+      "impact": {
+        "stale_steps": [],
+        "stale_artifacts": [],
+        "resolved_at": "2026-12-10T17:53:55.084Z"
+      },
       "created_at": "2026-12-10T13:13:22.010Z",
-      "updated_at": "2026-12-10T13:13:22.010Z"
+      "updated_at": "2026-12-10T17:53:55.084Z"
     },
     {
       "key": "56e748c6-9fea-5479-8aa0-204f832bfb92",
@@ -4575,21 +4614,19 @@
       "question": "¿Existen mockups/design specs para las 3 vistas FE (login/registro, Mi Perfil, admin usuarios)?",
       "subject": "Diseño UI de las 3 vistas (design_specs_path vacío; OQ-ec774682)",
       "why_it_matters": "El DoD FE exige visual_qa/responsive/accessibility; sin design specs la UI se implementa desde la prosa de las stories",
-      "kind": "question",
       "blocking": false,
       "blocking_override": null,
       "assumption_if_unanswered": "UI implementada desde la prosa de las stories (Mobile-First, español) con convenciones Tailwind 4; visual_qa manual del DoD FE como validación",
       "answer_shape": "boolean",
       "audience": "product_owner",
       "audience_declared": true,
-      "status": "open",
+      "status": "waived",
       "occurrences": [
         {
           "capability": "code-development",
           "session": "proj-01-slice-07-frontend-auth-admin",
           "step_id": "planning",
           "run_id": "1796907625175-ce25g69d",
-          "work_item": "session:code-development/proj-01-slice-07-frontend-auth-admin",
           "artifact_ref": "./artifacts/outputs/code-development/slice-07-frontend-auth-admin/code-task-planning/PLAN-SPEC-proj-01-slice-07-frontend-auth-admin.md#open_questions",
           "traces_to": [
             "US-01-04-FE",
@@ -4597,11 +4634,26 @@
             "US-02-02-FE"
           ],
           "raised_at": "2026-12-10T13:13:22.011Z",
-          "source": "sidecar"
+          "source": "sidecar",
+          "work_item": "session:code-development/proj-01-slice-07-frontend-auth-admin"
         }
       ],
+      "answer": {
+        "value": "UI implementada desde la prosa de las stories (Mobile-First, español) con convenciones Tailwind 4; visual_qa manual del DoD FE como validación",
+        "answered_by": "operator",
+        "answered_at": "2026-12-10T17:53:55.084Z",
+        "note": "Accepted when the work it belonged to finished.",
+        "contradicts_assumption": false
+      },
+      "kind": "question",
+      "resolved_by": "session_end",
+      "impact": {
+        "stale_steps": [],
+        "stale_artifacts": [],
+        "resolved_at": "2026-12-10T17:53:55.084Z"
+      },
       "created_at": "2026-12-10T13:13:22.011Z",
-      "updated_at": "2026-12-10T13:13:22.011Z"
+      "updated_at": "2026-12-10T17:53:55.084Z"
     },
     {
       "key": "f52a866a-9eae-5528-8ccd-d305c28f2c33",
@@ -4611,10 +4663,128 @@
       "question": "El flujo avatar en 2 pasos (POST /api/v1/images → PUT /users/profile con url) no tiene test unitario FE (requiere FormData/multipart); ¿se acepta verificación manual en compose?",
       "subject": "Cobertura de tests del flujo avatar (perfil/page.tsx)",
       "why_it_matters": "KPI-02 exige validación de subida en cliente; sin test unitario la verificación queda en visual_qa manual",
-      "kind": "assumption",
       "blocking": false,
       "blocking_override": null,
       "assumption_if_unanswered": "El flujo avatar se verifica manualmente en compose (upload → PUT profile → avatar visible); los tests unitarios FE cubren password-policy, api-client y gating de sesión",
+      "answer_shape": "boolean",
+      "audience": "internal",
+      "audience_declared": true,
+      "status": "waived",
+      "occurrences": [
+        {
+          "capability": "code-development",
+          "session": "proj-01-slice-07-frontend-auth-admin",
+          "step_id": "planning",
+          "run_id": "1796907625175-ce25g69d",
+          "artifact_ref": "./artifacts/outputs/code-development/slice-07-frontend-auth-admin/code-task-planning/PLAN-SPEC-proj-01-slice-07-frontend-auth-admin.md#open_questions",
+          "traces_to": [
+            "US-01-06-FE"
+          ],
+          "raised_at": "2026-12-10T13:13:22.012Z",
+          "source": "sidecar",
+          "work_item": "session:code-development/proj-01-slice-07-frontend-auth-admin"
+        }
+      ],
+      "answer": {
+        "value": "El flujo avatar se verifica manualmente en compose (upload → PUT profile → avatar visible); los tests unitarios FE cubren password-policy, api-client y gating de sesión",
+        "answered_by": "operator",
+        "answered_at": "2026-12-10T17:53:55.084Z",
+        "note": "Accepted when the work it belonged to finished.",
+        "contradicts_assumption": false
+      },
+      "kind": "assumption",
+      "resolved_by": "session_end",
+      "impact": {
+        "stale_steps": [],
+        "stale_artifacts": [],
+        "resolved_at": "2026-12-10T17:53:55.084Z"
+      },
+      "created_at": "2026-12-10T13:13:22.012Z",
+      "updated_at": "2026-12-10T17:53:55.084Z"
+    },
+    {
+      "key": "1f346a7f-3e62-5a74-8989-da5bb7371abe",
+      "local_ids": [
+        "PI-01"
+      ],
+      "question": "¿Cómo se implementa la fidelidad visual de las 3 vistas FE sin design_specs_path ni design_images_path (DESIGN_CONTEXT null)?",
+      "subject": "Falta de design specs para las vistas FE de taxonomías, editor y consola de artículos",
+      "why_it_matters": "Los AC visuales (US-04-02-AC-02, US-03-03-AC-02, US-03-04-AC-02) se implementan desde la prosa de las stories y los patrones S7; la fidelidad visual podría diferir de una intención de diseño no documentada (RES-ASM-03)",
+      "blocking": false,
+      "blocking_override": null,
+      "assumption_if_unanswered": "UI implementada desde la prosa de los ACs upstream con convenciones Tailwind Mobile-First, español (FR-25) y el patrón admin/usuarios de S7; validación por visual_qa del DoD",
+      "answer_shape": "free_text",
+      "audience": "product_owner",
+      "audience_declared": true,
+      "status": "open",
+      "occurrences": [
+        {
+          "capability": "code-development",
+          "session": "proj-01-slice-08-frontend-editor-gestion",
+          "step_id": "researching-code-design",
+          "run_id": "1796995785994-2stk53vy",
+          "artifact_ref": "./artifacts/outputs/code-development/slice-08-frontend-editor-gestion/research-output/RESEARCH-SPEC-proj-01-slice-08-frontend-editor-gestion.md#open_questions",
+          "traces_to": [
+            "US-04-02-FE",
+            "US-03-03-FE",
+            "US-03-04-FE"
+          ],
+          "raised_at": "2026-12-11T13:35:46.696Z",
+          "source": "sidecar",
+          "work_item": "session:code-development/proj-01-slice-08-frontend-editor-gestion"
+        }
+      ],
+      "kind": "assumption",
+      "created_at": "2026-12-11T13:35:46.696Z",
+      "updated_at": "2026-12-11T13:35:46.696Z"
+    },
+    {
+      "key": "889c7a2d-43fa-5f55-b1b8-2e9bdf2fb0d6",
+      "local_ids": [
+        "PI-02"
+      ],
+      "question": "¿Qué librería WYSIWYG (y versión exacta) se usa para el editor de artículos, garantizando compatibilidad con React 19/Next 16 App Router y HTML compatible con la whitelist sanitize-html del backend?",
+      "subject": "Elección de la dependencia del editor WYSIWYG para US-03-03-FE",
+      "why_it_matters": "Sostiene FR-07 y ARCH-RSK-01/02: una librería incompatible con React 19/Next 16 o con HTML fuera de la whitelist degradaría formato legítimo (OQ-289a868f, OQ-52dc6792); el custom_message exige versiones fijadas",
+      "blocking": false,
+      "blocking_override": null,
+      "assumption_if_unanswered": "La librería se evalúa y fija con versión exacta en la fase de plan (RES-ASM-01), con pruebas de regresión de formato en implementación (EA-04)",
+      "answer_shape": "free_text",
+      "audience": "architect",
+      "audience_declared": true,
+      "status": "open",
+      "occurrences": [
+        {
+          "capability": "code-development",
+          "session": "proj-01-slice-08-frontend-editor-gestion",
+          "step_id": "researching-code-design",
+          "run_id": "1796995785994-2stk53vy",
+          "artifact_ref": "./artifacts/outputs/code-development/slice-08-frontend-editor-gestion/research-output/RESEARCH-SPEC-proj-01-slice-08-frontend-editor-gestion.md#open_questions",
+          "traces_to": [
+            "US-03-03-FE",
+            "FR-07"
+          ],
+          "raised_at": "2026-12-11T13:35:46.699Z",
+          "source": "sidecar",
+          "work_item": "session:code-development/proj-01-slice-08-frontend-editor-gestion"
+        }
+      ],
+      "kind": "question",
+      "possible_restatement_of": "289a868f-7c14-50ad-9c17-11650ca665c6",
+      "created_at": "2026-12-11T13:35:46.699Z",
+      "updated_at": "2026-12-11T13:35:46.699Z"
+    },
+    {
+      "key": "4eed31c6-15b9-5223-9c73-6e0ddb23c89f",
+      "local_ids": [
+        "EG-01"
+      ],
+      "question": "El hash declarado del PRD/Epics no coincide con el SHA-256 observado del fichero actual; ¿se acepta el override tras forward-verification?",
+      "subject": "Discrepancia de hash entre artifacts upstream declarados y observados",
+      "why_it_matters": "Si el PRD cambió desde su declaración, los IDs y literales derivados podrían estar desalineados con la fuente real",
+      "blocking": false,
+      "blocking_override": null,
+      "assumption_if_unanswered": "Override aceptado como audit-only (EG-01): la forward-verification de todos los ids/literales dependientes superó; no se editan los artifacts upstream",
       "answer_shape": "boolean",
       "audience": "internal",
       "audience_declared": true,
@@ -4622,20 +4792,128 @@
       "occurrences": [
         {
           "capability": "code-development",
-          "session": "proj-01-slice-07-frontend-auth-admin",
-          "step_id": "planning",
-          "run_id": "1796907625175-ce25g69d",
-          "work_item": "session:code-development/proj-01-slice-07-frontend-auth-admin",
-          "artifact_ref": "./artifacts/outputs/code-development/slice-07-frontend-auth-admin/code-task-planning/PLAN-SPEC-proj-01-slice-07-frontend-auth-admin.md#open_questions",
+          "session": "proj-01-slice-08-frontend-editor-gestion",
+          "step_id": "researching-code-design",
+          "run_id": "1796995785994-2stk53vy",
+          "artifact_ref": "./artifacts/outputs/code-development/slice-08-frontend-editor-gestion/research-output/RESEARCH-SPEC-proj-01-slice-08-frontend-editor-gestion.md#open_questions",
           "traces_to": [
-            "US-01-06-FE"
+            "EPIC-03",
+            "EPIC-04"
           ],
-          "raised_at": "2026-12-10T13:13:22.012Z",
+          "raised_at": "2026-12-11T13:35:46.699Z",
+          "source": "sidecar",
+          "work_item": "session:code-development/proj-01-slice-08-frontend-editor-gestion"
+        }
+      ],
+      "kind": "assumption",
+      "created_at": "2026-12-11T13:35:46.699Z",
+      "updated_at": "2026-12-11T13:35:46.699Z"
+    },
+    {
+      "key": "b08e3e47-6be2-55a0-84ab-c7ec433aabcf",
+      "local_ids": [
+        "EG-02"
+      ],
+      "question": "¿Debe generarse codebase-map.md en context-pack para futuros slices (ausente en este run)?",
+      "subject": "Ausencia del mapa de código en el context-pack",
+      "why_it_matters": "La navegación del repo se hizo por AGENTS.md + estructura real; un codebase-map reduciría el costo de investigación en slices futuros (ARCH-RSK-08)",
+      "blocking": false,
+      "blocking_override": null,
+      "assumption_if_unanswered": "Se navega por AGENTS.md y la estructura real del repo; sin impacto en los contratos verificados contra el código",
+      "answer_shape": "boolean",
+      "audience": "internal",
+      "audience_declared": true,
+      "status": "open",
+      "occurrences": [
+        {
+          "capability": "code-development",
+          "session": "proj-01-slice-08-frontend-editor-gestion",
+          "step_id": "researching-code-design",
+          "run_id": "1796995785994-2stk53vy",
+          "artifact_ref": "./artifacts/outputs/code-development/slice-08-frontend-editor-gestion/research-output/RESEARCH-SPEC-proj-01-slice-08-frontend-editor-gestion.md#open_questions",
+          "traces_to": [
+            "US-04-02-FE",
+            "US-03-03-FE",
+            "US-03-04-FE"
+          ],
+          "raised_at": "2026-12-11T13:35:46.700Z",
+          "source": "sidecar",
+          "work_item": "session:code-development/proj-01-slice-08-frontend-editor-gestion"
+        }
+      ],
+      "kind": "question",
+      "created_at": "2026-12-11T13:35:46.700Z",
+      "updated_at": "2026-12-11T13:35:46.700Z"
+    },
+    {
+      "key": "83669596-3437-52a7-9de8-c642fe8b2108",
+      "local_ids": [
+        "PI-01"
+      ],
+      "question": "¿Fidelidad visual de las 3 vistas FE sin design_specs_path ni design_images_path (DESIGN_CONTEXT null)?",
+      "subject": "Fidelidad visual de las vistas de taxonomías, editor de artículos y consola de gestión",
+      "why_it_matters": "Los AC visuales (US-04-02-AC-02, US-03-03-AC-02, US-03-04-AC-02) se implementan desde la prosa de las stories y el patrón admin/usuarios de S7; la fidelidad visual podría diferir de una intención de diseño no documentada (RES-ASM-03, OQ-1f346a7f)",
+      "kind": "question",
+      "blocking": false,
+      "blocking_override": null,
+      "assumption_if_unanswered": "UI implementada desde la prosa de los ACs upstream con convenciones Tailwind Mobile-First, español (FR-25) y el patrón admin/usuarios de S7; validación por visual_qa del DoD",
+      "answer_shape": "free_text",
+      "audience": "product_owner",
+      "audience_declared": true,
+      "status": "open",
+      "occurrences": [
+        {
+          "capability": "code-development",
+          "session": "proj-01-slice-08-frontend-editor-gestion",
+          "step_id": "planning",
+          "run_id": "1796996397304-3tchqsxu",
+          "work_item": "session:code-development/proj-01-slice-08-frontend-editor-gestion",
+          "artifact_ref": "./artifacts/outputs/code-development/slice-08-frontend-editor-gestion/code-task-planning/PLAN-SPEC-proj-01-slice-08-frontend-editor-gestion.md#open_questions",
+          "traces_to": [
+            "US-04-02-FE",
+            "US-03-03-FE",
+            "US-03-04-FE"
+          ],
+          "raised_at": "2026-12-11T13:55:38.085Z",
           "source": "sidecar"
         }
       ],
-      "created_at": "2026-12-10T13:13:22.012Z",
-      "updated_at": "2026-12-10T13:13:22.012Z"
+      "created_at": "2026-12-11T13:55:38.085Z",
+      "updated_at": "2026-12-11T13:55:38.085Z"
+    },
+    {
+      "key": "d32cd606-1a59-5189-8593-2a5dec2ba3e6",
+      "local_ids": [
+        "IG-01"
+      ],
+      "question": "La toolbar del editor Tiptap (rich-text-editor.tsx) no tiene test unitario propio porque jsdom no ejecuta contenteditable de forma fiable; ¿se acepta cobertura indirecta vía article-form.spec.tsx?",
+      "subject": "Cobertura de tests del wrapper del editor WYSIWYG",
+      "why_it_matters": "Sostiene FR-07 y ARCH-RSK-01: la toolbar del editor queda sin test unitario directo; la regresión de formato se cubre con el test del mapeo editor→payload (phase_2 paso 7)",
+      "kind": "assumption",
+      "blocking": false,
+      "blocking_override": null,
+      "assumption_if_unanswered": "Cobertura indirecta vía article-form.spec.tsx + prueba de regresión de formato del HTML producido (EA-04); visual_qa manual del DoD",
+      "answer_shape": "boolean",
+      "audience": "internal",
+      "audience_declared": true,
+      "status": "open",
+      "occurrences": [
+        {
+          "capability": "code-development",
+          "session": "proj-01-slice-08-frontend-editor-gestion",
+          "step_id": "planning",
+          "run_id": "1796996397304-3tchqsxu",
+          "work_item": "session:code-development/proj-01-slice-08-frontend-editor-gestion",
+          "artifact_ref": "./artifacts/outputs/code-development/slice-08-frontend-editor-gestion/code-task-planning/PLAN-SPEC-proj-01-slice-08-frontend-editor-gestion.md#open_questions",
+          "traces_to": [
+            "US-03-03-FE"
+          ],
+          "raised_at": "2026-12-11T13:55:38.087Z",
+          "source": "sidecar"
+        }
+      ],
+      "created_at": "2026-12-11T13:55:38.087Z",
+      "updated_at": "2026-12-11T13:55:38.087Z"
     }
   ],
   "aliases": {}
