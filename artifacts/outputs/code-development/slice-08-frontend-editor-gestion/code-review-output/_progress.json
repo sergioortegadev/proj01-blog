@@ -1,0 +1,28 @@
+{
+  "skill": "reviewing-code",
+  "session_id": "proj-01-slice-08-frontend-editor-gestion",
+  "status": "COMPLETED",
+  "started_at": "2026-12-11T13:47:00Z",
+  "completed_at": "2026-12-11T17:40:00Z",
+  "resume_of": "1797007579061-45t0oc1v",
+  "skeleton_written": true,
+  "sections": {
+    "Summary":             { "status": "complete", "iterations_used": 1 },
+    "Findings":            { "status": "complete", "iterations_used": 1 },
+    "Traceability":        { "status": "complete", "iterations_used": 1 },
+    "Tool Results":        { "status": "complete", "iterations_used": 1 },
+    "AC Status":           { "status": "complete", "iterations_used": 1 },
+    "Repair Delta":        { "status": "complete", "iterations_used": 1 },
+    "Research Compliance": { "status": "complete", "iterations_used": 1 },
+    "Deviation Analysis":  { "status": "complete", "iterations_used": 1 }
+  },
+  "verdict": {
+    "overall_status": "PASSED",
+    "blocking_count": 0,
+    "high_count": 0,
+    "medium_count": 3,
+    "low_count": 1,
+    "composite_score": 9.45,
+    "quality_gate": "PASS"
+  }
+}

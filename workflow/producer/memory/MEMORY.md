@@ -11,3 +11,4 @@
 - [slice-04-code-review-timeouts.md](slice-04-code-review-timeouts.md) — slice-04 code-review timed out 3x at 2400s (2026-12-09); stall + too-slow GLM-5.3-Flash + stale slice-03 _progress.json; extension card (timeout/model) pending operator choice.
 - [slice-05-research-timeout.md](slice-05-research-timeout.md) — slice-05 researching-code-design timed out at 2400s (2026-12-09 16:51), stale _progress.json; advice: retry with bigger timeout/faster model or split slice; extension card offered, awaiting operator yes.
 - [2026-12-10 compact] slice-plan.md has latest state: slice-07 in progress (run-report timeout 600s, extension card 1800 pending), slice-08 card pending apply after S7; slice-03-run-report-timeout.md now notes recurrence (no extension ever applied).
+- [slice-08-timeouts.md](slice-08-timeouts.md) — slice-08 timeout chain (design x2, impl, code-review); code-review retry pending as of 2026-12-11; recurring step_timeout/RECONCILED_PARTIAL class.

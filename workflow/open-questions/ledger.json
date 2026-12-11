@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updated_at": "2026-12-11T13:55:38.088Z",
+  "updated_at": "2026-12-11T18:35:25.103Z",
   "project_id": "path:default",
   "questions": [
     {
@@ -4716,7 +4716,7 @@
       "answer_shape": "free_text",
       "audience": "product_owner",
       "audience_declared": true,
-      "status": "open",
+      "status": "waived",
       "occurrences": [
         {
           "capability": "code-development",
@@ -4734,9 +4734,22 @@
           "work_item": "session:code-development/proj-01-slice-08-frontend-editor-gestion"
         }
       ],
+      "answer": {
+        "value": "UI implementada desde la prosa de los ACs upstream con convenciones Tailwind Mobile-First, español (FR-25) y el patrón admin/usuarios de S7; validación por visual_qa del DoD",
+        "answered_by": "operator",
+        "answered_at": "2026-12-11T18:35:25.103Z",
+        "note": "Accepted when the work it belonged to finished.",
+        "contradicts_assumption": false
+      },
       "kind": "assumption",
+      "resolved_by": "session_end",
+      "impact": {
+        "stale_steps": [],
+        "stale_artifacts": [],
+        "resolved_at": "2026-12-11T18:35:25.103Z"
+      },
       "created_at": "2026-12-11T13:35:46.696Z",
-      "updated_at": "2026-12-11T13:35:46.696Z"
+      "updated_at": "2026-12-11T18:35:25.103Z"
     },
     {
       "key": "889c7a2d-43fa-5f55-b1b8-2e9bdf2fb0d6",
@@ -4752,7 +4765,7 @@
       "answer_shape": "free_text",
       "audience": "architect",
       "audience_declared": true,
-      "status": "open",
+      "status": "waived",
       "occurrences": [
         {
           "capability": "code-development",
@@ -4769,10 +4782,22 @@
           "work_item": "session:code-development/proj-01-slice-08-frontend-editor-gestion"
         }
       ],
+      "answer": {
+        "value": "La librería se evalúa y fija con versión exacta en la fase de plan (RES-ASM-01), con pruebas de regresión de formato en implementación (EA-04)",
+        "answered_by": "operator",
+        "answered_at": "2026-12-11T18:35:25.103Z",
+        "note": "Accepted when the work it belonged to finished.",
+        "contradicts_assumption": false
+      },
       "kind": "question",
-      "possible_restatement_of": "289a868f-7c14-50ad-9c17-11650ca665c6",
+      "resolved_by": "session_end",
+      "impact": {
+        "stale_steps": [],
+        "stale_artifacts": [],
+        "resolved_at": "2026-12-11T18:35:25.103Z"
+      },
       "created_at": "2026-12-11T13:35:46.699Z",
-      "updated_at": "2026-12-11T13:35:46.699Z"
+      "updated_at": "2026-12-11T18:35:25.103Z"
     },
     {
       "key": "4eed31c6-15b9-5223-9c73-6e0ddb23c89f",
@@ -4788,7 +4813,7 @@
       "answer_shape": "boolean",
       "audience": "internal",
       "audience_declared": true,
-      "status": "open",
+      "status": "waived",
       "occurrences": [
         {
           "capability": "code-development",
@@ -4805,9 +4830,22 @@
           "work_item": "session:code-development/proj-01-slice-08-frontend-editor-gestion"
         }
       ],
+      "answer": {
+        "value": "Override aceptado como audit-only (EG-01): la forward-verification de todos los ids/literales dependientes superó; no se editan los artifacts upstream",
+        "answered_by": "operator",
+        "answered_at": "2026-12-11T18:35:25.103Z",
+        "note": "Accepted when the work it belonged to finished.",
+        "contradicts_assumption": false
+      },
       "kind": "assumption",
+      "resolved_by": "session_end",
+      "impact": {
+        "stale_steps": [],
+        "stale_artifacts": [],
+        "resolved_at": "2026-12-11T18:35:25.103Z"
+      },
       "created_at": "2026-12-11T13:35:46.699Z",
-      "updated_at": "2026-12-11T13:35:46.699Z"
+      "updated_at": "2026-12-11T18:35:25.103Z"
     },
     {
       "key": "b08e3e47-6be2-55a0-84ab-c7ec433aabcf",
@@ -4823,7 +4861,7 @@
       "answer_shape": "boolean",
       "audience": "internal",
       "audience_declared": true,
-      "status": "open",
+      "status": "waived",
       "occurrences": [
         {
           "capability": "code-development",
@@ -4841,9 +4879,22 @@
           "work_item": "session:code-development/proj-01-slice-08-frontend-editor-gestion"
         }
       ],
+      "answer": {
+        "value": "Se navega por AGENTS.md y la estructura real del repo; sin impacto en los contratos verificados contra el código",
+        "answered_by": "operator",
+        "answered_at": "2026-12-11T18:35:25.103Z",
+        "note": "Accepted when the work it belonged to finished.",
+        "contradicts_assumption": false
+      },
       "kind": "question",
+      "resolved_by": "session_end",
+      "impact": {
+        "stale_steps": [],
+        "stale_artifacts": [],
+        "resolved_at": "2026-12-11T18:35:25.103Z"
+      },
       "created_at": "2026-12-11T13:35:46.700Z",
-      "updated_at": "2026-12-11T13:35:46.700Z"
+      "updated_at": "2026-12-11T18:35:25.103Z"
     },
     {
       "key": "83669596-3437-52a7-9de8-c642fe8b2108",
@@ -4853,21 +4904,19 @@
       "question": "¿Fidelidad visual de las 3 vistas FE sin design_specs_path ni design_images_path (DESIGN_CONTEXT null)?",
       "subject": "Fidelidad visual de las vistas de taxonomías, editor de artículos y consola de gestión",
       "why_it_matters": "Los AC visuales (US-04-02-AC-02, US-03-03-AC-02, US-03-04-AC-02) se implementan desde la prosa de las stories y el patrón admin/usuarios de S7; la fidelidad visual podría diferir de una intención de diseño no documentada (RES-ASM-03, OQ-1f346a7f)",
-      "kind": "question",
       "blocking": false,
       "blocking_override": null,
       "assumption_if_unanswered": "UI implementada desde la prosa de los ACs upstream con convenciones Tailwind Mobile-First, español (FR-25) y el patrón admin/usuarios de S7; validación por visual_qa del DoD",
       "answer_shape": "free_text",
       "audience": "product_owner",
       "audience_declared": true,
-      "status": "open",
+      "status": "waived",
       "occurrences": [
         {
           "capability": "code-development",
           "session": "proj-01-slice-08-frontend-editor-gestion",
           "step_id": "planning",
           "run_id": "1796996397304-3tchqsxu",
-          "work_item": "session:code-development/proj-01-slice-08-frontend-editor-gestion",
           "artifact_ref": "./artifacts/outputs/code-development/slice-08-frontend-editor-gestion/code-task-planning/PLAN-SPEC-proj-01-slice-08-frontend-editor-gestion.md#open_questions",
           "traces_to": [
             "US-04-02-FE",
@@ -4875,11 +4924,26 @@
             "US-03-04-FE"
           ],
           "raised_at": "2026-12-11T13:55:38.085Z",
-          "source": "sidecar"
+          "source": "sidecar",
+          "work_item": "session:code-development/proj-01-slice-08-frontend-editor-gestion"
         }
       ],
+      "answer": {
+        "value": "UI implementada desde la prosa de los ACs upstream con convenciones Tailwind Mobile-First, español (FR-25) y el patrón admin/usuarios de S7; validación por visual_qa del DoD",
+        "answered_by": "operator",
+        "answered_at": "2026-12-11T18:35:25.103Z",
+        "note": "Accepted when the work it belonged to finished.",
+        "contradicts_assumption": false
+      },
+      "kind": "question",
+      "resolved_by": "session_end",
+      "impact": {
+        "stale_steps": [],
+        "stale_artifacts": [],
+        "resolved_at": "2026-12-11T18:35:25.103Z"
+      },
       "created_at": "2026-12-11T13:55:38.085Z",
-      "updated_at": "2026-12-11T13:55:38.085Z"
+      "updated_at": "2026-12-11T18:35:25.103Z"
     },
     {
       "key": "d32cd606-1a59-5189-8593-2a5dec2ba3e6",
@@ -4889,31 +4953,44 @@
       "question": "La toolbar del editor Tiptap (rich-text-editor.tsx) no tiene test unitario propio porque jsdom no ejecuta contenteditable de forma fiable; ¿se acepta cobertura indirecta vía article-form.spec.tsx?",
       "subject": "Cobertura de tests del wrapper del editor WYSIWYG",
       "why_it_matters": "Sostiene FR-07 y ARCH-RSK-01: la toolbar del editor queda sin test unitario directo; la regresión de formato se cubre con el test del mapeo editor→payload (phase_2 paso 7)",
-      "kind": "assumption",
       "blocking": false,
       "blocking_override": null,
       "assumption_if_unanswered": "Cobertura indirecta vía article-form.spec.tsx + prueba de regresión de formato del HTML producido (EA-04); visual_qa manual del DoD",
       "answer_shape": "boolean",
       "audience": "internal",
       "audience_declared": true,
-      "status": "open",
+      "status": "waived",
       "occurrences": [
         {
           "capability": "code-development",
           "session": "proj-01-slice-08-frontend-editor-gestion",
           "step_id": "planning",
           "run_id": "1796996397304-3tchqsxu",
-          "work_item": "session:code-development/proj-01-slice-08-frontend-editor-gestion",
           "artifact_ref": "./artifacts/outputs/code-development/slice-08-frontend-editor-gestion/code-task-planning/PLAN-SPEC-proj-01-slice-08-frontend-editor-gestion.md#open_questions",
           "traces_to": [
             "US-03-03-FE"
           ],
           "raised_at": "2026-12-11T13:55:38.087Z",
-          "source": "sidecar"
+          "source": "sidecar",
+          "work_item": "session:code-development/proj-01-slice-08-frontend-editor-gestion"
         }
       ],
+      "answer": {
+        "value": "Cobertura indirecta vía article-form.spec.tsx + prueba de regresión de formato del HTML producido (EA-04); visual_qa manual del DoD",
+        "answered_by": "operator",
+        "answered_at": "2026-12-11T18:35:25.103Z",
+        "note": "Accepted when the work it belonged to finished.",
+        "contradicts_assumption": false
+      },
+      "kind": "assumption",
+      "resolved_by": "session_end",
+      "impact": {
+        "stale_steps": [],
+        "stale_artifacts": [],
+        "resolved_at": "2026-12-11T18:35:25.103Z"
+      },
       "created_at": "2026-12-11T13:55:38.087Z",
-      "updated_at": "2026-12-11T13:55:38.087Z"
+      "updated_at": "2026-12-11T18:35:25.103Z"
     }
   ],
   "aliases": {}

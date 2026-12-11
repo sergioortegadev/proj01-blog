@@ -192,5 +192,228 @@
       "hash": "a6d9333cd2b8dcaede8bc658d09a9343b8df3d8d7de3db384d56bce8a6a29e26",
       "complete": true
     }
+  },
+  {
+    "execution_id": "a86b8c4b-b15d-4839-a480-890167bbbfb0",
+    "step_id": "implementation",
+    "version_sequence": 1,
+    "session_name": "proj-01-slice-08-frontend-editor-gestion",
+    "capability_name": "code-development",
+    "started_at": "2026-12-11T13:55:54.573Z",
+    "completed_at": "2026-12-11T15:55:55.798Z",
+    "duration_seconds": 7201,
+    "status": "Error_Timeout",
+    "request_type": "Generation",
+    "executor": "coda",
+    "run_id": "1796997354573-4wzrzsuy",
+    "model": "globant_dgx/GLM-5.3-Flash",
+    "model_tier": "worker",
+    "session_resume": {
+      "resumed": false,
+      "cold_reason": "first_run"
+    },
+    "parallel_delegation": {
+      "available": true,
+      "used": false,
+      "count": 0
+    },
+    "token_usage": {
+      "input_tokens": 19579434,
+      "output_tokens": 37846,
+      "cache_creation_tokens": 0,
+      "cache_read_tokens": 0,
+      "cost_status": "unpriced",
+      "cost_source": "unpriced"
+    },
+    "error_message": "Execution timed out after 7200 seconds\n\nThis run's work appears finished but its outputs cannot be adopted, so the step was NOT completed automatically:\n  - no output sidecar on disk\n\nReview the artifacts and complete the step manually if they are correct.",
+    "timed_out": true,
+    "user_id_source": "git",
+    "user_id": "sergioortegadev@gmail.com",
+    "user_id_raw": "sergioortegadev@gmail.com",
+    "archetype": "generate",
+    "billing_state": "pending",
+    "input_fingerprint": {
+      "path": "input-fingerprints/implementation/1796997354573-4wzrzsuy.json",
+      "hash": "af48c5085ca7c801c0462f714986b054de266c3230ff149d7437e63b669cfd22",
+      "complete": true
+    }
+  },
+  {
+    "execution_id": "329c0694-42e9-4dcc-8814-d27914c69efe",
+    "step_id": "implementation",
+    "version_sequence": 2,
+    "session_name": "proj-01-slice-08-frontend-editor-gestion",
+    "capability_name": "code-development",
+    "started_at": "2026-12-11T16:10:35.968Z",
+    "completed_at": "2026-12-11T16:29:10.852Z",
+    "duration_seconds": 1115,
+    "status": "Success",
+    "request_type": "Fix",
+    "executor": "coda",
+    "run_id": "1797005435968-cbeixqh8",
+    "model": "globant_dgx/GLM-5.3-Flash",
+    "model_tier": "worker",
+    "provider": "glob-ai",
+    "provider_profile_id": "globai-clients-apikey-1",
+    "provider_source": "active-profile",
+    "session_resume": {
+      "resumed": true,
+      "provider_session_id": "41f7996e-d3d9-4de0-9916-474d1f3d7de0"
+    },
+    "parallel_delegation": {
+      "available": true,
+      "used": false,
+      "count": 0
+    },
+    "token_usage": {
+      "input_tokens": 21296023,
+      "output_tokens": 49405,
+      "cache_creation_tokens": 0,
+      "cache_read_tokens": 0,
+      "cost_status": "unpriced",
+      "cost_source": "unpriced"
+    },
+    "items_spawned": 2,
+    "artifact_group_id": "cc8efb22-299a-4af6-a10e-1adb411d6a67",
+    "user_id_source": "git",
+    "user_id": "sergioortegadev@gmail.com",
+    "user_id_raw": "sergioortegadev@gmail.com",
+    "archetype": "generate",
+    "billing_state": "pending",
+    "input_fingerprint": {
+      "path": "input-fingerprints/implementation/1797005435968-cbeixqh8.json",
+      "hash": "bfbb31a19b2df8be83f322e8bcb93480c6b50c62831eb4568b43b687c48666d2",
+      "complete": true
+    }
+  },
+  {
+    "execution_id": "0ed156c4-2f16-4f61-b6d2-54394da7e5d6",
+    "step_id": "code-review",
+    "version_sequence": 1,
+    "session_name": "proj-01-slice-08-frontend-editor-gestion",
+    "capability_name": "code-development",
+    "started_at": "2026-12-11T16:46:19.061Z",
+    "completed_at": "2026-12-11T17:26:19.934Z",
+    "duration_seconds": 2401,
+    "status": "Error_Timeout",
+    "request_type": "Generation",
+    "executor": "coda",
+    "run_id": "1797007579061-45t0oc1v",
+    "model": "globant_dgx/GLM-5.3-Flash",
+    "model_tier": "grader",
+    "session_resume": {
+      "resumed": false,
+      "cold_reason": "first_run"
+    },
+    "parallel_delegation": {
+      "available": true,
+      "used": true,
+      "count": 3,
+      "maxConcurrent": 1
+    },
+    "token_usage": {
+      "input_tokens": 4042285,
+      "output_tokens": 9930,
+      "cache_creation_tokens": 0,
+      "cache_read_tokens": 0,
+      "cost_status": "unpriced",
+      "cost_source": "unpriced"
+    },
+    "error_message": "Execution timed out after 2400 seconds\n\nThis run's work appears finished but its outputs cannot be adopted, so the step was NOT completed automatically:\n  - no output sidecar on disk\n\nReview the artifacts and complete the step manually if they are correct.",
+    "timed_out": true,
+    "user_id_source": "git",
+    "user_id": "sergioortegadev@gmail.com",
+    "user_id_raw": "sergioortegadev@gmail.com",
+    "archetype": "review",
+    "billing_state": "pending",
+    "input_fingerprint": {
+      "path": "input-fingerprints/code-review/1797007579061-45t0oc1v.json",
+      "hash": "2c855c097e5e22814af81b3ff489d66e9c2afbc93fa53e222979fad0f5608e4f",
+      "complete": true
+    }
+  },
+  {
+    "execution_id": "92728036-b7a6-4e51-8c92-fca42b2bbc6e",
+    "step_id": "code-review",
+    "version_sequence": 2,
+    "session_name": "proj-01-slice-08-frontend-editor-gestion",
+    "capability_name": "code-development",
+    "started_at": "2026-12-11T18:00:02.186Z",
+    "completed_at": "2026-12-11T18:23:46.598Z",
+    "duration_seconds": 1424,
+    "status": "Success",
+    "request_type": "Fix",
+    "executor": "coda",
+    "run_id": "1797012002186-c7mq3xkz",
+    "model": "globant_dgx/GLM-5.3-Flash",
+    "model_tier": "grader",
+    "provider": "glob-ai",
+    "provider_profile_id": "globai-clients-apikey-1",
+    "provider_source": "active-profile",
+    "session_resume": {
+      "resumed": true,
+      "provider_session_id": "0f5e9095-13e9-4e40-bb2e-40c1a07820ef"
+    },
+    "parallel_delegation": {
+      "available": true,
+      "used": false,
+      "count": 0
+    },
+    "token_usage": {
+      "input_tokens": 4766588,
+      "output_tokens": 30613,
+      "cache_creation_tokens": 0,
+      "cache_read_tokens": 0,
+      "first_call_input_tokens": 4766588,
+      "first_call_cache_read_tokens": 0,
+      "first_call_cache_creation_tokens": 0,
+      "first_call_is_run_total": true,
+      "cost_status": "unpriced",
+      "cost_source": "unpriced"
+    },
+    "items_spawned": 3,
+    "artifact_group_id": "4a15b39f-1925-4eb6-a0db-a5c646ad6e85",
+    "user_id_source": "git",
+    "user_id": "sergioortegadev@gmail.com",
+    "user_id_raw": "sergioortegadev@gmail.com",
+    "archetype": "review",
+    "billing_state": "pending",
+    "input_fingerprint": {
+      "path": "input-fingerprints/code-review/1797012002186-c7mq3xkz.json",
+      "hash": "eceae7c167b0d3a9118402fd3eea14c2da9d0aa484d7fa9bc2f15b2ee12e83e8",
+      "complete": true
+    }
+  },
+  {
+    "execution_id": "d9629100-46f0-4c68-8005-8bfb24e42d6e",
+    "step_id": "generate-run-report",
+    "version_sequence": 1,
+    "session_name": "proj-01-slice-08-frontend-editor-gestion",
+    "capability_name": "code-development",
+    "started_at": "2026-12-11T18:26:16.046Z",
+    "completed_at": "2026-12-11T18:35:25.158Z",
+    "duration_seconds": 549,
+    "status": "Error_Format",
+    "request_type": "Generation",
+    "executor": "coda",
+    "run_id": "1797013576046-b2kot0ap",
+    "model": "globant_dgx/GLM-5.3-Flash",
+    "model_tier": "worker",
+    "session_resume": {
+      "resumed": false,
+      "cold_reason": "first_run"
+    },
+    "error_message": "Session 'proj-01-slice-08-frontend-editor-gestion' is completed or cancelled and cannot be modified",
+    "artifact_group_id": "664b2dfd-de37-4d60-9b65-4dadd5c4bceb",
+    "user_id_source": "git",
+    "user_id": "sergioortegadev@gmail.com",
+    "user_id_raw": "sergioortegadev@gmail.com",
+    "archetype": "synthesize",
+    "billing_state": "pending",
+    "input_fingerprint": {
+      "path": "input-fingerprints/generate-run-report/1797013576046-b2kot0ap.json",
+      "hash": "4ac2c32a1505075298a83ca2df3992e42445d03f07aa988f37299a05fa1850c8",
+      "complete": true
+    }
   }
 ]

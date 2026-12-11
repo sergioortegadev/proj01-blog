@@ -142,3 +142,12 @@
 [2026-12-11T00:46:35.202Z] PRODUCER: PRODUCER_TURN: turn=1054 kind=briefing session_id=producer-1796937124313-d0kpd3dm executor=kiro model=anthropic/claude-sonnet-5 duration_ms=2666054
 [2026-12-11T01:29:08.632Z] PRODUCER: PRODUCER_TURN: turn=1055 kind=briefing session_id=producer-1796937124313-d0kpd3dm executor=kiro model=anthropic/claude-sonnet-5 input_tokens=57049 output_tokens=8259 cache_read_tokens=56097 cost_usd=0.207907 duration_ms=2215921
 [2026-12-11T01:29:08.648Z] PRODUCER: PRODUCER_BRIEFING: events=1 kinds=step_failed
+[2026-12-11T15:56:28.494Z] PRODUCER: PRODUCER_TURN: turn=1056 kind=briefing session_id=producer-1796937124313-d0kpd3dm executor=kiro model=anthropic/claude-sonnet-5 input_tokens=59798 output_tokens=4771 cache_read_tokens=58545 cost_usd=0.179015 duration_ms=28697
+[2026-12-11T15:56:28.501Z] PRODUCER: PRODUCER_BRIEFING: events=1 kinds=step_failed
+[2026-12-11T17:26:53.934Z] PRODUCER: PRODUCER_TURN: turn=1057 kind=briefing session_id=producer-1796937124313-d0kpd3dm executor=kiro model=anthropic/claude-sonnet-5 input_tokens=62575 output_tokens=4812 cache_read_tokens=61163 cost_usd=0.185503 duration_ms=23973
+[2026-12-11T17:26:53.943Z] PRODUCER: PRODUCER_BRIEFING: events=1 kinds=step_failed
+[2026-12-11T18:06:59.948Z] PRODUCER: auto-compact: idle 40m with ~61k context tokens — flushing to memory and restarting while the cache is warm
+[2026-12-11T18:07:29.176Z] PRODUCER: PRODUCER_TURN: turn=1058 kind=compact session_id=producer-1796937124313-d0kpd3dm executor=kiro model=anthropic/claude-sonnet-5 input_tokens=63967 output_tokens=8224 cache_read_tokens=64254 cost_usd=0.223025 duration_ms=29224
+[2026-12-11T18:07:57.872Z] PRODUCER: PRODUCER_TURN: turn=1059 kind=orientation session_id=producer-1797012449181-71tz6mmy executor=kiro model=anthropic/claude-sonnet-5 input_tokens=53596 output_tokens=4520 cache_read_tokens=52251 cost_usd=0.162842 duration_ms=28664
+[2026-12-11T18:07:57.894Z] PRODUCER: PRODUCER_BRIEFING: events=1 kinds=auto_compact
+[2026-12-11T18:38:19.526Z] PRODUCER: PRODUCER_TURN: turn=1060 kind=message session_id=producer-1797012449181-71tz6mmy executor=kiro model=anthropic/claude-sonnet-5 input_tokens=65920 output_tokens=15275 cache_read_tokens=181928 cost_usd=0.320976 duration_ms=36778
