@@ -1,0 +1,18 @@
+{
+  "/Users/sergio.ortega/udemy-proy/sw-proj/proj01-blog/artifacts/outputs/code-development/slice-06-moderacion-destacados-lectura/implementation/IMPL-STATE-proj-01-slice-06-moderacion-destacados-lectura.md": "16692e52e1ba0fd458781c53740ca8500832f54366240600a73d095702382dda",
+  "/Users/sergio.ortega/udemy-proy/sw-proj/proj01-blog/artifacts/outputs/code-development/slice-06-moderacion-destacados-lectura/code-task-planning/PLAN-SPEC-proj-01-slice-06-moderacion-destacados-lectura.md": "765cd97f89708d0d7b6bc8b5f556f5d95b53f671360fc52f78d63f64210db4bd",
+  "/Users/sergio.ortega/udemy-proy/sw-proj/proj01-blog/backend/src/notifications/notifications.service.ts": "d24c15e88eb55c9037a873ccb58db79cd213e50ea1c8356475c16bec8524db32",
+  "/Users/sergio.ortega/udemy-proy/sw-proj/proj01-blog/backend/src/notifications/schemas/notification.schema.ts": "be49cd5dd0f3af54fe3d0e82d2f8c48a1bafdc8fffefd4e6eeca37c4d154eb2b",
+  "/Users/sergio.ortega/udemy-proy/sw-proj/proj01-blog/backend/src/notifications/notifications.controller.ts": "6a4ac014807e26b8d733a33eba6519776814d582dc92b69edc2d62ee218f22b7",
+  "/Users/sergio.ortega/udemy-proy/sw-proj/proj01-blog/backend/src/notifications/notifications.module.ts": "5707cedee4b9fa56c0bc1d45010539ff25565a267735b50845dc801250df6897",
+  "/Users/sergio.ortega/udemy-proy/sw-proj/proj01-blog/backend/src/comments/moderation.controller.ts": "d964729cefd627d9ae9539e080b0bf112c75759428abf806f771b32f9515979d",
+  "/Users/sergio.ortega/udemy-proy/sw-proj/proj01-blog/backend/src/comments/dto/moderate-comment.dto.ts": "860ec7c9307ffa80dee00bb439ee1d4a1e5775af52c50bdae39e3c3edb2b997d",
+  "/Users/sergio.ortega/udemy-proy/sw-proj/proj01-blog/backend/src/comments/comments.service.ts": "8a815af27bb13acdda13eb78beccc54f6d200cb9228b092c45c40da516943e08",
+  "/Users/sergio.ortega/udemy-proy/sw-proj/proj01-blog/backend/src/users/users.service.ts": "fa61b6e8aaab60dba08d7f5342c989114649c231c62c6a81882b92d8389dd969",
+  "/Users/sergio.ortega/udemy-proy/sw-proj/proj01-blog/backend/src/users/users.controller.ts": "773b00c6666f05aae75db5fa041c6ce6f0e9c0e58287cfd803c772b3e4c3b764",
+  "/Users/sergio.ortega/udemy-proy/sw-proj/proj01-blog/backend/src/users/dto/admin-user.dto.ts": "53c71757ec60ba173e42c47df5fee8d67d27368620b3bff166916c154c103245",
+  "/Users/sergio.ortega/udemy-proy/sw-proj/proj01-blog/backend/src/notifications/notifications.service.spec.ts": "40e980df5e53e206b857f4bc8def0ab511b9d4ac75f0c4a5688276922ee4aa46",
+  "/Users/sergio.ortega/udemy-proy/sw-proj/proj01-blog/backend/src/comments/moderation.spec.ts": "2d7bcb740c303067b4c829c08b657a4c3a47fb406a3fc1f49b27fd1791d6ac87",
+  "/Users/sergio.ortega/udemy-proy/sw-proj/proj01-blog/backend/src/users/users.service.spec.ts": "708b91a35b7935d31237533a0d79e7bf13a56d18591c7d0b8208308183c3275a",
+  "/Users/sergio.ortega/udemy-proy/sw-proj/proj01-blog/backend/src/notifications/dto/mark-read.dto.ts": "22868677b1f7f2c6edba18614c4c8bfca542d52872e452b4a9858e2abc84a027"
+}

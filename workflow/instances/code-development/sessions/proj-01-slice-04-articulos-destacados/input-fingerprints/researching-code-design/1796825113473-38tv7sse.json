@@ -1,0 +1,52 @@
+{
+  "format": "stepwise-input-fingerprint/v1",
+  "capability": "code-development",
+  "session": "proj-01-slice-04-articulos-destacados",
+  "step_id": "researching-code-design",
+  "run_id": "1796825113473-38tv7sse",
+  "at": "2026-12-09T14:05:13.473Z",
+  "source": "recorded",
+  "parameters": {
+    "adr_path": "bfd9bb92c7b50b2084b373b9e40ec1105b528a7b796e179a0fdaf7e4f384ef8d",
+    "custom_message": "dc56a5c853b619d7eac45d34638cad760f5c8edffc56d2c8562bf913cb40fd28",
+    "domain_boundaries_path": "5324c26bd9bf1428d809f04cbea33fcbdcba60b12ad47eb7f5e64dd196c813c4",
+    "epics_path": "b7b09016bdabf4f00545fff88921880788cec2724cdb36b1196ebe9d72347b15",
+    "feature_id": "15ba56709a520c8aef99bdd48ad3d6828181080ba8bffcd3988d830a382dd698",
+    "impl_output_folder": "2ad47ffa2c44e63f601770d25d4ca879bf9edef3a1ead64bcf60f905f33496f0",
+    "impl_output_path": "531b39d261df86071b065a3e977b0d65fd4907757d2a13afa9ff14ec8b4caf6f",
+    "input_folder": "d11e2c0fd9e1d43fc6ae50b4e153161264c91313dbe26a98787ebbc2988bc77d",
+    "output_folder": "54f5e77ab33e1041ffcb63c1f35a4a6cffc2f3ff0d6e3012e1d4679a0e648296",
+    "planning_output_folder": "dc6cc49d6a6f8c3e5e69c6e32d20dc3e377127ff55513d3b3c0b106783abd47c",
+    "planning_output_path": "e05fd9c64cfece13231f129d09e5176e62dca7f71f2b35d9c1e15c62dd884aa6",
+    "prd_path": "46f6929c57d1d28b0bdf858f8d6fb4ee4fd16421b16252b426d5e5c84ef82aa4",
+    "project_name": "90b1a87fd0e5e1943691e8defecafd3daeae535c9bb30eb32d7d48b61c36d69b",
+    "projects_inventory": "95c7c8d5723aa477b93c63e38a692e869f1ad272068cf99134b28c17b9c270b9",
+    "quality_criteria_path": "412f0bdf66ee997527074a158638e35b73dbc315871a800312dbae3d3f5d7b2f",
+    "repository_cache_path": "c003715119acf129d716c08c97f9a82fadb51e03f8ae99c036132e71ad7e669f",
+    "research_output_folder": "aa8f9f516b97c470a511d4bc23d32635ae22803c3cb3bd46db3903fc634026d6",
+    "research_output_path": "133b0569ac09e0c4b31de74b0ed99cd0476a239ecdf2c1b92bbe969d7c08529b",
+    "review_output_folder": "a36497c217ae4e3d1d1e7f897e009847090c627a2da1ee66aff47795928a6721",
+    "review_output_path": "6f122b665b121935c438d2e97cbbb777f5f631004e1d3acce5e367a227df4a10",
+    "run_report_path": "d6b512b1ebbf5b9dfac2d3e1c53a83a87bfdc3b50fb3d3299903ebec951b4d30",
+    "scope_type": "029a6762cf38136599b1d146c34fa23428321f55d464ae401eb571d45b3bb3ef",
+    "skip_runtime_validation": "cea17e0b05e3e6ace77ec2d13b5870803ef957ad160f289cca6a3a4a826d20af",
+    "source_path": "796ffc3cca783ec071e0ba5759ed5382ed9b103d5fce92d4fbb125e7212566f1",
+    "target_architecture": "af4f3df4d0cfde523d49c1d284529e52c8b5a2fdbcb4a6ed36b3406d75dc070d",
+    "task_description_path": "1cc00afa5168197bcb8af861f1a0dd2c26d3b491a36ab24c8f0dfa6722e5cf55",
+    "test_cases_path": "0364e2b64ba71baea5ac3dada62a7bf4462bd01f52da9350d4fd96469a1d7aa9",
+    "triage_output_folder": "2e22a97d3bcafb2e4c2cddaf8ae4f8fe20e84f96f7aa6111916e8c0ebc1064c1",
+    "triage_output_path": "2e22a97d3bcafb2e4c2cddaf8ae4f8fe20e84f96f7aa6111916e8c0ebc1064c1",
+    "user_stories_path": "47168297c3a5a43d46653af54856bfd75a23d4c456a8d3c788f4453333bf4990"
+  },
+  "custom_message": null,
+  "pack": {
+    "location": "context-pack",
+    "files": {
+      "context-pack/decisions.md": "f60fce0fa3520139ff756e77b7f6e442de4d971d7f7266a5f08fcfa488708848",
+      "context-pack/validation-tools.md": "34cb81f0a874360028b0db185ece4bbc616eac37611918b92eabd28ad556322b",
+      "context-pack/system/execution-protocol.md": "3fa2efdbbe7d1f794551a47d13c5c18534dca6cc746900996179e7436b3b7a60"
+    }
+  },
+  "complete": true,
+  "hash": "cd4bc95539aa5d0f4833da8530c776fe01d73b456b8555c56a64eeb08f36427d"
+}

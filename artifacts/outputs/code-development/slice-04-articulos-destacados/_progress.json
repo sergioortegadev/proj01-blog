@@ -1,0 +1,13 @@
+{
+  "skill": "generating-run-report",
+  "version": "1.0.0",
+  "session_id": "slice-04-articulos-destacados-20261209",
+  "project_name": "Project 01 - Blog",
+  "feature_id": "slice-04-articulos-destacados",
+  "scope_type": "code-development",
+  "status": "COMPLETED",
+  "overall_run_status": "PASSED",
+  "started_at": "2026-12-09T18:55:20Z",
+  "completed_at": "2026-12-09T19:00:30Z",
+  "run_report_file": "run-report-slice-04-articulos-destacados-20261209.md"
+}

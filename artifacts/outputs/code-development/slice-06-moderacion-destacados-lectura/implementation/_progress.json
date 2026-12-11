@@ -1,0 +1,16 @@
+{
+  "skill": "implementing-code",
+  "session_id": "proj-01-slice-06-moderacion-destacados-lectura",
+  "status": "COMPLETED",
+  "started_at": "2026-12-09T23:55:00Z",
+  "completed_at": "2026-12-09T23:59:00Z",
+  "phase": "D",
+  "total_phases": 3,
+  "completed_phases": 3,
+  "output_contract": {
+    "progress_folder_path": "./artifacts/outputs/code-development/slice-06-moderacion-destacados-lectura/implementation",
+    "impl_state_file": "IMPL-STATE-proj-01-slice-06-moderacion-destacados-lectura.md",
+    "source_path": "./",
+    "expected_outputs": ["source_path", "impl_state_path"]
+  }
+}

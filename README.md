@@ -1,7 +1,7 @@
 # Project 01 — Blog (slice-01-infra-backend-base)
 
 Stack dockerizado arrancable con 1 comando (LIT-18): MongoDB + seed idempotente
-+ API NestJS 12.6.3 modular (7 módulos LIT-19) + frontend Next.js 16.4.6 App
++ API NestJS 12.6.3 modular (7 módulos LIT-19 + ArticlesModule BC-02) + frontend Next.js 16.4.6 App
 Router, con capa transversal de seguridad (RolesGuard + ValidationPipe +
 helmet + filtro RFC 7807 en español).
 
@@ -25,7 +25,7 @@ Servicios (CV-03, ADR-010):
 | mongodb | 27017 (interno) | MongoDB 7 con volumen persistente `mongo-data` |
 | seed | — | Job idempotente mínimo (conecta al store y termina; CV-15) |
 | backend | 3000 | API NestJS bajo `/api/v1` (CV-01) |
-| frontend | 3001 | Next.js 16.4.6 App Router (esqueleto) |
+| frontend | 3001 | Next.js 16.4.6 App Router (login/registro, Mi Perfil, admin usuarios) |
 
 ## Verificación
 
@@ -59,8 +59,16 @@ Nota: NestJS 12 es ESM-only; los tests requieren
 cd frontend
 npm install
 npx tsc --noEmit            # typecheck (CV-13)
+npx jest --ci --passWithNoTests   # tests unitarios FE (19 tests)
 npm run dev                 # desarrollo
 ```
+
+Vistas FE (slice-07, US-01-04-FE / US-01-06-FE / US-02-02-FE): `/login`,
+`/registro`, `/perfil` (datos, avatar 2 pasos con límite 2 MB en cliente,
+cambio de contraseña) y `/admin/usuarios` (gating rol Admin). El proxy
+same-origin de `next.config.ts` reescribe `/api/v1/*` y `/images/*` al backend
+(CV-17) para que las cookies HTTP-only viajen sin CORS; en dev fuera de compose
+usar `API_INTERNAL_URL` (default `http://127.0.0.1:3000`).
 
 ### seed/
 
@@ -80,6 +88,22 @@ npx jest --ci --passWithNoTests
 - ValidationPipe global: `whitelist`, `forbidNonWhitelisted`, `transform` (CV-08).
 - helmet 8.3.0; errores RFC 7807-style en español sin detalles internos (CV-09).
 - Sin secretos en el repositorio: `.env.example` sin valores reales (SEC-02).
+
+## API por slice (resumen)
+
+- S5 (likes/favoritos/comentarios): `/api/v1/articles/:id/likes`,
+  `/api/v1/favorites`, `/api/v1/comments`, `/api/v1/articles/:id/comments`.
+- S6 (notificaciones/moderación/admin usuarios):
+  - Notificaciones (US-05-04-BE): `GET /api/v1/notifications/unread-count`,
+    `PUT /api/v1/notifications/:id/read`, `PUT /api/v1/notifications/read-all`
+    — handler in-process de `CommentCreated` notifica al autor del artículo y
+    Editor/Admin activos (sin auto-notificación).
+  - Moderación (US-04-04-BE): `POST /api/v1/moderation/comments/:commentId/reply`,
+    `DELETE /api/v1/moderation/comments/:commentId` — `@Roles('Author')`
+    (Author/Editor/Admin), soft delete preservando el hilo.
+  - Admin usuarios (US-02-01-BE): `GET /api/v1/admin/users`,
+    `PUT /api/v1/admin/users/:id/role`, `PUT /api/v1/admin/users/:id/status`
+    — `@Roles('Admin')`, sin auto-desactivación/auto-cambio de rol propio.
 
 ## Variables de entorno
 

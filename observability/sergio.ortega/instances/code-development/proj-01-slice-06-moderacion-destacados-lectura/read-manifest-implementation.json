@@ -1,0 +1,14 @@
+{
+  "artifacts/outputs/code-development/slice-06-moderacion-destacados-lectura/code-task-planning/PLAN-SPEC-proj-01-slice-06-moderacion-destacados-lectura.md": "765cd97f89708d0d7b6bc8b5f556f5d95b53f671360fc52f78d63f64210db4bd",
+  "backend/src/comments/comments.service.ts": "8a815af27bb13acdda13eb78beccc54f6d200cb9228b092c45c40da516943e08",
+  "backend/src/notifications/notifications.module.ts": "5707cedee4b9fa56c0bc1d45010539ff25565a267735b50845dc801250df6897",
+  "backend/src/comments/schemas/comment.schema.ts": "0487b91d7f8212277847d4504d653c653f6aea84cff646a317138fd5d17011bc",
+  "backend/src/users/users.service.ts": "fa61b6e8aaab60dba08d7f5342c989114649c231c62c6a81882b92d8389dd969",
+  "backend/src/users/users.controller.ts": "773b00c6666f05aae75db5fa041c6ce6f0e9c0e58287cfd803c772b3e4c3b764",
+  "backend/src/users/schemas/account.schema.ts": "6aab212559facef6db97a0e18e68c8ad61c9fbe65939a16510b3f4d9e6985527",
+  "backend/src/comments/comments.controller.ts": "a49abea1bd060317147b6268df26e6de48a0cc9397c3df194b437346a80fcc36",
+  "backend/src/comments/comments.module.ts": "d8529d6eb33ffdf140d08858611c38cdca6bf7f5c6d3fa68415e5c43c6b3bee5",
+  "backend/src/comments/comments.service.spec.ts": "be6568709ed419880dfbb1f65a6907cf748979580fced35294c67a3633bec47e",
+  "README.md": "29cc25e4d5e24840064c899ed2c356baf52961d9a84b4cfdbe4910263afdf8ad",
+  "AGENTS.md": "87f9a93d607b6a3db206ab33441e47ef0e9c22cbd33042d73c3e170a5a4015e2"
+}

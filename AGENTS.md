@@ -5,8 +5,8 @@ Metadata agéntica para sesiones futuras que trabajen en este repositorio.
 ## Estructura de entrega
 
 ```
-backend/    API NestJS 12.6.3 (ESM) — 7 módulos LIT-19, capa transversal de seguridad
-frontend/   Next.js 16.4.6 App Router (esqueleto)
+backend/    API NestJS 12.6.3 (ESM) — 7 módulos LIT-19 + ArticlesModule (BC-02: CRUD artículos, sanitización XSS, destacados), capa transversal de seguridad; slice-07 añadió GET estático /images/* en ImagesController (PI-01)
+frontend/   Next.js 16.4.6 App Router — slice-07: capa transversal (next.config.ts rewrites same-origin CV-17, api-client con refresh 401, password-policy CV-05/06, session-context), vistas /login, /registro, /perfil (avatar 2 pasos, 2 MB en cliente) y /admin/usuarios (gating Admin); jest FE (19 tests)
 seed/       Job seed idempotente mínimo (el admin real es US-01-03-BE)
 scripts/    compose-smoke.sh (CV-12)
 docker-compose.yml, .env.example   (raíz, CV-18 — excepción ADR-010/UNIT-05)
@@ -43,8 +43,14 @@ docker-compose.yml, .env.example   (raíz, CV-18 — excepción ADR-010/UNIT-05)
 
 ## Estado del slice
 
-- 3 fases completadas (infra, esqueleto NestJS, seguridad transversal).
-- 24 tests backend + 3 tests seed en verde (pass/skip/fail: 27/0/0).
+- Slices S1-S6 completados. S6 (moderación/destacados/lectura): notificaciones
+  internas (handler CommentCreated + API campanita), moderación de comentarios
+  (responder/soft delete con @Roles('Author')) y administración de usuarios
+  (listado/rol/estado con @Roles('Admin')).
+- 127 tests unit backend en verde (pass/skip/fail: 127/0/0); los e2e
+  (`backend/test/*.e2e-spec.ts`) requieren MongoDB vivo (compose stack) —
+  fallan con `process.exit(1)` en NestFactory.create si la BD no responde
+  (limitación ambiental preexistente, no de código).
 - Pendiente ambiental: compose smoke requiere Docker Desktop con sesión
   iniciada (bloqueo registry.json del entorno de ejecución).
 - class-transformer ^0.5.1 y nestjs-pino ^5.3.2: los literales 0.15.1/10.x del

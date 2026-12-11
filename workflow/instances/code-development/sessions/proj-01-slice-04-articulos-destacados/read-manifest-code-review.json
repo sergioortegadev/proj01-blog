@@ -1,0 +1,13 @@
+{
+  "artifacts/outputs/code-development/slice-04-articulos-destacados/implementation/IMPL-STATE-proj-01-slice-04-articulos-destacados.md": "331966c55d79c922fd273de29159e4bdc3388eb59f41f9af3f99752a2c9a2164",
+  "backend/src/articles/articles.service.ts": "2dd5624dcc9c88c73c3687b68ac0581bc5415c3989de9b82aff9b274e16373f6",
+  "backend/src/articles/schemas/article.schema.ts": "06bfa62605d8c02e8e673ed3c0c36b1f1b824b8cc0c57b9d6432161f61873d91",
+  "backend/src/articles/articles.controller.ts": "884d5b8678544ce43a0075d43a880e6f0589ff99075f5c1aa859a869193fe01b",
+  "backend/src/articles/featured.service.ts": "3d7a9eac7d96454a3baf7aaaa95022b478c08d685ecdc403ad85ca67897787ac",
+  "backend/src/articles/sanitization.ts": "cd2b2a784c6d52d0483d60ce06abbfcb6adb7d553897ab53d222ca7f25525248",
+  "backend/src/articles/dto/assign-featured.dto.ts": "65abd4790d68dec8866933c86f7b21e463148ddca4700322889f86a513e37401",
+  "backend/src/articles/featured.controller.ts": "3c3787a06592ffbb94578a002d37d38acbf76cdc3b4219b05fb61819dd6e144c",
+  "backend/src/articles/articles.module.ts": "4efbf292cf87371d0716876048de2de17ab0de4a413cf8574b60c960b4e5d3ed",
+  "backend/src/articles/articles.service.spec.ts": "938cf05ae3afe903ff3782dd2c016839ee5aaf114cd771af046f9a4027591948",
+  "backend/src/articles/featured.service.spec.ts": "799e850423174a403cb25193ee4876abc7cc0673fabcdc2d10bb571c518c711e"
+}

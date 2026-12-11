@@ -1,13 +1,21 @@
-# Active Context — proj-01-slice-03-storage-taxonomias-perfil
+# Active Context — proj-01-slice-08-frontend-editor-gestion
 
-- **Sesión**: code-review (reviewing-code v4.5.0) · 2026-12-04T17:46:00Z
-- **Estado**: COMPLETED — overall_status **PARTIAL** (0 blocking · 2 high · 2 medium · 1 low)
-- **Veredicto**: implementación del slice-03 (storage, taxonomías, perfil propio) verificada contra PLAN-SPEC y RESEARCH-SPEC; 93/93 tests, tsc y eslint en verde re-verificados de forma independiente; composite 8.55/10 (gate PASS).
-- **Hallazgos clave**:
-  - HI-01: `updateAvatar` (users.service.ts:200) no cableado a ruta HTTP — la validación de avatarUrl contra la colección images (IG-02/CV-P16) es inalcanzable desde la API.
-  - HI-02: test tautológico en images.controller.spec.ts:130-136 (no ejercita el código).
-  - MD-01: UploadImageDto vacío/sin uso; MD-02: IMAGES_DIR sin documentar en .env.example; LO-01: normalizeSlug menor que la descrita.
-- **Decisiones**: ninguna nueva; decisiones asentadas aplicadas (OQ-9b776452, OQ-83b6b797, OQ-45a92e6f, OQ-168e5421, OQ-f4ad36dc, OQ-a046c8a2, OQ-48535a51, OQ-3fc8b66c, OQ-6292f98a).
-- **Bloqueos**: compose smoke SKIPPED (Docker sin sesión — bloqueo ambiental conocido, no del código).
-- **Artefactos**: artifacts/outputs/code-development/slice-03-storage-taxonomias-perfil/code-review-output/REVIEW-SPEC-proj-01-slice-03-storage-taxonomias-perfil.md (+ REVIEW-AUDIT).
-- **Siguiente paso recomendado**: reparar HI-01/HI-02 (lap de REPAIR de implementing-code) antes del merge del slice.
+## Session status
+- skill: planning-code-tasks (BUILD, FULL_SDLC) — COMPLETED 2026-12-11
+- plan_status: CONDITIONAL (PI-01 design specs ausentes, fallback determinista per OQ-1f346a7f)
+- artifacts: artifacts/outputs/code-development/slice-08-frontend-editor-gestion/code-task-planning/PLAN-SPEC-proj-01-slice-08-frontend-editor-gestion.md + PLAN-AUDIT-*.md
+
+## Decisions
+| id | decision |
+|----|----------|
+| D-01 | Editor WYSIWYG fijado: @tiptap/react + starter-kit + extension-image + extension-link + @tiptap/pm, todas 3.35.2 (peer deps React ^19 verificadas) |
+| D-02 | 3 fases secuenciales: US-04-02-FE (taxonomías) → US-03-03-FE (editor WYSIWYG + portada) → US-03-04-FE (consola artículos) |
+| D-03 | tdad_mode true (RED-GREEN-REFACTOR por fase); test_case_id [derived] (sin FTCs, OQ-93452b0f) |
+| D-04 | Contratos backend verificados contra código real en plan (articles/taxonomies/images controllers, DTOs, filtro author) |
+
+## Blockers
+- ninguno (PI-01 LOW con fallback determinista)
+
+## Key artifacts
+- PLAN-SPEC (465 líneas): 3 fases, 15 CVs, 12 FACs, security_decisions SEC-01..05
+- PLAN-AUDIT: SV-01..SV-20 + V01-V22, quality_score 100

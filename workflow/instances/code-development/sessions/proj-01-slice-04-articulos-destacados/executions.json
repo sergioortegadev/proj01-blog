@@ -1,0 +1,378 @@
+[
+  {
+    "execution_id": "93cd03ce-ea1e-4e62-abfb-ad179a86ba87",
+    "step_id": "researching-code-design",
+    "version_sequence": 1,
+    "session_name": "proj-01-slice-04-articulos-destacados",
+    "capability_name": "code-development",
+    "started_at": "2026-12-09T14:05:13.473Z",
+    "completed_at": "2026-12-09T14:15:42.056Z",
+    "duration_seconds": 629,
+    "status": "Success",
+    "request_type": "Generation",
+    "executor": "coda",
+    "run_id": "1796825113473-38tv7sse",
+    "model": "globant_dgx/GLM-5.3-Flash",
+    "model_tier": "orchestrator",
+    "provider": "glob-ai",
+    "provider_profile_id": "globai-clients-apikey-1",
+    "provider_source": "active-profile",
+    "session_resume": {
+      "resumed": false,
+      "cold_reason": "first_run"
+    },
+    "parallel_delegation": {
+      "available": true,
+      "used": false,
+      "count": 0
+    },
+    "token_usage": {
+      "input_tokens": 3317665,
+      "output_tokens": 19007,
+      "cache_creation_tokens": 0,
+      "cache_read_tokens": 0,
+      "first_call_input_tokens": 3317665,
+      "first_call_cache_read_tokens": 0,
+      "first_call_cache_creation_tokens": 0,
+      "first_call_is_run_total": true,
+      "cost_status": "unpriced",
+      "cost_source": "unpriced"
+    },
+    "items_spawned": 3,
+    "artifact_group_id": "6e194808-517a-49b8-80b7-ca09001ab0b7",
+    "user_id_source": "git",
+    "user_id": "sergioortegadev@gmail.com",
+    "user_id_raw": "sergioortegadev@gmail.com",
+    "archetype": "discover-internal",
+    "billing_state": "pending",
+    "input_fingerprint": {
+      "path": "input-fingerprints/researching-code-design/1796825113473-38tv7sse.json",
+      "hash": "cd4bc95539aa5d0f4833da8530c776fe01d73b456b8555c56a64eeb08f36427d",
+      "complete": true
+    }
+  },
+  {
+    "execution_id": "e064e2ef-e2e2-4c88-9183-7cdb64688bee",
+    "step_id": "planning",
+    "version_sequence": 1,
+    "session_name": "proj-01-slice-04-articulos-destacados",
+    "capability_name": "code-development",
+    "started_at": "2026-12-09T14:16:03.155Z",
+    "completed_at": "2026-12-09T14:32:23.674Z",
+    "duration_seconds": 981,
+    "status": "Success",
+    "request_type": "Generation",
+    "executor": "coda",
+    "run_id": "1796825763155-ci65lkb2",
+    "model": "globant_dgx/GLM-5.3-Flash",
+    "model_tier": "orchestrator",
+    "provider": "glob-ai",
+    "provider_profile_id": "globai-clients-apikey-1",
+    "provider_source": "active-profile",
+    "session_resume": {
+      "resumed": false,
+      "cold_reason": "first_run"
+    },
+    "parallel_delegation": {
+      "available": true,
+      "used": false,
+      "count": 0
+    },
+    "token_usage": {
+      "input_tokens": 3511377,
+      "output_tokens": 26476,
+      "cache_creation_tokens": 0,
+      "cache_read_tokens": 0,
+      "first_call_input_tokens": 3511377,
+      "first_call_cache_read_tokens": 0,
+      "first_call_cache_creation_tokens": 0,
+      "first_call_is_run_total": true,
+      "cost_status": "unpriced",
+      "cost_source": "unpriced"
+    },
+    "items_spawned": 3,
+    "artifact_group_id": "2b53930b-7928-487c-8f07-c1e8947890fb",
+    "user_id_source": "git",
+    "user_id": "sergioortegadev@gmail.com",
+    "user_id_raw": "sergioortegadev@gmail.com",
+    "archetype": "synthesize",
+    "billing_state": "pending",
+    "input_fingerprint": {
+      "path": "input-fingerprints/planning/1796825763155-ci65lkb2.json",
+      "hash": "f68779f4f52a875faf7d9d61813ed10abc3a8295fee3d8a07f8dfbc8369f26d7",
+      "complete": true
+    }
+  },
+  {
+    "execution_id": "f4e8a97d-08e9-45aa-b0dc-29145604f521",
+    "step_id": "implementation",
+    "version_sequence": 1,
+    "session_name": "proj-01-slice-04-articulos-destacados",
+    "capability_name": "code-development",
+    "started_at": "2026-12-09T14:33:02.951Z",
+    "completed_at": "2026-12-09T15:13:19.382Z",
+    "duration_seconds": 2416,
+    "status": "Success",
+    "request_type": "Generation",
+    "executor": "coda",
+    "run_id": "1796826782951-azq3sp6k",
+    "model": "globant_dgx/GLM-5.3-Flash",
+    "model_tier": "worker",
+    "provider": "glob-ai",
+    "provider_profile_id": "globai-clients-apikey-1",
+    "provider_source": "active-profile",
+    "session_resume": {
+      "resumed": false,
+      "cold_reason": "first_run"
+    },
+    "parallel_delegation": {
+      "available": true,
+      "used": false,
+      "count": 0
+    },
+    "token_usage": {
+      "input_tokens": 13048521,
+      "output_tokens": 32671,
+      "cache_creation_tokens": 0,
+      "cache_read_tokens": 0,
+      "first_call_input_tokens": 13048521,
+      "first_call_cache_read_tokens": 0,
+      "first_call_cache_creation_tokens": 0,
+      "first_call_is_run_total": true,
+      "cost_status": "unpriced",
+      "cost_source": "unpriced"
+    },
+    "items_spawned": 2,
+    "artifact_group_id": "2a6ba5ed-961c-4f2d-b365-f70f44b1d3b6",
+    "user_id_source": "git",
+    "user_id": "sergioortegadev@gmail.com",
+    "user_id_raw": "sergioortegadev@gmail.com",
+    "archetype": "generate",
+    "billing_state": "pending",
+    "input_fingerprint": {
+      "path": "input-fingerprints/implementation/1796826782951-azq3sp6k.json",
+      "hash": "f8afe783394aff6d15e369c4c84d46fe2b4d6706877c81e0490fe5d7af9984a9",
+      "complete": true
+    }
+  },
+  {
+    "execution_id": "47d11d9d-6e9e-4712-865d-55b7d69f5ee3",
+    "step_id": "code-review",
+    "version_sequence": 1,
+    "session_name": "proj-01-slice-04-articulos-destacados",
+    "capability_name": "code-development",
+    "started_at": "2026-12-09T15:24:47.851Z",
+    "completed_at": "2026-12-09T16:04:48.790Z",
+    "duration_seconds": 2401,
+    "status": "Error_Timeout",
+    "request_type": "Generation",
+    "executor": "coda",
+    "run_id": "1796829887851-bzvznnpe",
+    "model": "globant_dgx/GLM-5.3-Flash",
+    "model_tier": "grader",
+    "session_resume": {
+      "resumed": false,
+      "cold_reason": "first_run"
+    },
+    "parallel_delegation": {
+      "available": true,
+      "used": false,
+      "count": 0
+    },
+    "token_usage": {
+      "input_tokens": 1075426,
+      "output_tokens": 1899,
+      "cache_creation_tokens": 0,
+      "cache_read_tokens": 57216,
+      "cost_status": "unpriced",
+      "cost_source": "unpriced"
+    },
+    "error_message": "Execution timed out after 2400 seconds\n\nThis run's work appears finished but its outputs cannot be adopted, so the step was NOT completed automatically:\n  - no output sidecar on disk\n\nReview the artifacts and complete the step manually if they are correct.",
+    "timed_out": true,
+    "user_id_source": "git",
+    "user_id": "sergioortegadev@gmail.com",
+    "user_id_raw": "sergioortegadev@gmail.com",
+    "archetype": "review",
+    "billing_state": "pending",
+    "input_fingerprint": {
+      "path": "input-fingerprints/code-review/1796829887851-bzvznnpe.json",
+      "hash": "cf9706da84785c5600f7c1e13af4f4495a77712d53b0d7751dc57e6477315cb4",
+      "complete": true
+    }
+  },
+  {
+    "execution_id": "790c6dd5-e8ec-489a-846e-2d00050f2b62",
+    "step_id": "code-review",
+    "version_sequence": 2,
+    "session_name": "proj-01-slice-04-articulos-destacados",
+    "capability_name": "code-development",
+    "started_at": "2026-12-09T16:14:08.264Z",
+    "completed_at": "2026-12-09T17:07:41.906Z",
+    "duration_seconds": 3214,
+    "status": "Error_Timeout",
+    "request_type": "Fix",
+    "executor": "coda",
+    "run_id": "1796832848264-9uu5sg1l",
+    "model": "globant_dgx/GLM-5.3-Flash",
+    "model_tier": "grader",
+    "session_resume": {
+      "resumed": true,
+      "provider_session_id": "9fb51b8c-f895-438e-8789-61bb57bec748"
+    },
+    "parallel_delegation": {
+      "available": true,
+      "used": false,
+      "count": 0
+    },
+    "token_usage": {
+      "input_tokens": 1107411,
+      "output_tokens": 2157,
+      "cache_creation_tokens": 0,
+      "cache_read_tokens": 57216,
+      "cost_status": "unpriced",
+      "cost_source": "unpriced"
+    },
+    "error_message": "Execution timed out after 2400 seconds\n\nThis run's work appears finished but its outputs cannot be adopted, so the step was NOT completed automatically:\n  - no output sidecar on disk\n\nReview the artifacts and complete the step manually if they are correct.",
+    "timed_out": true,
+    "user_id_source": "git",
+    "user_id": "sergioortegadev@gmail.com",
+    "user_id_raw": "sergioortegadev@gmail.com",
+    "archetype": "review",
+    "billing_state": "pending",
+    "input_fingerprint": {
+      "path": "input-fingerprints/code-review/1796832848264-9uu5sg1l.json",
+      "hash": "caaa03086a77aea41dc285f5450b231c0bb9e7e7b72b9e51f267536502ad2444",
+      "complete": true
+    }
+  },
+  {
+    "execution_id": "cebfc4ee-7a8c-41e1-a126-233d759fd73e",
+    "step_id": "code-review",
+    "version_sequence": 3,
+    "session_name": "proj-01-slice-04-articulos-destacados",
+    "capability_name": "code-development",
+    "started_at": "2026-12-09T17:32:06.074Z",
+    "completed_at": "2026-12-09T18:22:45.083Z",
+    "duration_seconds": 3039,
+    "status": "Error_Timeout",
+    "request_type": "Fix",
+    "executor": "coda",
+    "run_id": "1796837526074-3xstxcd1",
+    "model": "globant_dgx/GLM-5.3-Flash",
+    "model_tier": "grader",
+    "session_resume": {
+      "resumed": true,
+      "provider_session_id": "9fb51b8c-f895-438e-8789-61bb57bec748"
+    },
+    "parallel_delegation": {
+      "available": true,
+      "used": false,
+      "count": 0
+    },
+    "token_usage": {
+      "input_tokens": 2040403,
+      "output_tokens": 3730,
+      "cache_creation_tokens": 0,
+      "cache_read_tokens": 57216,
+      "cost_status": "unpriced",
+      "cost_source": "unpriced"
+    },
+    "error_message": "Execution timed out after 2400 seconds\n\nThis run's work appears finished but its outputs cannot be adopted, so the step was NOT completed automatically:\n  - no output sidecar on disk\n\nReview the artifacts and complete the step manually if they are correct.",
+    "timed_out": true,
+    "user_id_source": "git",
+    "user_id": "sergioortegadev@gmail.com",
+    "user_id_raw": "sergioortegadev@gmail.com",
+    "archetype": "review",
+    "billing_state": "pending",
+    "input_fingerprint": {
+      "path": "input-fingerprints/code-review/1796837526074-3xstxcd1.json",
+      "hash": "997a17855140355dac36e969b4a3a700b36528083ca1ce41afda90e97bce36c7",
+      "complete": true
+    }
+  },
+  {
+    "execution_id": "707f2582-23c5-400b-8bd4-9b4c30f7507a",
+    "step_id": "code-review",
+    "version_sequence": 4,
+    "session_name": "proj-01-slice-04-articulos-destacados",
+    "capability_name": "code-development",
+    "started_at": "2026-12-09T18:23:55.573Z",
+    "completed_at": "2026-12-09T18:46:16.205Z",
+    "duration_seconds": 1341,
+    "status": "Success",
+    "request_type": "Fix",
+    "executor": "coda",
+    "run_id": "1796840635573-22uewfhk",
+    "model": "globant_dgx/GLM-5.3-Flash",
+    "model_tier": "grader",
+    "provider": "glob-ai",
+    "provider_profile_id": "globai-clients-apikey-1",
+    "provider_source": "active-profile",
+    "session_resume": {
+      "resumed": true,
+      "provider_session_id": "9fb51b8c-f895-438e-8789-61bb57bec748"
+    },
+    "parallel_delegation": {
+      "available": true,
+      "used": true,
+      "count": 3,
+      "maxConcurrent": 1
+    },
+    "token_usage": {
+      "input_tokens": 5531546,
+      "output_tokens": 21559,
+      "cache_creation_tokens": 0,
+      "cache_read_tokens": 57216,
+      "first_call_input_tokens": 5531546,
+      "first_call_cache_read_tokens": 57216,
+      "first_call_cache_creation_tokens": 0,
+      "first_call_is_run_total": true,
+      "cost_status": "unpriced",
+      "cost_source": "unpriced"
+    },
+    "items_spawned": 3,
+    "artifact_group_id": "34ae8b91-4d23-4a0b-ad75-035de58c5ecc",
+    "user_id_source": "git",
+    "user_id": "sergioortegadev@gmail.com",
+    "user_id_raw": "sergioortegadev@gmail.com",
+    "archetype": "review",
+    "billing_state": "pending",
+    "input_fingerprint": {
+      "path": "input-fingerprints/code-review/1796840635573-22uewfhk.json",
+      "hash": "c187ceaa499b718a182dc6bfa650ba8747a119b75fce8a8bd0eca1ec06c02250",
+      "complete": true
+    }
+  },
+  {
+    "execution_id": "8555e2aa-6df9-4158-8799-2de3f4ce8b27",
+    "step_id": "generate-run-report",
+    "version_sequence": 1,
+    "session_name": "proj-01-slice-04-articulos-destacados",
+    "capability_name": "code-development",
+    "started_at": "2026-12-09T18:54:04.497Z",
+    "completed_at": "2026-12-09T19:03:41.149Z",
+    "duration_seconds": 577,
+    "status": "Error_Format",
+    "request_type": "Generation",
+    "executor": "coda",
+    "run_id": "1796842444497-8tkh8yn5",
+    "model": "globant_dgx/GLM-5.3-Flash",
+    "model_tier": "worker",
+    "session_resume": {
+      "resumed": false,
+      "cold_reason": "first_run"
+    },
+    "error_message": "Session 'proj-01-slice-04-articulos-destacados' is completed or cancelled and cannot be modified",
+    "artifact_group_id": "148df78e-0910-426b-8b43-c3c192742b30",
+    "user_id_source": "git",
+    "user_id": "sergioortegadev@gmail.com",
+    "user_id_raw": "sergioortegadev@gmail.com",
+    "archetype": "synthesize",
+    "billing_state": "pending",
+    "input_fingerprint": {
+      "path": "input-fingerprints/generate-run-report/1796842444497-8tkh8yn5.json",
+      "hash": "09bd91fdcd7bc9b20f9faa4298f1ef5f5fa0e54962eac759d7ce906dbab90ec4",
+      "complete": true
+    }
+  }
+]

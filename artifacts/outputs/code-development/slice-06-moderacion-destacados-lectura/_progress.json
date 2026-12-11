@@ -1,0 +1,13 @@
+{
+  "skill": "generating-run-report",
+  "version": "1.0.0",
+  "session_id": "proj-01-slice-06-moderacion-destacados-lectura",
+  "project_name": "Project 01 - Blog",
+  "feature_id": "slice-06-moderacion-destacados-lectura",
+  "scope_type": "code-development",
+  "status": "COMPLETED",
+  "overall_run_status": "PARTIAL",
+  "started_at": "2026-12-10T00:00:00Z",
+  "completed_at": "2026-12-10T00:50:00Z",
+  "run_report_file": "run-report-proj-01-slice-06-moderacion-destacados-lectura.md"
+}

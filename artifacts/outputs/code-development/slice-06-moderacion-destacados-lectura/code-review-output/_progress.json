@@ -1,0 +1,18 @@
+{
+  "skill": "reviewing-code",
+  "session_id": "proj-01-slice-06-moderacion-destacados-lectura",
+  "status": "COMPLETED",
+  "started_at": "2026-12-10T00:00:00Z",
+  "completed_at": "2026-12-10T00:45:00Z",
+  "skeleton_written": true,
+  "sections": {
+    "Summary":             { "status": "complete", "iterations_used": 1 },
+    "Findings":            { "status": "complete", "iterations_used": 1 },
+    "Traceability":        { "status": "complete", "iterations_used": 1 },
+    "Tool Results":        { "status": "complete", "iterations_used": 1 },
+    "AC Status":           { "status": "complete", "iterations_used": 1 },
+    "Repair Delta":        { "status": "complete", "iterations_used": 1 },
+    "Research Compliance": { "status": "complete", "iterations_used": 1 },
+    "Deviation Analysis":  { "status": "complete", "iterations_used": 1 }
+  }
+}
